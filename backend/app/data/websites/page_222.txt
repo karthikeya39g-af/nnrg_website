@@ -1,0 +1,33 @@
+ENGINEERING WORK SHOP LAB
+| Objective | The objective of this subject is to provide the basic concepts about tools used in WORKSHOP. Detailed concepts are Given in different trades like Fitting , Carpentry etc. | 
+| Major Equipments | 1. Carpentry Vice 2. Bench Vice 3. Shearing Machine 4. Soldering Machine 5. Anvils 6. Arc Welding Machine 7. Lathe 8. Milling Machine 9. Shaping Machine 10. Drilling Machine | 
+MECHANICS OF FLUIDS & HYDRAULIC MACHINES LAB
+| Objective | The objective of this subject is to provide the basic knowledge of various turbines and study their performance under various conditions of load. Various apparatus like orificemeter , venturimeter etc. will be studied to check their performance. | 
+| Major Equipments | 1. Pelton wheel turbine test rig 2. Francis turbine test rig 3. kaplan turbine test rig 4. Reciprocating pump test rig 5. Multi stages centrifugal pump test rig 6. Orifice Meter 7. Venturimeter | 
+HEAT TRANSFER LAB
+| Objective | The objective of this lab is to give basic idea about various modes of heat transfer i.e Conduction , Convection and Radiation through various materials. | 
+| Major Equipments | 1. Composite Slab Apparatus 2. Lagged Pipe Apparatus 3. Concentric Sphere Apparatus 4. Metal Rod Apparatus 5. Pin-Fin Apparatus 6. Transient Heat Conduction Apparatus 7. Forced Convection Apparatus 8. Natural Convection Apparatus 9. Parallel And Counter Flow Heat Exchanger 10. Emissivity Apparatus 11. Stefan Boltzman apparatus 12. Critical Heat flux apparatus 13. Heat pipe apparatus 14. Two Phase Flow Apparatus | 
+INSTRUMENTATION AND CONTROL SYSTEMS LAB
+| Objective | The Objective of this lab is to demonstrate the calibration procedures of various instruments like rotameter , pressure gauge etc. | 
+| Major Equipments | 1. 	Silicon transducer Apparatus 2. Linear Variable Differential Transformer(LVDT) Apparatus 3. Thermistor Apparatus 4. Thermocouple Apparatus 5. Resistance Temperature Detector(RTD) Apparatus 6. Capacitive Transducer Apparatus 7. Photo and Magnetic speed pick up Apparatus 8. Rota Meter 9. Seismic pickup Apparatus 10. Mc Leod Gauge | 
+MACHINE TOOLS LAB
+| Objective | To Familiarize different machine tools used in production floor and impart hands on experience on lathe, drilling, shaping, milling, slotting, grinding and tool and cutter grinding machines. | 
+| Major Equipments | 1. 	Lathe machine 2. Radial Drilling Machine 3. Universal Milling Machine 4. Shaper Machine 5. Slotting Machine 6. Grinding Machine 7. Capstan Lathe | 
+MECHANICS OF SOLIDS LAB
+| Objective | The Objective of this lab is to study the strength of various engineering materials by performing various tests. | 
+| Major Equipments | 1. 	Universal Testing machine 2. Pendulum impact testing machine 3. Rockwell-cum Brinell hardness machine 4. Fatigue testing machine 5. Torsion testing machine 6. Deflection of beam apparatus 7. Double shear test attachment | 
+METALLURGY AND MATERIAL SCIENCE LAB
+| Objective | The Objective of this lab is to study the strength of various engineering materials by performing various tests. | 
+| Major Equipments | 1. 	Belt grinding machine 2. Rough grinding machine 3. Binocular metallurgical microscope 4. Jomny end quench apparatus 5. Hardness testing machine 6. Disk polishing machine | 
+METROLOGY LAB
+| Objective | The objective of this lab is to Study the Various instruments used to measure physical attributes of machine components like circularity , angularity , parallelism etc. | 
+| Major Equipments | 1. 	Vernier calipers 2. Micro meters 3. In side micro meters 4. Bevel protractor 5. Vernier height gauge 6. Depth Micrometer 7. Dial Gauge 8. Telescopic Gauge 9. Tool Makers Microscope 10. Sine bar 11. Slip Gauge 12. Granite Surface Plate | 
+PRODUCTION TECHNOLOGY LAB
+| Objective | The Objective of this lab is to provide information about different processes like casting , welding , forming , forging etc. | 
+| Major Equipments | 1. 	Foundry Tools & Crucible Furnace 2. Wood lathe 3. Spot Welding machine 4. TIG welding machine 5. Plasma welding machine 6. Arc welding machine 7. Mechanical Press 8. Hydraulic Press 9. Blow Molding 10. Injection Moulding 11. Brazing equipment | 
+THERMAL ENGINEERING LAB
+| Objective | To understand the working Principles of IC engines , boilers. | 
+| Major Equipments | 1. 	Cut section of two stroke petrol engine 2. Four stroke diesel engine test rig 3. Multi cylinder petrol engine test rig 4. Two stage Reciprocating compressor test rig 5. VCR engine test rig 6. Two stroke compressor test rig 7. Cut section of two stroke petrol engine 8. Cut section of four stroke petrol engine | 
+CAD/CAM LAB
+| Objective | To provide basic knowledge of Computer Aided Drafting(CAD) Techniques to draw various machine components. The course presents the elements of solid modeling, creation of parts and the assembly of parts to form a final design using Softwares. The operation of CNC machine is covered. | 
+| Major Equipments | 1. 	CNC Machine 2 Computers with latest and compatible operating systems Softwares: Auto CAD , Pro-E , Catia , ANSYS |

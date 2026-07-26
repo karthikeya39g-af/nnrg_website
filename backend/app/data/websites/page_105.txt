@@ -1,0 +1,18 @@
+B.TECH COURSES
+| S.No | Name of the Course | Course Duration | Intake | 
+| 1 | Computer Science & Engineering | 4 Years | 360 | 
+| 2 | CSE (AI & ML) | 4 Years | 240 | 
+| 3 | CSE (Data Science) | 4 Years | 120 | 
+| 4 | Electronics and Communication Engineering | 4 Years | 180 | 
+| 5 | Civil Engineering | 4 Years | 30 | 
+M.TECH COURSES
+| S.No | Name of the Course | Course Duration | Intake | 
+| 1 | Embedded System & VLSI | 2 Years | 18 | 
+PHARMACY COURSES
+| S.No | Name of the Course | Course Duration | Intake | 
+| 1 | B.Pharmacy | 4 Years | 100 | 
+| 2 | M.Pharmacy (Pharmaceutics) | 2 Years | 15 | 
+| 3 | M.Pharmacy (Pharmaceutical Analysis) | 2 Years | 15 | 
+MBA COURSES
+| S.No | Name of the Course | Course Duration | Intake | 
+| 1 | Master of Business Administration | 2 Years | 60 |

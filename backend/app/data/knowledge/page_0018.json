@@ -1,0 +1,45 @@
+{
+    "id": 18,
+    "url": "https://nnrg.edu.in/exam-results.php",
+    "title": "Exam Results",
+    "headings": [],
+    "content": "EXAMINATION CELL\nTIME TABLES\nRESULTS\nDOWNLOADS\nDATE",
+    "links": [
+        {
+            "text": "EXAMINATION CELL",
+            "url": "https://nnrg.edu.in/examcell.php"
+        },
+        {
+            "text": "TIME TABLES",
+            "url": "https://nnrg.edu.in/examtimetables.php"
+        },
+        {
+            "text": "RESULTS",
+            "url": "https://nnrg.edu.in/examresults.php"
+        },
+        {
+            "text": "TERMS AND CONDITIONS",
+            "url": "https://nnrg.edu.in/terms-and-conditions.php"
+        },
+        {
+            "text": "DOWNLOADS",
+            "url": "https://nnrg.edu.in/exam-cell.php"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/exam-results.php",
+        "domain": "nnrg.edu.in",
+        "title": "Exam Results",
+        "word_count": 7,
+        "character_count": 51,
+        "reading_time_minutes": 1,
+        "heading_count": 0,
+        "link_count": 5,
+        "department": null,
+        "category": "General",
+        "language": "en",
+        "crawled_at": "2026-07-18T19:35:48.085427"
+    },
+    "checksum": "d0713f96ab2b43f4236d527163000266ef317a9a5654412c220cc197c1dec7d5",
+    "saved_at": "2026-07-18T19:35:48.085491"
+}

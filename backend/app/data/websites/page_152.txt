@@ -1,0 +1,28 @@
+COMPUTER CENTER I / I
+| Name of the Laboratory | Web Technologies & Linux Programming | |
+| Number of systems | 30 | |
+| Systems configuration | HP DX G2 Intel Core I3 - 9100/9th Gen 4GB DDR4 1TB Hard Disk HP 18.5” LED Monitor HP Keyboard HP Optical Mouse | 
+COMPUTER CENTER I / II
+| Name of the Laboratory | IT Workshop & Software Engineering | |
+| Number of systems | 30 | |
+| Systems configuration | HP DX G2 Intel Core I3 - 9100/9th Gen 4GB DDR4 1TB Hard Disk HP 18.5” LED Monitor HP Keyboard HP Optical Mouse | 
+COMPUTER CENTER III
+| Name of the Laboratory | Computer Networks & Cryptography and Network Security | |
+| Number of systems | 60 | |
+| Systems configuration | HP 4000 SFF Desktop Intel Core2 Duo 2.93GHZ Processor 2GB DDR3 500 GB Hard Disk HP 18.5” LED Monitor HP Keyboard HP Optical Mouse | 
+COMPUTER CENTER IV
+| Name of the Laboratory | Research and Development | |
+| Number of systems | 30 | |
+| Systems configuration | HP 280 G3(LHM24AV) Core i5 7500/ 7 th Generation 4GB DDR4, 1 TB Hard Disk 21.5” LED Monitor HP Keyboard HP Optical Mouse | 
+COMPUTER CENTER V
+| Name of the Laboratory | Object Oriented Programming through Java, Database Management Systems & Design and Analysis of Algorithms | |
+| Number of systems | 60 | |
+| Systems configuration | Lenovo ThinkCentre Intel Dual Core 2.90GHZ Processor 2GB DDR3 500 GB Hard Disk Lenovo 18.5” LED Monitor Lenovo Keyboard Lenovo Optical Mouse | 
+COMPUTER CENTER VI
+| Name of the Laboratory | Data Structures through C++, Operating Systems & Data Warehousing and mining | |
+| Number of systems | 32 | |
+| Systems configuration | HP Dx 2400 Desktop Intel Dual Core 2 duo 2.8GHZ Processor 2GB DDR2 160 GB Hard Disk HP 18.5” LCD Monitor HP Keyboard HP Optical Mouse | 
+COMPUTER CENTER VII
+| Name of the Laboratory | Advanced Algorithms & Internet Technologies and Services | |
+| Number of systems | 28 | |
+| Systems configuration | HP DX G2 Intel Core I3 - 9100/9th Gen 8GB DDR4 1TB Hard Disk HP 18.5” LED Monitor HP Keyboard HP Optical Mouse 2GB Graphic Card |

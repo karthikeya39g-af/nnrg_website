@@ -1,0 +1,2373 @@
+Placement Records
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | Photo | 
+|---|---|---|---|---|---|
+| 1 | 227Z1A04B5 | N. Yashwanth Reddy | ECE | TCS | |
+| 2 | 237Z5A0402 | B.Shiva Kumar | ECE | TCS | |
+| 3 | 227Z1A0526 | Bonthapally Anusha Naeshwar | CSE | TCS | |
+| 4 | 227Z1A0401 | Abhishek Gupta | ECE | SUTHERLAND | |
+| 5 | 227Z1A0402 | Addanki Lakshmi Sai Kumar | ECE | UTS | |
+| 6 | 227Z1A0404 | Allamneni Sai Chandhana | ECE | UTS | |
+| 7 | 227Z1A0412 | B V Sai Krishna Naik | ECE | UTS | |
+| 8 | 227Z1A0427 | Bhuthoji Ravi Teja | ECE | UTS | |
+| 9 | 227Z1A0428 | Challa Vedvyas | ECE | UTS | |
+| 10 | 227Z1A0435 | CHITTIMALLA GIRI BABU | ECE | Delphi TVS Technologies | |
+| 11 | 227Z1A0448 | Dubbaka Srija Goud | ECE | UTS | |
+| 12 | 227Z1A05D5 | Pateri Nikhil | CSE | TCS DIGITAL | |
+| 13 | 227Z1A6654 | Kaluva Srawanthi | CSE(AI&ML) | TCS DIGITAL | |
+| 14 | 227Z1A0458 | GOROJU SAI NIKHIL | ECE | Delphi TVS Technologies | |
+| 15 | 227Z1A0470 | KAKARLA PRASAD | ECE | Delphi TVS Technologies | |
+| 16 | 227Z1A0475 | KANDADI SAI NIHITHA | ECE | Delphi TVS Technologies | |
+| 17 | 227Z1A0480 | KARRI TEJASWI | ECE | SUTHERLAND | |
+| 18 | 227Z1A0480 | KARRI TEJASWI | ECE | Delphi TVS Technologies | |
+| 19 | 227Z1A0481 | KASOJU RAMYA SRI | ECE | SUTHERLAND | |
+| 20 | 227Z1A0516 | Venkatesh Bellari | CSE | TCS DIGITAL | |
+| 21 | 227Z1A0520 | Bandlapally Deepthi | CSE | TCS DIGITAL | |
+| 22 | 227Z1A6612 | B.Bharath Kumar | CSE(AI&ML) | TCS DIGITAL | |
+| 23 | 227Z1A05D8 | Peddi Vaishnavi | CSE | TCS | |
+| 24 | 227Z1A0533 | Ch. Shilpa | CSE | TCS | |
+| 25 | 227Z1A0508 | Jaideep Amrabad | CSE | TCS | |
+| 26 | 227Z1A6668 | Kota SaiTeja | CSE(AI&ML) | TCS | |
+| 27 | 227Z1A6705 | Jayasree Amudala | CSE(DS) | DELOITTE | |
+| 28 | 227Z1A05D8 | Vaishnavi Peddi | CSE | INFOSYS | |
+| 29 | 227Z1A0520 | Bandlapally Deepthi | CSE | INFOSYS | |
+| 30 | 227Z1A6639 | Kavya Gunamgari | CSE (AI&ML) | INFOSYS | |
+| 31 | 227Z1A6620 | ChunchuPadmasree | CSE (AI&ML) | INFOSYS | |
+| 32 | 227Z1A6654 | SrawanthiKaluva | CSE (AI&ML) | INFOSYS | |
+| 33 | 227Z1A6711 | C.Varuni | CSE(DS) | INFOSYS | |
+| 34 | 227Z1A6705 | JayasreeAmudala | CSE(DS) | INFOSYS | |
+| 35 | 227Z1A1243 | PadidalaGreeshma | IT | INFOSYS | |
+| 36 | 227Z1A0404 | Sai ChandhanaAllamneni | ECE | INFOSYS | |
+| 37 | 227Z1A0448 | DubbakaSrija Goud | ECE | INFOSYS | |
+| 38 | 227Z1A0481 | KASOJU RAMYA SRI | ECE | Delphi TVS Technologies | |
+| 39 | 227Z1A04B3 | Namireddy Mouni | ECE | UTS | |
+| 40 | 227Z1A04B5 | Narra Yashwanth Reddy | ECE | UTS | |
+| 41 | 227Z1A04E6 | Ramineni Akhila | ECE | UTS | |
+| 42 | 227Z1A04F0 | RAVULAPALLI BHARGAVI | ECE | KeUS | |
+| 43 | 237Z5A0404 | DUMMU KOWSIK | ECE | Delphi TVS Technologies | |
+| 44 | 237Z5A0409 | IRAVENI CHAITHANYA RAO | ECE | Delphi TVS Technologies | |
+| 45 | 227Z1A66B1 | R.G. VENKATA NAGA SRI SAI | CSE(AI&ML) | DIGITAMIZE | |
+| 46 | 237Z5A0119 | Parde RajKumar | CIVIL | ASHOKA BUILDERS | |
+| 47 | 237Z5A0103 | Athram lokesh | CIVIL | ASHOKA BUILDERS | |
+| 48 | 237Z5A0123 | Saini Sai kumar | CIVIL | ASHOKA BUILDERS | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | Photo | 
+|---|---|---|---|---|---|
+| 1 | 217Z1A0410 | B VINAY KUMAR | ECE | COGNIZANT | |
+| 2 | 217Z1A0401 | A Sanjader Reddy | ECE | SUTHERLAND | |
+| 3 | 217Z1A0403 | AKUTHOTA SATHWIK | ECE | HEXAD Solutions | |
+| 4 | 217Z1A0407 | AVARI SWATHI | ECE | FUTURZ | |
+| 5 | 217Z1A0412 | BELLIDIGE SAMYUKTHA | ECE | HEXAD Solutions | |
+| 6 | 217Z1A0417 | CHALAMALA SAHITHI | ECE | HDFC | |
+| 7 | 217Z1A0418 | Chepuri Sowmya | ECE | TELSTRA | |
+| 8 | 217Z1A0421 | DUDEKULA RAFI | ECE | Genpact | |
+| 9 | 217Z1A0423 | EEGA KALYANI | ECE | TCS | |
+| 10 | 217Z1A0429 | G.SaiVardhan Reddy | ECE | ICICI BANK | |
+| 11 | 217Z1A0430 | GATTU SAI CHANDANA | ECE | FUTURZ | |
+| 12 | 217Z1A0432 | G.Sai Charan | ECE | Accenture | |
+| 13 | 217Z1A0440 | GURIJALA SRIJA | ECE | HDFC | |
+| 14 | 217Z1A0446 | K MALLIKHARJUN | ECE | Genpact | |
+| 15 | 217Z1A6612 | B. Rinda Sree | CSE(AI&ML) | CLOUD4C | |
+| 16 | 217Z1R0008 | Barru Murali Krishna | B.Pharmacy | AUROBINDO PHARMA PVT. LTD. | |
+| 17 | 217Z1R0024 | D.Naveen | B.Pharmacy | AUROBINDO PHARMA PVT. LTD. | |
+| 18 | 217Z1R0037 | Kosgi Dharma Teja | B.Pharmacy | AUROBINDO PHARMA PVT. LTD. | |
+| 19 | 217Z1R0076 | Ponugoti Rajesh rao | B.Pharmacy | AUROBINDO PHARMA PVT. LTD. | |
+| 20 | 217Z1R0085 | S. Narendra Reddy | B.Pharmacy | AUROBINDO PHARMA PVT. LTD. | |
+| 21 | 217Z1R0088 | S.Prashanth | B.Pharmacy | AUROBINDO PHARMA PVT. LTD. | |
+| 22 | 217Z1R00A2 | Vemula Nischal | B.Pharmacy | AUROBINDO PHARMA PVT. LTD. | |
+| 23 | 217Z1R00A5 | Vennu Mahesh Kumar | B.Pharmacy | AUROBINDO PHARMA PVT. LTD. | |
+| 24 | 217Z1A0450 | K Manideep | ECE | SUTHERLAND | |
+| 25 | 217Z1A0452 | KATIKOLA SWAPNA | ECE | TCS | |
+| 26 | 217Z1A0454 | KATKURI SUMAJA | ECE | HEXAD Solutions | |
+| 27 | 217Z1A0455 | KEMIDI SHIVANI | ECE | WIPRO | |
+| 28 | 217Z1A0458 | KOHEDA RAVI TEJA | ECE | Infosys | |
+| 29 | 217Z1A0460 | KUCHANA NIKHIL TEJA | ECE | Genpact | |
+| 30 | 217Z1A0466 | MIRYALA VENNELA | ECE | SUTHERLAND | |
+| 31 | 217Z1A0471 | NEHA REDDY ALVA | ECE | Genpact | |
+| 32 | 217Z1R0001 | A.Kiran Reddy | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 33 | 217Z1R0002 | A.Shalini Sri | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 34 | 217Z1R0003 | A.Sanjana | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 35 | 217Z1R0012 | Byreddy Pradeep Reddy | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 36 | 217Z1R0017 | Chintakayala sravya | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 37 | 217Z1R0022 | Dhanavath Ashwini | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 38 | 217Z1R0025 | D.Roopa | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 39 | 217Z1R0029 | Golla Sudarshan | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 40 | 217Z1R0039 | Kangala Siddu | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 41 | 217Z1R0062 | M Sai | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 42 | 217Z1R0064 | Nandigama vennela | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 43 | 217Z1R0065 | N srija | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 44 | 217Z1R0072 | P. Krishna Kushik | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 45 | 217Z1R0097 | T. Akhila | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 46 | 217Z1R0098 | T.kumar Satyanarayana | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 47 | 217Z1R00A6 | Vislavath vamshi | B.Pharmacy | HETERO DRUGS PVT. LTD. | |
+| 48 | 217Z1A0482 | RASALA ROHINI | ECE | Teachnook | |
+| 49 | 217Z1A0483 | RAVULA SAI KRISHNA | ECE | Infosys | |
+| 50 | 217Z1A0484 | SAI TEJA MANDA | ECE | TCS | |
+| 51 | 217Z1A0486 | SHAIK SHANAVAZ | ECE | AKSI Aerospace | |
+| 52 | 217Z1A0495 | V MURALI KRISHNA | ECE | Sriram Finance | |
+| 53 | 217Z1A0499 | YACHARENI BHARGAVI | ECE | HEXAD Solutions | |
+| 54 | 227Z5A0402 | ANGA VASANTH | ECE | SUTHERLAND | |
+| 55 | 227Z5A0408 | ARUKALA SAHITH | ECE | HEXAD Solutions | |
+| 56 | 217Z1R0001 | A.Kiran Reddy | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 57 | 217Z1R0008 | Barru Murali Krishna | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 58 | 217Z1R0012 | Byreddy Pradeep Reddy | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 59 | 217Z1R0029 | Golla Sudarshan | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 60 | 217Z1R0038 | Koilkonda Vinay kumar | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 61 | 217Z1R0041 | K. Bhanu prakash | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 62 | 217Z1R0042 | Kodiganti Sathish | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 63 | 217Z1R0062 | M Sai | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 64 | 217Z1R0070 | P Pavan Chandra | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 65 | 217Z1R0072 | P. KRISHNA KAUSHIK | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 66 | 217Z1R0073 | Kalyan paripelli | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 67 | 217Z1R0076 | Ponugoti Rajesh rao | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 68 | 217Z1R0079 | Pullurwar Atharva | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 69 | 217Z1R0085 | S. Narendra Reddy | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 70 | 217Z1R0090 | SHEIK JHANI PASHA | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 71 | 217Z1R0093 | S. Ajay kumar | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 72 | 227Z5A0409 | ASAM SAI PRIYA | ECE | Techno Drive | |
+| 73 | 227Z5A0410 | A Rajashekar | ECE | HEXAD Solutions | |
+| 74 | 227Z5A0411 | B.BHANU PRAKASH | ECE | FUTURZ | |
+| 75 | 227Z5A0413 | BATHINI ARUN KUMAR | ECE | CUB | |
+| 76 | 227Z5A0416 | Berukuti Srikanth | ECE | ZEPTO PRIVATE LIMITED | |
+| 77 | 227Z5A0418 | Bijili Divakar | ECE | Sriram Finance | |
+| 78 | 227Z5A0419 | B CHARAN KUMAR | ECE | Arcone | |
+| 79 | 227Z5A0420 | Bonthala Mahesh | ECE | HEXAD Solutions | |
+| 80 | 227Z5A0423 | D ANUSHA | ECE | Siri Calibration Services Pvt.Ltd | |
+| 81 | 227Z5A0425 | DOMALA HEMA | ECE | AKSI Aerospace | |
+| 82 | 217Z1R0098 | T.kumar Satyanarayana | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 83 | 217Z1R00A2 | Vemula Nischal | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 84 | 217Z1R00A3 | Vemulapalli Chetana Chowdary | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 85 | 217Z1R00A5 | Vennu Mahesh Kumar | B.Pharmacy | DIVIS LABORATORIES LTD. | |
+| 86 | 217Z1R0035 | Jinugu Sneha Reddy | B.Pharmacy | LUPIN LIMITED | |
+| 87 | 217Z1R0036 | Jonnalagadda Pavani Soumya | B.Pharmacy | LUPIN LIMITED | |
+| 88 | 217Z1R0004 | Afsiya Amreen | B.Pharmacy | GLUKEM BIOCARE PVT. LTD. | |
+| 89 | 217Z1R0007 | Ayesha Siddiqua | B.Pharmacy | GLUKEM BIOCARE PVT. LTD. | |
+| 90 | 217Z1R0011 | Bukhya Nishitha | B.Pharmacy | GLUKEM BIOCARE PVT. LTD. | |
+| 91 | 217Z1R0015 | CN Sharvari | B.Pharmacy | GLUKEM BIOCARE PVT. LTD. | |
+| 92 | 217Z1R0019 | Chowgoni Akanksha | B.Pharmacy | GLUKEM BIOCARE PVT. LTD. | |
+| 93 | 217Z1R0024 | D.Naveen | B.Pharmacy | GLUKEM BIOCARE PVT. LTD. | |
+| 94 | 217Z1R0076 | Ponugoti Rajesh rao | B.Pharmacy | GLUKEM BIOCARE PVT. LTD. | |
+| 95 | 217Z1R0083 | Rangam Harshitha | B.Pharmacy | GLUKEM BIOCARE PVT. LTD. | |
+| 96 | 217Z1R0089 | Shama parveen | B.Pharmacy | GLUKEM BIOCARE PVT. LTD. | |
+| 97 | 217Z1R00A4 | Vemuri Sarvani | B.Pharmacy | GLUKEM BIOCARE PVT. LTD. | |
+| 98 | 217Z1R00A7 | Yenugula Mounika | B.Pharmacy | GLUKEM BIOCARE PVT. LTD. | |
+| 99 | 227Z5A0426 | Vaibhav Goud | ECE | NUCLEONIX | |
+| 100 | 227Z5A0428 | ERABATHINI HARSHINI | ECE | Foxconn | |
+| 101 | 227Z5A0434 | JAKKULA POOJITHA | ECE | Sriram Finance | |
+| 102 | 227Z5A0435 | JANAGAM SAI MAHESH | ECE | Areca Embedded System Pvt.Ltd | |
+| 103 | 227Z5A0436 | KAMBOJU EESRITHA | ECE | OMNI HOSPITALS | |
+| 104 | 227Z5A0437 | K Shashi Kumar | ECE | Zentree Labs | |
+| 105 | 227Z5A0439 | KATHULA RAKSHITHA | ECE | Capgemini | |
+| 106 | 227Z5A0440 | Kavya Chandra Mounika Ch | ECE | COLLIGATE INDIA Pvt.Ltd | |
+| 107 | 227Z5A0453 | M SAI MEGHANA | ECE | Capgemini | |
+| 108 | 217Z1A6706 | A.Vishnuvardhan | DS | Cognizant | |
+| 109 | 217Z1A0410 | Vinaykumar Baraju | ECE | Cognizant | |
+| 110 | 217Z1A6626 | GUNDU AKSHITH | AIML | Cognizant | |
+| 111 | 217Z1A05F7 | Ragula Shahsank | CSE | Cognizant | |
+| 112 | 217Z1A1243 | PRATHYUSHA PISATI | IT | INFOSYS | |
+| 113 | 227Z5A0221 | N.Bhavana Siri | EEE | Gigawatt Solar Pvt. Ltd. | |
+| 114 | 227Z5A0455 | M.MALLESH | ECE | Gigawatt Solar Pvt. Ltd. | |
+| 115 | 217Z1A0309 | S.Mahendar Reddy | MECH | Gigawatt Solar Pvt. Ltd. | |
+| 116 | 227Z5A0205 | B.Anjali | EEE | Gigawatt Solar Pvt. Ltd. | |
+| 117 | 217Z1A0305 | Narandi Abhiram | MECH | Gigawatt Solar Pvt. Ltd. | |
+| 118 | 217Z1A0552 | Nandini Devarakonda | CSE | ZENTREE LABS | |
+| 119 | 217Z1A0512 | Vijay Kumar Arukali | CSE | ZENTREE LABS | |
+| 120 | 217Z1A6734 | Keerthi Kotha | DS | ZENTREE LABS | |
+| 121 | 217Z1A1254 | SHAIK SIRAJ | IT | ZENTREE LABS | |
+| 122 | 227Z5A0437 | K. Shashi Kumar | ECE | ZENTREE LABS | |
+| 123 | 227Z5A0453 | M.Sai Meghana | ECE | Calibration Testing | |
+| 124 | 227Z5A0454 | MARAMONI SHIVANI | ECE | HEXAD Solutions | |
+| 125 | 227Z5A0462 | N.VAMSHI | ECE | NUCLEONIX | |
+| 126 | 227Z5A0467 | PASHYAM GOVARDHAN | ECE | HEXAD Solutions | |
+| 127 | 227Z5A0468 | P.SHYAM SUNDER | ECE | NUCLEONIX | |
+| 128 | 227Z5A0469 | RALLABANDI SHRUTHI | ECE | AKSI Aerospace | |
+| 129 | 227Z5A0475 | TAGARAPU SANDHYA | ECE | Techno Drive | |
+| 130 | 227Z5A0481 | Hithesh | ECE | Paytm | |
+| 131 | 227Z5A0473 | S Kaveri | ECE | Foxconn | |
+| 132 | 227Z5A0464 | N Chandra Mouli | ECE | NUCLEONIX | |
+| 133 | 237Z1E0043 | N.Akshaya | MBA | ICICI Bank | |
+| 134 | 237Z1E0002 | A.Charan | MBA | ICICI Bank | |
+| 135 | 237Z1E0012 | D. Jyothika | MBA | ICICI Bank | |
+| 136 | 237Z1E0015 | E.Arjun | MBA | ICICI Bank | |
+| 137 | 237Z1E0020 | G. Shravani | MBA | ICICI Bank | |
+| 138 | 237Z1E0033 | K. Mounica | MBA | ICICI Bank | |
+| 139 | 237Z1E0040 | M.Saikrishna | MBA | ICICI Bank | |
+| 140 | 237Z1E0041 | M.Abhishek | MBA | ICICI Bank | |
+| 141 | 237Z1E0001 | A.Saicharan | MBA | ICICI Bank | |
+| 142 | 237Z1E0053 | Shaik Firdous Saniya | MBA | ICICI Bank | |
+| 143 | 237Z1E0056 | T.Bhargavi | MBA | ICICI Bank | |
+| 144 | 237Z1E0061 | Y.Manoj | MBA | ICICI Bank | |
+| 145 | 217Z1R0001 | A.kiran reddy | B.Pharmacy | MEDPLUS | |
+| 146 | 217Z1R0002 | A.Shalini Sri | B.Pharmacy | MEDPLUS | |
+| 147 | 217Z1R0003 | A.Sanjana | B.Pharmacy | MEDPLUS | |
+| 148 | 217Z1R0004 | Afsiyaamreen | B.Pharmacy | MEDPLUS | |
+| 149 | 217Z1R0006 | A.sai swetha | B.Pharmacy | MEDPLUS | |
+| 150 | 217Z1R0007 | Ayesha Siddiqua | B.Pharmacy | MEDPLUS | |
+| 151 | 217Z1R0008 | BARRU MURALI KRISHNA | B.Pharmacy | MEDPLUS | |
+| 152 | 217Z1R0009 | BHEMAGANI MEENAKSHI | B.Pharmacy | MEDPLUS | |
+| 153 | 217Z1R0010 | B.pooja | B.Pharmacy | MEDPLUS | |
+| 154 | 217Z1R0011 | Bukhya Nishitha | B.Pharmacy | MEDPLUS | |
+| 155 | 217Z1R0012 | Byreddy Pradeep Reddy | B.Pharmacy | MEDPLUS | |
+| 156 | 217Z1R0014 | C Sruthi | B.Pharmacy | MEDPLUS | |
+| 157 | 217Z1R0015 | CN Sharvari | B.Pharmacy | MEDPLUS | |
+| 158 | 217Z1R0016 | Chikutla Ravali | B.Pharmacy | MEDPLUS | |
+| 159 | 217Z1R0017 | Chintakayala sravya | B.Pharmacy | MEDPLUS | |
+| 160 | 217Z1R0018 | Chintha Chandrashekar | B.Pharmacy | MEDPLUS | |
+| 161 | 217Z1R0019 | Chowgoni Akanksha | B.Pharmacy | MEDPLUS | |
+| 162 | 217Z1R0021 | Dacha priyanka | B.Pharmacy | MEDPLUS | |
+| 163 | 217Z1R0022 | Dhanavath Ashwini | B.Pharmacy | MEDPLUS | |
+| 164 | 217Z1R0024 | D.Naveen | B.Pharmacy | MEDPLUS | |
+| 165 | 217Z1R0025 | D.Roopa | B.Pharmacy | MEDPLUS | |
+| 166 | 217Z1R0026 | E.Srija | B.Pharmacy | MEDPLUS | |
+| 167 | 21721R0027 | Gatpa Saijyothi | B.Pharmacy | MEDPLUS | |
+| 168 | 217Z1R0028 | G.Susritha | B.Pharmacy | MEDPLUS | |
+| 169 | 217Z1R0029 | Golla Sudarshan | B.Pharmacy | MEDPLUS | |
+| 170 | 217Z1R0031 | G Anvesh | B.Pharmacy | MEDPLUS | |
+| 171 | 217Z1R0035 | Jinugu sneha reddy | B.Pharmacy | MEDPLUS | |
+| 172 | 217Z1R0036 | Jonnalagadda Pavani Soumya | B.Pharmacy | MEDPLUS | |
+| 173 | 217Z1R0037 | Kosgi Dharma Teja | B.Pharmacy | MEDPLUS | |
+| 174 | 217Z1R0038 | Koilkonda Vinay kumar | B.Pharmacy | MEDPLUS | |
+| 175 | 217Z1R0039 | Kangala Siddu | B.Pharmacy | MEDPLUS | |
+| 176 | 217Z1R0041 | K. Bhanu prakash | B.Pharmacy | MEDPLUS | |
+| 177 | 217Z1R0042 | Kodiganti Sathish | B.Pharmacy | MEDPLUS | |
+| 178 | 217Z1R0043 | Kompally NithyaRaj | B.Pharmacy | MEDPLUS | |
+| 179 | 217Z1R0044 | Kompelli prathyusha | B.Pharmacy | MEDPLUS | |
+| 180 | 217Z1R0045 | KOTHURI NARESH | B.Pharmacy | MEDPLUS | |
+| 181 | 217Z1R0046 | Kumboji sanjana | B.Pharmacy | MEDPLUS | |
+| 182 | 217Z1R0047 | KUNSOTH MAMATHA | B.Pharmacy | MEDPLUS | |
+| 183 | 217Z1R0048 | L.Sowmya | B.Pharmacy | MEDPLUS | |
+| 184 | 217Z1R0053 | M.Nikhitha | B.Pharmacy | MEDPLUS | |
+| 185 | 217Z1R0054 | M.Akhila | B.Pharmacy | MEDPLUS | |
+| 186 | 217Z1R0056 | Maringanti Srinidhi | B.Pharmacy | MEDPLUS | |
+| 187 | 217Z1R0057 | mittai Sumanth | B.Pharmacy | MEDPLUS | |
+| 188 | 217Z1R0058 | Mitta Lakshmi Kanth Reddy | B.Pharmacy | MEDPLUS | |
+| 189 | 217Z1R0059 | Mogili Varsha | B.Pharmacy | MEDPLUS | |
+| 190 | 217Z1R0060 | Mohammad Amaan | B.Pharmacy | MEDPLUS | |
+| 191 | 217Z1R0062 | M Sai | B.Pharmacy | MEDPLUS | |
+| 192 | 217Z1R0063 | N. Rajeswari | B.Pharmacy | MEDPLUS | |
+| 193 | 217Z1R0064 | Nandigama vennela | B.Pharmacy | MEDPLUS | |
+| 194 | 217Z1R0065 | N srija | B.Pharmacy | MEDPLUS | |
+| 195 | 217Z1R0066 | Nelli.Akshaya | B.Pharmacy | MEDPLUS | |
+| 196 | 217Z1R0067 | N Vicky Nayak | B.Pharmacy | MEDPLUS | |
+| 197 | 217Z1R0068 | O Sai Kumar | B.Pharmacy | MEDPLUS | |
+| 198 | 217Z1R0070 | P Pavan Chandra | B.Pharmacy | MEDPLUS | |
+| 199 | 217Z1R0071 | Pallegadda pavani | B.Pharmacy | MEDPLUS | |
+| 200 | 217Z1R0072 | P. KRISHNA KAUSHIK | B.Pharmacy | MEDPLUS | |
+| 201 | 217Z1R0073 | Kalyan paripelli | B.Pharmacy | MEDPLUS | |
+| 202 | 217Z1R0076 | Ponugoti Rajesh rao | B.Pharmacy | MEDPLUS | |
+| 203 | 217Z1R0077 | P George Mullar | B.Pharmacy | MEDPLUS | |
+| 204 | 217Z1R0078 | P.Manasa | B.Pharmacy | MEDPLUS | |
+| 205 | 217Z1R0079 | Pullurwar Atharva | B.Pharmacy | MEDPLUS | |
+| 206 | 217Z1R0080 | Ragam Harshitha Yadav | B.Pharmacy | MEDPLUS | |
+| 207 | 217Z1R0081 | Ramagiri Neha | B.Pharmacy | MEDPLUS | |
+| 208 | 217Z1R0082 | Ramanujam Sai Nikshitha | B.Pharmacy | MEDPLUS | |
+| 209 | 217Z1R0083 | Rangam Harshitha | B.Pharmacy | MEDPLUS | |
+| 210 | 217Z1R0084 | R Pranesh | B.Pharmacy | MEDPLUS | |
+| 211 | 217Z1R0085 | S. Narendra Reddy | B.Pharmacy | MEDPLUS | |
+| 212 | 217Z1R0086 | S Rakesh | B.Pharmacy | MEDPLUS | |
+| 213 | 217Z1R0087 | Sandhyapogu Haribabu | B.Pharmacy | MEDPLUS | |
+| 214 | 217Z1R0088 | S.Prashanth | B.Pharmacy | MEDPLUS | |
+| 215 | 217Z1R0089 | Shama parveen | B.Pharmacy | MEDPLUS | |
+| 216 | 217Z1R0090 | SHEIK JHANI PASHA | B.Pharmacy | MEDPLUS | |
+| 217 | 217Z1R0093 | S. Ajay kumar | B.Pharmacy | MEDPLUS | |
+| 218 | 217Z1R0096 | TEEPIREDDY PRANITHA REDDY | B.Pharmacy | MEDPLUS | |
+| 219 | 217Z1R0097 | T. Akhila | B.Pharmacy | MEDPLUS | |
+| 220 | 217Z1R0098 | T.kumar Satyanarayana | B.Pharmacy | MEDPLUS | |
+| 221 | 217Z1R0099 | T. Sarala | B.Pharmacy | MEDPLUS | |
+| 222 | 217Z1R00A0 | U Shravan Kumar | B.Pharmacy | MEDPLUS | |
+| 223 | 217Z1R00A2 | Vemula Nischal | B.Pharmacy | MEDPLUS | |
+| 224 | 217Z1R00A3 | Vemulapalli Chetana Chowdary | B.Pharmacy | MEDPLUS | |
+| 225 | 217Z1R00A4 | Vemuri Sarvani | B.Pharmacy | MEDPLUS | |
+| 226 | 217Z1R00A5 | Vennu Mahesh Kumar | B.Pharmacy | MEDPLUS | |
+| 227 | 217Z1R00A6 | Vislavath vamshi | B.Pharmacy | MEDPLUS | |
+| 228 | 217Z1R00A7 | Yenugula MOUNIKA | B.Pharmacy | MEDPLUS | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | Photo | 
+|---|---|---|---|---|---|
+| 1 | 207Z1A0424 | Bugga Sravani | ECE | WIPRO | |
+| 2 | 207Z1A0425 | B. Sai priya | ECE | TCS | |
+| 3 | 207Z1A0401 | Sanjana | ECE | SUTHER LAND | |
+| 4 | 207Z1A0402 | Abhi Ram Samalla | ECE | DELFERS | |
+| 5 | 207Z1A0403 | A.Naveena | ECE | SUTHERLAND | |
+| 6 | 207Z1A0405 | Aleti Vinay Kumar | ECE | AGI GREENPAC | |
+| 7 | 207Z1A0407 | Amidala Sai Rohith | ECE | UTS | |
+| 8 | 207Z1A0410 | Baddam Ramnivas | ECE | UTS | |
+| 9 | 207Z1A0412 | Anand | ECE | SUTHERLAND | |
+| 10 | 207Z1A0416 | BATTU VINAY KUMAR | ECE | 24.7ai | |
+| 11 | 207Z1A0417 | BMANU SHREE | ECE | UTS | |
+| 12 | 207Z1A0419 | BODA ANJALI ASURAM | ECE | SUTHER LAND | |
+| 13 | 207Z1A0421 | B.Thanooj Kumar | ECE | SUTHER LAND | |
+| 14 | 207Z1A0422 | B SAIRAM CHAKRAVARTHI | ECE | UTS | |
+| 15 | 207Z1A0423 | Boppidi Pravalika | ECE | Cognizant | |
+| 16 | 207Z1R0053 | KURREMULA AJAY KUMAR | B. Pharmacy | Ventra Health | |
+| 17 | 207Z1R0083 | THALAKOKKULA PREETHI | B. Pharmacy | Ventra Health | |
+| 18 | 207Z1R0096 | PATHIPAKA NISHITHA | B. Pharmacy | Ventra Health | |
+| 19 | 207Z1R0035 | G PREMDEEP KUMAR | B. Pharmacy | Ventra Health | |
+| 20 | 207Z1R0008 | BADDAM VISHNU VARDHAN REDDY | B. Pharmacy | Ventra Health | |
+| 21 | 207Z1R0072 | RUPANI SOWMYA | B. Pharmacy | Ventra Health | |
+| 22 | 207Z1R0005 | ATHMAKUR TEJASRI | B. Pharmacy | Ventra Health | |
+| 23 | 207Z1R0085 | THUDUM SUDHA RANI | B. Pharmacy | Ventra Health | |
+| 24 | 207Z1R0024 | D RAJASHEKAR REDDY | B. Pharmacy | Ventra Health | |
+| 25 | 207Z1A0427 | Ch.Thirumala Reddy | ECE | HITACHI | |
+| 26 | 207Z1A0430 | Ch Sahithi | ECE | SUTHERLAND | |
+| 27 | 207Z1A0431 | Chinthakuntla Akhila | ECE | UTS | |
+| 28 | 207Z1A0432 | D.Ravali | ECE | Forever Living Products | |
+| 29 | 207Z1A0433 | Deepthi | ECE | NUCLEONIX | |
+| 30 | 207Z1A0434 | D.Jaisai vardhan | ECE | Cognizant | |
+| 31 | 207Z1A0437 | Akhil Goud | ECE | GENPACT | |
+| 32 | 207Z1A0439 | Dondla srutha keerthi | ECE | SUTHERLAND | |
+| 33 | 207Z1A0442 | D . Manvitha | ECE | SUTHERLAND | |
+| 34 | 207Z1R0073 | Anupindi Sai Ganesh Balaji Venkata | B Pharmacy | Hetero Labs | |
+| 35 | 207Z1R0007 | Azmeera Nagaraju | B Pharmacy | Hetero Labs | |
+| 36 | 207Z1R0010 | Banoth Neeraj | B Pharmacy | Hetero Labs | |
+| 37 | 207Z1R0097 | Bodiga saikumar Goud | B Pharmacy | Hetero Labs | |
+| 38 | 207Z1R0027 | Dasari SaiGanesh | B Pharmacy | Hetero Labs | |
+| 39 | 207Z1A0443 | E.Nikitha Reddy | ECE | BROADCOM | |
+| 40 | 207Z1A0445 | E.Aishwarya | ECE | NUCLEONIX | |
+| 41 | 207Z1A0446 | Revanth Goud | ECE | SUTHERLAND | |
+| 42 | 207Z1A0447 | E. VEDA UJWALA | ECE | Cognizant | |
+| 43 | 207Z1A0452 | Goli Varshitha | ECE | SUTHERLAND | |
+| 44 | 207Z1A0455 | Gouni Kavya | ECE | NUCLEONIX | |
+| 45 | 207Z1A0461 | Janga pranay | ECE | SUTHERLAND | |
+| 46 | 207Z1A0462 | Javaji Murari | ECE | SUTHERLAND | |
+| 47 | 207Z1A0465 | K. Harika | ECE | AMPLE LOGIC | |
+| 48 | 207Z1R0030 | Donapati Harish Kumar Reddy | B Pharmacy | Hetero Labs | |
+| 49 | 207Z1R0031 | DOSAPATI SALMAN | B Pharmacy | Hetero Labs | |
+| 50 | 207Z1R0035 | G PREMDEEP KUMAR | B Pharmacy | Hetero Labs | |
+| 51 | 207Z1R0036 | G VENUGOPAL REDDY | B Pharmacy | Hetero Labs | |
+| 52 | 207Z1R0045 | Kandale Sarayu | B Pharmacy | Hetero Labs | |
+| 53 | 207Z1A0467 | Vaibhav Reddy | ECE | ACCENTURE | |
+| 54 | 207Z1A0471 | Konduru Laxmi Bhavani | ECE | WIPRO | |
+| 55 | 207Z1A0474 | Kore Pradeep | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 56 | 207Z1A0475 | Neeraj | ECE | ACS | |
+| 57 | 207Z1A0478 | Siri chandana | ECE | SUTHER LAND | |
+| 58 | 207Z1A0480 | Kuthuru Thapan Reddy | ECE | Genpact India Private Limited | |
+| 59 | 207Z1A0481 | K.Ramya | ECE | SUTHER LAND | |
+| 60 | 207Z1A0482 | MADDULA MANASA REDDY | ECE | BYJUS | |
+| 61 | 207Z1A0483 | Saikumar Madineni | ECE | TATA STRIVE | |
+| 62 | 207Z1A0488 | Manish Pentam | ECE | GENPACT | |
+| 63 | 207Z1A0489 | M ROHITH VARDHAN | ECE | GENPACT | |
+| 64 | 207Z1R0050 | KORRA VINOD | B Pharmacy | Hetero Labs | |
+| 65 | 207Z1R0054 | Malligari Prudhvi anand | B Pharmacy | Hetero Labs | |
+| 66 | 207Z1R0055 | Manikyala Mukesh | B Pharmacy | Hetero Labs | |
+| 67 | 207Z1R0058 | Mettu omkar Balanarasimha | B Pharmacy | Hetero Labs | |
+| 68 | 207Z1R0009 | BALLEKARI SAI KRISHNA | B Pharmacy | Hetero Labs | |
+| 69 | 207Z1R0004 | ANAGURTHI SANTHOSH KUMAR | B Pharmacy | Hetero Labs | |
+| 70 | 207Z1R0076 | SARLA RITIK NARSIMAH | B Pharmacy | Hetero Labs | |
+| 71 | 207Z1R0081 | T Yashwanth Kumar | B Pharmacy | Hetero Labs | |
+| 72 | 207Z1R0083 | Thalakokkula Preethi | B Pharmacy | Hetero Labs | |
+| 73 | 207Z1R0086 | VATTIPALLI VISHNU TEJA | B Pharmacy | Hetero Labs | |
+| 74 | 207Z1R0008 | Vishnu vardhan reddy Baddam | B Pharmacy | Hetero Labs | |
+| 75 | 207Z1R0091 | Yerrolla Viraj | B Pharmacy | Hetero Labs | |
+| 76 | 207Z1R0043 | KALLETI HARSHIKA | B Pharmacy | Biological E | |
+| 77 | 207Z1R0045 | KANDALE SARAYU | B Pharmacy | Biological E | |
+| 78 | 207Z1A0491 | Rameshwar Reddy | ECE | GENPACT | |
+| 79 | 207Z1A0493 | MITTA AKSHITH REDDY | ECE | WIPRO | |
+| 80 | 207Z1A0494 | Ganesh | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 81 | 207Z1A0498 | N.Deepthi | ECE | SUTHER LAND | |
+| 82 | 207Z1A0499 | OGGU MANOJ KUMAR | ECE | WIPRO | |
+| 83 | 207Z1A04A1 | PALUSA MURARI GOUD | ECE | FOXCONN | |
+| 84 | 207Z1A04A2 | PANUGANTI SWAROOP REDDY | ECE | HCL | |
+| 85 | 207Z1A04A3 | Parsa Dilip | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 86 | 207Z1A04A4 | P.Nitheesh | ECE | FOXCONN | |
+| 87 | 207Z1A04A5 | Nithesh | ECE | NUCLEONIX | |
+| 88 | 207Z1A04A7 | P.Harshitha | ECE | 24.7AI | |
+| 89 | 207Z1A04B6 | S. Srinath | ECE | TATA STRIVE | |
+| 90 | 207Z1A04B7 | S. Sri Vyshalini | ECE | UTS | |
+| 91 | 207Z1R0001 | AKKAPAKA RAMAKRISHNA | B. Pharmacy | Med Plus | |
+| 92 | 207Z1R0003 | ALIMINETI RADHIKA | B. Pharmacy | Med Plus | |
+| 93 | 207Z1R0005 | ATHMAKUR TEJASRI | B. Pharmacy | Med Plus | |
+| 94 | 207Z1R0006 | AZLAH | B. Pharmacy | Med Plus | |
+| 95 | 207Z1R0010 | BANOTH NEERAJ | B. Pharmacy | Med Plus | |
+| 96 | 207Z1R0011 | BENKIREDDY AMULYA | B. Pharmacy | Med Plus | |
+| 97 | 207Z1R0012 | BHUKYA AKHILA | B. Pharmacy | Med Plus | |
+| 98 | 207Z1R0013 | BIRADAR RATAN | B. Pharmacy | Med Plus | |
+| 99 | 207Z1R0016 | CHALAMALLA VINNI | B. Pharmacy | Med Plus | |
+| 100 | 207Z1R0017 | CHANDA VAISHNAVI | B. Pharmacy | Med Plus | |
+| 101 | 207Z1R0020 | CHILUKAMARI BHAVANI | B. Pharmacy | Med Plus | |
+| 102 | 207Z1R0021 | CHINTHALA PAVANI | B. Pharmacy | Med Plus | |
+| 103 | 207Z1R0023 | D NAVYA | B. Pharmacy | Med Plus | |
+| 104 | 207Z1R0024 | D RAJASHEKAR REDDY | B. Pharmacy | Med Plus | |
+| 105 | 207Z1R0025 | DACHARAM SADVIKA | B. Pharmacy | Med Plus | |
+| 106 | 207Z1R0026 | DARANI MANASA | B. Pharmacy | Med Plus | |
+| 107 | 207Z1R0027 | DASARI SAIGANESH | B. Pharmacy | Med Plus | |
+| 108 | 207Z1R0028 | DESHMUKH SHIVAPRASAD | B. Pharmacy | Med Plus | |
+| 109 | 207Z1R0029 | DEVULAPALLY SHIVAANI | B. Pharmacy | Med Plus | |
+| 110 | 207Z1R0031 | DOSAPATI SALMAN | B. Pharmacy | Med Plus | |
+| 111 | 207Z1R0033 | FARIDA BEGUM | B. Pharmacy | Med Plus | |
+| 112 | 207Z1R0034 | G PRAVALIKA | B. Pharmacy | Med Plus | |
+| 113 | 207Z1R0036 | G VENUGOPAL REDDY | B. Pharmacy | Med Plus | |
+| 114 | 207Z1R0038 | GUDARAPU KAVYA | B. Pharmacy | Med Plus | |
+| 115 | 207Z1R0040 | HANMANTHUGARI JAHNAVI | B. Pharmacy | Med Plus | |
+| 116 | 207Z1R0041 | J JHANSI | B. Pharmacy | Med Plus | |
+| 117 | 207Z1R0042 | K SHIRISHA | B. Pharmacy | Med Plus | |
+| 118 | 207Z1R0043 | KALLETI HARSHIKA | B. Pharmacy | Med Plus | |
+| 119 | 207Z1R0044 | KANDADI REKHA | B. Pharmacy | Med Plus | |
+| 120 | 207Z1R0045 | KANDALE SARAYU | B. Pharmacy | Med Plus | |
+| 121 | 207Z1R0047 | KARUPAKULA PRAVALIKA | B. Pharmacy | Med Plus | |
+| 122 | 207Z1R0048 | KOLANU SWATHI | B. Pharmacy | Med Plus | |
+| 123 | 207Z1R0049 | KONDE GNANA DEEPTHI | B. Pharmacy | Med Plus | |
+| 124 | 207Z1R0050 | KORRA VINOD | B. Pharmacy | Med Plus | |
+| 125 | 207Z1R0051 | KUMBAM SHIRISHA | B. Pharmacy | Med Plus | |
+| 126 | 207Z1R0053 | KURREMULA AJAY KUMAR | B. Pharmacy | Med Plus | |
+| 127 | 207Z1R0054 | MALLIGARI PRUDHVI ANAND | B. Pharmacy | Med Plus | |
+| 128 | 207Z1R0055 | MANIKYALA MUKESH | B. Pharmacy | Med Plus | |
+| 129 | 207Z1R0056 | MEESALA YOGITHA | B. Pharmacy | Med Plus | |
+| 130 | 207Z1R0058 | METTU OMKAR BALA NARASIMHA | B. Pharmacy | Med Plus | |
+| 131 | 207Z1R0059 | MITTAPALLY PRAVALIKA | B. Pharmacy | Med Plus | |
+| 132 | 207Z1R0060 | MOHAMMAD THANSIRA BEGAM | B. Pharmacy | Med Plus | |
+| 133 | 207Z1R0062 | MULKALA MONALI | B. Pharmacy | Med Plus | |
+| 134 | 207Z1R0063 | NAKKA DEEKSHITHA | B. Pharmacy | Med Plus | |
+| 135 | 207Z1R0064 | NIMMANAGOTI MOUNIKA | B. Pharmacy | Med Plus | |
+| 136 | 207Z1R0066 | PANNEERU AKSHAYA | B. Pharmacy | Med Plus | |
+| 137 | 207Z1R0067 | PINNOJU BHAVANA SRI | B. Pharmacy | Med Plus | |
+| 138 | 207Z1R0068 | R SAI SPURTHI | B. Pharmacy | Med Plus | |
+| 139 | 207Z1R0069 | RACHAMALLA BHAVYA | B. Pharmacy | Med Plus | |
+| 140 | 207Z1R0071 | RANGU SATHVIKA | B. Pharmacy | Med Plus | |
+| 141 | 207Z1R0072 | RUPANI SOWMYA | B. Pharmacy | Med Plus | |
+| 142 | 207Z1R0074 | SALLA AISHWARYA | B. Pharmacy | Med Plus | |
+| 143 | 207Z1R0075 | SAMBARAJU ANJALI | B. Pharmacy | Med Plus | |
+| 144 | 207Z1R0076 | SARLA RITIK NARSIMAH | B. Pharmacy | Med Plus | |
+| 145 | 207Z1R0079 | SURIGI BHARGAVI | B. Pharmacy | Med Plus | |
+| 146 | 207Z1R0080 | SURKANTI CHAITHANYA REDDY | B. Pharmacy | Med Plus | |
+| 147 | 207Z1R0081 | T YASHWANTH KUMAR | B. Pharmacy | Med Plus | |
+| 148 | 207Z1R0083 | THALAKOKKULA PREETHI | B. Pharmacy | Med Plus | |
+| 149 | 207Z1R0084 | THANGADPALLI KAVYA | B. Pharmacy | Med Plus | |
+| 150 | 207Z1R0086 | V VISHNU TEJA | B. Pharmacy | Med Plus | |
+| 151 | 207Z1R0087 | VANGALA MOUNIKA | B. Pharmacy | Med Plus | |
+| 152 | 207Z1R0089 | VELMALA MANASA | B. Pharmacy | Med Plus | |
+| 153 | 207Z1R0093 | CHARLAPALLY CHANDRIKA | B. Pharmacy | Med Plus | |
+| 154 | 207Z1R0094 | KUNTA VISHWATEJA | B. Pharmacy | Med Plus | |
+| 155 | 207Z1R0095 | C TULASI | B. Pharmacy | Med Plus | |
+| 156 | 207Z1R0096 | PATHIPAKA NISHITHA | B. Pharmacy | Med Plus | |
+| 157 | 207Z1R0098 | MD SAYEED | B. Pharmacy | Med Plus | |
+| 158 | 207Z1R0099 | MIKKILINENI KEERTHI | B. Pharmacy | Med Plus | |
+| 159 | 207Z1R00A0 | VANGALA HARINI PRIYA | B. Pharmacy | Med Plus | |
+| 160 | 207Z1A04B8 | Sohaila Samreen | ECE | UTS | |
+| 161 | 207Z1A04B9 | SOMI REDDY SATHVIK REDDY | ECE | Cognizant | |
+| 162 | 207Z1A04C0 | Amulya somireddy | ECE | SUTHERLAND | |
+| 163 | 207Z1A04C2 | Vamshi Talagama | ECE | FOXCON | |
+| 164 | 207Z1A04C7 | Thumukunta Pooja | ECE | SUTHER LAND | |
+| 165 | 207Z1A04C9 | V.Saikiran | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 166 | 207Z1A04D0 | Vanamala Niharika | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 167 | 217Z5A0409 | K Sri Satya Tanush | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 168 | 217Z5A0412 | K.Sayamma | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 169 | 217Z5A0417 | Muriki Maniteja | ECE | BITSILICA | |
+| 170 | 217Z5A0418 | P.Nikitha | ECE | Telstra Global Business Services LLP | |
+| 171 | 217Z5A0419 | PEKKAMWAR MANASA | ECE | UTS | |
+| 172 | 217Z5A0422 | Vadthavath Pranitha | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 173 | 217Z5A0423 | V.Tejasvi | ECE | UTS | |
+| 174 | 227Z1E0004 | Burolu Sai pooja | MBA (FINANCE) | ICICI BANK | |
+| 175 | 227Z1E0025 | Bhavya | MBA (FINANCE) | ICICI BANK | |
+| 176 | 227Z1E0020 | Dantha Naveen | MBA (FINANCE) | ICICI BANK | |
+| 177 | 227Z1E0007 | Kasula Dilip Kumar | MBA (FINANCE) | ICICI BANK | |
+| 178 | 227Z1E0027 | Mortha Sai chandu | MBA (FINANCE) | ICICI BANK | |
+| 179 | 227Z1E0052 | Taduru Rushi Koushik | MBA (FINANCE) | ICICI BANK | |
+| 180 | 227Z1E0026 | KUNSOTHU SRAVANI | MBA | CREENO SOLUTIONS. | |
+| 181 | 227Z1E0030 | MAMINDLA CHETAN REDDY | MBA | CREENO SOLUTIONS. | |
+| 182 | 207Z1R0043 | HARSHIKA KALLETI | B.Pharmacy | Biological E. Limited. | |
+| 183 | 207Z1R0045 | SARAYU KANDALE | B.Pharmacy | Biological E. Limited. | |
+| 184 | 207Z1A04D0 | VANAMALA NIHARIKA | ECE | ASTRA MICROWAVE PRODUCTS LTD. | |
+| 185 | 217Z5A0412 | KOMATIPALLY SAYAMMA | ECE | ASTRA MICROWAVE PRODUCTS LTD. | |
+| 186 | 217Z5A0423 | VALLANGULA TEJASVI | ECE | ASTRA MICROWAVE PRODUCTS LTD. | |
+| 187 | 217Z5A0401 | ADUNURI GANESH | ECE | ASTRA MICROWAVE PRODUCTS LTD. | |
+| 188 | 217Z5A0319 | M.V.SAIKIRAN | MECHANICAL | ASTRA MICROWAVE PRODUCTS LTD. | |
+| 189 | 217Z5A0333 | S. Sundar Karthik | MECH | PRATHIRAJ METAL MASTERS | |
+| 190 | 217Z5A0308 | C. Sai Teja | MECH | PRATHIRAJ METAL MASTERS | |
+| 191 | 217Z5A0123 | GONE MANOJ | CIVIL | RASTER ENGINEERS | |
+| 192 | 217Z5A0111 | B. SHARATH CHANDRA | CIVIL | RASTER ENGINEERSS | |
+| 193 | 207Z1A0439 | D SRUTHA KEERTHI | ECE | LOGIK WORKS | |
+| 194 | 217Z5A0419 | PEKKAMWAR MANASA | ECE | UNISTRING TECH SOLUTIONS (UTS) | |
+| 195 | 207Z1A0428 | CHENNUPATI CHAITANYA | ECE | Astra Microwave Products Limited | |
+| 196 | 207Z1A0449 | GALI HEMAKANTH | ECE | Astra Microwave Products Limited | |
+| 197 | 207Z1A0451 | GANGADI CHANDRA VARDHAN REDDY | ECE | Astra Microwave Products Limited | |
+| 198 | 207Z1A0452 | GOLI VARSHITHA | ECE | Astra Microwave Products Limited | |
+| 199 | 207Z1A0479 | KURUVA MADHU RAMUDU | ECE | Astra Microwave Products Limited | |
+| 200 | 207Z1A04A3 | PARSA DILIP | ECE | Astra Microwave Products Limited | |
+| 201 | 217Z5A0406 | CHENNABOINA SAI SRUJANA YADAV | ECE | Astra Microwave Products Limited | |
+| 202 | 217Z5A0408 | KADIYALA PAVAN KUMAR | ECE | Astra Microwave Products Limited | |
+| 203 | 217Z5A0409 | KAMUJU SRI SATYA TANUSH | ECE | Astra Microwave Products Limited | |
+| 204 | 207Z1A04C1 | SREERAM JAYAKRISHNA | ECE | Astra Microwave Products Limited | |
+| 205 | 207Z1A04D1 | VANAMPALLY AJITH REDDY | ECE | Astra Microwave Products Limited | |
+| 206 | 207Z1A04D4 | VUPULA MAHENDER | ECE | Astra Microwave Products Limited | |
+| 207 | 197Z1A0410 | BEJUGAM SAI NITHIN | ECE | Astra Microwave Products Limited | |
+| 208 | 207Z1A05G1 | S.JYOTHIR MANI | CSE | EdVedha | |
+| 209 | 217Z5A0331 | RAMOJI ADITYA CHARY | MECH | EdVedha | |
+| 210 | 227Z1E0024 | Bharath kumar Kuncham | MBA | Likhitha Infrastructure Limited | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | Photo | 
+|---|---|---|---|---|---|
+| 1 | 197Z1A0401 | ADHIMULAM AKHIL KUMAR | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 2 | 197Z1A0402 | AIRONDLA GANESH KUMAR | ECE | WIPRO | |
+| 3 | 197Z1A0403 | AITHA SAI KRISHNA | ECE | CAPGEMINI | |
+| 4 | 197Z1A0404 | AKULA MANASA | ECE | CAPGEMINI | |
+| 5 | 197Z1A0407 | B POOJITHA | ECE | WIPRO | |
+| 6 | 197Z1A0409 | BASANI RUMA | ECE | AMAZON | |
+| 7 | 197Z1A0410 | BEJUGUM SAI NITHIN | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 8 | 197Z1A0411 | BETHI MUKESH KUMAR | ECE | RRS SOLUTIONS | |
+| 9 | 197Z1A0412 | B REDDY KOUSHIK REDDY | ECE | LV PRASAD EYE INSTITUTE | |
+| 10 | 197Z1A0413 | BOGI ANUHYA | ECE | LV PRASAD EYE INSTITUTE | |
+| 11 | 197Z1A0415 | BOTLA GINITHA | ECE | LV PRASAD EYE INSTITUTE | |
+| 12 | 197Z1A0416 | B VARSHA | ECE | AMAZON | |
+| 13 | 197Z1A0547 | ELURI SUDHA | CSE | TCS | |
+| 14 | 197Z1A0513 | A.KAMESH | CSE | TCS | |
+| 15 | 197Z1A0533 | NANDU VARDHAN REDDY | CSE | TCS | |
+| 16 | 197Z1A05C2 | G.SHARATH REDDY | CSE | TCS | |
+| 17 | 207Z5A0506 | KASARLA RAM CHANDRA REDDY | CSE | TCS | |
+| 18 | 197Z1A0436 | J KARTHIK | ECE | TCS | |
+| 19 | 197Z1A0483 | PANDRAPRAGADA KEERTHI | ECE | TCS | |
+| 20 | 197Z1A04A1 | REDDYREDDY HARIKA | ECE | TCS | |
+| 21 | 197Z1A04B5 | THOTLA BHARGAVI YADAV | ECE | TCS | |
+| 22 | 197Z1R0004 | CHILUKA PRANITHA | B.Pharmacy | TCS | |
+| 23 | 197Z1R0022 | MALLORI SAHITHI | B.Pharmacy | TCS | |
+| 24 | 197Z1A0417 | BRAHMANAPELLY DIVYA | ECE | TECH MAHINDRA | |
+| 25 | 197Z1A0418 | CHANDOLU SAI SHIVANI | ECE | HEXAWARE | |
+| 26 | 197Z1A0419 | CHIDIRALA DEEPAK REDDY | ECE | LEADSOC | |
+| 27 | 197Z1A0420 | DARAVATH VISHAL | ECE | HCL | |
+| 28 | 197Z1A0422 | DESHARAPU SAI TEJA GOUD | ECE | SUTHERLAND | |
+| 29 | 197Z1A0423 | D JAYAKRISHNA REDDY | ECE | GAMP SERVICES | |
+| 30 | 197Z1A0425 | D TANVITHA REDDY | ECE | SUTHERLAND | |
+| 31 | 197Z1A0427 | G PRAMITHA | ECE | SUTHERLAND | |
+| 32 | 197Z1A05A7 | PANDUGA PAVITHRA | CSE | ACCENTURE | |
+| 33 | 197Z1A0556 | GUJJARI SUPRIYA | CSE | ACCENTURE | |
+| 34 | 207Z5A0401 | ANUMALLA SRI LAXMI PRASANNA | ECE | ACCENTURE | |
+| 35 | 197Z1A0429 | GANGANNAGARI RISHIKA | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 36 | 197Z1A0433 | GOLLAPALLI LAVANYA | ECE | AMAZON | |
+| 37 | 197Z1A0436 | J KARTHIK | ECE | TCS | |
+| 38 | 197Z1A0437 | JAKKIREDDY LAXMI DIVYA | ECE | SUTHERLAND | |
+| 39 | 197Z1A0438 | JALA NUTHAN | ECE | SUTHERLAND | |
+| 40 | 197Z1A0439 | JAMMULA VIJAY | ECE | AMIGO | |
+| 41 | 197Z1A0440 | JAVVAJI PRAVEEN KUMAR | ECE | CentraLogic | |
+| 42 | 197Z1A0441 | K SUSMITHA | ECE | HCL | |
+| 43 | 197Z1A0442 | K SRIMAN NARAYANA | ECE | WIPRO | |
+| 44 | 197Z1A0443 | K SUJATHA | ECE | CAPGEMINI | |
+| 45 | 197Z1A05E5 | VALIPI REDDY KONDAREDDY GOUTHAMI | CSE | CGI | |
+| 46 | 197Z1A0568 | KETAN BHAILIKAR | CSE | UNISTRING TECH SOLUTIONS | |
+| 47 | 217Z1E0025 | KUDHAPA HARIPRIYA | MBA | COGNIZANT | |
+| 48 | 197Z1A05B3 | RACHERLA DIVYA VARMA | CSE | Automotive Robotics India | |
+| 49 | 197Z1A0519 | BANDLA AJAY SAMPATH | CSE | Automotive Robotics India | |
+| 50 | 197Z1A0545 | DUDDILLA VAISHNAVI | CSE | Automotive Robotics India | |
+| 51 | 197Z1A0548 | ESLAVATH NAVEEN KUMAR | CSE | Automotive Robotics India | |
+| 52 | 197Z1A0552 | GOLI SAI SAMPATH REDDY | CSE | Automotive Robotics India | |
+| 53 | 197Z1A0559 | JAIDI SEVIKA | CSE | Automotive Robotics India | |
+| 54 | 197Z1A05A5 | PALEPU REETHIKA | CSE | Automotive Robotics India | |
+| 55 | 197Z1A05A7 | PANDUGA PAVITHRA | CSE | Automotive Robotics India | |
+| 56 | 197Z1A0511 | ANUMOLU CHARAN | CSE | Automotive Robotics India | |
+| 57 | 197Z1A05C3 | SHIVAMPETA VAISHNAVI | CSE | Automotive Robotics India | |
+| 58 | 197Z1A0444 | KADARI MAHESH | ECE | ASTRA MICRO WAVE PRODUCTS | |
+| 59 | 197Z1A0447 | KASIREDDY AMULYA | ECE | LV PRASAD EYE INSTITUTE | |
+| 60 | 197Z1A0448 | KATAM ANUDEEP | ECE | HCL | |
+| 61 | 197Z1A0449 | KEMIDI RAMYA | ECE | LV PRASAD EYE INSTITUTE | |
+| 62 | 197Z1A0450 | KODATI HARI CHARAN | ECE | HSBC | |
+| 63 | 197Z1A0451 | KOKKU AKSHITHA | ECE | LV PRASAD EYE INSTITUTE | |
+| 64 | 197Z1A0453 | K BHOOMIKA | ECE | BYJU'S | |
+| 65 | 197Z1A0455 | KOTLA AMOGH KRISHNA | ECE | CUBIC | |
+| 66 | 197Z1A0456 | KUNDURU SIRISHA | ECE | CUBIC | |
+| 67 | 197Z1A0458 | LAMBA NEHA | ECE | CUBIC | |
+| 68 | 197Z1A0459 | LINGALA SRINIJA | ECE | SUTHERLAND | |
+| 69 | 197Z1A0463 | M PAVAN KUMAR REDDY | ECE | CUBIC | |
+| 70 | 197Z1A05C6 | SINGIRIKONDA DEEKSHITH KUMAR | CSE | Automotive Robotics India | |
+| 71 | 197Z1A05E0 | NALLAN CHAKRAVARTHULA SUDHANSU SRI SAI | CSE | Automotive Robotics India | |
+| 72 | 197Z1A04B5 | THOTLA BHARGAVI YADAV | ECE | Automotive Robotics India | |
+| 73 | 197Z1A04C1 | VIDHATHRI JOSHI | ECE | Automotive Robotics India | |
+| 74 | 197Z1A0430 | GARLAPA SAI SANTHOSH REDDY | ECE | Automotive Robotics India | |
+| 75 | 197Z1A0483 | PANDRAPRAGADA KEERTHI | ECE | Automotive Robotics India | |
+| 76 | 207Z5A0208 | VEMULA NITHYA SRI | EEE | Automotive Robotics India | |
+| 77 | 197Z1A05C6 | SINGIRIKONDA DEEKSHITH KUMAR | CSE | EIDIKO SYSTEMS INTEGRATORS | |
+| 78 | 197Z1A0464 | M VAMSHI | ECE | HEXAWARE | |
+| 79 | 197Z1A0465 | MALLADI RAGHU | ECE | SUTHERLAND | |
+| 80 | 197Z1A0467 | MAMILLA AKSHAY REDDY | ECE | SUTHERLAND | |
+| 81 | 197Z1A0468 | MANDI OMKAR REDDY | ECE | BYJU'S | |
+| 82 | 197Z1A0469 | M VAMSHI KRISHNA | ECE | LV PRASAD EYE INSTITUTE | |
+| 83 | 197Z1A0470 | M CHANDRA SHEKER RAO | ECE | SUTHERLAND | |
+| 84 | 197Z1A0471 | MOOLA SOUMYA | ECE | AMAZON | |
+| 85 | 197Z1A0472 | M JASHWANTH REDDY | ECE | SUTHERLAND | |
+| 86 | 197Z1A0474 | MYANA YASHWANTH | ECE | SUTHERLAND | |
+| 87 | 197Z1A0475 | NAMALA AKHIL SAI | ECE | SUTHERLAND | |
+| 88 | 197Z1A0476 | B SAI KALYAN REDDY | ECE | CUBIC | |
+| 89 | 197Z1A0477 | NENAVATH DEVENDER | ECE | CentraLogic | |
+| 90 | 197Z1A0478 | NIDIGONDA BALU | ECE | TCS | |
+| 91 | 197Z1A0581 | SOHAN MALLELA | CSE | EIDIKO SYSTEMS INTEGRATORS | |
+| 92 | 197Z1A05A4 | PADDA KARTHEEK | CSE | JMAN GROUP | |
+| 93 | 197Z1A0461 | M. Aditi Reddy | ECE | TECH MAHINDRA | |
+| 94 | 197Z1A0458 | L. Neha Yadav | ECE | TECH MAHINDRA | |
+| 95 | 197Z1A0462 | M. Girish | ECE | TECH MAHINDRA | |
+| 96 | 197Z1A0462 | M. Girish | ECE | GREY CAMPUS | |
+| 97 | 197Z1A0462 | M. Girish | ECE | GENPACT | |
+| 98 | 197Z1A0462 | M. Girish | ECE | [24]7.ai | |
+| 99 | 197Z1A0462 | M. Girish | ECE | INEOS | |
+| 100 | 197Z1A0479 | NIKITHA SHARMA | ECE | TCS | |
+| 101 | 197Z1A0480 | NIMMA CHANDU | ECE | CentraLogic | |
+| 102 | 197Z1A0482 | PALSAM MANOJ KUMAR | ECE | WIPRO | |
+| 103 | 197Z1A0483 | PANDRAPRAGADA KEERTHI | ECE | TCS | |
+| 104 | 197Z1A0486 | PEGGERLA VIVEK | ECE | CentraLogic | |
+| 105 | 197Z1A0487 | PENTHALA MADAN | ECE | TCS | |
+| 106 | 197Z1A0488 | PINDRATHI RADHIKA | ECE | BYJUS | |
+| 107 | 197Z1A0489 | PINNAPAREDDY NIKITHA | ECE | WIPRO | |
+| 108 | 197Z1A0492 | PITTALA ASHWINI | ECE | CAPGEMINI | |
+| 109 | 197Z1A0493 | PITTALA SOWMYA | ECE | BYJUS | |
+| 110 | 197Z1A0495 | P LEELA CHAKRADHAR | ECE | CAPGEMINI | |
+| 111 | 197Z1A0498 | RAGAM SRAVANI | ECE | WIPRO | |
+| 112 | 197Z1A0499 | RAGHUSALA PRASANJITH | ECE | CentraLogic | |
+| 113 | 217Z1E0015 | GOPARAJU MAHESH | MBA | PRIMERA MEDICAL TECHNOLOGIES | |
+| 114 | 197Z1A0307 | VIRENDER KUMAR | Mechanical | PRATHIRAJ METAL MASTERS PVT. LTD. | |
+| 115 | 207Z5A0306 | SODADASE NITHIN | Mechanical | PRATHIRAJ METAL MASTERS PVT. LTD. | |
+| 116 | 207Z5A0303 | NEERADI SUDHEER KUMAR | Mechanical | PRATHIRAJ METAL MASTERS PVT. LTD. | |
+| 117 | 207Z5A0308 | YENUGU RAJARATHANAM | Mechanical | PRATHIRAJ METAL MASTERS PVT. LTD. | |
+| 118 | 207Z5A0302 | KOPPALA MURALI KRISHNA | Mechanical | PRATHIRAJ METAL MASTERS PVT. LTD. | |
+| 119 | 207Z5A0304 | NELLUTLA MAHESH | Mechanical | PRATHIRAJ METAL MASTERS PVT. LTD. | |
+| 120 | 197Z1A0304 | MANCHALA VARUN KUMAR | Mechanical | PRATHIRAJ METAL MASTERS PVT. LTD. | |
+| 121 | 207Z5A0307 | VILASAGARAM RAMESH | Mechanical | PRATHIRAJ METAL MASTERS PVT. LTD. | |
+| 122 | 207Z5A0301 | KANGALA ARAVIND | Mechanical | PRATHIRAJ METAL MASTERS PVT. LTD. | |
+| 123 | 187Z1A0321 | S.AKARSH | Mechanical | PRATHIRAJ METAL MASTERS PVT. LTD. | |
+| 124 | 197Z1A04A0 | RAM PRANAY | ECE | TCS | |
+| 125 | 197Z1A04A1 | HARIKA REDDY | ECE | TCS | |
+| 126 | 197Z1A04A3 | S SAI SUJITH RAJU | ECE | SUTHERLAND | |
+| 127 | 197Z1A04A5 | SHAMBULA AKSHAYA | ECE | CentraLogic | |
+| 128 | 197Z1A04A6 | SIRIMALLA SAI CHARAN | ECE | WIPRO | |
+| 129 | 197Z1A04A7 | SOLLURI AKHILA | ECE | FactSet Research Systems Inc. | |
+| 130 | 197Z1A04A8 | S DURGA PRASAD | ECE | CentraLogic | |
+| 131 | 197Z1A04A9 | TEEGA MOHAN SAI | ECE | VX MAPPING | |
+| 132 | 197Z1A04B0 | TEROJI YAMINI | ECE | CentraLogic | |
+| 133 | 197Z1A04B1 | THAKUR SAI KIRAN SINGH | ECE | WIPRO | |
+| 134 | 197Z1A04B2 | T GOWRI SHANKAR | ECE | BYJU'S | |
+| 135 | 197Z1A04B5 | THOTLA BHARGAVI | ECE | BYJU'S | |
+| 136 | 207Z5A0307 | VILASAGARAM RAMESH | Mechanical | HYUNDAI TRANSYS | |
+| 137 | 197Z1R0051 | Duddela Ravithreni | B.Pharmacy | STRIDE ORGANICS | |
+| 138 | 197Z1R0009 | Laxmi Prasanna | B.Pharmacy | STRIDE ORGANICS | |
+| 139 | 197Z1R0029 | Nomula Ruchitha | B.Pharmacy | STRIDE ORGANICS | |
+| 140 | 197Z1R0047 | Uduta Kiran Kumar | B.Pharmacy | STRIDE ORGANICS | |
+| 141 | 197Z1R0034 | Paspunoori Suchitra | B.Pharmacy | STRIDE ORGANICS | |
+| 142 | 197Z1R0009 | LAXMI PRASANNA | B.PHARMACY | Neuheit Pharma Technologies Private Limited | |
+| 143 | 197Z1R0026 | RAKESH NERELLA | B.PHARMACY | Neuheit Pharma Technologies Private Limited | |
+| 144 | 197Z1R0039 | SHARATH NENAVATH | B.PHARMACY | Neuheit Pharma Technologies Private Limited | |
+| 145 | 197Z1R0048 | VAMSHI KRISHNA VADLA | B.PHARMACY | Neuheit Pharma Technologies Private Limited | |
+| 146 | 197Z1R0049 | RAJENDHAR KONDAVENI | B.PHARMACY | Neuheit Pharma Technologies Private Limited | |
+| 147 | 197Z1R0051 | RAVITHRENI DEDDELA | B.PHARMACY | Neuheit Pharma Technologies Private Limited | |
+| 148 | 197Z1A04B7 | V SANTHOSHI | ECE | BYJU'S | |
+| 149 | 197Z1A04B8 | VEERAMALLA ANIVESH | ECE | BYJU'S | |
+| 150 | 197Z1A04B9 | V RAM MANOHAR DHRITHIK RAJ | ECE | ANIGONE SOUTIONS | |
+| 151 | 197Z1A04C5 | Y SAILOKESH | ECE | MedFile | |
+| 152 | 197Z1A04C6 | Y SANKEERTH REDDY | ECE | WIPRO | |
+| 153 | 197Z1A04C7 | YANNAM AKASH | ECE | GVR HYDERABAD | |
+| 154 | 197Z1A04D0 | G INDRA KARAN REDDY | ECE | WIPRO | |
+| 155 | 197Z1A04D5 | T.BHARGAVI | ECE | AUTOMOTIVE ROBOTOS PRIVATE LIMITED | |
+| 156 | 207Z5A0417 | PATHURI ARAVIND | ECE | MICRON | |
+| 157 | 197Z1R0027 | NITYA SRIVASTAVA | B.Pharmacy | Freyr Solutions | |
+| 158 | 187Z1R0019 | SAI VARSHA KUSUMBA | B.Pharmacy | Freyr Solutions | |
+| 159 | 197Z1R0047 | Uduta Kiran Kumar | B.Pharmacy | Freyr Solutions | |
+| 160 | 197Z1R0020 | LAKSHMI R MENON T | B.Pharmacy | Freyr Solutions | |
+| 161 | 207Z5A0104 | DEEKONDA VIGNESH | CIVIL | ANANTH TECHNOLOGIES | |
+| 162 | 207Z5A0105 | JALLELA MANIRATHNA | CIVIL | ANANTH TECHNOLOGIES | |
+| 163 | 197Z1A0113 | VAMSHIDHAR REDDY | CIVIL | ANANTH TECHNOLOGIES | |
+| 164 | 207Z5A0102 | Chalamalasetti Keerthi Sree | CIVIL | ANANTH TECHNOLOGIES | |
+| 165 | 207Z5A0102 | Ch keerthi sree | CIVIL | AMAZON | |
+| 166 | 207Z5A0102 | Ch keerthi sree | CIVIL | SUTHERLAND | |
+| 167 | 197Z1A05A5 | Palepu Reethika | CSE | SUTHERLAND | |
+| 168 | 197Z1A05B3 | Racherla Divya varma | CSE | SUTHERLAND | |
+| 169 | 197Z1A05A4 | Padda Kartheek | CSE | SUTHERLAND | |
+| 170 | 197Z1A05B5 | Ramidi Sathwik Reddy | CSE | SUTHERLAND | |
+| 171 | 197Z1A05D9 | Yerra Pradeep Kumar | CSE | SUTHERLAND | |
+| 172 | 197Z1A0520 | Belli Anushasree | CSE | SUTHERLAND | |
+| 173 | 197Z1A05B8 | Sandepally Mythili | CSE | SUTHERLAND | |
+| 174 | 197Z1A05D7 | Sai Shiva Vuppala | CSE | SUTHERLAND | |
+| 175 | 197Z1A0510 | Anarajula Rakesh | CSE | SUTHERLAND | |
+| 176 | 197Z1A0545 | Duddilla Vaishnavi | CSE | SUTHERLAND | |
+| 177 | 197Z1A0548 | ESLAVATH NAVEEN KUMAR | CSE | SUTHERLAND | |
+| 178 | 207Z5A0506 | kasarla ramchandra reddy | CSE | SUTHERLAND | |
+| 179 | 197Z1A04A1 | R.Harika | ECE | SUTHERLAND | |
+| 180 | 197Z1A04A2 | Repala Vivek Krishna | ECE | SUTHERLAND | |
+| 181 | 197Z1A04A3 | S.Sai Sujith Raju | ECE | SUTHERLAND | |
+| 182 | 197Z1A04B9 | Dhrithik Raj V.R. | ECE | SUTHERLAND | |
+| 183 | 197Z1A04C0 | Venu Gopal chary nerella | ECE | SUTHERLAND | |
+| 184 | 197Z1A04C1 | Vidhathri Joshi | ECE | SUTHERLAND | |
+| 185 | 197Z1A04C5 | Y SAI LOKESH | ECE | SUTHERLAND | |
+| 186 | 197Z1A05A1 | Nerella Deepika | CSE | SUTHERLAND | |
+| 187 | 187Q1A0408 | DARMAVARAM GANESH KUMAR | ECE | SUTHERLAND | |
+| 188 | 197Z1A04B6 | Vaibhav Avasthy | ECE | SUTHERLAND | |
+| 189 | 197Z1A04C4 | V. NAVEEN KUMAR REDDY | ECE | SUTHERLAND | |
+| 190 | 197Z1A0432 | Golla Venu Gopal | ECE | SUTHERLAND | |
+| 191 | 197Z1A0456 | KUNDURU SIRISHA | ECE | SUTHERLAND | |
+| 192 | 197Z1A0461 | M. Aditi Reddy | ECE | SUTHERLAND | |
+| 193 | 197Z1A0411 | BETHI MUKESH KUMAR | ECE | SUTHERLAND | |
+| 194 | 197Z1A0415 | BOTLA GINITHA | ECE | SUTHERLAND | |
+| 195 | 197Z1A0430 | G. Sai santhosh Reddy | ECE | SUTHERLAND | |
+| 196 | 197Z1A0433 | GOLLAPALLI LAVANYA | ECE | SUTHERLAND | |
+| 197 | 197Z1A0434 | Sathvika | ECE | SUTHERLAND | |
+| 198 | 197Z1A0437 | Jakkireddy Laxmi Divya | ECE | SUTHERLAND | |
+| 199 | 197Z1A0440 | JAVVAJI PRAVEEN KUMAR | ECE | SUTHERLAND | |
+| 200 | 197Z1A0460 | Lydia Rachel | ECE | SUTHERLAND | |
+| 201 | 197Z1A0462 | M.Girish | ECE | SUTHERLAND | |
+| 202 | 197Z1A0465 | MALLADI RAGHU | ECE | SUTHERLAND | |
+| 203 | 197Z1A0483 | Keerthi Pandrapragada | ECE | SUTHERLAND | |
+| 204 | 207Z5A0407 | Kanuganti Ravali | ECE | SUTHERLAND | |
+| 205 | 207Z5A0408 | Macherla Pavan | ECE | SUTHERLAND | |
+| 206 | 207Z5A0410 | Matha Priyanka | ECE | SUTHERLAND | |
+| 207 | 207Z5A0411 | Mohammed Ibrahim | ECE | SUTHERLAND | |
+| 208 | 197Z1R0047 | UDUTHA KIRAN YADAV | B. Pharmacy | Thryve Digital Health LLP | |
+| 209 | 197Z1R0034 | PASUPUNOORI SUCHITRA | B. Pharmacy | Thryve Digital Health LLP | |
+| 210 | 197Z1R0051 | DUDDELA RAVITHRENI | B. Pharmacy | Thryve Digital Health LLP | |
+| 211 | 197Z1R0019 | K. MADHURI PRIYA | B. Pharmacy | Thryve Digital Health LLP | |
+| 212 | 197Z1R0009 | G. LAXMI PRASANNA | B. Pharmacy | Thryve Digital Health LLP | |
+| 213 | 197Z1R0015 | KANIKE PRATHYUSHA | B. Pharmacy | Thryve Digital Health LLP | |
+| 214 | 197Z1R0043 | THOTAKURI BHARGAVI | B. Pharmacy | Thryve Digital Health LLP | |
+| 215 | 197Z1R0044 | THALLAPALLY PRAVEENA RANI | B. Pharmacy | Thryve Digital Health LLP | |
+| 216 | 197Z1R0006 | CHITTIBATHINI VARSHITHA | B. Pharmacy | Thryve Digital Health LLP | |
+| 217 | 197Z1R0001 | AKKIAPALLI SAI AKHILA | B. Pharmacy | Thryve Digital Health LLP | |
+| 218 | 197Z1R0009 | VADALA VAMSHI KRISHNA | B. Pharmacy | Thryve Digital Health LLP | |
+| 219 | 197Z1R0039 | SHARATH NENAVATH | B. Pharmacy | Thryve Digital Health LLP | |
+| 220 | 197Z1R0026 | NERELLA RAKESH | B. Pharmacy | Thryve Digital Health LLP | |
+| 221 | 197Z1R0007 | SAI VIRANJAN REDDY | B. Pharmacy | Thryve Digital Health LLP | |
+| 222 | 197Z1R0049 | KONDAVENI RAJENDHAR | B. Pharmacy | Thryve Digital Health LLP | |
+| 223 | 197Z1R0030 | SAI TEJA PAGIDIPALLY | B. Pharmacy | Thryve Digital Health LLP | |
+| 224 | 197Z1R0011 | GUTHIKONDA SNEHA | B. Pharmacy | Thryve Digital Health LLP | |
+| 225 | 197Z1A0545 | DUDDILLA VAISHNAVI | CSE | Q SPIDERS | |
+| 226 | 197Z1A0554 | G.CHANDANA | CSE | Q SPIDERS | |
+| 227 | 207Z5A0503 | G.THARUN SRINIVAS | CSE | Q SPIDERS | |
+| 228 | 197Z1A05C6 | S,DEEKSHITH | CSE | Q SPIDERS | |
+| 229 | 197Z1A0577 | MADDELA SREEJA | CSE | Q SPIDERS | |
+| 230 | 197Z1A05A9 | P.SAIDIVYA | CSE | Q SPIDERS | |
+| 231 | 197Z1A0540 | D.ANKITHA | CSE | Q SPIDERS | |
+| 232 | 197Z1A0581 | SOHAN MALLELA | CSE | Q SPIDERS | |
+| 233 | 197Z1A0417 | B.DIVYA | ECE | Q SPIDERS | |
+| 234 | 197Z1A0448 | ANUDEEP KATAM | ECE | Q SPIDERS | |
+| 235 | 197Z1A0419 | CH.DEEPAK REDDY | ECE | Q SPIDERS | |
+| 236 | 197Z1A0483 | P.KEERTHI | ECE | Q SPIDERS | |
+| 237 | 197Z1A04B6 | VAIBHAV AVASTHY | ECE | Q SPIDERS | |
+| 238 | 197Z1A0488 | P.RADHIKA | ECE | Q SPIDERS | |
+| 239 | 197Z1A0411 | B.MUKESH KUMAR | ECE | Q SPIDERS | |
+| 240 | 197Z1A05D6 | V.SAI PRATHYUSHA | CSE | C2S TECHNOLOGIES | |
+| 241 | 197Z1A0537 | D.SINDHUJA | CSE | C2S TECHNOLOGIES | |
+| 242 | 197Z1A05E3 | K.RITHIKA | CSE | C2S TECHNOLOGIES | |
+| 243 | 197Z1A05E0 | NALLAN CHAKRAVARTHULA SUDHANSU SRI SAI | CSE | C2S TECHNOLOGIES | |
+| 244 | 197Z1A05D3 | T.TEJA SAI SREEDHAR | CSE | C2S TECHNOLOGIES | |
+| 245 | 197Z1A0516 | B.PRANAV | CSE | C2S TECHNOLOGIES | |
+| 246 | 197Z1A04C1 | VIDHATHRI JOSHI | ECE | C2S TECHNOLOGIES | |
+| 247 | 197Z1A05B3 | Racherla Divya varma | CSE | C2S Technologies | |
+| 248 | 197Z1A0109 | K. Preetham Kumar | CIVIL | VISIONCRAFT | |
+| 249 | 197Z1A0113 | P. Vamshidhar Reddy | CIVIL | VISIONCRAFT | |
+| 250 | 207Z5A0102 | Chalamalasetti Keerthi Sree | CIVIL | VISIONCRAFT | |
+| 251 | 197Z1A0516 | BADANAPALLY PRANAV | CSE | SAVANTIS | |
+| 252 | 197Z1A0521 | BEZAWADA GEETA SREE | CSE | SAVANTIS | |
+| 253 | 197Z1A0532 | CHILLUKAMARI RAMYA | CSE | SAVANTIS | |
+| 254 | 197Z1A0537 | DANDOTHKAR SINDHUJA | CSE | SAVANTIS | |
+| 255 | 197Z1A0539 | AKASH CHANDRA DASI | CSE | SAVANTIS | |
+| 256 | 197Z1A0540 | DAVULURI ANKITHA | CSE | SAVANTIS | |
+| 257 | 197Z1A0543 | DONALA SUCHARAN REDDY | CSE | SAVANTIS | |
+| 258 | 197Z1A0545 | DUDDILLA VAISHNAVI | CSE | SAVANTIS | |
+| 259 | 197Z1A0557 | GUMMALLA JAHNAVI | CSE | SAVANTIS | |
+| 260 | 197Z1A0558 | H. MADAN MOHAN REDDY | CSE | SAVANTIS | |
+| 261 | 197Z1A0562 | JAYANTH SRIVASTAV | CSE | SAVANTIS | |
+| 262 | 197Z1A0566 | JOGU DIVYA | CSE | SAVANTIS | |
+| 263 | 197Z1A0571 | KOTHA JAYASREE | CSE | SAVANTIS | |
+| 264 | 197Z1A0576 | M.P. CHANIKYA | CSE | SAVANTIS | |
+| 265 | 197Z1A0577 | MADDELA SREEJA | CSE | SAVANTIS | |
+| 266 | 197Z1A0580 | M. SAI RISHITHA | CSE | SAVANTIS | |
+| 267 | 197Z1A0581 | MALLELA SOHAN | CSE | SAVANTIS | |
+| 268 | 197Z1A0592 | MOHIT SUBRAMANIYAM | CSE | SAVANTIS | |
+| 269 | 197Z1A05A5 | PALEPU REETHIKA | CSE | SAVANTIS | |
+| 270 | 197Z1A05A9 | PINGILI SAI DIVYA | CSE | SAVANTIS | |
+| 271 | 197Z1A05B1 | CHINTALA PRUDVI TEJA MOHAN | CSE | SAVANTIS | |
+| 272 | 197Z1A05B5 | RAMIDI SATHWIK REDDY | CSE | SAVANTIS | |
+| 273 | 197Z1A05B7 | RITHIK KUMAR | CSE | SAVANTIS | |
+| 274 | 197Z1A05C7 | S. NIRANJAN REDDY | CSE | SAVANTIS | |
+| 275 | 197Z1A05C8 | SUDUGU SHWETHA | CSE | SAVANTIS | |
+| 276 | 197Z1A05D1 | TEGULLA AJAY GOUD | CSE | SAVANTIS | |
+| 277 | 197Z1A05D3 | TEJA SAI SREEDHAR | CSE | SAVANTIS | |
+| 278 | 197Z1A05E0 | SUDHANASU SRI SAI NALLAN CHAKRAVARTHULA | CSE | SAVANTIS | |
+| 279 | 197Z1A05E2 | LAXMI PRASANNA DORNALA | CSE | SAVANTIS | |
+| 280 | 197Z1A05E3 | K.RITHIKA | CSE | SAVANTIS | |
+| 281 | 197Z1A05E5 | VK.GOUTHMI | CSE | SAVANTIS | |
+| 282 | 207Z5A0506 | KASARLA RAMACHANDRA REDDY | CSE | SAVANTIS | |
+| 283 | 197Z1A0413 | BOGI ANUHYA | ECE | SAVANTIS | |
+| 284 | 197Z1A0416 | BRAHAMANAPALLY VARSHA | ECE | SAVANTIS | |
+| 285 | 197Z1A0424 | DEWKATHE DIVYA | ECE | SAVANTIS | |
+| 286 | 197Z1A0430 | GARLAPATI SAI SATHOSH REDDY | ECE | SAVANTIS | |
+| 287 | 197Z1A0437 | JAKKIREDDY LAXMI DIVYA | ECE | SAVANTIS | |
+| 288 | 197Z1A0459 | LINGALA SRINIJA | ECE | SAVANTIS | |
+| 289 | 197Z1A0460 | LYDIA RACHEL | ECE | SAVANTIS | |
+| 290 | 197Z1A0462 | MUNGI GIRISH | ECE | SAVANTIS | |
+| 291 | 197Z1A0479 | NIKITHA SHARMA | ECE | SAVANTIS | |
+| 292 | 197Z1A04A1 | R. HARIKA REDDY | ECE | SAVANTIS | |
+| 293 | 197Z1A04A3 | SAI SUJITH RAJU | ECE | SAVANTIS | |
+| 294 | 197Z1A04B1 | T. SAI KIRAN SINGH | ECE | SAVANTIS | |
+| 295 | 197Z1A04B9 | DHRITHIK RAJ V.R | ECE | SAVANTIS | |
+| 296 | 197Z1A04C1 | VIDHATHRI JOSHI | ECE | SAVANTIS | |
+| 297 | 197Z1A04C5 | Y. SAI LOKESH | ECE | SAVANTIS | |
+| 298 | 197Z1A04C8 | Y. MOUNIKA | ECE | SAVANTIS | |
+| 299 | 207Z5A0401 | ANUMALLA SRI LAXMI PRASNNA | ECE | SAVANTIS | |
+| 300 | 207Z5A0408 | M. PAVAN | ECE | SAVANTIS | |
+| 301 | 197Z1A0462 | MUNGI GIRISH | ECE | SYKES | |
+| 302 | 217Z1E0045 | SHERLA GURUPADAM | MBA | FACTSET | |
+| 303 | 217Z1E0007 | BOKA BHARGAV RAO | MBA | FACTSET | |
+| 304 | 217Z1E0009 | CHEPURI SAIRAM | MBA | FACTSET | |
+| 305 | 217Z1E0008 | BURUGU AKHILA REDDY | MBA | FACTSET | |
+| 306 | 187Z1A0222 | R.VENKATESH | EEE | BYJU's | |
+| 307 | 197Z1A05A3 | RAJASHEKAR NIDIGONDA | CSE | BYJU's | |
+| 308 | 197Z1A05B6 | RAPOLU SIDHARTHA | CSE | BYJU's | |
+| 309 | 197Z1A05B8 | SANDEPALLY MYTHILI | CSE | BYJU's | |
+| 310 | 197Z1A05E1 | FARHA PARVEEN | CSE | BYJU's | |
+| 311 | 197Z1A05E3 | K RITHIKA | CSE | BYJU's | |
+| 312 | 197Z1A0201 | BODDIREDDY RUCHITHA | EEE | BYJU's | |
+| 313 | 197Z1A0405 | AKULA SAI SHIVA | ECE | BYJU's | |
+| 314 | 197Z1A0406 | ANVESH REDDY MALIREDDY | ECE | BYJU's | |
+| 315 | 197Z1A0430 | GARLAPATI SAI SANTHOSH REDDY | ECE | BYJU's | |
+| 316 | 197Z1A0460 | LYDIA RACHEL | ECE | BYJU's | |
+| 317 | 197Z1A0461 | M ADITI REDDY | ECE | BYJU's | |
+| 318 | 197Z1A0462 | M.GIRISH | ECE | BYJU's | |
+| 319 | 197Z1A0468 | MANDI OMKAR REDDY | ECE | BYJU's | |
+| 320 | 197Z1A0483 | PANDRAPRAGADA KEERTHI | ECE | BYJU's | |
+| 321 | 197Z1A0488 | P.RADHIKA | ECE | BYJU's | |
+| 322 | 197Z1A0525 | CHANDU BODDUPALLI | CSE | BYJU's | |
+| 323 | 197Z1A0537 | D.SINDHUJA | CSE | BYJU's | |
+| 324 | 197Z1A0545 | DUDDILLA VAISHNAVI | CSE | BYJU's | |
+| 325 | 197Z1A0571 | KOTHA JAYASREE | CSE | BYJU's | |
+| 326 | 197Z1A0593 | MONAGARI DILIP KUMAR | CSE | BYJU's | |
+| 327 | 197Z1A0595 | MUDUGU RICHIE SHEETAL | CSE | BYJU's | |
+| 328 | 207Z5A0102 | CHALAMALASETTI KEERTHI SREE | CIVIL | BYJU's | |
+| 329 | 207Z5A0208 | VEMULA NITHYA SRI | EEE | BYJU's | |
+| 330 | 207Z5A0413 | NALLU SOWMYA REDDY | ECE | BYJU's | |
+| 331 | 207Z5A0420 | VEERAMALLU MADHURI | ECE | BYJU's | |
+| 332 | 207Z5A0501 | AKULA SAI KARTHIK | CSE | BYJU's | |
+| 333 | 207Z5A0418 | REGU SRIKANTH | ECE | BYJU's | |
+| 334 | 197Z1A0580 | MALLAPU SAI RISHITHA | CSE | BYJU's | |
+| 335 | 197Z1A0424 | DEWKATHE DIVYA | ECE | BYJU's | |
+| 336 | 197Z1A04B5 | THOTLA BHARGAVI YADAV | ECE | BYJU's | |
+| 337 | 197Z1A0576 | MALLAIAH PULLIGILA CHANIKYA | CSE | BYJU's | |
+| 338 | 197Z1A0510 | ANARAJULA RAKESH | CSE | BYJU's | |
+| 339 | 197Z1A04B1 | T SAI KIRAN SINGH | ECE | BYJU's | |
+| 340 | 197Z1A04B2 | THAMMISETTI GOWRI SHANKAR | ECE | BYJU's | |
+| 341 | 197Z1A0561 | J KRISHNA SAI RADHESH | CSE | BYJU's | |
+| 342 | 207Z5A0406 | KAKULARAM SHOBHA RANI | ECE | BYJU's | |
+| 343 | 197Z1A0109 | K.PREETHAM KUMAR | CIVIL | BYJU's | |
+| 344 | 197Z1A0438 | JALA NUTHAN | ECE | BYJU's | |
+| 345 | 197Z1A0482 | PALSAM MANOJ KUMAR | ECE | BYJU's | |
+| 346 | 197Z1A0515 | BANGARU SRUJANA | CSE | BYJU's | |
+| 347 | 197Z1A0453 | KONDABATHULA BHOOMIKA | ECE | BYJU's | |
+| 348 | 197Z1A0433 | GOLLAPALLI LAVANYA | ECE | BYJU's | |
+| 349 | 197Z1A0106 | GANAPURAM VIVEK | CIVIL | BYJU's | |
+| 350 | 197Z1A0598 | NALABOLU MADHURI | CSE | BYJU's | |
+| 351 | 197Z1A04A2 | VIVEK KRISHNA | ECE | BYJU's | |
+| 352 | 197Z1A05A7 | P.PAVITHA | CSE | BYJU's | |
+| 353 | 197Z1A04B7 | VASIKARLA RAGINI SANTHOSHI | ECE | BYJU's | |
+| 354 | 197Z1A04A6 | SIRIMALLA SAI CHARAN | ECE | BYJU's | |
+| 355 | 197Z1A0548 | ESLAVATH NAVEEN KUMAR | CSE | BYJU's | |
+| 356 | 197Z1A05B4 | RAHIL SHAIK | CSE | BYJU's | |
+| 357 | 197Z1A0539 | DASI AKASH CHANDRA | CSE | BYJU's | |
+| 358 | 197Z1A0493 | SOWMYA PITTALA | ECE | BYJU's | |
+| 359 | 197Z1A04A1 | R.HARIKA | ECE | BYJU's | |
+| 360 | 207Z5A0410 | MATHA PRIYANKA | ECE | BYJU's | |
+| 361 | 197Z1A04B8 | VEERAMALLA ANIVESH | ECE | BYJU's | |
+| 362 | 197Z1A05A5 | PALEPU REETHIKA | CSE | BYJU's | |
+| 363 | 197Z1A05B1 | PRUDVITEJA MOHAN CHINTALA | CSE | BYJU's | |
+| 364 | 197Z1A05B9 | SANJANNAGARI PAVANI | CSE | BYJU's | |
+| 365 | 207Z5A0205 | MAMIDIPALLI PAVAN | EEE | BYJU's | |
+| 366 | 197Z1A04C0 | VENU GOPAL CHARY NERELLA | ECE | BYJU's | |
+| 367 | 197Z1A04A1 | R.HARIKA | ECE | BYJU's | |
+| 368 | 197Z1A0558 | H.MADAN MOHAN REDDY | CSE | BYJU's | |
+| 369 | 207Z5A0201 | CH.SHIVAREDDY | EEE | BYJU's | |
+| 370 | 197Z1A0419 | CH.DEEPAK REDDY | ECE | BYJU's | |
+| 371 | 197Z1A04B6 | VAIBHAV AVASTHY | ECE | BYJU's | |
+| 372 | 197Z1A0113 | VAMSHIDAR REDDY | CIVIL | BYJU's | |
+| 373 | 217Z1E0018 | SHANMUKHA SARANYA | MBA | Q SPIDERS | |
+| 374 | 217Z1E0038 | PERUMANDLA SHIVANI | MBA | Q SPIDERS | |
+| 375 | 217Z1E0049 | THOKALA MEGHANA | MBA | Q SPIDERS | |
+| 376 | 217Z1E0017 | GUGULOTH ABHINAYA | MBA | Q SPIDERS | |
+| 377 | 217Z1E0005 | BATHULA PRIYANKA | MBA | Q SPIDERS | |
+| 378 | 217Z1E0012 | DUBBARIGALLA RAJESH | MBA | Q SPIDERS | |
+| 379 | 217Z1E0036 | PALVAI SRIHITHA | MBA | Q SPIDERS | |
+| 380 | 217Z1E0036 | PALVAI SRIHITHA | MBA | SUTHERLAND | |
+| 381 | 217Z1E0009 | CHEPURI SAIRAM | MBA | Q SPIDERS | |
+| 382 | 197Z1R0041 | Singirala laxmi priya | B.Pharmacy | Hetero | |
+| 383 | 197Z1R0001 | Akkinapalli Sai Akhila | B.Pharmacy | Hetero | |
+| 384 | 197Z1R0038 | Shaik Faimeena sony | B.Pharmacy | Hetero | |
+| 385 | 197Z1R0032 | Pandiri vijaya lakshmi varsha | B.Pharmacy | Hetero | |
+| 386 | 197Z1R0050 | Borelli sowmya | B.Pharmacy | Hetero | |
+| 387 | 197Z1R0044 | Praveena rani thallapally | B.Pharmacy | Hetero | |
+| 388 | 197Z1R0004 | Chiluka pranitha | B.Pharmacy | Hetero | |
+| 389 | 197Z1R0048 | Vadla vamshi krishna | B.Pharmacy | Hetero | |
+| 390 | 197Z1R0018 | Mahesh Kondamadugu | B.Pharmacy | Hetero | |
+| 391 | 197Z1R0050 | Borelli sowmya | B.Pharmacy | NATCO PHARMA | |
+| 392 | 197Z1A04C5 | Y. Sai Lokesh | ECE | MEDFILE | |
+| 393 | 197Z1R0032 | Pandiri vijaya lakshmi varsha | B.Pharmacy | AiZen Algo Pvt. Ltd. | |
+| 394 | 197Z1R0004 | CHILUKA PRANITHA | B.Pharmacy | AiZen Algo Pvt. Ltd. | |
+| 395 | 197Z1R0001 | AKKIAPALLI SAI AKHILA | B. Pharmacy | AiZen Algo Pvt. Ltd. | |
+| 396 | 197Z1R0048 | VAMSHI KRISHNA VADLA | B.PHARMACY | AiZen Algo Pvt. Ltd. | |
+| 397 | 197Z1R0043 | THOTAKURI BHARGAVI | B. Pharmacy | AiZen Algo Pvt. Ltd. | |
+| 398 | 197Z1A0437 | Jakkireddy Laxmi Divya | ECE | ASTRA MICROWAVE PRODUCTS LTD. | |
+| 399 | 207Z5A0420 | VEERAMALLU MADHURI | ECE | ASTRA MICROWAVE PRODUCTS LTD. | |
+| 400 | 217Z1E0018 | SHANMUKHA SARANYA | MBA | RealPage | |
+| 401 | 217Z1E0044 | Shamukura Rakesh | MBA | MEDFILE | |
+| 402 | 217Z1E0049 | T. Meghana | MBA | CYIENT | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | Photo | 
+|---|---|---|---|---|---|
+| 1 | 187Z1A0401 | A KRISHNA DEEPIKA | ECE | Capgemini | |
+| 2 | 187Z1A0402 | ADIMULAM BALAJI MOHAN | ECE | MOVATE | |
+| 3 | 187Z1A0405 | ANUGULA RAMYA | ECE | Accenture | |
+| 4 | 187Z1A0406 | ARUKONDA RAHUL | ECE | Infobell IT Solutions Private Limited | |
+| 5 | 187Z1A0407 | A VENKATA SIVA NAGULU REDDY | ECE | Tech Mahindra | |
+| 6 | 187Z1A0408 | B HEMANTH VIJAY PHANI SHANKAR | ECE | Centra Logic | |
+| 7 | 187Z1A0409 | BASHYAKARLA VALLABH | ECE | Tech Mahindra | |
+| 8 | 187Z1A0410 | BATHINNI PRAGNA SRI | ECE | ASTRA | |
+| 9 | 187Z1A0412 | CHALLAMALA SRAVANTHI | ECE | TCS | |
+| 10 | 187Z1A0413 | CH SAI PRAKASH REDDY | ECE | ASTRA | |
+| 11 | 187Z1A0414 | CHEDELLA TEJASWINI | ECE | ASTRA | |
+| 12 | 187Z1A0415 | CHENNURU BHANU HARIKA | ECE | Tech Mahindra | |
+| 13 | 187Z1A0543 | Akhila Goulikar | CSE | IBM | |
+| 14 | 187Z1A0535 | Deeksha G .S | CSE | WIPRO | |
+| 15 | 187Z1A0512 | Banda Saketh Reddy | CSE | WIPRO | |
+| 16 | 187Z1A0595 | Sudagani Sama | CSE | WIPRO | |
+| 17 | 187Z1A0514 | Sreeja Basireddy | CSE | WIPRO | |
+| 18 | 187Z1A0539 | Gandla Sravan | CSE | WIPRO | |
+| 19 | 197Z5A0505 | Sandeepraj Guggilla | CSE | WIPRO | |
+| 20 | 187Z1A0556 | Kathi Harini | CSE | WIPRO | |
+| 21 | 187Z1A0505 | A Kartheek Sharma | CSE | WIPRO | |
+| 22 | 187Z1A05A1 | V Aruna Prahavallika | CSE | WIPRO | |
+| 23 | 187Z1A0599 | Thindi Ashok Reddy | CSE | WIPRO | |
+| 24 | 187Z1A0515 | Bejati Praveen Kumar | CSE | WIPRO | |
+| 25 | 187Z1A0519 | Bodasu Madhan | CSE | WIPRO | |
+| 26 | 187Z1A0523 | Chennuri Suchit Kumar | CSE | WIPRO | |
+| 27 | 187Z1A0521 | Chilla Kushala Bala | CSE | WIPRO | |
+| 28 | 187Z1A0540 | Ginjala Sreeja Reddy | CSE | WIPRO | |
+| 29 | 187Z1A0545 | Guthula supriya | CSE | WIPRO | |
+| 30 | 187Z1A0510 | Keerthi Bharathi Atmuri | CSE | WIPRO | |
+| 31 | 187Z1A0560 | Komatireddy Deepika Reddy | CSE | WIPRO | |
+| 32 | 187Z1A0588 | Nikhil Sammeta | CSE | WIPRO | |
+| 33 | 187Z1A0573 | Padakanti Sri Lakshmi | CSE | WIPRO | |
+| 34 | 187Z1A0578 | Pendyala Aravind | CSE | WIPRO | |
+| 35 | 187Z1A0525 | Sai Charan Chevva | CSE | WIPRO | |
+| 36 | 187Z1A0543 | Akhila Goulikar | CSE | WIPRO | |
+| 37 | 187Z1A0541 | G.Sai Pavan Kumar | CSE | WIPRO | |
+| 38 | 187Z1A0516 | Sriniketh Bhattar | CSE | WIPRO | |
+| 39 | 187Z1A05A2 | Vangala Dhathri Reddy | CSE | WIPRO | |
+| 40 | 187Z1A0538 | G.Vishwakeerthi | CSE | WIPRO | |
+| 41 | 187Z1A0518 | BILLAPATI LAVANYA | CSE | WIPRO | |
+| 42 | 187Z1A0530 | KARTHIK VARDHAN DODDY | CSE | WIPRO | |
+| 43 | 187Z1A0534 | ERLAPALLI PRAVALIKA REDDY | CSE | WIPRO | |
+| 44 | 187Z1A0550 | JILKAPALLY PAVAN CHANDER REDDY | CSE | WIPRO | |
+| 45 | 187Z1A0553 | NIKHIL KOTHAPALLY | CSE | WIPRO | |
+| 46 | 187Z1A0580 | NIKHIL POTTABATHINI | CSE | WIPRO | |
+| 47 | 187Z1A0585 | SURUPANGA SAI LAXMAN | CSE | WIPRO | |
+| 48 | 187Z1A0517 | BHIMA MANVITHA | CSE | WIPRO | |
+| 49 | 187Z1A05A6 | VODAL SOWBHAGYA LAKSHMI | CSE | WIPRO | |
+| 50 | 187Z1A0576 | P. Sri Naimisha Reddy | CSE | WIPRO | |
+| 51 | 187Z1A0504 | A. PRAVEEN KUMAR | CSE | WIPRO | |
+| 52 | 187Z1A0522 | Chenamoni Jhansi | CSE | WIPRO | |
+| 53 | 187Z1A05A0 | Keerthana | CSE | WIPRO | |
+| 54 | 187Z1A05A3 | V. Keerthi Shivani | CSE | WIPRO | |
+| 55 | 187Z1A0495 | Thota Akhila | ECE | WIPRO | |
+| 56 | 187Z1A0474 | Srividhya Pasham | ECE | WIPRO | |
+| 57 | 187Z1A0466 | M Charitha Reddy | ECE | WIPRO | |
+| 58 | 187Z1A0455 | Avanthika Lokam | ECE | WIPRO | |
+| 59 | 187Z1A0413 | C Sai Prakash Reddy | ECE | WIPRO | |
+| 60 | 187Z1A0430 | Gummadi vikas | ECE | WIPRO | |
+| 61 | 187Z1A0450 | Kola Sowmya | ECE | WIPRO | |
+| 62 | 187Z1A0475 | Lavanya Pasunoori | ECE | WIPRO | |
+| 63 | 187Z1A0465 | Mudigonda V C B Rohith | ECE | WIPRO | |
+| 64 | 187Z1A0406 | Arukonda Rahul | ECE | WIPRO | |
+| 65 | 187Z1A0473 | Papolu Ramyasri | ECE | WIPRO | |
+| 66 | 187Z1A0441 | Kamuju Sai Rakesh | ECE | WIPRO | |
+| 67 | 187Z1A0479 | Rohit Bangaru | ECE | WIPRO | |
+| 68 | 187Z1A0464 | Sahil Reddy Mudereddy | ECE | WIPRO | |
+| 69 | 187Z1A0439 | Sai Ganesh Juluru | ECE | WIPRO | |
+| 70 | 187Z1A0484 | Sheelam Sharanya | ECE | WIPRO | |
+| 71 | 187Z1A0402 | A Balaji Mohan | ECE | WIPRO | |
+| 72 | 187Z1A0493 | T Keerthi Sekhar | ECE | WIPRO | |
+| 73 | 187Z1A0477 | Yadagiri Peddagolla | ECE | WIPRO | |
+| 74 | 187Z1A0431 | Lahari Gummalla | ECE | WIPRO | |
+| 75 | 187Z1A0448 | KATARI TEJASWINI | ECE | WIPRO | |
+| 76 | 187Z1A0416 | Chenreddy Rohit Reddy | ECE | WIPRO | |
+| 77 | 187Z1A0421 | D. SUJATHA YADAV | ECE | WIPRO | |
+| 78 | 187Z1A0479 | Rohit Bangaru | ECE | WIPRO | |
+| 79 | 187Z1A0456 | L Kalyan Babu | ECE | WIPRO | |
+| 80 | 197Z5A0214 | Nalla Bheemi Devender | EEE | WIPRO | |
+| 81 | 187Z1A0211 | K. RISHWANTH REDDY | EEE | WIPRO | |
+| 82 | 187Z1A0205 | C. Akhil | EEE | WIPRO | |
+| 83 | 187Z1A0137 | Y.Vishnu Bhagath | CIVIL | WIPRO | |
+| 84 | 187Z1A0208 | K. Alekya | EEE | WIPRO | |
+| 85 | 187Z1A0213 | M Sai Shishir | EEE | WIPRO | |
+| 86 | 187Z1A0417 | CHITTEDI SHASHANK REDDY | ECE | Tech Mahindra | |
+| 87 | 187Z1A0418 | DANDIGA UPENDAR | ECE | Capgemini | |
+| 88 | 187Z1A0419 | DESHAGANI SAIKUMAR | ECE | Mindtree | |
+| 89 | 187Z1A0420 | DESHAGONI SRINIVAS GOUD | ECE | Centra Logic | |
+| 90 | 187Z1A0421 | DODLA SUJATHA YADAV | ECE | HCL | |
+| 91 | 187Z1A0422 | DONTHRABOINA SAI KRISHNA | ECE | SANDISK | |
+| 92 | 187Z1A0424 | GADDAM ASHRITHA | ECE | SUTHERLAND | |
+| 93 | 187Z1A0427 | GOPIDI MANOJ REDDY | ECE | SUTHERLAND | |
+| 94 | 187Z1A0428 | GUDDIMALLA VARUN KRISHNA | ECE | SUTHERLAND | |
+| 95 | 187Z1A0430 | GUMMADI VIKAS | ECE | WIPRO | |
+| 96 | 187Z1A0433 | GUTLAPALLI PRASHANTH | ECE | SUTHERLAND | |
+| 97 | 187Z1A0435 | JALLIPALLI NIKHILA | ECE | Tech Mahindra | |
+| 98 | 187Z1A0443 | K. Ramya Sri | ECE | WIPRO | |
+| 99 | 197Z5A0308 | G PRANAY KUMAR | MECH | WIPRO | |
+| 100 | 187Z1A0326 | V SRINIVASA RAO | MECH | WIPRO | |
+| 101 | 187Z1A0505 | ALLADI KARTHEEK SHARMA | CSE | TCS | |
+| 102 | 187Z1A0510 | ATMURI KEERTHI BHARATHI | CSE | TCS | |
+| 103 | 187Z1A0516 | SRINIKETH | CSE | TCS | |
+| 104 | 187Z1A0517 | BHIMA MANVITHA | CSE | TCS | |
+| 105 | 187Z1A0523 | CHENNURI SUCHIT KUMAR | CSE | TCS | |
+| 106 | 187Z1A0524 | CHERUKURI NAVEEN | CSE | TCS | |
+| 107 | 187Z1A0525 | CH.SAI CHARAN | CSE | TCS | |
+| 108 | 187Z1A0530 | DODDY KARTHIK | CSE | TCS | |
+| 109 | 187Z1A0436 | JETLA NIVEDH KUMAR | ECE | Centra Logic | |
+| 110 | 187Z1A0438 | JOSYULA SAI KRISHNA PRIYA | ECE | Capgemini | |
+| 111 | 187Z1A0440 | KALANGI BHARATH SAI | ECE | SUTHERLAND | |
+| 112 | 187Z1A0441 | KAMUJU SAI RAKESH | ECE | Tech Mahindra | |
+| 113 | 187Z1A0443 | KANDIMALLA RAMYA SRI | ECE | Capgemini | |
+| 114 | 187Z1A0444 | KANDURU SRI HARI PRIYA | ECE | Capgemini | |
+| 115 | 187Z1A0445 | KANNOJU ABHISHEK | ECE | Mindtree | |
+| 116 | 187Z1A0448 | KATARI TEJASWINI | ECE | L&T | |
+| 117 | 187Z1A0449 | KODANDA NARESH | ECE | WIPRO | |
+| 118 | 187Z1A0450 | KOLA SOWMYA | ECE | WIPRO | |
+| 119 | 187Z1A0452 | KOMMINENI SANDEEP | ECE | Capgemini | |
+| 120 | 187Z1A0534 | ERLAPALLI PRAVALIKA REDDY | CSE | TCS | |
+| 121 | 187Z1A0543 | AKHILA GOULIKAR | CSE | TCS | |
+| 122 | 187Z1A0549 | SHISHIRA JANGILI | CSE | TCS | |
+| 123 | 187Z1A0572 | NIMMATHI RAJU REDDY | CSE | TCS | |
+| 124 | 187Z1A0594 | SOMAVARAPU RAJKAMAL | CSE | TCS | |
+| 125 | 187Z1A0599 | ASHOK REDDY | CSE | TCS | |
+| 126 | 187Z1A05B1 | Y MARY MADHUMITHA | CSE | TCS | |
+| 127 | 187Z1A05A7 | PRIYANKA VUPULA | CSE | TCS | |
+| 128 | 187Z1A0553 | NIKHIL KOTHAPALLY | CSE | TCS | |
+| 129 | 187Z1A0495 | THOTA AKHILA | ECE | TCS | |
+| 130 | 187Z1A0460 | MALI HARIKA | ECE | TCS | |
+| 131 | 187Z1A0464 | SAHIL REDDY MUDEREDDY | ECE | TCS | |
+| 132 | 187Z1A0498 | SAI NIKHIL VEERABOMMA | ECE | TCS | |
+| 133 | 187Z1A0441 | KAMUJU SAI RAKESH | ECE | TCS | |
+| 134 | 187Z1A0412 | CHALLAMALA SRAVANTHI | ECE | TCS | |
+| 135 | 187Z1A0445 | KANNOJU ABHISHEK | ECE | TCS | |
+| 136 | 187Z1A0415 | CHENNURU BHANU HARIKA | ECE | TCS | |
+| 137 | 187Z1A0448 | KATARI TEJASWINI | ECE | TCS | |
+| 138 | 187Z1A0210 | K.Anjali | EEE | TCS | |
+| 139 | 187Z1A0453 | KONDE HARIPRIYA | ECE | RRS SOLUTIONS | |
+| 140 | 187Z1A0454 | KUMMARI VENKATESH | ECE | TCS | |
+| 141 | 187Z1A0455 | L AVANTHIKA | ECE | WIPRO | |
+| 142 | 187Z1A0456 | L KALYAN BABU | ECE | Capgemini | |
+| 143 | 187Z1A0457 | LADDAF KAREEM | ECE | AMP | |
+| 144 | 187Z1A0458 | LAKKAM HARI KRISHNA | ECE | COGNIZANT | |
+| 145 | 187Z1A0460 | MALI HARIKA | ECE | Capgemini | |
+| 146 | 187Z1A0462 | MANDADI RAMYA | ECE | Capgemini | |
+| 147 | 187Z1A0463 | M NAGA LAKSHMI SINDHU PRIYA | ECE | RRS SOLUTIONS | |
+| 148 | 187Z1A0465 | MUDIGONDA V C B ROHITH | ECE | iLenSys Technologies Pvt Ltd | |
+| 149 | 187Z1A0468 | MYANA RAJ KUMAR | ECE | TCS | |
+| 150 | 187Z1A0469 | NALLANGI ABHILASH | ECE | LV PRASAD INNOVATIONS | |
+| 151 | 187Z1A0471 | PALA VENKATESWARA REDDY | ECE | WIPRO | |
+| 152 | 187Z1A0474 | PASHAM SRIVIDHYA | ECE | LV PRASAD INNOVATIONS | |
+| 153 | 187Z1A0476 | PASUPULETI ANIL KUMAR | ECE | AMAZON | |
+| 154 | 187Z1A0477 | PEDDAGAOLLA YADAGIRI | ECE | Capgemini | |
+| 155 | 187Z1A0478 | RANGA ASHWINI | ECE | AMAZON | |
+| 156 | 187Z1A0479 | ROHIT BANGARU | ECE | AMAZON | |
+| 157 | 187Z1A0480 | S SOLOMON RAJ | ECE | BDL | |
+| 158 | 187Z1A0481 | SAIREDDY SANDHYA | ECE | WIPRO | |
+| 159 | 187Z1A0482 | SAMALA RAGHAVENDRA | ECE | V6 NEWS CHANNEL | |
+| 160 | 187Z1A0486 | SINDE UDAY | ECE | GENPACT | |
+| 161 | 187Z1A0487 | SOMARAM SRIDHAR REDDY | ECE | GENPACT | |
+| 162 | 187Z1A0488 | SREEJA DESHPANDE | ECE | ASTRA | |
+| 163 | 187Z1A0490 | SRIDEVI MARREY | ECE | ASTRA | |
+| 164 | 187Z1A0491 | SURABHI NITHIN | ECE | ASTRA | |
+| 165 | 187Z1A0493 | THALAMALA KEERTHI SEKHAR | ECE | RRS SOLUTIONS | |
+| 166 | 187Z1A0494 | THIPPANA DHANUSH REDDY | ECE | CAPGEMINI | |
+| 167 | 187Z1A0496 | TUDI SRAVAN TEJA REDDY | ECE | TECH MAHINDRA | |
+| 168 | 187Z1A0498 | VEERABOMMA SAI NIKHIL | ECE | TECH MAHINDRA | |
+| 169 | 187Z1A0499 | VEMULA UPADESH | ECE | Choice Solutions | |
+| 170 | 187Z1A04A0 | YAMJALA VIKRAM GOUD | ECE | TECH MAHINDRA | |
+| 171 | 187Z1A04A1 | YENGOJU RAKESHCHARY | ECE | TECH MAHINDRA | |
+| 172 | 187Z1A04A3 | G KOMAL | ECE | Accenture | |
+| 173 | 197Z5A0216 | P.Rakesh | EEE | TCS | |
+| 174 | 187Z1A0137 | Y VISHNU BHAGATH | CIVIL | TCS | |
+| 175 | 187Z1A0106 | B SRIDHAR | CIVIL | TCS | |
+| 176 | 187Z1A0517 | BHIMA MANVITHA | CSE | CAPGEMINI | |
+| 177 | 187Z1A0522 | Chenamoni Jhansi | CSE | CAPGEMINI | |
+| 178 | 187Z1A0585 | SURUPANGA SAI LAXMAN | CSE | CAPGEMIN | |
+| 179 | 187Z1A0530 | Karthik vardhan | CSE | CAPGEMINI | |
+| 180 | 187Z1A05B0 | Yellola Abhinav | CSE | CAPGEMINI | |
+| 181 | 187Z1A0589 | Sammeta praveen | CSE | CAPGEMINI | |
+| 182 | 187Z1A0579 | P.Mary Sharanya | CSE | CAPGEMINI | |
+| 183 | 187Z1A0599 | Ashok Reddy | CSE | CAPGEMINI | |
+| 184 | 187Z1A05B2 | Komal Priya | CSE | CAPGEMINI | |
+| 185 | 187Z1A0477 | P Yadagiri | ECE | CAPGEMINI | |
+| 186 | 187Z1A0426 | Ganji Srithan Reddy | ECE | CAPGEMINI | |
+| 187 | 187Z1A0430 | Gummadi Vikas | ECE | CAPGEMINI | |
+| 188 | 187Z1A0573 | Padakanti Sri Lakshmi | CSE | CAPGEMINI | |
+| 189 | 187Z1A0442 | Kandadi Sampath Reddy | ECE | CAPGEMINI | |
+| 190 | 187Z1A0401 | A Krishna deepika | ECE | CAPGEMINI | |
+| 191 | 187Z1A0445 | Kannoju Abhishek | ECE | CAPGEMINI | |
+| 192 | 187Z1A0435 | Jallipalli Nikhila | ECE | CAPGEMINI | |
+| 193 | 187Z1A0475 | P.Lavanya Reddy | ECE | CAPGEMINI | |
+| 194 | 187Z1A0448 | KATARI TEJASWINI | ECE | CAPGEMINI | |
+| 195 | 187Z1A0535 | G.S.Deeksha | CSE | CAPGEMINI | |
+| 196 | 187Z1A0516 | Sriniketh | CSE | CAPGEMINI | |
+| 197 | 187Z1A0459 | L.Mohan Reddy | ECE | CAPGEMINI | |
+| 198 | 187Z1A0441 | Kamuju Sai Rakesh | ECE | CAPGEMINI | |
+| 199 | 187Z1A0559 | Kethireddy Swetha | CSE | CAPGEMINI | |
+| 200 | 187Z1A0594 | Rajkamal Somavarapu | CSE | CAPGEMINI | |
+| 201 | 187Z1A0536 | Rahul Gadde | CSE | CAPGEMINI | |
+| 202 | 187Z1A0451 | K. Kondal Reddy | ECE | CAPGEMINI | |
+| 203 | 187Z1A0205 | C. Akhil | EEE | CAPGEMINI | |
+| 204 | 187Z1A0565 | Matta Kumudini Reddy | CSE | CAPGEMINI | |
+| 205 | 187Z1A0122 | M SHIVA PRIYA REDDY | CIVIL | ACCENTURE | |
+| 206 | 197Z5A0401 | BELLAMPALLY PRIYANKA | ECE | AMP | |
+| 207 | 197Z5A0402 | D SAI TEJA | ECE | amazon | |
+| 208 | 197Z5A0403 | GANDAMALLA POOJA | ECE | WIPRO | |
+| 209 | 197Z5A0406 | KOLA LAXMI PRASANNA | ECE | Capgemini | |
+| 210 | 197Z5A0408 | MADIREDDY VINITHA | ECE | Capgemini | |
+| 211 | 197Z5A0409 | MAMIDILA VENKATESH | ECE | Accenture | |
+| 212 | 197Z5A0410 | MATTAPALLI MADHURI | ECE | Infosys | |
+| 213 | 197Z5A0411 | MEKALA DEEPTHI | ECE | Tech Mahindra | |
+| 214 | 197Z5A0413 | P KRISHNA CHARAN | ECE | Tech Mahindra | |
+| 215 | 197Z5A0414 | P TILAK | ECE | Accenture | |
+| 216 | 197Z5A0415 | PERUMALLA MOUNIKA | ECE | Accenture | |
+| 217 | 197Z5A0416 | RACHAMALLA SRAVANTHI | ECE | Infosys | |
+| 218 | 187Z1A0543 | Akhila Goulikar | CSE | INFOSYS | |
+| 219 | 187Z1A05A5 | VR Vaishnavi | CSE | INFOSYS | |
+| 220 | 187Z1A0522 | Chenamoni Jhansi | CSE | INFOSYS | |
+| 221 | 187Z1A0517 | BHIMA MANVITHA | CSE | INFOSYS | |
+| 222 | 187Z1A0579 | P.Mary Sharanya | CSE | INFOSYS | |
+| 223 | 187Z1A0448 | KATARI TEJASWINI | ECE | INFOSYS | |
+| 224 | 187Z1A0201 | A. RAVI TEJA | EEE | INFOSYS | |
+| 225 | 187Z1A0220 | VISHNU VARDHAN REDDY | EEE | INFOSYS | |
+| 226 | 197Z5A0301 | A. ASHOK | MECH | INFOSYS | |
+| 227 | 187Z1A0122 | M SHIVA PRIYA REDDY | CIVIL | INFOSYS | |
+| 228 | 187Z1A0421 | D. SUJATHA YADAV | ECE | INFOSYS | |
+| 229 | 187Z1A0213 | M Sai Shishir | EEE | INFOSYS | |
+| 230 | 187Z1A0201 | A RAVI TEJA | EEE | INFOSYS | |
+| 231 | 187Z1A0106 | B SRIDHAR | CIVIL | INFOSYS | |
+| 232 | 187Z1A0541 | G Sai Pavan Kumar | CSE | MIND TREE | |
+| 233 | 187Z1A0534 | E Pravalika Reddy | CSE | MIND TREE | |
+| 234 | 187Z1A0514 | Sreeja basireddy | CSE | MIND TREE | |
+| 235 | 187Z1A05A3 | V. Keerthi Shivani | CSE | MIND TREE | |
+| 236 | 187Z1A0491 | S.Nithin | ECE | MIND TREE | |
+| 237 | 187Z1A0444 | K. Sri Hari Priya | ECE | MIND TREE | |
+| 238 | 187Z1A04A1 | Rakesh chary | ECE | MIND TREE | |
+| 239 | 187Z1A0431 | Lahari Gummalla | ECE | MIND TREE | |
+| 240 | 187Z1A0465 | V C B Rohith | ECE | MIND TREE | |
+| 241 | 187Z1A0445 | Kannoju Abhishek | ECE | TECH MAHINDRA | |
+| 242 | 187Z1A0445 | Kannoju Abhishek | ECE | HCL | |
+| 243 | 187Z1A0451 | K. Kondal Reddy | ECE | HCL | |
+| 244 | 187Z1A0421 | D. SUJATHA YADAV | ECE | HCL | |
+| 245 | 187Z1A0106 | B SRIDHAR | CIVIL | HCL | |
+| 246 | 187Z1A0559 | Kethireddy Swetha | CSE | VERZEO | |
+| 247 | 187Z1A0515 | Bejati Praveen Kumar | CSE | VERZEO | |
+| 248 | 187Z1A05A0 | Keerthana | CSE | VERZEO | |
+| 249 | 187Z1A05A2 | Vangala Dhathri Reddy | CSE | VERZEO | |
+| 250 | 187Z1A0516 | Sriniketh | CSE | VERZEO | |
+| 251 | 187Z1A0530 | Karthik vardhan | CSE | VERZEO | |
+| 252 | 187Z1A0525 | Ch.Sai Charan | CSE | VERZEO | |
+| 253 | 187Z1A0594 | Rajkamal Somavarapu | CSE | VERZEO | |
+| 254 | 187Z1A0581 | P. Sai Shrenik | CSE | VERZEO | |
+| 255 | 187Z1A0573 | Padakanti Sri Lakshmi | CSE | VERZEO | |
+| 256 | 187Z1A0545 | Guthula supriya | CSE | VERZEO | |
+| 257 | 187Z1A0598 | Thallapally AKSHAY | CSE | VERZEO | |
+| 258 | 187Z1A0576 | P. SriNaimisha Reddy | CSE | VERZEO | |
+| 259 | 187Z1A0507 | A.Ravi Teja Goud | CSE | VERZEO | |
+| 260 | 187Z1A0593 | Apeksha shendge | CSE | VERZEO | |
+| 261 | 187Z1A0504 | A. PRAVEEN KUMAR | CSE | VERZEO | |
+| 262 | 197Z5A0409 | Venkatesh Mamidila | ECE | VERZEO | |
+| 263 | 197Z5A0408 | Madireddy Vinitha | ECE | VERZEO | |
+| 264 | 187Z1A0463 | M. Sindhu Priya | ECE | VERZEO | |
+| 265 | 187Z1A0493 | T.keerthi sekhar | ECE | VERZEO | |
+| 266 | 187Z1A0415 | C.Bhanu Harika | ECE | VERZEO | |
+| 267 | 187Z1A0224 | Sathvika Teepireddy | EEE | VERZEO | |
+| 268 | 187Z1A05A3 | V. Keerthi Shivani | CSE | GENPACT | |
+| 269 | 187Z1A0515 | Bejati Praveen Kumar | CSE | BROADRIDGE | |
+| 270 | 187Z1A0454 | K. VENKATESH | ECE | ASTRA MICROWAVE PRODUCTS LIMITED | |
+| 271 | 187Z1A0422 | D. SAI KRISHNA | ECE | ASTRA MICROWAVE PRODUCTS LIMITED | |
+| 272 | 187Z1A0457 | L. KAREEM | ECE | ASTRA MICROWAVE PRODUCTS LIMITED | |
+| 273 | 187Z1A0446 | K. NAYOMI | ECE | ASTRA MICROWAVE PRODUCTS LIMITED | |
+| 274 | 197Z5A0414 | P. TILAK | ECE | ASTRA MICROWAVE PRODUCTS LIMITED | |
+| 275 | 187Z1A0415 | CHENNURU BHANU HARIKA | ECE | L&T | |
+| 276 | 187Z1A0421 | D. SUJATHA YADAV | ECE | HEXAWARE | |
+| 277 | 187Z1A0421 | D. SUJATHA YADAV | ECE | REVATURE | |
+| 278 | 187Z1A0220 | VISHNU VARDHAN REDDY | EEE | ATOS SYNTEL | |
+| 279 | 187Z1A0122 | M SHIVA PRIYA REDDY | CIVIL | LANCESOFT | |
+| 280 | 187Z1A0102 | B VAMSHI KRISHNA | CIVIL | ALIENS GROUP | |
+| 281 | 187Z1A0445 | Kannoju Abhishek | ECE | EXCEL VLSI | |
+| 282 | 187Z1A0445 | Kannoju Abhishek | ECE | UNISTRING TECH SOLUTIONS | |
+| 283 | 167Z1A0534 | G.S. JISHNU | CSE | INDUSIND BANK | |
+| 284 | 187Z1R0001 | AFSHA BEGUM | B.Pharmacy | GLAND PHARMA | |
+| 285 | 187Z1R0004 | ATHIKAM ANUSHA | B.Pharmacy | GLAND PHARMA | |
+| 286 | 187Z1R0006 | BATTINI SAI SUDHA | B.Pharmacy | GLAND PHARMA | |
+| 287 | 187Z1R0009 | CHALLA PRANAY | B.Pharmacy | GLAND PHARMA | |
+| 288 | 187Z1R0010 | CHIDIRALA ACHYUTH REDDY | B.Pharmacy | GLAND PHARMA | |
+| 289 | 187Z1R0011 | CHINNAM AKHILA | B.Pharmacy | GLAND PHARMA | |
+| 290 | 187Z1R0017 | HANUMANTH LAHARI | B.Pharmacy | GLAND PHARMA | |
+| 291 | 187Z1R0019 | KUSUMBA SAIVARSHA | B.Pharmacy | GLAND PHARMA | |
+| 292 | 187Z1R0020 | MADIREDDY KAVYA | B.Pharmacy | GLAND PHARMA | |
+| 293 | 187Z1R0022 | MANDAL UMAMAHESHWARI | B.Pharmacy | GLAND PHARMA | |
+| 294 | 187Z1R0023 | MANDALI RUPAMI | B.Pharmacy | GLAND PHARMA | |
+| 295 | 187Z1R0027 | POLABOINA SRAVANI | B.Pharmacy | GLAND PHARMA | |
+| 296 | 187Z1R0029 | SAMEERA BEGUM | B.Pharmacy | GLAND PHARMA | |
+| 297 | 187Z1R0033 | SYEDA HUSNA | B.Pharmacy | GLAND PHARMA | |
+| 298 | 187Z1R0037 | MACHERLA SIRISHA | B.Pharmacy | GLAND PHARMA | |
+| 299 | 187Z1R0038 | MERUVA BHAGYAVENI | B.Pharmacy | GLAND PHARMA | |
+| 300 | 187Z1R0040 | THATHARAJU PRAVALLIKA | B.Pharmacy | GLAND PHARMA | |
+| 301 | 187Z1R0002 | AKULA VAISHNAVI | B.Pharmacy | MSN LABS | |
+| 302 | 187Z1R0003 | ANUMULA TEJA SAI ESHWAR REDDY | B.Pharmacy | MSN LABS | |
+| 303 | 187Z1R0004 | ATHIKAM ANUSHA | B.Pharmacy | MSN LABS | |
+| 304 | 187Z1R0005 | BANOTHU BALAJI | B.Pharmacy | MSN LABS | |
+| 305 | 187Z1R0006 | BATTINI SAI SUDHA | B.Pharmacy | MSN LABS | |
+| 306 | 187Z1R0008 | BODDU YASHASWI | B.Pharmacy | MSN LABS | |
+| 307 | 187Z1R0011 | CHINNAM AKHILA | B.Pharmacy | MSN LABS | |
+| 308 | 187Z1R0012 | CHITTIMALLA SRIKANTH KUMAR | B.Pharmacy | MSN LABS | |
+| 309 | 187Z1R0014 | DASARI ANUSHA | B.Pharmacy | MSN LABS | |
+| 310 | 187Z1R0015 | ESAMPALLY SRAVANI | B.Pharmacy | MSN LABS | |
+| 311 | 187Z1R0016 | GUNREDDY SAI MOHAN REDDY | B.Pharmacy | MSN LABS | |
+| 312 | 187Z1R0017 | HANUMANTH LAHARI | B.Pharmacy | MSN LABS | |
+| 313 | 187Z1R0018 | KALLA ANJALI | B.Pharmacy | MSN LABS | |
+| 314 | 187Z1R0019 | KUSUMBA SAIVARSHA | B.Pharmacy | MSN LABS | |
+| 315 | 187Z1R0020 | MADIREDDY KAVYA | B.Pharmacy | MSN LABS | |
+| 316 | 187Z1R0021 | MALLEPAKA KRISTILLA | B.Pharmacy | MSN LABS | |
+| 317 | 187Z1R0022 | MANDAL UMAMAHESHWARI | B.Pharmacy | MSN LABS | |
+| 318 | 187Z1R0023 | MANDALI RUPAMI | B.Pharmacy | MSN LABS | |
+| 319 | 187Z1R0024 | MASETTI SAI KUMAR | B.Pharmacy | MSN LABS | |
+| 320 | 187Z1R0026 | PAWAR ASHWAJITH | B.Pharmacy | MSN LABS | |
+| 321 | 187Z1R0027 | POLABOINA SRAVANI | B.Pharmacy | MSN LABS | |
+| 322 | 187Z1R0028 | SAI THARUN T P | B.Pharmacy | MSN LABS | |
+| 323 | 187Z1R0031 | SHIVARATRI SWEYA | B.Pharmacy | MSN LABS | |
+| 324 | 187Z1R0033 | SYEDA HUSNA | B.Pharmacy | MSN LABS | |
+| 325 | 187Z1R0037 | MACHERLA SIRISHA | B.Pharmacy | MSN LABS | |
+| 326 | 187Z1R0038 | MERUVA BHAGYAVENI | B.Pharmacy | MSN LABS | |
+| 327 | 187Z1A0532 | EMMA SRILEKHA | CSE | TechDenali | |
+| 328 | 187Z1A0571 | NELLIKANTI RUDRA TEJA | CSE | TechDenali | |
+| 329 | 197Z5A0503 | DASARI PRANITHA REDDY | CSE | TechDenali | |
+| 330 | 187Z1A0533 | E KAILASH VASISH | CSE | TechDenali | |
+| 331 | 187Z1A0544 | GUNTI KAVERI | CSE | TechDenali | |
+| 332 | 187Z1A05A6 | VODAL SOWBHAGYA LAKSHMI | CSE | TechDenali | |
+| 333 | 187Z1A0583 | RAVILLA VENNELA | CSE | TechDenali | |
+| 334 | 187Z1A0561 | KOPPULA MANISHA | CSE | TechDenali | |
+| 335 | 187Z1A0559 | KETHIREDDY SWETHA | CSE | TechDenali | |
+| 336 | 187Z1A0106 | B SRIDHAR | CIVIL | FACE | |
+| 337 | 187Z1A0575 | Padala Vaishnavi | CSE | PRACTICALLY | |
+| 338 | 187Z1A0446 | KARNAKANTI NAYOMI | ECE | PRACTICALLY | |
+| 339 | 207Z1E0016 | J. Hemalatha | MBA | PRACTICALLY | |
+| 340 | 207Z1E0015 | J. Krishna Teja | MBA | PRACTICALLY | |
+| 341 | 187Z1R0038 | M.Bhagyaveni | B.Pharmacy | Pulses | |
+| 342 | 187Z1R0011 | Ch.Akhila | B.Pharmacy | Pulses | |
+| 343 | 187Z1R0006 | BattiniSaiSudha | B.Pharmacy | Pulses | |
+| 344 | 187Z1R0035 | V.Akanksha | B.Pharmacy | Pulses | |
+| 345 | 187Z1R0025 | M.Sandhya | B.Pharmacy | Pulses | |
+| 346 | 187Z1R0030 | S.Prathibha | B.Pharmacy | Pulses | |
+| 347 | 187Z1R0037 | MacherlaSirisha | B.Pharmacy | Pulses | |
+| 348 | 187Z1R0027 | P.Sravani | B.Pharmacy | Pulses | |
+| 349 | 187Z1R0001 | AfshaBegum | B.Pharmacy | Pulses | |
+| 350 | 187Z1R0022 | U.UmaMaheshwari | B.Pharmacy | Pulses | |
+| 351 | 187Z1R0003 | A.Tej Sai EshwarReddy | B.Pharmacy | Pulses | |
+| 352 | 187Z1R0023 | M.Rupami | B.Pharmacy | Pulses | |
+| 353 | 207Z1E0007 | BANGARU SAI KIRAN | MBA | Accenture | |
+| 354 | 207Z1E0010 | CHIMMULA PRAVEEN REDDY | MBA | Jubilant Food Works | |
+| 355 | 207Z1E0011 | GAJULA RAJASHEKAR | MBA | Cognizant | |
+| 356 | 207Z1E0012 | GAVINI VAMSHI | MBA | Cognizant | |
+| 357 | 207Z1E0020 | PATTAPU SWAPNA | MBA | Oloop Technology Solutions | |
+| 358 | 207Z1E0032 | DONTHALA DHARMATEJA | MBA | Meesho | |
+| 359 | 207Z1E0040 | NOMULA DEEPIKA | MBA | Accenture | |
+| 360 | 207Z1E0009 | Ch. Durgesh | MBA | BYJU's | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | Photo | 
+|---|---|---|---|---|---|
+| 1 | 177Z1A0550 | K PRAVEEN | CSE | COGNIZANT | |
+| 2 | 177Z1A0563 | Mohammed Haneef Khan | CSE | COGNIZANT | |
+| 3 | 177Z1A0511 | Ballamudi Sai Srikanth | CSE | COGNIZANT | |
+| 4 | 17BE1A0541 | Kontham Mounika | CSE | COGNIZANT | |
+| 5 | 177Z1A0552 | M.Samuel Jayakumar | CSE | COGNIZANT | |
+| 6 | 17BE1A0539 | K.Sukeerthi | CSE | COGNIZANT | |
+| 7 | 177Z1A0509 | Boyapalli Sumana | CSE | COGNIZANT | |
+| 8 | 177Z1A05A5 | Yash Das | CSE | COGNIZANT | |
+| 9 | 177Z1A0567 | Mosali Varshitha Reddy | CSE | COGNIZANT | |
+| 10 | 177Z1A0558 | Mankala Mallikarjun | CSE | COGNIZANT | |
+| 11 | 177Z1A0512 | Balluri Aishwarya | CSE | COGNIZANT | |
+| 12 | 177Z1A0575 | P.Sai Sri Ranjitha | CSE | COGNIZANT | |
+| 13 | 177Z1A0536 | J. ROHITH REDDY | CSE | COGNIZANT | |
+| 14 | 177Z1A0434 | K.Teja | ECE | COGNIZANT | |
+| 15 | 177Z1A0447 | K.Sravan Kumar | ECE | COGNIZANT | |
+| 16 | 177Z1A0474 | Paila Swetha | ECE | COGNIZANT | |
+| 17 | 177Z1A0492 | M.Sarika | ECE | COGNIZANT | |
+| 18 | 177Z1A0445 | K.Sadhana | ECE | COGNIZANT | |
+| 19 | 177Z1A0412 | B. Aravind | ECE | COGNIZANT | |
+| 20 | 187Z5A0209 | V Nithin Bharadwaj | EEE | COGNIZANT | |
+| 21 | 177Z1A0413 | Chandana | EEE | COGNIZANT | |
+| 22 | 177Z1A0545 | K. SANJANA | CSE | ACCENTURE | |
+| 23 | 177Z1A05B1 | J. HEMANTH KUMAR | CSE | ACCENTURE | |
+| 24 | 177Z1A0590 | RVNG SHIVA SHRUTI | CSE | ACCENTURE | |
+| 25 | 177Z1A0575 | P SAI SRI RANJITA | CSE | ACCENTURE | |
+| 26 | 177Z1A0552 | M.Samuel Jayakumar | CSE | ACCENTURE | |
+| 27 | 177Z1A0580 | P. NARENDER REDDY | CSE | ACCENTURE | |
+| 28 | 177Z1A0594 | S. AJAY KUMAR | CSE | ACCENTURE | |
+| 29 | 177Z1A0550 | K PRAVEEN | CSE | ACCENTURE | |
+| 30 | 177Z1A0585 | P. RISHITHA | CSE | ACCENTURE | |
+| 31 | 177Z1A0527 | G.KIRAN | CSE | ACCENTURE | |
+| 32 | 177Z1A0596 | T.NIKHIL PREETHAM GOUD | CSE | ACCENTURE | |
+| 33 | 177Z1A0560 | M. BHAVYA | CSE | ACCENTURE | |
+| 34 | 177Z1A0547 | K. NAGA SREE HARSHA | CSE | ACCENTURE | |
+| 35 | 177Z1A05A5 | YASH DAS | CSE | ACCENTURE | |
+| 36 | 177Z1A0581 | T. PAWAN KUMAR | CSE | ACCENTURE | |
+| 37 | 177Z1A0586 | PRATEEK TIWARI | CSE | ACCENTURE | |
+| 38 | 177Z1A0576 | P. PAVITHRA | CSE | ACCENTURE | |
+| 39 | 177Z1A0508 | A.VIJAY | CSE | ACCENTURE | |
+| 40 | 177Z1A0473 | NISHITA SUNERHA | ECE | ACCENTURE | |
+| 41 | 177Z1A0443 | SAI CHANDRIKA KOMMIDI | ECE | ACCENTURE | |
+| 42 | 177Z1A0411 | B.LASYA | ECE | ACCENTURE | |
+| 43 | 177Z1A0401 | PRAVALIKA ANANTHULA | ECE | ACCENTURE | |
+| 44 | 177Z1A0449 | SAI TEJA REDDY | ECE | ACCENTURE | |
+| 45 | 177Z1A0220 | SHARATH CHARY | EEE | ACCENTURE | |
+| 46 | 177Z1A0214 | GELLE NAVEEN | EEE | ACCENTURE | |
+| 47 | 177Z1A0224 | NALLAPATI SAI KUMAR | EEE | ACCENTURE | |
+| 48 | 177Z1A0324 | UDAY KUMAR REDDY | MECH | ACCENTURE | |
+| 49 | 177Z1A0550 | K PRAVEEN | CSE | VIRTUSAPOLARIS | |
+| 50 | 177Z1A0528 | G. SPANDANA | CSE | WIPRO | |
+| 51 | 177Z1A0547 | K. NAGA SREE HARSHA | CSE | WIPRO | |
+| 52 | 177Z1A0594 | S. AJAY KUMAR | CSE | WIPRO | |
+| 53 | 177Z1A0584 | P. VEDA SRI | CSE | WIPRO | |
+| 54 | 177Z1A0401 | A. PRAVALIKA | ECE | WIPRO | |
+| 55 | 177Z1A0588 | R. SHIVA KUMAR | CSE | WIPRO | |
+| 56 | 177Z1A05B1 | J. HEMANTH KUMAR | CSE | WIPRO | |
+| 57 | 177Z1A0590 | RVNG SHIVA SHRUTHI | CSE | WIPRO | |
+| 58 | 177Z1A0551 | M. MEGHANA | CSE | WIPRO | |
+| 59 | 177Z1A0542 | RUTHIK REDDY | CSE | WIPRO | |
+| 60 | 177Z1A0553 | M. SUKRUTHA | CSE | WIPRO | |
+| 61 | 177Z1A0473 | Nishita. S | ECE | WIPRO | |
+| 62 | 177Z1A0467 | N. Revathi | ECE | WIPRO | |
+| 63 | 177Z1A0435 | K. TEJA SRI | ECE | WIPRO | |
+| 64 | 177Z1A0492 | SARIKA MADUGULA | ECE | IBM | |
+| 65 | 177Z1A05A0 | AKHIL KUMAR VUJJINI | CSE | MINDTREE | |
+| 66 | 177Z1A0550 | K PRAVEEN | CSE | MINDTREE | |
+| 67 | 177Z1A0543 | K.SHIVARAMAKRISHNA REDDY | CSE | MINDTREE | |
+| 68 | 177Z1A0573 | N. VARSHA | CSE | MINDTREE | |
+| 69 | 177Z1A0541 | K. SINDHU | CSE | BOTTOMLINE | |
+| 70 | 177Z1A0550 | K PRAVEEN | CSE | TCS | |
+| 71 | 177Z1A05A1 | V ROHIT KUMAR | CSE | TCS | |
+| 72 | 177Z1A0585 | P. RISHITHA | CSE | TCS | |
+| 73 | 177Z1A0586 | PRATEEK TIWARI | CSE | TCS | |
+| 74 | 177Z1A0596 | T.NIKHIL PREETHAM GOUD | CSE | TCS | |
+| 75 | 177Z1A0528 | G. SPANDANA | CSE | TCS | |
+| 76 | 177Z1A0584 | P. VEDA SRI | CSE | TCS | |
+| 77 | 177Z1A0501 | ABHIRAV KULKARNI | CSE | TCS | |
+| 78 | 177Z1A0545 | K. SANJANA | CSE | TCS | |
+| 79 | 177Z1A0527 | G.KIRAN | CSE | TCS | |
+| 80 | 177Z1A05A9 | YENIGANDLA VINEELA | CSE | TCS | |
+| 81 | 177Z1A05A6 | YASH GUPTA | CSE | TCS | |
+| 82 | 177Z1A0531 | Gundu Mallikarjun | CSE | TCS | |
+| 83 | 17BE1A0539 | K. Sukeerthi | CSE | TCS | |
+| 84 | 177Z1A0511 | B.Sai Srikanth | CSE | TCS | |
+| 85 | 177Z1A0599 | V. Priyanka | CSE | TCS | |
+| 86 | 177Z1A0569 | N.MANI PRADYUN | CSE | TCS | |
+| 87 | 177Z1A0580 | P. Narender Reddy | CSE | TCS | |
+| 88 | 177Z1A0560 | BHAVYA MEKALA | CSE | TCS | |
+| 89 | 177Z1A0487 | R.A.S.Bharathi | ECE | TCS | |
+| 90 | 177Z1A0464 | Mudugulla Niharika | ECE | TCS | |
+| 91 | 177Z1A0415 | CHITRA LEKHA | ECE | TCS | |
+| 92 | 177Z1A0424 | G. VARSHA | ECE | TCS | |
+| 93 | 177Z1A0499 | R. SRAVANI | ECE | TCS | |
+| 94 | 177Z1A04A0 | S. SREYAS | ECE | TCS | |
+| 95 | 177Z1A0495 | NADEEM SAMEER | ECE | TCS | |
+| 96 | 177Z1A0351 | SREE VIKAS | MECH | TCS | |
+| 97 | 177Z1A0323 | SAI KUMAR. G | MECH | TCS | |
+| 98 | 177Z1A0138 | P. SAHIKA REDDY | CIVIL | TCS | |
+| 99 | 177Z1A0511 | Ballamudi Sai Srikanth | CSE | INFOSYS | |
+| 100 | 177Z1A0531 | Gundu Mallikarjun | CSE | INFOSYS | |
+| 101 | 177Z1A0581 | T. PAWAN KUMAR | CSE | INFOSYS | |
+| 102 | 17BE1A0578 | Y. SHIVANAND | CSE | INFOSYS | |
+| 103 | 177Z1A0588 | R. SHIVA KUMAR | CSE | INFOSYS | |
+| 104 | 177Z1A05B1 | J.HEMANTH | CSE | INFOSYS | |
+| 105 | 177Z1A0528 | G.SPANDANA | CSE | INFOSYS | |
+| 106 | 177Z1A0594 | AJAY KUMAR | CSE | INFOSYS | |
+| 107 | 177Z1A0533 | J.ANUSHA | CSE | INFOSYS | |
+| 108 | 177Z1A0536 | J.ROTHITH REDDY | CSE | INFOSYS | |
+| 109 | 177Z1A0210 | D.PUSHPA REDDY | EEE | INFOSYS | |
+| 110 | 177Z1A0220 | SHARATH CHARY | EEE | INFOSYS | |
+| 111 | 177Z1A0243 | Y.ANNAPURNA | EEE | INFOSYS | |
+| 112 | 177Z1A0543 | Kasireddy Shiva Ramakrishna Reddy | CSE | CAPGEMINI | |
+| 113 | 177Z1A0588 | R. SHIVA KUMAR | CSE | CAPGEMINI | |
+| 114 | 177Z1A0552 | M.Samuel Jayakumar | CSE | CAPGEMINI | |
+| 115 | 177Z1A0534 | Jalla mounika | CSE | CAPGEMINI | |
+| 116 | 177Z1A0536 | J. Rohith Reddy | CSE | CAPGEMINI | |
+| 117 | 177Z1A0547 | K. NAGA SREE HARSHA | CSE | CAPGEMINI | |
+| 118 | 177Z1A0492 | SARIKA MADUGULA | ECE | CAPGEMINI | |
+| 119 | 187Z1A0421 | D. SUJATHA YADAV | ECE | CAPGEMINI | |
+| 120 | 177Z1A0210 | D Pushpa Reddy | EEE | CAPGEMINI | |
+| 121 | 177Z1A0547 | K. NAGA SREE HARSHA | CSE | TECH MAHINDRA | |
+| 122 | 197Z1E0026 | MORA YESESHWINI | MBA | COGNIZANT | |
+| 123 | 197Z1E0022 | MANNE SHIVANI | MBA | COGNIZANT | 124 | 177Z1A0209 | CH. ANURADHA | EEE | HCL | 
+| 125 | 177Z1A0550 | K PRAVEEN | CSE | EPAM | |
+| 126 | 177Z1A0563 | Mohammed Haneef Khan | CSE | LTI | |
+| 127 | 177Z1A0588 | R. SHIVA KUMAR | CSE | STELLANTIS | |
+| 128 | 177Z1A05B1 | J. HEMANTH KUMAR | CSE | BYJU's | |
+| 129 | 177Z1A0311 | Vaman Sai | CSE | BYJU's | |
+| 130 | 177Z1A0542 | RUTHIK REDDY | MECH | BIRLASOFT | |
+| 131 | 177Z1A0531 | Gundu Mallikarjun | CSE | T SYSTEMS | |
+| 132 | 177Z1A0580 | P. Narender Reddy | CSE | ADAEQUARE | |
+| 133 | 177Z1A0542 | RUTHIK REDDY | CSE | iOPEX Technologies | |
+| 134 | 177Z1A0553 | M.SUKRUTHA | CSE | LTI | |
+| 135 | 177Z1A0473 | Nishita. S | ECE | KPIT TECHNOLOGIES | |
+| 136 | 177Z1A0401 | A. Pravalika | ECE | TEK SYSTEMS | |
+| 137 | 177Z1A0468 | N.Lasyapriya | ECE | RAAM GROUP | |
+| 138 | 177Z1A0401 | Pravalika Ananthula | ECE | RAAM GROUP | |
+| 139 | 177Z1A0312 | Sreeman Janjirala | MECH | RAAM GROUP | |
+| 140 | 177Z1A0494 | Shaik Faisal Fahad | ECE | RAAM GROUP | |
+| 141 | 177Z1A04A1 | Sridhara Sai Kaushik | ECE | RAAM GROUP | |
+| 142 | 177Z1A0409 | Bhairi Hrudhay ranjan | ECE | RAAM GROUP | |
+| 143 | 177Z1A0487 | R.A.S.Bharathi | ECE | RAAM GROUP | |
+| 144 | 177Z1R0021 | Kotari Abhishek | B.Pharmacy | GLAND PHARMA | |
+| 145 | 177Z1R0027 | MD Moulana Amer | B.Pharmacy | GLAND PHARMA | |
+| 146 | 177Z1R0002 | Annaram Harish | B.Pharmacy | GLAND PHARMA | |
+| 147 | 177Z1R0004 | B Mahender | B.Pharmacy | GLAND PHARMA | |
+| 148 | 177Z1R0003 | Avala Saisri | B.Pharmacy | GLAND PHARMA | |
+| 149 | 177Z1A0333 | Katkuri RohithReddy | MECH | ELEATION | |
+| 150 | 187Z5A0324 | R. Kiran Kumar | MECH | ELEATION | |
+| 151 | 177Z1A0141 | RAMASANI SAI TEJA REDDY | CIVIL | ELEATION | |
+| 152 | 177Z1A0302 | A Rohith Goud | MECH | ELEATION | |
+| 153 | 177Z1A0303 | Arjun Manoj | MECH | ELEATION | |
+| 154 | 167Z1A0507 | Sri Sai Vandana | CSE | TALENTIO | |
+| 155 | 177Z1A0242 | Wilson Joseph | EEE | TALENTIO | |
+| 156 | 177Z1A0492 | Sarika | ECE | TALENTIO | |
+| 157 | 177Z1A0468 | Lasya Priya | ECE | TALENTIO | |
+| 158 | 177Z1A0431 | J Jhansi | ECE | TALENTIO | |
+| 159 | 177Z1A0228 | Pooja Anjani | EEE | TALENTIO | |
+| 160 | 177Z1A0446 | Anuja Kotha | ECE | TALENTIO | |
+| 161 | 177Z1A0494 | Faizal Fahad | ECE | TALENTIO | |
+| 162 | 177Z1A0495 | Shaik Nadeem Sameer | ECE | TALENTIO | |
+| 163 | 177Z1A0535 | J. Geethika | CSE | TALENTIO | |
+| 164 | 177Z1A0328 | K Pramod | MECH | TALENTIO | |
+| 165 | 177Z1A0473 | Nishita S | ECE | TALENTIO | |
+| 166 | 17BE1A0103 | B.YOGENDHAR SRIRAM | CIVIL | TATA PROJECTS LTD | |
+| 167 | 177Z1A0486 | R. Sai Charitha | ECE | SUTHERLAND | |
+| 168 | 177Z1R0018 | Sai Rupesh Kavuturi | B.Pharamcy | SVS PHARMA (Medicover Hospitals) | |
+| 169 | 177Z1R0011 | Meghana Gone | B.Pharamcy | SVS PHARMA (Medicover Hospitals) | |
+| 170 | 177Z1R0021 | Abhishek Kotari | B.Pharamcy | SVS PHARMA (Medicover Hospitals) | |
+| 171 | 177Z1R0020 | Niharika Kongathi | B.Pharamcy | SVS PHARMA (Medicover Hospitals) | |
+| 172 | 177Z1A0575 | P.RANJITHA | CSE | Just Dial | |
+| 173 | 177Z1A0558 | M.MALLIKARJUN | CSE | Just Dial | |
+| 174 | 177Z1A0543 | K.SHIVARAMAKRISHNA REDDY | CSE | Just Dial | |
+| 175 | 177Z1A0401 | A.PRAVALIKA | ECE | Just Dial | |
+| 176 | 177Z1A04B0 | V.RAMYA | ECE | Just Dial | |
+| 177 | 177Z1A04A3 | T.SRIVANI | ECE | Just Dial | |
+| 178 | 177Z1A0455 | DEVI SRI | ECE | Just Dial | |
+| 179 | 177Z1A0450 | K.SRI CHARAN | ECE | Just Dial | |
+| 180 | 177Z1A0412 | ARAVIND | ECE | Just Dial | |
+| 181 | 17BE1A0211 | SHAHISTA SULTANA | EEE | Just Dial | |
+| 182 | 17BE1A0202 | B.SUSHMITHA | EEE | Just Dial | |
+| 183 | 177Z1A0209 | CH.ANURADHA | EEE | Just Dial | |
+| 184 | 187Z5A0211 | Mohammed JUNAID KHAN | EEE | Just Dial | |
+| 185 | 177Z1A0240 | V.SAI CHANDU | EEE | Just Dial | |
+| 186 | 17BE1A0103 | B.YOGENDHAR SRIRAM | CIVIL | Just Dial | |
+| 187 | 177Z1A0144 | SARA SAI RAM | CIVIL | Just Dial | |
+| 188 | 177Z1A0328 | K.PRAMOD | MECH | Just Dial | |
+| 189 | 177Z1A0144 | Sara Sai Ram | CIVIL | RASTER ENGINEERS | |
+| 190 | 187Z5A0108 | K. Ramesh Reddy | CIVIL | RASTER ENGINEERS | |
+| 191 | 177Z1A0149 | V. Mahender Reddy | CIVIL | RASTER ENGINEERS | |
+| 192 | 177Z1A0112 | C. Dharani Reddy | CIVIL | RASTER ENGINEERS | |
+| 193 | 177Z1A04A8 | VANGALA RAMESH | ECE | RAMTECH | |
+| 194 | 177Z1A0323 | G. SAI KUMAR | MECH | RAMTECH | |
+| 195 | 177Z1A0450 | SRI CHARAN. K | ECE | RAMTECH | |
+| 196 | 187Z5A0320 | MOHAMMED ANWAR | MECH | RAMTECH | |
+| 197 | 177Z1A04A1 | SRIDHARA SAI KAUSHIK | ECE | RAMTECH | |
+| 198 | 187Z5A0405 | BM. BHARATH GOUD | ECE | RAMTECH | |
+| 199 | 177Z1A0354 | S. LOKESH SRIPATHI | MECH | RAMTECH | |
+| 200 | 177Z1A0479 | PUTALA ARUN KUMAR | ECE | RAMTECH | |
+| 201 | 177Z1A0484 | RAMESH ANNABHIMOJU | ECE | RAMTECH | |
+| 202 | 177Z1A0333 | KATKURI ROHITH REDDY | MECH | RAMTECH | |
+| 203 | 177Z1A04A5 | THIRAMDAS MAHENDER | ECE | RAMTECH | |
+| 204 | 177Z1A0309 | C CHANDRA SHAKER REDDY | MECH | RAMTECH | |
+| 205 | 177Z1A0307 | B. RAVI VARMA | MECH | RAMTECH | |
+| 206 | 197Z1E0008 | C. NANDINI | MBA | SQUARE YARDS | |
+| 207 | 197Z1E0039 | K. SAI RAJESHWAR | MBA | SQUARE YARDS | |
+| 208 | 197Z1E0036 | VEMULA RAJA | MBA | SQUARE YARDS | |
+| 209 | 197Z1E0028 | N. SAI ABHINASH | MBA | SQUARE YARDS | |
+| 210 | 197Z1E0026 | MORA YESESHWINI | MBA | SQUARE YARDS | |
+| 211 | 197Z1E0019 | GUNDEBOINA ANJALI | MBA | SQUARE YARDS | |
+| 212 | 197Z1E0022 | MANNE SHIVANI | MBA | SQUARE YARDS | |
+| 213 | 197Z1E0034 | SHAHEEN | MBA | SQUARE YARDS | |
+| 214 | 197Z1E0035 | VADDI. SAI SHIVANI | MBA | SQUARE YARDS | |
+| 215 | 177Z1A05A0 | AKHIL KUMAR VUJJINI | CSE | FACE | |
+| 216 | 177Z1A0581 | Pawankumar | CSE | FACE | |
+| 217 | 177Z1A0590 | RVNG Shiva sruthi | CSE | FACE | |
+| 218 | 177Z1A05B1 | Jennepogu Hemanth Kumar | CSE | FACE | |
+| 219 | 177Z1A0534 | Jalla mounika | CSE | FACE | |
+| 220 | 177Z1A0469 | NALLA PRANAY | ECE | FACE | |
+| 221 | 177Z1A0475 | Palda Himaja | ECE | FACE | |
+| 222 | 177Z1A0433 | Shirisha Julakanti | ECE | FACE | |
+| 223 | 177Z1A0478 | P. Prakshya | ECE | FACE | |
+| 224 | 177Z1A0414 | Sreya Reddy | ECE | FACE | |
+| 225 | 177Z1A0242 | Wilson John Joseph | EEE | FACE | |
+| 226 | 17BE1A0211 | Shahista Sutana | EEE | FACE | |
+| 227 | 177Z1A0323 | saikumar gajjela | Mech | FACE | |
+| 228 | 177Z1A0580 | P. NARENDER REDDY | CSE | Real Page | |
+| 229 | 187Z5A0108 | Kora Ramesh Reddy | CIVIL | FOROMONIC | |
+| 230 | 187Z5A0107 | K Subhan Reddy | CIVIL | FOROMONIC | |
+| 231 | 177Z1R0004 | B Mahender | B.Pharmacy | AUROBINDO | |
+| 232 | 177Z1R0021 | Kotari Abhishek | B.Pharmacy | AUROBINDO | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | Photo | 
+|---|---|---|---|---|---|
+| 1 | 167Z1A0516 | B. Ashwitha | CSE | ADP | |
+| 2 | 167Z1A0595 | Rohan Panday | CSE | WIPRO | |
+| 3 | 167Z1A0571 | M Sushmitha | CSE | WIPRO | |
+| 4 | 167Z1A0526 | CH ARAVIND REDDY | CSE | WIPRO | |
+| 5 | 177Z1A0435 | K. TEJA SRI | ECE | WIPRO | |
+| 6 | 167Z1A0523 | CH. Nirosha | CSE | TCS | |
+| 7 | 167Z1A0553 | K L Sowjanya | CSE | TCS | |
+| 8 | 167Z1A0563 | K Akhil | CSE | TCS | |
+| 9 | 167Z1A0571 | M Sushmitha | CSE | TCS | |
+| 10 | 167Z1A0595 | Rohan Panday | CSE | TCS | |
+| 11 | 167Z1A0462 | P. Sai Anusha | ECE | TCS | |
+| 12 | 167Z1A0424 | G. Dinesh Kumar | ECE | TCS | |
+| 13 | 187Z1E0020 | G.Hema Latha Yadav | MBA | TCS | |
+| 14 | 187ZIE0041 | N. Surender Reddy | MBA | TCS | |
+| 15 | 167Z1R0027 | HEMALATHA | B.Pharmacy | TCS | |
+| 16 | 167Z1A0516 | B. Ashwitha | CSE | HCL | |
+| 17 | 167Z1A0505 | A. Neha | CSE | HCL | |
+| 18 | 167Z1A0544 | G. Pooja Sree | CSE | HCL | |
+| 19 | 167Z1A0571 | M. Sushmitha | CSE | HCL | |
+| 20 | 167Z1A0480 | S. Deepika | ECE | HCL | |
+| 21 | 167Z1A0471 | S. Rajeshwari | ECE | HCL | |
+| 22 | 167Z1A0479 | S. Suchith | ECE | HCL | |
+| 23 | 167Z1A0456 | Nekkanti Anvesh | ECE | Cognizant | |
+| 24 | 167Z1A0494 | V. BHANUPRAKASH REDDY | ECE | Cognizant | |
+| 25 | 167Z1A0520 | Bhasker Bhumandla | CSE | VISITEX | |
+| 26 | 167Z1A05A4 | T R Revanth Bharadwaj | CSE | VISITEX | |
+| 27 | 167Z1A0595 | Rohan Panday | CSE | EIDIKO | |
+| 28 | 167Z1A0531 | D.Swapna Reddy | CSE | EIDIKO | |
+| 29 | 167Z1A0471 | S. Rajeshwari | ECE | TALENTIO | |
+| 30 | 167Z1A0487 | Nikhila | ECE | TALENTIO | |
+| 31 | 167Z1A0470 | Bhagvati | ECE | TALENTIO | |
+| 32 | 167Z1A0560 | Aravind .K | CSE | TALENTIO | |
+| 33 | 167Z1A0516 | B. Ashwitha | CSE | Multiplier AI Solutions | |
+| 34 | 167Z1A0470 | S.Bhagavati | ECE | Multiplier AI Solutions | |
+| 35 | 177Z1E0072 | K. Anup | MBA | Axis Bank | |
+| 36 | 167Z1A05A6 | T. VINISHA | CSE | Infosys | |
+| 37 | 167Z1A0540 | G. ARCHANA | CSE | Infosys | |
+| 38 | 167Z1A0371 | T. RAHUL | MECH | Infosys | |
+| 39 | 167Z1A0445 | K. GANESH | ECE | Infosys | |
+| 40 | 167Z1A0230 | P. GOUTHAM | EEE | Infosys | |
+| 41 | 167Z1A0560 | Aravind .K | CSE | IBM | |
+| 42 | 167Z1A0535 | G.Kavya Sri | CSE | IBM | |
+| 43 | 167Z1A0527 | C.Shubhanka Reddy | CSE | IBM | |
+| 44 | 167Z1A0471 | S.Rajeshwari | ECE | IBM | |
+| 45 | 167Z1A0470 | Bhagvati | ECE | IBM | |
+| 46 | 167Z1A0476 | Shreya Gir | ECE | IBM | |
+| 47 | 167Z1A0466 | Raveena Pandey | ECE | IBM | |
+| 48 | 167Z1A0104 | B. Harika | Civil | Aliens Developers | |
+| 49 | 167Z1A0142 | Y. Sowmya | Civil | Aliens Developers | |
+| 50 | 177Z5A0106 | MAHANKALI DEEPA | Civil | Aliens Developers | |
+| 51 | 177Z5A0105 | KOPPU UMASRI | Civil | Aliens Developers | |
+| 52 | 167Z1A0101 | AECHANA KSHEERAJA | Civil | Aliens Developers | |
+| 53 | 167Z1A0201 | A. VISHNU VARDHAN | EEE | Aliens Group | |
+| 54 | 167Z1A0557 | K. SAI NANDINI | CSE | VISIONARY RCM | |
+| 55 | 167Z1A05A5 | T. PRAVALIKA | CSE | VISIONARY RCM | |
+| 56 | 167Z1A0406 | A. VARSHITH | ECE | VISIONARY RCM | |
+| 57 | 167Z1A0554 | K. RAHUL REDDY | CSE | JUST DIAL | |
+| 58 | 167Z1A0116 | G NAVEEN | CIVIL | JUST DIAL | |
+| 59 | 167Z1A0127 | K. JAGADEESH REDDY | CIVIL | JUST DIAL | |
+| 60 | 167Z1A0305 | A. NANDEEP REDDY | MECH | JUST DIAL | |
+| 61 | 167Z1A0328 | J A N C KRISHNA TEJA | MECH | JUST DIAL | |
+| 62 | 167Z1A0406 | A. VARSHITH | ECE | JUST DIAL | |
+| 63 | 167Z1A0562 | K.Uma Shankar Guptha | CSE | SNOVASYS | |
+| 64 | 167Z1A0422 | D. Sony | ECE | QSpiders | |
+| 65 | 167Z1A0426 | G. Lahari | ECE | QSpiders | |
+| 66 | 167Z1A0435 | K. Haritha | ECE | QSpiders | |
+| 67 | 167Z1A0441 | K. Navya | ECE | QSpiders | |
+| 68 | 167Z1A0466 | Raveena Pandey | ECE | QSpiders | |
+| 69 | 167Z1A0467 | R. Sandeep | ECE | QSpiders | |
+| 70 | 167Z1A0487 | V. Nikhila | ECE | QSpiders | |
+| 71 | 167Z1A0557 | K. Sai Nandini | CSE | QSpiders | |
+| 72 | 167Z1A05A1 | S. Anirudh | CSE | QSpiders | |
+| 73 | 177Z5AO209 | M. Niranjan Reddy | EEE | QSpiders | |
+| 74 | 187Z1E0022 | K. Rahul | MBA | Muthoot Group | |
+| 75 | 187Z1E0041 | SURENDER REDDY | MBA | Muthoot Group | |
+| 76 | 187Z1E0010 | NARSA GOUD | MBA | Muthoot Group | |
+| 77 | 187Z1E0011 | RAJ KUMAR | MBA | Muthoot Group | |
+| 78 | 187Z1E0034 | AFRID | MBA | Muthoot Group | |
+| 79 | 187Z1E0001 | A SRAVAN KUMAR | MBA | Muthoot Group | |
+| 80 | 187Z1E0047 | SUKENDHER REDDY | MBA | Muthoot Group | |
+| 81 | 187Z1E0005 | B. VINAY | MBA | Muthoot Group | |
+| 82 | 167Z1A0521 | BOLLAYPALLY SAHITHI | CSE | DIGI INFOTEK | |
+| 83 | 167Z1A0583 | NARAHARI AJAY KUMAR | CSE | DIGI INFOTEK | |
+| 84 | 167Z1A0593 | PRAVALLIKA REDDY KETHIRI | CSE | DIGI INFOTEK | |
+| 85 | 167Z1A05A5 | TANGUTURI PRAVALLIKA | CSE | DIGI INFOTEK | |
+| 86 | 167Z1A0410 | B KEERTHANA | ECE | DIGI INFOTEK | |
+| 87 | 167Z1A0426 | GANNAPU REDDY LAHARI | ECE | DIGI INFOTEK | |
+| 88 | 167Z1A0429 | GUDA SRIVIDYA | ECE | DIGI INFOTEK | |
+| 89 | 167Z1A0433 | K MANISHA | ECE | DIGI INFOTEK | |
+| 90 | 167Z1A0435 | KANDAY HARITHA | ECE | DIGI INFOTEK | |
+| 91 | 167Z1A0440 | KOMIRISETTY LAKSHMI PRASANNA | ECE | DIGI INFOTEK | |
+| 92 | 167Z1A0470 | S BHAGAVATHI | ECE | DIGI INFOTEK | |
+| 93 | 167Z1A0490 | VEERLA SRAVANI | ECE | DIGI INFOTEK | |
+| 94 | 177Z5A0202 | BANDI NIKHIL | EEE | DIGI INFOTEK | |
+| 95 | 177Z5A0210 | MOOTA PRANAY RAJ | EEE | DIGI INFOTEK | |
+| 96 | 177Z5A0207 | K PRANEETHA | EEE | DIGI INFOTEK | |
+| 97 | 167Z1A0355 | P VSR SAI MANOHAR | MECH | DIGI INFOTEK | |
+| 98 | 167Z1A0328 | J.A.N. CHANDRA KRISHNA TEJA | MECH | DIGI INFOTEK | |
+| 99 | 167Z1A0410 | B KEERTHANA | ECE | Career Craft Management Pvt. Ltd. | 100 | 187Z1E0020 | G.Hemalatha | MBA | NNIIT | 
+| 101 | 167Z1A0470 | S.Bhagavathi | ECE | NNIIT | |
+| 102 | 167Z1A0560 | K.Aravind | CSE | NNIIT | |
+| 103 | 167Z1A0104 | B.Harika | CIVIL | NNIIT | |
+| 104 | 187Z1E0061 | S.Trinity.Priyanka | MBA | NNIIT | 105 | 167Z1A0492 | V.Y.S. Sai Mohan | ECE | NNIIT | 
+| 106 | 167Z1A05A2 | Florence Nightingale | CSE | NNIIT | |
+| 107 | 167Z1A0406 | A.Varshith | ECE | NNIIT | |
+| 108 | 187Z1E0046 | Panasa Navya | MBA | NNIIT | |
+| 109 | 167Z1A0476 | Shreya Gir | ECE | NNIIT | |
+| 110 | 167Z1A0328 | Jammu Anu Naga Chandra Krishna Teja | MECH | NNIIT | |
+| 111 | 187Z1E0011 | Cheruku Raj Kumar Goud | MBA | NNIIT | |
+| 112 | 167Z1A0457 | Priya Nimanagoti | ECE | NNIIT | |
+| 113 | 167Z1A0490 | Sravani Veerla | ECE | NNIIT | |
+| 114 | 167Z1A0305 | A.Nandeep Reddy | MECH | NNIIT | |
+| 115 | 167Z1A0517 | Sandhya Basanola | CSE | NNIIT | |
+| 116 | 167Z1A0475 | Srividhya Shivuni | ECE | NNIIT | |
+| 117 | 167Z1A0340 | K.Manikanta | MECH | NNIIT | |
+| 118 | 167Z1A0417 | D.Vamshi Krishna | ECE | NNIIT | |
+| 119 | 167Z1A0505 | A.Neha | CSE | NNIIT | |
+| 120 | 167Z1A0551 | K.Hari Chandana | CSE | NNIIT | |
+| 121 | 167Z1R0033 | P.Nivesh | B.Pharmacy | MSN LABS | |
+| 122 | 167Z1R0026 | MD.Ashif | B.Pharmacy | MSN LABS | |
+| 123 | 167Z1R0024 | M.Ranjith | B.Pharmacy | MSN LABS | |
+| 124 | 157Z1R0012 | E.Ramprasad | B.Pharmacy | MSN LABS | |
+| 125 | 157Z1R0035 | R.Hanuma | B.Pharmacy | MSN LABS | |
+| 126 | 167Z1R0017 | K.Raju | B.Pharmacy | MSN LABS | |
+| 127 | 167Z1A0406 | A.Varshith | ECE | Carrer craft management Pvt Ltd | |
+| 128 | 167Z1A0410 | B KEERTHANA | ECE | GENPACT | |
+| 129 | 167Z1A0476 | Shreya Gir | ECE | GENPACT | |
+| 130 | 167Z1A0435 | K. Haritha | ECE | GENPACT | |
+| 131 | 167Z1A0466 | Raveena Pandey | ECE | GENPACT | |
+| 132 | 167Z1A0460 | P UMAMAHESHWAR REDDY | ECE | GENPACT | |
+| 133 | 167Z1A0406 | A.Varshith | ECE | GENPACT | |
+| 134 | 167Z1A0402 | BANDHAVI ADEPU | ECE | GENPACT | 135 | 167Z1A0127 | K. JAGADEESH REDDY | CIVIL | GENPACT | 
+| 136 | 167Z1A0104 | B.Harika | CIVIL | GENPACT | |
+| 137 | 167Z1A0355 | P VSR SAI MANOHAR | MECH | GENPACT | |
+| 138 | 167Z1A0353 | PAIDIKKAL VIGNESH NAIR | MECH | GENPACT | |
+| 139 | 167Z1A0544 | G. Pooja Sree | CSE | GENPACT | |
+| 140 | 167Z1A0502 | ANDRA RESHMA | CSE | GENPACT | |
+| 141 | 167Z1A05A5 | T. PRAVALIKA | CSE | GENPACT | |
+| 142 | 167Z1A0540 | GOWDLA ARCHANA | CSE | GENPACT | |
+| 143 | 167Z1A0554 | K. RAHUL REDDY | CSE | GENPACT | |
+| 144 | 167Z1A0560 | Aravind .K | CSE | BYJU's | 145 | 167Z1A0442 | Kompelly jayanth | ECE | BYJU's | 
+| 146 | 167Z1A0305 | A. NANDEEP REDDY | MECH | BYJU's | |
+| 147 | 167Z1A0475 | Srividhya Shivuni | ECE | BYJU's | |
+| 148 | 167Z1A0215 | Kasireddy pooja | EEE | BYJU's | |
+| 149 | 167Z1A0328 | J A N C KRISHNA TEJA | MECH | PRATHIRAJ METAL MASTERS Pvt ltd. | |
+| 150 | 167Z1A0327 | J SAI KRISHNA | MECH | PRATHIRAJ METAL MASTERS Pvt ltd. | |
+| 151 | 177Z5A0306 | J. NIKHILESH | MECH | BYJU's | |
+| 152 | 177Z5A0321 | P. Sai Kalyan | MECH | BYJU's | |
+| 153 | 177Z1E0072 | K. Anup | MBA | OPTUM | |
+| 154 | 167Z1A0471 | S.Rajeshwari | ECE | GLOBAL LOGIC | |
+| 155 | 167Z1A0527 | C.Shubhanka Reddy | CSE | GLOBAL LOGIC | |
+| 156 | 167Z1A0592 | Pooja Thorat | CSE | GLOBAL LOGIC | |
+| 157 | 167Z1A0535 | G Kavya sri | CSE | GLOBAL LOGIC | |
+| 158 | 167Z1A0522 | B. Kavya | CSE | GLOBAL LOGIC | |
+| 159 | 167Z1A0420 | Dasari Priyanka | ECE | GLOBAL LOGIC | |
+| 160 | 167Z1A0410 | K. Anup | ECE | GLOBAL LOGIC | |
+| 161 | 167Z1A0536 | G. Nikhil | CSE | GLOBAL LOGIC | |
+| 162 | 167Z1R0004 | HIMA BINDU | B.Pharmacy | SPECTRUM BIOSEEDS INDIA PVT. LTD. | |
+| 163 | 167Z1R0021 | SHRAVANI | B.Pharmacy | SPECTRUM BIOSEEDS INDIA PVT. LTD. | |
+| 164 | 167Z1R0027 | HEMALATHA | B.Pharmacy | SPECTRUM BIOSEEDS INDIA PVT. LTD. | |
+| 165 | 167Z1R0033 | P. Nivesh | B.Pharmacy | GLAND PHARMA | |
+| 166 | 167Z1R0024 | M. Ranjith | B.Pharmacy | GLAND PHARMA | |
+| 167 | 167Z1R0029 | N. Seshasarvani | B.Pharmacy | GLAND PHARMA | |
+| 168 | 167Z1A0487 | V. Nikhila | ECE | HIGH RADIUS | |
+| 169 | 167Z1A0466 | Raveena Pandey | ECE | HIGH RADIUS | |
+| 170 | 167Z1A0470 | Bhagvati | ECE | AMAZON | |
+| 171 | 167Z1A0309 | B. Harish | MECH | RENAULT NISSAN AUTOMOTIVE INDIA PRIVATE LIMITED | |
+| 172 | 167Z1A0351 | Revan Naragani | MECH | RENAULT NISSAN AUTOMOTIVE INDIA PRIVATE LIMITED | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | Photo | 
+|---|---|---|---|---|---|
+| 1 | 157Z1A05A6 | S. Harika | CSE | Cognizant | |
+| 2 | 157Z1A0546 | G. MEGHANA | CSE | Wipro | |
+| 3 | 157Z1A0437 | G.SAI RAMYA | ECE | IBM | |
+| 4 | 157Z1A0535 | G.MADHURIMA | CSE | IBM, KNOAH SOLUTIONS | |
+| 5 | 157Z1A0565 | K.RAMA RAO | CSE | ATOS SYNTEL | |
+| 6 | 157Z1A05B1 | T.RAVALIKA | CSE | ATOS SYNTEL | |
+| 7 | 157Z1A0534 | E.VAMSHIDHAR REDDY | CSE | PRAMATI TECHONOLOGIES | |
+| 8 | 157Z1A0425 | D.NIKHITHA | ECE | PRAMATI TECHONOLOGIES | |
+| 9 | 157Z1A0484 | P.NITHINK KUMAR | ECE | PRAMATI TECHONOLOGIES | |
+| 10 | 157Z1A04A3 | J. ANKITHA | ECE | PRAMATI TECHONOLOGIES | |
+| 11 | 157Z1A0567 | K. SHRAVANI | CSE | GLOBAL LOGIC | |
+| 12 | 157Z1A0568 | L.RAVI TEJA | CSE | PRAMATI | |
+| 13 | 157Z1A0439 | G.SIRI REDDY | ECE | TALENTIO | |
+| 14 | 157Z1A0443 | J.RAJYA SRI | ECE | RAAM GROUP | |
+| 15 | 157Z1A0445 | K.SAATHWICK | ECE | JUSTIDIAL, POLE TO WIN | |
+| 16 | 157Z1A04A8 | V. PRASHANTH | ECE | JUST DIAL | |
+| 17 | 157Z1A0553 | K.SRUJAN TEJA | CSE | JUST DIAL | |
+| 18 | 157Z1A0201 | ADAVATH PRASHANTH NAIK | EEE | JUST DIAL | |
+| 19 | 157Z1A0306 | ASWADHAATI KANAKA DURGA SHANKAR | MECH | Just Dial and Westline Shipping | |
+| 20 | 157Z1A0321 | DESHPANDE ANUSH | MECH | Just Dial, Sri Sahin Solutions, Tech Mahindra and Raam Group | |
+| 21 | 157Z1A0326 | G RAJU | MECH | Just Dial | |
+| 22 | 157Z1A0331 | GATTIKOPPULA KARTHIK | MECH | Just Dial | |
+| 23 | 157Z1A0407 | A.SREENATH | ECE | GENPACT/ SILVER PEAK | |
+| 24 | 157Z1A0410 | A.SHIVA SAI | ECE | WESTLINE | |
+| 25 | 157Z1A0415 | B.SRI POOJITHA | ECE | HGS, RAM GROUP , AXNESS | |
+| 26 | 157Z1A0418 | B. LAXMI REVATHI | ECE | AXNESS | |
+| 27 | 157Z1A0422 | CH. SHRAVYA | ECE | QSPIDERS | |
+| 28 | 157Z1A0424 | CH.ANUSHA | ECE | QSPIDERS | |
+| 29 | 157Z1A0428 | D. SIRI DEEPIKA | ECE | AXNESS | |
+| 30 | 157Z1A0438 | G.SAHITHI | ECE | GENPACT | |
+| 31 | 157Z1A0447 | K.POOJA REDDY | ECE | AXNESS | |
+| 32 | 157Z1A0448 | K.SWATHI | ECE | AXNESS | |
+| 33 | 157Z1A0450 | K.MOULIKA REDDY | ECE | AXNESS | |
+| 34 | 157Z1A0453 | K.PRANUSHA | ECE | ERICSSON, AXNESS | |
+| 35 | 157Z1A0491 | P.DIVYA | ECE | CYIENT | |
+| 36 | 157Z1A04A5 | T.RAJU | ECE | SRI SAHIN TECH SOLN | |
+| 37 | 167Z5A0403 | G.JAYANTH REDDY | ECE | SILVER PEAK | |
+| 38 | 167Z5A0410 | Y.ANKAMMA RAO | ECE | QSPIDERS | |
+| 39 | 157Z1A0506 | A. SOWJANYA | CSE | GENPACT | |
+| 40 | 157Z1A0507 | A. TRIVENI | CSE | AXNESS TECHNOLOGIES | |
+| 41 | 157Z1A0510 | B.SHIVANI | CSE | DIGI INFOTECH, JARO | |
+| 42 | 157Z1A0511 | B. KALYAN REDDY | CSE | PTW, JUSTDAIL | |
+| 43 | 157Z1A0514 | B. SHRUTHI | CSE | QSPIDERS | |
+| 44 | 157Z1A0530 | DEEPAK KUMAR | CSE | GENPACT | |
+| 45 | 157Z1A0531 | D. SAI TEJA | CSE | GENPACT | |
+| 46 | 157Z1A0532 | D.SANTHOSH | CSE | EIDIKO | |
+| 47 | 157Z1A0533 | D. CHARITHA PRIYA | CSE | AXNESS TECHNOLOGIES | |
+| 48 | 157Z1A0536 | G.SHIVANI | CSE | AXNESS | |
+| 49 | 157Z1A0558 | K. BINDU | CSE | QSPIDERS, Atmecs Softwares | |
+| 50 | 157Z1A0560 | K.MANJUSHA | CSE | SILVER PEAK, AXNESS | |
+| 51 | 157Z1A0570 | MB SWATHI | CSE | SILVER PEAK | |
+| 52 | 157Z1A0586 | N.THIRUMAL REDDY | CSE | JUST DAIL | |
+| 53 | 157Z1A0587 | N.ANUSHA | CSE | SILVER PEAK | |
+| 54 | 157Z1A0203 | ANUMULA SHARINI | EEE | FACE TO FACE | |
+| 55 | 157Z1A0209 | DHARAVATH NAVEEN | EEE | ERICSSON | |
+| 56 | 157Z1A0210 | ENUGU BINDU MADHAVI | EEE | GENPACT | |
+| 57 | 157Z1A0215 | MACHARLA YAMUNA | EEE | ERICSSON | |
+| 58 | 157Z1A0218 | MATHARASHI RAJU | EEE | ERICSSON | |
+| 59 | 157Z1A0224 | NIKITHA PATIL | EEE | ALIENS GROUP | |
+| 60 | 157Z1A0228 | RAMOJU GAYATHRI | EEE | ALIENS GROUP | |
+| 61 | 157Z1A0232 | SHIVAREDDY JASHWANTH REDDY | EEE | QSPIDERS | |
+| 62 | 157Z1A0234 | T SAI LIKHITHA | EEE | ALIENS GROUP, DIGI INFOTECH | |
+| 63 | 167Z5A0213 | SANA USHA RANI | EEE | AXNESS, RAAM GROUP | |
+| 64 | 167Z5A0218 | RAMIDI UPENDER REDDY | EEE | QSPIDERS | |
+| 65 | 157Z1A0307 | A SATYA PRASAD | MECH | Aliens Group, Tech Mahindra and Multipler Solutions | |
+| 66 | 157Z1A0313 | BHUVAN ARYA | MECH | Aliens Group and Sri Sahin Tech | |
+| 67 | 157Z1A0314 | BUJANGAM GOUTHAM REDDY | MECH | Westline Shipping and Tech Mahindra | |
+| 68 | 157Z1A0318 | DARURI SREE CHARAN | MECH | Sri Sahini Solutions | |
+| 69 | 157Z1A0322 | DHANISHETTI VENKATA SAI SANJAY | MECH | Sri Sahini Solutions | |
+| 70 | 157Z1A0329 | GANGAKHEDKAR SUJITH | MECH | Aliens Group | |
+| 71 | 157Z1A0339 | JIJO SAM | MECH | Westline Shipping and Aliens Group and Deloite | |
+| 72 | 157Z1A0344 | KARTIK THAKUR | MECH | Westline Shipping and Aliens Group | |
+| 73 | 157Z1A0359 | MIRIYALA SAINATH REDDY | MECH | Aliens Group | |
+| 74 | 157Z1A0365 | NITESH SHARMA | MECH | Westline Shipping and Aliens Group | |
+| 75 | 157Z1A0372 | POLISETTY SHARATH KUMAR | MECH | Aliens Group and Just Dial | |
+| 76 | 157Z1A0380 | SINGIREDDY SHARATH KUMAR | MECH | Aliens Group | |
+| 77 | 157Z1A0384 | TALLA SACHINDRA BHUSHAN | MECH | Aliens Group and Just Dial | |
+| 78 | 157Z1A0386 | VADALA ANVESH | MECH | Eidioko System Integrations | |
+| 79 | 167Z5A0306 | BUSIME NAGA RUPESH | MECH | Aliens Group | |
+| 80 | 157Z1A0104 | B VINAY KUMAR REDDY | CIVIL | Aliens Group | |
+| 81 | 157Z1A0127 | MADURI SWAPNA | CIVIL | Aliens Group | |
+| 82 | 157Z1A0106 | CHAKRALA SAIRAKESH | CIVIL | Aliens Group | |
+| 83 | 157Z1A0152 | WADLURI SAI PRASAD | CIVIL | Aliens Group | |
+| 84 | 157Z1A0116 | ISLAVATH ARJUN NAYAK | CIVIL | Just dial | |
+| 85 | 157Z1R0040 | Sattu Varun | PHARMACY | GLAND Pharma | |
+| 86 | 157Z1R0002 | B Ramakrishna | PHARMACY | GLAND Pharma | |
+| 87 | 157Z1R0016 | G Chandra Teja | PHARMACY | GLAND Pharma | |
+| 88 | 157Z1R0026 | Mattapaly Naveen | PHARMACY | GLAND Pharma | |
+| 89 | 157Z1R0044 | Tunkula Naveen Kumar | PHARMACY | GLAND Pharma | |
+| 90 | 157Z1R0004 | Boddu Akhil Kumar Yadav | PHARMACY | GLAND Pharma | |
+| 91 | 157Z1R0015 | Govinda Ram Praveen Kumar | PHARMACY | GLAND Pharma | |
+| 92 | 157Z1R0049 | Gurram Vinay | PHARMACY | GLAND Pharma | |
+| 93 | 157Z1R0027 | Bhavani Nandigama | PHARMACY | GLAND Pharma | |
+| 94 | 157Z1R0008 | Varshini Boyapally | PHARMACY | GLAND Pharma | |
+| 95 | 157Z1R0023 | Hima Sai Manasa | PHARMACY | GLAND Pharma | |
+| 96 | 157Z1R0028 | Nimmathi Mounika Reddy | PHARMACY | GLAND Pharma | |
+| 97 | 157Z1R0046 | Vuppu Mounika | PHARMACY | GLAND Pharma | |
+| 98 | 157Z1R0037 | Rikkala Navateja Reddy | PHARMACY | GLAND Pharma | |
+| 99 | 157Z1R0019 | Sai Sahithi Karimesetty | PHARMACY | GLAND Pharma | |
+| 100 | 157Z1R0041 | Soodhi Mounika | PHARMACY | GLAND Pharma | |
+| 101 | 157Z1R0043 | Akhila Nandini | PHARMACY | GLAND Pharma | |
+| 102 | 157Z1R0020 | Kommera Srujitha | PHARMACY | GLAND Pharma | |
+| 103 | 157Z1R0025 | Mandhadi Mounika | PHARMACY | GLAND Pharma | |
+| 104 | 157Z1R0005 | Boini Dhana Lakshmi | PHARMACY | GLAND Pharma | |
+| 105 | 157Z1R0029 | P Kavitha | PHARMACY | GLAND Pharma | |
+| 106 | 157Z1R0034 | Sai Kiran Pogula | PHARMACY | GLAND Pharma | |
+| 107 | 157Z1R0022 | Kompelly Balamallesh | PHARMACY | GLAND Pharma | |
+| 108 | 157Z1R0045 | Varkolu Surya | PHARMACY | GLAND Pharma | |
+| 109 | 157Z1R0002 | B.Rama Krishna | PHARMACY | Maxcure Hospitals | |
+| 110 | 157Z1R0004 | B.Akhil Kumar | PHARMACY | Maxcure Hospitals | |
+| 111 | 157Z1R0007 | B.Manideep | PHARMACY | Maxcure Hospitals | |
+| 112 | 157Z1R0015 | G.Praveen Kumar | PHARMACY | Maxcure Hospitals | |
+| 113 | 157Z1R0016 | G.Chandra Teja | PHARMACY | Maxcure Hospitals | |
+| 114 | 157Z1R0018 | K.Mohan | PHARMACY | Maxcure Hospitals | |
+| 115 | 157Z1R0022 | K.Balamallesh | PHARMACY | Maxcure Hospitals | |
+| 116 | 157Z1R0023 | K.Hima Sai Manasa | PHARMACY | Maxcure Hospitals | |
+| 117 | 157Z1R0026 | M.Naveen | PHARMACY | Maxcure Hospitals | |
+| 118 | 157Z1R0030 | P.Alekya | PHARMACY | Maxcure Hospitals | |
+| 119 | 157Z1R0032 | P.Bhavyasri | PHARMACY | Maxcure Hospitals | |
+| 120 | 157Z1R0042 | S.Keerthana | PHARMACY | Maxcure Hospitals | |
+| 121 | 157Z1R0044 | T.Naveen Kumar | PHARMACY | Maxcure Hospitals | |
+| 122 | 157Z1R0045 | V.Surya | PHARMACY | Maxcure Hospitals | |
+| 123 | 157Z1R0049 | G.Vinay | PHARMACY | Maxcure Hospitals | |
+| 124 | 157Z1R0016 | G.Chandra Teja | PHARMACY | Multiplier Solutions | |
+| 125 | 157Z1R0023 | K.Hima Sai Manasa | PHARMACY | Multiplier Solutions | |
+| 126 | 157Z1R0039 | S.Sushmitha Raj | PHARMACY | Multiplier Solutions | |
+| 127 | 157Z1R0023 | K.Hima Sai Manasa | PHARMACY | Apollo Hospitals | |
+| 128 | 157Z1R0032 | P.Bhavya Sri | PHARMACY | Apollo Hospitals | |
+| 129 | 157Z1R0038 | S.Sushmitha Raj | PHARMACY | Apollo Hospitals | |
+| 130 | 157Z1R0002 | B.Rama Krishna | PHARMACY | Apollo Pharmacy | |
+| 131 | 157Z1R0004 | B.Akhil Kumar | PHARMACY | Apollo Pharmacy | |
+| 132 | 157Z1R0007 | B.Manideep | PHARMACY | Apollo Pharmacy | |
+| 133 | 157Z1R0015 | G.Praveen Kumar | PHARMACY | Apollo Pharmacy | |
+| 134 | 157Z1R0014 | G.Bhargavi | PHARMACY | Apollo Pharmacy | |
+| 135 | 157Z1R0018 | K.Mohan | PHARMACY | Apollo Pharmacy | |
+| 136 | 157Z1R0022 | K.Balamallesh | PHARMACY | Apollo Pharmacy | |
+| 137 | 157Z1R0026 | M.Naveen | PHARMACY | Apollo Pharmacy | |
+| 138 | 157Z1R0030 | P.Alekya | PHARMACY | Apollo Pharmacy | |
+| 139 | 157Z1R0042 | S.Keerthana | PHARMACY | Apollo Pharmacy | |
+| 140 | 157Z1R0044 | T.Naveen Kumar | PHARMACY | Apollo Pharmacy | |
+| 141 | 157Z1R0045 | V.Surya | PHARMACY | Apollo Pharmacy | |
+| 142 | 157Z1R0020 | K.Srujitha | PHARMACY | Apollo Pharmacy | |
+| 143 | 157Z1R0043 | T.Akhila Nandini | PHARMACY | Apollo Pharmacy | |
+| 144 | 157Z1R0010 | D.Sravani | PHARMACY | Apollo Pharmacy | |
+| 145 | 157Z1R0041 | S.Mounika | PHARMACY | Apollo Pharmacy | |
+| 146 | 157Z1R0049 | G.Vinay | PHARMACY | Apollo Pharmacy | |
+| 147 | 157Z1R0010 | D.Mounika | PHARMACY | Apollo Pharmacy | |
+| 148 | 157Z1R0031 | P.Kavya | PHARMACY | Apollo Pharmacy | |
+| 149 | 157Z1R0040 | S.Varun | PHARMACY | Apollo Pharmacy | |
+| 150 | 157Z1R0005 | B.Dhanalakshmi | PHARMACY | Apollo Pharmacy | |
+| 151 | 157Z1R0001 | A.Sushmitha | PHARMACY | Apollo Pharmacy | |
+| 152 | 157Z1R0037 | R.Navateja | PHARMACY | Apollo Pharmacy | |
+| 153 | 157Z1R0033 | P.Shruthi Reddy | PHARMACY | Apollo Pharmacy | |
+| 154 | 157Z1R0039 | S.Shobana | PHARMACY | Apollo Pharmacy | |
+| 155 | 177Z1E0003 | ANJANA | MBA | KARVY DATA MANAGEMENT SERVICES | |
+| 156 | 177Z1E0023 | HEEREKAR.PRAVEENA | MBA | KARVY DATA MANAGEMENT SERVICES | |
+| 157 | 177Z1E0028 | KASHETTY.SHRAVYA | MBA | KARVY DATA MANAGEMENT SERVICES | |
+| 158 | 177Z1E0041 | METHRA.PRASHANTH | MBA | KARVY DATA MANAGEMENT SERVICES | |
+| 159 | 177Z1E0053 | PERVALA.SONY | MBA | KARVY DATA MANAGEMENT SERVICES | |
+| 160 | 177Z1E0066 | VASIRAJU.PAVANI | MBA | KARVY DATA MANAGEMENT SERVICES | |
+| 161 | 177Z1E0003 | ANJANA | MBA | GENPACT | |
+| 162 | 177Z1E0010 | BYNAGARI. PRAVALIKA | MBA | GENPACT | |
+| 163 | 177Z1E0013 | DONTHARABOINA BHARGAV RAM | MBA | GENPACT | |
+| 164 | 177Z1E0021 | GUDELLI KAVYA | MBA | GENPACT | |
+| 165 | 177Z1E0036 | MALLAMPALLI LAXMI SAI PRASUNA | MBA | GENPACT | |
+| 166 | 177Z1E0041 | METHRA PRASHANTH | MBA | GENPACT | |
+| 167 | 177Z1E0053 | PERVALA.SONY | MBA | GENPACT | |
+| 168 | 177Z1E0066 | VASIRAJU.PAVANI | MBA | GENPACT | |
+| 169 | 177Z1E0033 | K.SHIVAPRASAD REDDY | MBA | GENPACT | |
+| 170 | 177Z1E0041 | METHRA PRASHANTH | MBA | GENPACT | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | Photo | 
+|---|---|---|---|---|---|
+| 1 | 147Z1A0401 | A.NEESHMA | ECE | BARELOGIC SOLUTIONS PRIVATE LIMITED | |
+| 2 | 147Z1A0402 | B.MOUNIKA | ECE | EAIESB | |
+| 3 | 147Z1A0404 | B.SWATHI | ECE | EAIESB | |
+| 4 | 147Z1A0405 | E.RANADEEP | ECE | EAIESB | |
+| 5 | 147Z1A0408 | N.VINAY KUMAR | ECE | EAIESB | |
+| 6 | 147Z1A0409 | N.SNEHA | ECE | EAIESB | |
+| 7 | 147Z1A0411 | P.DEVENDER GOLD | ECE | BARELOGIC SOLUTIONS PRIVATE LIMITED | |
+| 8 | 147Z1A0412 | P.SRIKANTH | ECE | EAIESB | |
+| 9 | 147Z1A0507 | K. NAVYA REDDY | CSE | INFOSYS | |
+| 10 | 147Z1A0504 | ATTE SRAVYA | CSE | COGNIZANT | |
+| 11 | 147Z1A0513 | SOWJANYA.Y | CSE | COGNIZANT | |
+| 12 | 157Z5A0503 | K. SRAVANI | CSE | EAIESB | |
+| 13 | 147Z1A0501 | A. SAHITHI | CSE | AEGIS | |
+| 14 | 147Z1A0511 | PITTALA PRATHYUSHA | CSE | EIDIKO | |
+| 15 | 147Z1A0503 | A. PRAVEEN REDDY | CSE | DIGITAL LYNC | |
+| 16 | 147Z1A0301 | ANUMULA GOPI | MECH | HBOTS | |
+| 17 | 147Z1A0302 | AVINASH CHIDRABOINA | MECH | UDAY ENGG. WORKS | |
+| 18 | 147Z1A0304 | DANDA VENUGOPAL REDDY | MECH | HBOTS | |
+| 19 | 157Z5A0303 | SABAVATH VAMSHI KRISHNA | MECH | HBOTS | |
+| 20 | 147Z1A0308 | MAMIDI SRIKANTH | MECH | UDAY ENGG. WORKS | |
+| 21 | 147Z1A0309 | PALIKA VENKATESH | MECH | HBOTS | |
+| 22 | 157Z5A0301 | BIKSHALA VINODH KUMAR | MECH | HBOTS | |
+| 23 | 157Z5A0504 | KURRI PRASHANTH | CSE | DIGITAL LYNC | |
+| 24 | 147Z5A0510 | NALLA VIKAS REDDY | CSE | DIGITAL LYNC | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | Photo | 
+|---|---|---|---|---|---|
+| 1 | 127Z1A0572 | ALLA BAKASH SHAIK | CSE | ACCENTURE | |
+| 2 | 127Z1A0564 | P.KAVYA REDDY | CSE | ACCENTURE | |
+| 3 | 127Z1A0548 | M GOPICHAND | CSE | ACCENTURE | |
+| 4 | 127Z1A0416 | NANDHINI BOLLABOYNA | ECE | ACCENTURE | |
+| 5 | 127Z1A0444 | SURESH KALERU | ECE | ACCENTURE | |
+| 6 | 127Z1A0499 | SK SALEEMA SHAIK | ECE | ACCENTURE | |
+| 7 | 117Z1A04A5 | T.ARJUN | ECE | ACCENTURE | |
+| 8 | 117Z1A0410 | B. SUPRIYA | ECE | ACCENTURE | |
+| 9 | 127Z1A0415 | SREE SHRAVYA | ECE | ACCENTURE | |
+| 10 | 137Z1A0440 | KOLA BHAVANA | ECE | MEDIA MINT | |
+| 11 | 137Z1A0518 | CH. MEDHA REDDY | CSE | MEDIA MINT | |
+| 12 | 147Z1E0015 | J.KARTHIK | MBA | CLIENT CURVE | |
+| 13 | 147Z1E0026 | M.SAINATH | MBA | CLIENT CURVE | |
+| 14 | 147Z1E0016 | K.SWATHI | MBA | CLIENT CURVE | |
+| 15 | 147Z1E0047 | T.SAHIITHI | MBA | CLIENT CURVE | |
+| 16 | 147Z1E0026 | M.SAINATH | MBA | CHUTKI ME | |
+| 17 | 147Z1E0035 | SWRNALATHA.P | MBA | CHUTKI ME | |
+| 18 | 147Z1E0027 | M.JHANSI LAKSHMI | MBA | CHUTKI ME | |
+| 19 | 147Z1E0047 | T.SAHITHI | MBA | CHUTKI ME | |
+| 20 | 147Z1E0022 | CHANDRASHEKAR.K | MBA | CHUTKI ME | |
+| 21 | 147Z1E0032 | M.KRISHNA | MBA | CHUTKI ME | |
+| 22 | 147Z1E0017 | K.KIRANKUMAR | MBA | CHUTKI ME | |
+| 23 | 147Z1E0019 | K.SAICHARAN REDDY | MBA | CHUTKI ME | |
+| 24 | 147Z1E0030 | M.D.RAHAMATH | MBA | CHUTKI ME | |
+| 25 | 147Z1E0009 | BHANU CHANDER.B | MBA | CHUTKI ME | |
+| 26 | 147Z1E0028 | MARATI RAJANI | MBA | PROARCH | |
+| 27 | 147Z1E0010 | BORE RAJENDAR | MBA | IPAY | |
+| 28 | 147Z1E0017 | K. KIRAN KUMAR | MBA | IPAY | |
+| 29 | 147Z1E0020 | K. RAGHVENDRA | MBA | IPAY | |
+| 30 | 147Z1E0041 | POTTALA DEVENDER | MBA | IPAY | |
+| 31 | 127Z1A0568 | R.KRISHNA ALEKHYA | CSE | CHUTKI ME | |
+| 32 | 127Z1A0567 | RANGINENI HARIKA | CSE | CSMART | |
+| 33 | 127Z1A0577 | TANGELLAPALLI MANASA | CSE | CSMART | |
+| 34 | 127Z1A0512 | CHANTIGARI HIMASRI | CSE | CSMART | |
+| 35 | 127Z1A0537 | KOMATI ROJA | CSE | CSMART | |
+| 36 | 127Z1A0466 | M.HIMABINDU | ECE | CSMART | |
+| 37 | 127Z1A0481 | NOMULA VINITHA | ECE | CSMART | |
+| 38 | 127Z1A0483 | P.ANANTHAREDDY | ECE | CSMART | |
+| 39 | 127Z1A0490 | P.BHARATH KUMAR | ECE | CSMART | |
+| 40 | 127Z1A0432 | G.SRINIVAS | ECE | CSMART | |
+| 41 | 127Z1A0444 | KALERU SURESH | ECE | MAINTECH-HCL | |
+| 42 | 127Z1A0312 | B.SHRAVAN KUMAR | ME | MAINTECH-HCL | |
+| 43 | 127Z1A0335 | GUDURU AJAY | ME | MAINTECH-HCL | |
+| 44 | 127Z1A0452 | K SONA PRASHANTH | ECE | MAINTECH-HCL | |
+| 45 | 127Z1A0408 | B.KARTHIK REDDY | ECE | MAINTECH-HCL | |
+| 46 | 127Z1A0455 | ROHITH KOPPULA | ECE | MAINTECH-HCL | |
+| 47 | 127Z1A0397 | SYED ABDUL MUJEEB-UR-REHMAN | ME | MAINTECH-HCL | |
+| 48 | 127Z1A0375 | NIMESH MUKESH VEKARIA | ME | MAINTECH-HCL | |
+| 49 | 127Z1A0301 | A V DESHIK | ME | MAINTECH-HCL | |
+| 50 | 127Z1A0361 | MOHAMMAD OWAISE | ME | MAINTECH-HCL | |
+| 51 | 107Z1A0224 | K.VENKATESH | EEE | MAINTECH-HCL | |
+| 52 | 127Z1A0454 | CHAITANYA KONDAVITI | ECE | MAINTECH-HCL | |
+| 53 | 127Z1A0511 | CH. SAIKIRAN | ECE | MAINTECH-HCL | |
+| 54 | 127Z1A0459 | L BRAHMANANDA REDDY | ECE | MAINTECH-HCL | |
+| 55 | 127Z1A0462 | RAJASHEKAR MADINENI | ECE | MAINTECH-HCL | |
+| 56 | 127Z1A0434 | SANKEERTHANA GOLI | ECE | MAINTECH-HCL | |
+| 57 | 127Z1A0483 | PAKALA ANANTHA REDDY | ECE | MAINTECH-HCL | |
+| 58 | 127Z1A0478 | NARALA ANVESH | ECE | MAINTECH-HCL | |
+| 59 | 137Z1A0322 | CH. PRANAV SRIVATSAV | ME | MAINTECH-HCL | |
+| 60 | 137Z1A0550 | K. RADHA KRISHNA | CSE | MAINTECH-HCL | |
+| 61 | 137Z1A0556 | KENAM SRISHARAN | CSE | MAINTECH-HCL | |
+| 62 | 137Z1A0498 | VINEETH KUMAR UPADHYAY | ECE | MAINTECH-HCL | |
+| 63 | 137Z1A0460 | NAGILLA NAGA SRAVYA | ECE | MAINTECH-HCL | |
+| 64 | 137Z1A0544 | I KOUSHIK SAI | CSE | MAINTECH-HCL | |
+| 65 | 137Z1A0439 | URMILA JUTTU | ECE | MAINTECH-HCL | |
+| 66 | 137Z1A05A0 | S KOMAL VARMA | CSE | MAINTECH-HCL | |
+| 67 | 137Z1A05A8 | THOTA KRANTHI KUMAR | CSE | MAINTECH-HCL | |
+| 68 | 137Z1A0353 | MANIK REDDY KOUKUNTLA | ME | MAINTECH-HCL | |
+| 69 | 137Z1A0424 | DESHIMI RAMYA LAXMI | ECE | MAINTECH-HCL | |
+| 70 | 137Z1A0578 | USHA NAND GOWLI | CSE | MAINTECH-HCL | |
+| 71 | 137Z1A0494 | V MONIKA | ECE | MAINTECH-HCL | |
+| 72 | 137Z1A0494 | NIKITHA BOMMIDI | ECE | MAINTECH-HCL | |
+| 73 | 137Z1A0444 | LAVANYA KARNATI | ECE | MAINTECH-HCL | |
+| 74 | 137Z1A0583 | POOJA PANDEY | CSE | MAINTECH-HCL | |
+| 75 | 137Z1A0367 | MD AMIR SOHAIL | ME | MAINTECH-HCL | |
+| 76 | 137Z1A0496 | VEDATI USHASWINI | ECE | MAINTECH-HCL | |
+| 77 | 137Z1A0558 | K LAXMAN KUMAR | CSE | MAINTECH-HCL | |
+| 78 | 127Z1A0384 | P SHASHANK | ME | MAINTECH-HCL | |
+| 79 | 137Z1A0493 | V MADHAVA REDDY | ECE | MAINTECH-HCL | |
+| 80 | 137Z1A0468 | P SAI TEJA | ECE | MAINTECH-HCL | |
+| 81 | 137Z1A0534 | G M MOUNIKA | CSE | MAINTECH-HCL | |
+| 82 | 137Z1A0483 | SAMPATHI SHILPA | ECE | MAINTECH-HCL | |
+| 83 | 137Z1A0563 | L SAI CHARAN REDDY | CSE | MAINTECH-HCL | |
+| 84 | 137Z1A0543 | HAMSIKA VENKATRAMAN | CSE | MAINTECH-HCL | |
+| 85 | 137Z1A0476 | POOJA NEGI | ECE | MAINTECH-HCL | |
+| 86 | 137Z1A0595 | SEYDA HEENA FATIMA | CSE | MAINTECH-HCL | |
+| 87 | 137Z1A05B1 | V ALEKHYA REDDY | CSE | MAINTECH-HCL | |
+| 88 | 137Z1A0324 | D AKHIL DESHMUKH | ME | MAINTECH-HCL | |
+| 89 | 137Z1A03A5 | V VINAY | ME | MAINTECH-HCL | |
+| 90 | 147Z5A0301 | MAHANKALI NARASIMHA | ME | MAINTECH-HCL | |
+| 91 | 137Z1A0327 | DESHIMI RAKESH KUMAR | ME | MAINTECH-HCL | |
+| 92 | 137Z1A0401 | A TEJASHWINI | ECE | MAINTECH-HCL | |
+| 93 | 137Z1A0330 | MORRIS MOSES EDIGA | ME | MAINTECH-HCL | |
+| 94 | 137Z1A0335 | ABHISHEK GHOSH | ME | MAINTECH-HCL | |
+| 95 | 137Z1A0344 | J AKHIL | ME | MAINTECH-HCL | |
+| 96 | 137Z1A0459 | RAJESHWARI MURARISHETTY | ECE | MAINTECH-HCL | |
+| 97 | 137Z1A0478 | RACHAPUDI VENKATESWAR RAO | ECE | MAINTECH-HCL | |
+| 98 | 137Z1A04A2 | SAI KAVYA YAVARNA | ECE | MAINTECH-HCL | |
+| 99 | 137Z1A0356 | M SUBHASHINI | ME | MAINTECH-HCL | |
+| 100 | 137Z1A0592 | R MOUNIKA | CSE | MAINTECH-HCL | |
+| 101 | 137Z1A0567 | M PRIYANKA | CSE | MAINTECH-HCL | |
+| 102 | 137Z1A0548 | K DIVYA | CSE | MAINTECH-HCL | |
+| 103 | 137Z1A0501 | A PHALGUNI | CSE | MAINTECH-HCL | |
+| 104 | 137Z1A0559 | K SPANDANA | CSE | MAINTECH-HCL | |
+| 105 | 137Z1A05B4 | Y SANDHYA RANI | CSE | MAINTECH-HCL | |
+| 106 | 137Z1A0596 | S SAI SIRISHA | CSE | MAINTECH-HCL | |
+| 107 | 137Z1A0579 | NUTHI BHAVANA | CSE | MAINTECH-HCL | |
+| 108 | 137Z1A0505 | ANUGU OMKAR REDDY | CSE | MAINTECH-HCL | |
+| 109 | 137Z1A0582 | PEDDIBOTLA SAI SHARATH | CSE | MAINTECH-HCL | |
+| 110 | 137Z1A0526 | DHARSHA VENKATA SURESH | CSE | MAINTECH-HCL | |
+| 111 | 137Z1A0575 | MOHAMMED KASHIF ASHER | CSE | MAINTECH-HCL | |
+| 112 | 137Z1A0404 | ADURI NAVYA | ECE | MAINTECH-HCL | |
+| 113 | 137Z1A05A5 | T ROJA | CSE | MAINTECH-HCL | |
+| 114 | 137Z1A0518 | CH MEDHA REDDY | CSE | JUSTDAIL | |
+| 115 | 137Z1A0492 | TRIVENI SARITHA | ECE | JUSTDAIL | |
+| 116 | 137Z1A0583 | POOJA PANDEY | CSE | JUSTDAIL | |
+| 117 | 137Z1A0549 | KASU KIRAN | CSE | JUSTDAIL | |
+| 118 | 137Z1A05B3 | PHANI SOWJANYA | CSE | JUSTDAIL | |
+| 119 | 137Z1A05A5 | T ROJA | CSE | JUSTDAIL | |
+| 120 | 137Z1A05A8 | THOTA KRANTHI | CSE | JUSTDAIL | |
+| 121 | 137Z1A0491 | SHASHANK THUMMA | ECE | JUSTDAIL | |
+| 122 | 157Z1E0028 | P. NARESH | MBA | JUSTDIAL | |
+| 123 | 137Z1A0518 | CH MEDHA REDDY | CSE | GENPACT | |
+| 124 | 137Z1A0549 | K KIRAN | CSE | GENPACT | |
+| 125 | 137Z1A0520 | CH VEENA RANI | CSE | GENPACT | |
+| 126 | 137Z1A0494 | MOUNIKA | ECE | GENPACT | |
+| 127 | 137Z1A0210 | GEETHU | EEE | GENPACT | |
+| 128 | 137Z1A0322 | PRANAV SRIVASTHAV | MECH | GENPACT | |
+| 129 | 137Z1A0346 | DHRUVA | MECH | GENPACT | |
+| 130 | 137Z1A0317 | SUNIL | MECH | GENPACT | |
+| 131 | 137Z1A0361 | AKIL | MECH | GENPACT | |
+| 132 | 147Z1E0047 | T.SAHITHI | MBA | PROARCH | |
+| 133 | 147Z1E0026 | M.SAINATH | MBA | SEVENTH SENSE TALENT SOLUTIONS | |
+| 134 | 147Z1E0047 | T.SAHITHI | MBA | SEVENTH SENSE TALENT SOLUTIONS | |
+| 135 | 137Z1A05A5 | T ROJA | CSE | EFFTRONICS | |
+| 136 | 147Z1D5811 | SALMA SULTHANA | CSE | EAIESB software solutions pvt limited | |
+| 137 | 137Z1A0523 | D SARITHA | CSE | EAIESB software solutions pvt limited | |
+| 138 | 137Z1A0549 | K KIRAN | CSE | EAIESB software solutions pvt limited | |
+| 139 | 137Z1A0578 | N.USHA BAI | CSE | EAIESB software solutions pvt limited | |
+| 140 | 137Z1A0582 | P.SAI SHARATH | CSE | EAIESB | |
+| 141 | 137Z1A05A8 | T.KRANTHI KUMAR | CSE | EAIESB software solutions pvt limited | |
+| 142 | 137Z1A05B0 | UMME AYMAN | CSE | EAIESB software solutions pvt limited | |
+| 143 | 137Z1A0556 | K.SRISHARAN | CSE | EAIESB software solutions pvt limited | |
+| 144 | 137Z1A0411 | B.NIKHITHA | ECE | EAI ESB | |
+| 145 | 137Z1A0426 | D.SRAVANI | ECE | EAI ESB | |
+| 146 | 137Z1A0439 | J.URMILA | ECE | EAI ESB | |
+| 147 | 137Z1A0444 | K.LAVANYA | ECE | EAI ESB | |
+| 148 | 137Z1A0458 | M.G.HARIKA | ECE | EAI ESB | |
+| 149 | 137Z1A0469 | P.VENKAT PRASAD REDDY | ECE | EAI ESB | |
+| 150 | 137Z1A0478 | R.VENKATESWARA RAO | ECE | EAI ESB | |
+| 151 | 137Z1A0483 | S.SHILPA | ECE | EAI ESB | |
+| 152 | 137Z1A0496 | V.USHASWINI | ECE | EAI ESB | |
+| 153 | 127Z1A0495 | R. SANTHOSH | ECE | EAIESB | |
+| 154 | 137Z1A0507 | B. HARISH | CSE | PURPLE TALK | |
+| 155 | 137Z1A0582 | P.SAI SHARATH | CSE | PURPLE TALK | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | 
+|---|---|---|---|---|
+| 1 | 127Z1A0401 | A VISHNU NAIR | ECE | Tata Business support services limited | 
+| 2 | 127Z1A0408 | BADDAM KARTHIKREDDY | ECE | Maintec-HCL | 
+| 3 | 127Z1A0412 | BANDI NARESH | ECE | GRIPTONITE | 
+| 4 | 127Z1A0413 | BASWAGANI SAI TEJA | ECE | Infinix | 
+| 5 | 127Z1A0415 | BHUPATHIRAJU SRI SRAVYA | ECE | Accenture | 
+| 6 | 127Z1A0416 | BOLLABOYNA NANDINI | ECE | Accenture | 
+| 7 | 127Z1A0417 | BORRA NITHISH | ECE | Amazon | 
+| 8 | 127Z1A0418 | C S KAAVYA | ECE | [24]7 | 
+| 9 | 127Z1A0423 | CHENREDDY SHASHIDHAR REDDY | ECE | Amazon | 
+| 10 | 127Z1A0424 | CHINTADA DIVYA | ECE | Inspring-Wave Digitech Pvt.Ltd | 
+| 11 | 127Z1A0426 | D NIKHIL | ECE | Infinix | 
+| 12 | 127Z1A0429 | DUSARLAPUDI SAI RAVI CHANDRA | ECE | Tech Mahindra | 
+| 13 | 127Z1A0432 | GANGADAR SRINIVAS | ECE | C Smart Connect | 
+| 14 | 127Z1A0434 | GOLI SANKEERTHANA | ECE | GRIPTONITE | 
+| 15 | 127Z1A0435 | GONGIREDDY PUJITHA | ECE | GRIPTONITE | 
+| 16 | 127Z1A0436 | GOPAGANI SWARNA | ECE | Inspring-Wave Digitech Pvt.Ltd | 
+| 17 | 127Z1A0437 | GOPU SAIDHANUSH | ECE | Harman Connected Services Corporation India Pvt. Ltd | 
+| 18 | 127Z1A0438 | GUNDAPANENI MANOJ KUMAR | ECE | [24]7 | 
+| 19 | 127Z1A0439 | JAMALPUR SIMRAN | ECE | Genpact | 
+| 20 | 127Z1A0441 | K MAHESH | ECE | Infinix | 
+| 21 | 127Z1A0444 | KALERU SURESH | ECE | Accenture | 
+| 22 | 127Z1A0447 | KATLA PRUDHVI GOUD | ECE | Cognizant | 
+| 23 | 127Z1A0450 | KOKKU HARIKA | ECE | Tata Business support services limited | 
+| 24 | 127Z1A0452 | KOLTHURI SONA PRASHANTH | ECE | Wipro | 
+| 25 | 127Z1A0455 | KOPPOLU ROHIT | ECE | Genpact | 
+| 26 | 127Z1A0457 | LAXMI NARAYANA NONEMUNTALA | ECE | Safe Trace Hub | 
+| 27 | 127Z1A0460 | M MANISHA | ECE | Genpact | 
+| 28 | 127Z1A0461 | MADHURI NOMULA | ECE | Cognizant | 
+| 29 | 127Z1A0462 | MADINENI RAJASHEKAR | ECE | Genpact | 
+| 30 | 127Z1A0463 | MADIPADIGE NAVEEN KUMAR | ECE | Accenture | 
+| 31 | 127Z1A0466 | MARAPALLI HIMA BINDU | ECE | C Smart Connect | 
+| 32 | 127Z1A0468 | METTU BHAVANI REDDY | ECE | SITEL | 
+| 33 | 127Z1A0469 | MOHAMMAD HEENABEGUM | ECE | Cognizant | 
+| 34 | 127Z1A0475 | MUSKU VINAY KUMAR | ECE | EAIESB | 
+| 35 | 127Z1A0478 | NARALA ANVESH | ECE | smart OnApp technologies | 
+| 36 | 127Z1A0479 | NARVA SAI SHRAVAN CHANDRA | ECE | EAIESB | 
+| 37 | 127Z1A0481 | NOMULA VINITHA | ECE | C Smart Connect | 
+| 38 | 127Z1A0483 | PAKALA ANANTHA REDDY | ECE | Cognizant | 
+| 39 | 127Z1A0485 | PAMPATI HUTHASH KUMAR | ECE | [24]7 | 
+| 40 | 127Z1A0488 | PENUBARTHI LAKSHMI MANOGNA | ECE | Accenture | 
+| 41 | 127Z1A0492 | R PRASHANTH REDDY | ECE | Smart Bridge | 
+| 42 | 127Z1A0493 | RAGHUPATHI APARNA | ECE | [24]7 | 
+| 43 | 127Z1A0495 | RAMAGIRI SANTHOSH | ECE | EAIESB | 
+| 44 | 127Z1A0496 | RAMIDI SAI KUMAR REDDY | ECE | smart OnApp technologies | 
+| 45 | 127Z1A0499 | SHAIK SALEEMA | ECE | Accenture | 
+| 46 | 127Z1A04A0 | SREERAMULA SANDEEP | ECE | Tata Business support services limited | 
+| 47 | 127Z1A04A1 | SUNKARI SAILATHA | ECE | Tata Business support services limited | 
+| 48 | 127Z1A04A2 | SURNENI JAGADEESH | ECE | Inspring-Wave Digitech Pvt.Ltd | 
+| 49 | 127Z1A04A3 | T MOHITHA | ECE | Tata Business support services limited | 
+| 50 | 127Z1A04A5 | UPPAL ANUSHA | ECE | [24]7 | 
+| 51 | 127Z1A04A6 | VADICHERLA MAHESH KUMAR | ECE | Tata Business support services limited | 
+| 52 | 127Z1A04A7 | VARAYURI ANISH KUMAR | ECE | Cognizant | 
+| 53 | 127Z1A0501 | A SHARAT CHANDRA | CSE | ETOUCH | 
+| 54 | 127Z1A0502 | AARLA RAMAKANTH | CSE | EIDIKO | 
+| 55 | 127Z1A0504 | B HARSHINI | CSE | ETOUCH | 
+| 56 | 127Z1A0505 | BANDARU NARESH REDDY | CSE | GENPACT | 
+| 57 | 127Z1A0506 | BANDLAGUDEM KARUNASREE | CSE | SMART CONNECT | 
+| 58 | 127Z1A0508 | BHRUGUBANDA JAHNAVI | CSE | EIDIKO | 
+| 59 | 127Z1A0510 | BOREM PRIYANKA REDDY | CSE | GENPACT | 
+| 60 | 127Z1A0511 | CH SAI KIRAN | CSE | EAIESB,MAIN TECH-HCL,GENPACT | 
+| 61 | 127Z1A0512 | CHANTIGARI HIMASRI | CSE | EAIESB,SMART CONNECT | 
+| 62 | 127Z1A0513 | CHARI PALLAVI KRUSHNA | CSE | GENPACT | 
+| 63 | 127Z1A0515 | D BHANU PRAKASH | CSE | GENPACT | 
+| 64 | 127Z1A0517 | DEEKSHA GUPTA | CSE | ACCENTURE, EAIESB | 
+| 65 | 127Z1A0518 | DENDATEKAR RAGHAVENDRA | CSE | ETOUCH | 
+| 66 | 127Z1A0519 | DESI REDDY SOWMYA | CSE | SMART CONNECT | 
+| 67 | 127Z1A0520 | DEVUNERI SAMATHA | CSE | TBSS | 
+| 68 | 127Z1A0521 | DUSSARI VISHAL | CSE | GENPACT | 
+| 69 | 127Z1A0527 | GUNDAGONI NIKHITHA | CSE | ETOUCH | 
+| 70 | 127Z1A0528 | GUNNALA VIJAY | CSE | TBSS | 
+| 71 | 127Z1A0531 | JUMBARTHI JEEVAN | CSE | TBSS, | 
+| 72 | 127Z1A0533 | KAMPELLI ADVAITHA | CSE | GENPACT | 
+| 73 | 127Z1A0536 | KARANAM RAGHAVENDER RAO | CSE | GENPACT | 
+| 74 | 127Z1A0538 | KONDA SNEHA | CSE | SMART CONNECT | 
+| 75 | 127Z1A0539 | KONDAVEETI SRUJAN REDDY | CSE | BANK OF AMERICA | 
+| 76 | 127Z1A0541 | KOTHA SANDEEP GOUD | CSE | EAIESB | 
+| 77 | 127Z1A0542 | KUNCHAM ARUNDATHI | CSE | TBSS, | 
+| 78 | 127Z1A0543 | LAVANGU UDAY KUMAR | CSE | EIDIKO | 
+| 79 | 127Z1A0544 | LIDYA ANN JOHNEY | CSE | SMART CONNECT | 
+| 80 | 127Z1A0547 | MANDADI SAI PRIYANKA | CSE | EAIESB | 
+| 81 | 127Z1A0548 | MANTHRI GOPICHAND | CSE | ACCENTURE | 
+| 82 | 127Z1A0549 | MEDAVARAPU PRATHYUSHA | CSE | ACCESS AUTOMATION PVT LTD | 
+| 83 | 127Z1A0554 | NARGIE RAJA SHEKAR | CSE | TECH MAHINDRA | 
+| 84 | 127Z1A0555 | NEDUNURI SANDEEP | CSE | AMAZON | 
+| 85 | 127Z1A0560 | PAREPELLY CHAITANYA | CSE | |
+| 86 | 127Z1A0561 | PASHINDLA AKHIL RAJ GOUD | CSE | GENPACT | 
+| 87 | 127Z1A0562 | PERUMALLA SAI REETIKA | CSE | ETOUCH | 
+| 88 | 127Z1A0563 | POKA MANASA | CSE | COGNIZANT | 
+| 89 | 127Z1A0564 | PUNURU KAVYA REDDY | CSE | ACCENTURE,MAIN TECH-HCL | 
+| 90 | 127Z1A0567 | RANGINENI HARIKA | CSE | SMART CONNECT,TERA DATA | 
+| 91 | 127Z1A0568 | RAYAPUDI KRISHNA ALEKHYA | CSE | TECH MAHINDRA | 
+| 92 | 127Z1A0570 | RIMMANAPUDI NISHANTHPHANEENDRA | CSE | COGNIZANT | 
+| 93 | 127Z1A0572 | SHAIK ALLA BAKASH | CSE | ACCENTURE,MAIN TECH-HCL | 
+| 94 | 127Z1A0574 | SRIRAMOJU MOUNICA | CSE | COGNIZANT | 
+| 95 | 127Z1A0575 | SUNKARI MANASA | CSE | COGNIZANT | 
+| 96 | 127Z1A0577 | TANGELLAPALLI MANASA | CSE | SMART CONNECT | 
+| 97 | 127Z1A0581 | VADLURI REVATHI | CSE | ACCENTURE | 
+| 98 | 127Z1A0585 | VARAKALA RAGHAVENDER GOUD | CSE | COGNIZANT | 
+| 99 | 137Z5A0501 | DHARSHANALA RAMAKRISHNA | CSE | ACCENTURE | 
+| 100 | 127Z1A0301 | A.V. DESHIK | MECH | ACCENTURE | 
+| 101 | 127Z1A0302 | A. SAIKIRAN | MECH | INSPIRING-WAVE DIGITECH PRIVATE LIMITED | 
+| 102 | 127Z1A0303 | A. VISHNU TEJA | MECH | SEC INDUSTRIES PVT LTD | 
+| 103 | 127Z1A0304 | ANNEM NAVEEN REDDY | MECH | HBOTS | 
+| 104 | 127Z1A0305 | A.BHARATH KUMAR | MECH | PIPIP SERVICE LTD | 
+| 105 | 127Z1A0307 | A. MUKESH | MECH | RAKSHITH AC & SERVICES | 
+| 106 | 127Z1A0308 | A. KARTHIK | MECH | GENPACT | 
+| 107 | 127Z1A0310 | B.NARESH NAIK | MECH | INTELENET | 
+| 108 | 127Z1A0311 | B. DINESH KUMAR NETHA | MECH | HUMAN CAPITAL SERVICE PVT LTD | 
+| 109 | 127Z1A0312 | BOCKA SHRAVAN KUMAR | MECH | UDAY ENGG. WORKS | 
+| 110 | 127Z1A0313 | B. RAJASHEKHAR REDDY | MECH | IIFL | 
+| 111 | 127Z1A0314 | B. SAIKRISHNA | MECH | ABLE MANUFACTURERS | 
+| 112 | 127Z1A0316 | CH.RAJU | MECH | KARNI PACKAGING PVT LTD | 
+| 113 | 127Z1A0318 | CH.DAYAKAR | MECH | KARVY | 
+| 114 | 127Z1A0319 | CH. SANTHOSH | MECH | DAIKIN | 
+| 115 | 127Z1A0321 | D. ANIL KUMAR | MECH | KABSONS GAS WQUIPMENT PVT LTD | 
+| 116 | 127Z1A0322 | DESHARAJU SAIKIRAN | MECH | HBOTS | 
+| 117 | 127Z1A0323 | DEVARUPPULA VENKATESH | MECH | INSPIRING-WAVE DIGITECH PRIVATE LIMITED | 
+| 118 | 127Z1A0325 | DHARAVATH SUMANKUMAR | MECH | INSPIRING-WAVE DIGITECH PRIVATE LIMITED | 
+| 119 | 127Z1A0330 | G.SAI KUMAR | MECH | RMSI | 
+| 120 | 127Z1A0331 | GAYAM KOUSHIK REDDY | MECH | UDAY ENGG. WORKS | 
+| 121 | 127Z1A0332 | GODALLA SAI SHIVA GOUD | MECH | HBOTS | 
+| 122 | 127Z1A0334 | GOPU MADHAN RAJ | MECH | INSPIRING-WAVE DIGITECH PRIVATE LIMITED | 
+| 123 | 127Z1A0335 | G. AJAY | MECH | THYSSENKRUPP INDUSTRIES PVT LTD | 
+| 124 | 127Z1A0337 | IMMARAJU NIKHIL | MECH | INSPIRING-WAVE DIGITECH PRIVATE LIMITED | 
+| 125 | 127Z1A0338 | J. SAIMAHESH REDDY | MECH | RMSI | 
+| 126 | 127Z1A0339 | K. OMKAR | MECH | AUROBINDO PHARMA LTD | 
+| 127 | 127Z1A0340 | KAKARLAPUDI JAYANTH VARMA | MECH | HBOTS | 
+| 128 | 127Z1A0342 | KANDAGATLA SHARATH KUMAR | MECH | INSPIRING-WAVE DIGITECH PRIVATE LIMITED | 
+| 129 | 127Z1A0344 | KASAM KARUNAKAR | MECH | HBOTS | 
+| 130 | 127Z1A0345 | K. SURESH | MECH | RELIANCE | 
+| 131 | 127Z1A0347 | K.SREEKANTH | MECH | INFINX | 
+| 132 | 127Z1A0353 | M SANTHOSH | MECH | TATA MOTORS LTD | 
+| 133 | 127Z1A0355 | M. PRAVEEN KUMAR | MECH | FINGOSHOP | 
+| 134 | 127Z1A0358 | M.SAI MANIDEEP | MECH | AMAZON | 
+| 135 | 127Z1A0361 | MD. OWAISE | MECH | TECH MAHINDRA | 
+| 136 | 127Z1A0370 | N. HARSHAVARDHAN REDDY | MECH | WIPRO | 
+| 137 | 127Z1A0371 | N. BHARATH KUMAR | MECH | BUZZ WORKS | 
+| 138 | 127Z1A0372 | N. RAMAKRISHNA REDDY | MECH | GEOINFOSYS | 
+| 139 | 127Z1A0374 | N. KRANTHI KUMAR | MECH | POLICE CONSTABLE | 
+| 140 | 127Z1A0375 | NIMESH MUKESH VEKARIA | MECH | GLOBALLOGIC | 
+| 141 | 127Z1A0376 | O. SAIDULU | MECH | SBICAP SECURITIES | 
+| 142 | 127Z1A0377 | P. PRASANNA KUMAR | MECH | AARAN 1 | 
+| 143 | 127Z1A0378 | P. SRINIVAS | MECH | RMSI | 
+| 144 | 127Z1A0384 | P. SRIKANTH | MECH | RMSI | 
+| 145 | 127Z1A0385 | P.RAJESHWAR REDDY | MECH | VARUN MOTORS PVT.LTD | 
+| 146 | 127Z1A0390 | S. VENKAT CHOWDARY | MECH | 24/7 CUSTOMER PVT LTD | 
+| 147 | 127Z1A0394 | S. SHRAVAN KUMAR | MECH | AARAN 1 | 
+| 148 | 127Z1A0395 | S.JAYANTH KUMAR | MECH | CONCENTRIX | 
+| 149 | 11721A0202 | A.RAHUL SAI | EEE | MILLINIUM SOFTWARE SOLUTIONS | 
+| 150 | 127Z1A0396 | S. SAI REDDY | MECH | COLLABORATE | 
+| 151 | 127Z1A0398 | T. KRANTHI KIRAN | MECH | WIPRO | 
+| 152 | 127Z1A03A0 | T.RAMKUMAR | MECH | PRESTOLITE ELECTRIC PVT.LTD | 
+| 153 | 137Z5A0302 | M.SHRAVAN KUMAR | MECH | RMSI | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | 
+|---|---|---|---|---|
+| 1 | 117Z1A0401 | A RAKESH | ECE | Intelenet | 
+| 2 | 117Z1A0402 | ADAVALLY RAHUL REDDY | ECE | Inspring-Wave Digitech Pvt.Ltd | 
+| 3 | 117Z1A0403 | ALVALA VIKRAMKUMAR | ECE | RG2 IT Solution Pvt. Ltd | 
+| 4 | 117Z1A0404 | AMALLA KAVYA | ECE | Exceed Management Pvt Ltd | 
+| 5 | 117Z1A0406 | B KALPANA | ECE | Genpact | 
+| 6 | 117Z1A0407 | B PUNEET KUMAR | ECE | Synchrony Financial | 
+| 7 | 117Z1A0408 | B RAMESH | ECE | eAbyas Info Solutions Pvt Ltd | 
+| 8 | 117Z1A0410 | B SUPRIYA | ECE | Accenture | 
+| 9 | 117Z1A0412 | B SWAPNA | ECE | TCSPL | 
+| 10 | 117Z1A0416 | BANDHA ANIL KUMAR | ECE | Amazon | 
+| 11 | 117Z1A0418 | BHAVANAM RAJASHEKAR REDDY | ECE | Inspring-Wave Digitech Pvt.Ltd | 
+| 12 | 117Z1A0419 | BOKKA SANTOSH REDDY | ECE | eAbyas Info Solutions Pvt Ltd | 
+| 13 | 117Z1A0420 | BOORA MANASA | ECE | [24] 7 | 
+| 14 | 117Z1A0421 | BUDDOLU DURGA PRASANNA | ECE | Wipro | 
+| 15 | 117Z1A0424 | CH SHWETHA | ECE | TCS | 
+| 16 | 117Z1A0425 | CHALLA VIGNESHWAR REDDY | ECE | Inspring-Wave Digitech Pvt.Ltd | 
+| 17 | 117Z1A0427 | CHIKOTI SAI SRINIVAS | ECE | [24] 7 | 
+| 18 | 117Z1A0431 | DEVI PRASHANTHI | ECE | HCL | 
+| 19 | 117Z1A0433 | ENDLA SANDEEP | ECE | PLATINUS TECHNOLOGIES PVT LTD | 
+| 20 | 117Z1A0437 | GODAVARTHI BABY SRUTHI | ECE | Wipro | 
+| 21 | 117Z1A0440 | GUNDAMGARI SOUMYA | ECE | Inspring-Wave Digitech Pvt.Ltd | 
+| 22 | 117Z1A0442 | JAGIDI PREETHI | ECE | Sutherland Gobal Services | 
+| 23 | 117Z1A0443 | JATOTHU HARISH | ECE | Amazon | 
+| 24 | 117Z1A0445 | K N V R R SAI | ECE | PurpleTalk | 
+| 25 | 117Z1A0449 | KANDHI KATLA SHIVA | ECE | Mahindra Powerol | 
+| 26 | 117Z1A0452 | KASIBHOTLA MANIKANTA | ECE | Cognizant | 
+| 27 | 117Z1A0453 | KATLA KATAM RAJU | ECE | Smartel | 
+| 28 | 117Z1A0457 | KRAPA HARISH | ECE | Smartel | 
+| 29 | 117Z1A0458 | KUMBHAM YADAGIRI | ECE | Genpact | 
+| 30 | 117Z1A0460 | KUNCHALA SRIVANI | ECE | Millennium Group of Companies | 
+| 31 | 117Z1A0461 | KUNTAMALLA SAI PRASAD | ECE | Amazon | 
+| 32 | 117Z1A0466 | M SHRUTHI | ECE | Wipro | 
+| 33 | 117Z1A0472 | MOHAMMAD BABA | ECE | TCS | 
+| 34 | 117Z1A0473 | MORIGALA NARESH | ECE | [24] 7 | 
+| 35 | 117Z1A0475 | N SAI DWIJA | ECE | Inspring-Wave Digitech Pvt.Ltd | 
+| 36 | 117Z1A0477 | NAKIREKANTI KIRAN | ECE | Ramtech Software Solutions | 
+| 37 | 117Z1A0478 | NANDYALA SATHISH | ECE | Ecotech Environmental Monitoring Solutions | 
+| 38 | 117Z1A0479 | ODAPALLY VINOD | ECE | Winsar Labs | 
+| 39 | 117Z1A0480 | PADAKANTI RAHUL | ECE | Latitude 36 Technology Services India Pvt.Ltd | 
+| 40 | 117Z1A0481 | PAMU BHAVANA | ECE | Tata Business support services limited | 
+| 41 | 117Z1A0484 | PARUPALLI SHAILAJA | ECE | Amazon | 
+| 42 | 117Z1A0486 | PEDDI VAISHNAVI | ECE | PLATINUS TECHNOLOGIES PVT LTD | 
+| 43 | 117Z1A0487 | PENUMUCHU AMARNATH | ECE | ECIL | 
+| 44 | 117Z1A0488 | PESARKAYALA TARUN | ECE | Elico Health Care Services Ltd | 
+| 45 | 117Z1A0493 | REVELLA SUBHASH GOUD | ECE | Elico Health Care Services Ltd | 
+| 46 | 117Z1A0496 | SHAIK IMAMSHAVALI | ECE | Smartel | 
+| 47 | 117Z1A0497 | SINDHAM SOWJANYA | ECE | Sutherland Gobal Services | 
+| 48 | 117Z1A04A2 | SYED PARVEZ | ECE | Accenture | 
+| 49 | 117Z1A04A3 | T SUDHIR KUMAR | ECE | KARVY | 
+| 50 | 117Z1A04A4 | THALLURI VENU GOPAL | ECE | TCS | 
+| 51 | 117Z1A04A5 | THARANI ARJUN | ECE | Accenture | 
+| 52 | 117Z1A04A7 | VADAPALLI SANJAY | ECE | Genpact | 
+| 53 | 117Z1A04A8 | VALLABHAJOSYULA ABHIRAM | ECE | PAREXEL International Pvt Ltd | 
+| 54 | 117Z1A04A9 | VELISOJU SRINIVASA | ECE | Latitude 36 Technology Services India Pvt.Ltd | 
+| 55 | 117Z1A04B2 | VENNAM SRIKANTH | ECE | Wipro | 
+| 56 | 117Z1A04B3 | VISWAKARMA RAVIND | ECE | Wipro | 
+| 57 | 117Z1A04B4 | VOGALDAS HARISH | ECE | eAbyas Info Solutions Pvt Ltd | 
+| 58 | 127Z5A0401 | PITTALA UPENDRA | ECE | ECIL | 
+| 59 | 117Z1A0301 | ADAPA HARISH KUMAR | MECH | RAMTECH | 
+| 60 | 117Z1A0302 | ADLA RAKESH | MECH | MOLD -TEK | 
+| 61 | 117Z1A0306 | B.RAKESH | MECH | AEGIS | 
+| 62 | 117Z1A0305 | B ANIL KUMAR | MECH | HBOTS | 
+| 63 | 117Z1A0308 | B.SHIVA RAJ | MECH | UDAY ENGG. WORKS | 
+| 64 | 117Z1A0310 | CH.SAI KUMAR GOUD | MECH | EZEE WZY | 
+| 65 | 117Z1A0311 | D.SAI PRASAD GOUD | MECH | SALIGRAM | 
+| 66 | 117Z1A0313 | DONTHAM THRILOKNATH REDDY | MECH | INSPIRING-WAVE DIGITECH PRIVATE LIMITED | 
+| 67 | 117Z1A0312 | DHONDI KUBEER RAHUL | MECH | CANTER-CADD | 
+| 68 | 117Z1A0316 | GUMMADI PHANIDHAR | MECH | UDAY ENGG. WORKS | 
+| 69 | 117Z1A0317 | GUNZA JAYANTH KUMAR | MECH | 24/7 | 
+| 70 | 117Z1A0318 | INDREPATI BHAGAT | MECH | PUZZOLANA | 
+| 71 | 117Z1A0320 | JELLA SANTHOSH | MECH | TEAMLEASE | 
+| 72 | 117Z1A0322 | K JAI BHARATH | MECH | KOSAN CRISPLANT | 
+| 73 | 117Z1A0324 | K.MANOJ KUMAR | MECH | WARMLY YOURS EQUIPMENT PVT LTD | 
+| 74 | 117Z1A0326 | KODUR RAHUL | MECH | GENPACT | 
+| 75 | 117Z1A0327 | KORRI SRIPAL | MECH | HBOTS | 
+| 76 | 117Z1A0328 | K.SANTHOSH REDDY | MECH | COMPUTER MAINTENANCE AGENCY | 
+| 77 | 117Z1A0330 | K.NAVEEN KUMAR | MECH | GLOBAL LOGIC | 
+| 78 | 117Z1A0332 | MABBU KAMALNADH | MECH | INFO E-SEARCH | 
+| 79 | 117Z1A0333 | MADDURI NAVEEN KUMAR | MECH | TITAN | 
+| 80 | 117Z1A0336 | M.ABHINAV | MECH | BEST DEAL FOREX PVT LTD | 
+| 81 | 117Z1A0338 | MD SADIQ | MECH | EXCEED MANGEMENT PVT LTD | 
+| 82 | 117Z1A0341 | N LEELA KRISHNAM RAJU | MECH | 24/7 | 
+| 83 | 117Z1A0343 | N.VIJAY | MECH | ZEN3 | 
+| 84 | 117Z1A0345 | PATEL CHANDRAKANTH REDDY | MECH | PENNA CEMENT INDUSTRIES LTD | 
+| 85 | 117Z1A0346 | POTLAPALLY PRANEETH TEJA | MECH | TECH GLOBULE | 
+| 86 | 117Z1A0349 | S.VINOD KUMAR REDDY | MECH | VST INDUSTRIES LTD | 
+| 87 | 117Z1A0350 | SALVAJI VIKRAM RAO | MECH | SMART FOLKS | 
+| 88 | 117Z1A0354 | SHAIK ABDUL MANNAN | MECH | GSW | 
+| 89 | 117Z1A0356 | VADDHI HARI KRISHNA | MECH | ACCENTURE | 
+| 90 | 117Z1A0357 | VONTEDDHU ANIL KUMAR | MECH | CANTER-CADD | 
+| 91 | 117Z1A0501 | A.AJAY SHANKAR | CSE | INTELENET | 
+| 92 | 117Z1A0502 | A.SHEKHAR REDDY | CSE | INFOSYS | 
+| 93 | 117Z1A0503 | ALLURI SHRUTHI | CSE | DES TECHNOLOGIES | 
+| 94 | 117Z1A0504 | BHARGAVI CHOWDHARY | CSE | PURPLE TALK | 
+| 95 | 117Z1A0506 | A.SAI KIRAN | CSE | IBM | 
+| 96 | 117Z1A0507 | ANIREDDY ROHINI | CSE | PURPLE TALK | 
+| 97 | 117Z1A0508 | A.BALAJYOTHI | CSE | ETOUCH SYSTEMS | 
+| 98 | 117Z1A0510 | A.NARAYANA REDDY | CSE | PURPLE TALK | 
+| 99 | 117Z1A0511 | B.MANI KIRAN | CSE | IBM | 
+| 100 | 117Z1A0512 | B.AJAY KUMAR | CSE | ETOUCH SYSTEMS | 
+| 101 | 117Z1A0513 | B.RAVI TEJA | CSE | IBM | 
+| 102 | 117Z1A0514 | B.JANARDHAN | CSE | INTELENET | 
+| 103 | 117Z1A0515 | B.MOUNIKA GOUD | CSE | GENPACT | 
+| 104 | 117Z1A0516 | B.BHARATHI | CSE | ACCENTURE | 
+| 105 | 117Z1A0517 | B.ABHISHEK | CSE | INFOSYS | 
+| 106 | 117Z1A0519 | B.RAMESH | CSE | INTELENET | 
+| 107 | 117Z1A0518 | B.CHAITHANYA | CSE | PURPLE TALK | 
+| 108 | 117Z1A0523 | B.HARITHA | CSE | INFOSYS | 
+| 109 | 117Z1A0524 | CH.SANDEEP | CSE | INFOSYS | 
+| 110 | 117Z1A0525 | CH.REETHU | CSE | MAGNA | 
+| 111 | 117Z1A0526 | CH.PAVANI | CSE | GENPACT | 
+| 112 | 117Z1A0527 | CH.RAJENDAR | CSE | MAGNA | 
+| 113 | 117Z1A0528 | D.SAI SRUTHI REDDY | CSE | PURPLE TALK | 
+| 114 | 117Z1A0529 | D.RAGHAVENDRA | CSE | DES TECHNOLOGIES | 
+| 115 | 117Z1A0530 | DHANPAL RUTHVIK | CSE | ETOUCH SYSTEMS | 
+| 116 | 117Z1A0533 | G.AMANI | CSE | MAGNA | 
+| 117 | 117Z1A0535 | G.MAYURI | CSE | WIPRO | 
+| 118 | 117Z1A0536 | G.SRAVAN KUMAR | CSE | WIPRO | 
+| 119 | 117Z1A0538 | G.RAVI TEJA | CSE | 24X7 | 
+| 120 | 117Z1A0539 | G.PAUL SUNITH RAJ | CSE | GENPACT | 
+| 121 | 117Z1A0540 | G.CHANDRASHEKHAR | CSE | PURPLE TALK | 
+| 122 | 117Z1A0543 | G.SHIVA KUMAR | CSE | COGNIZANT | 
+| 123 | 117Z1A0544 | G.SOWMYA | CSE | ETOUCH SYSTEMS | 
+| 124 | 117Z1A0545 | I.PRASHANTH CHOWDARY | CSE | DES TECHNOLOGIES | 
+| 125 | 117Z1A0546 | J.SRINIVAS | CSE | GENPACT | 
+| 126 | 117Z1A0547 | J.SRIKANTH | CSE | GENPACT | 
+| 127 | 117Z1A0548 | J.SRIKAR | CSE | TRIFIL SOLUTIONS | 
+| 128 | 117Z1A0549 | J.SAHITHI | CSE | ETOUCH SYSTEMS | 
+| 129 | 117Z1A0550 | J. NIKHIL KUMAR | CSE | 24X7 | 
+| 130 | 117Z1A0551 | K.DINESH | CSE | 24X7 | 
+| 131 | 117Z1A0554 | K.SHREYA REDDY | CSE | WIPRO | 
+| 132 | 117Z1A0555 | K.SUMESH RAJA | CSE | ETOUCH SYSTEMS | 
+| 133 | 117Z1A0556 | K.VIJAYALAKSHMI | CSE | IBM | 
+| 134 | 117Z1A0557 | K.ALEKYA | CSE | ETOUCH SYSTEMS | 
+| 135 | 117Z1A0558 | K.BHAVANI | CSE | 24X7 | 
+| 136 | 117Z1A0559 | K.SAI KARUNAKARAN | CSE | TRIFIL SOLUTIONS | 
+| 137 | 117Z1A0561 | K.NIKILA | CSE | TRIFIL SOLUTIONS | 
+| 138 | 117Z1A0563 | L.SAI PRIYA | CSE | 24X7 | 
+| 139 | 117Z1A0564 | L.SANDEEP | CSE | TRIFIL SOLUTIONS | 
+| 140 | 117Z1A0565 | M.SAI KISHOR | CSE | WIPRO | 
+| 141 | 117Z1A0566 | M.JAYANTH KUMAR | CSE | INFOSYS | 
+| 142 | 117Z1A0567 | M.GOUTAMI | CSE | 24X7 | 
+| 143 | 117Z1A0568 | M.ROHITH REDDY | CSE | DES TECHNOLOGIES | 
+| 144 | 117Z1A0572 | M.SWATHI | CSE | ACCENTURE | 
+| 145 | 117Z1A0578 | P.ASHWINI | CSE | ACCENTURE | 
+| 146 | 117Z1A0580 | P.MANOJ KUMAR | CSE | ENTHSQUARE | 
+| 147 | 117Z1A0581 | P.SANJANA | CSE | DES TECHNOLOGIES | 
+| 148 | 117Z1A0582 | P.SAI CHARAN | CSE | ENTHSQUARE | 
+| 149 | 117Z1A0583 | P.SWETHA | CSE | COGNIZANT | 
+| 150 | 117Z1A0584 | P.BINDU SAHITHI | CSE | ACCENTURE | 
+| 151 | 117Z1A0585 | P.SRUTHI | CSE | COGNIZANT | 
+| 152 | 117Z1A0586 | P.SRUJANA REDDY | CSE | BIRLASOFT | 
+| 153 | 117Z1A0587 | P.NIKHIL | CSE | ENTHSQUARE | 
+| 154 | 117Z1A0590 | R.GANGADHAR | CSE | PERVACIO | 
+| 155 | 117Z1A0592 | S.KALPANA | CSE | PERVACIO | 
+| 156 | 117Z1A0594 | S.HASINA | CSE | BIRLASOFT | 
+| 157 | 117Z1A0596 | RAMAKRISHNA CHARY | CSE | ENTHSQUARE | 
+| 158 | 117Z1A0597 | T.SHWETA | CSE | DHATRI SOLUTIONS | 
+| 159 | 117Z1A0598 | T.RAM KUMAR | CSE | GENPACT | 
+| 160 | 117Z1A05A0 | T.SAI KIRAN | CSE | CIG SOLUTIONS | 
+| 161 | 117Z1A05A1 | FALGUNI TUNK | CSE | COGNIZANT | 
+| 162 | 117Z1A05A2 | U.KEERTHI | CSE | CIG SOLUTIONS | 
+| 163 | 117Z1A05A3 | V.PRASHANTH REDDY | CSE | GENPACT | 
+| 164 | 117Z1A05A4 | V.V.SIDHANTH | CSE | PERVACIO | 
+| 165 | 117Z1A05A5 | V.ABHILASH | CSE | COGNIZANT | 
+| 166 | 117Z1A05A6 | V.SHASHANK | CSE | COGNIZANT | 
+| 167 | 117Z1A05A7 | V.SHIVA KUMAR | CSE | DHATRI SOLUTIONS | 
+| 168 | 117Z1A05A8 | V.SRIDHARI | CSE | GENPACT | 
+| 169 | 117Z5A0501 | V.AKHILA | CSE | COGNIZANT | 
+| 170 | 117Z5A05A9 | Y.SHRAVAN KUMAR | CSE | CIG SOLUTIONS | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | 
+|---|---|---|---|---|
+| 1 | 107Z1A0210 | CHAVALI SPANDANA | EEE | PLANMAN HR PVT LTD | 
+| 2 | 107Z1A0311 | CHANDAKA SAMPATH VIDYADHARI | MECH | SUTHERLAND GLOBAL SERVICES | 
+| 3 | 107Z1A0343 | PARUPATI RAVALI | MECH | PLANMAN HR PVT LTD | 
+| 4 | 107Z1A0408 | D ATULYA DESHMUKH | ECE | GENPACT | 
+| 5 | 107Z1A0422 | KUCHIMANCHI PUSHYAMI | ECE | VRICHIE TECHNOLOGY | 
+| 6 | 107Z1A0428 | MANI DEEPTI GADDAM | ECE | GENPACT | 
+| 7 | 107Z1A0446 | SAI PRASAD REDDY E | ECE | PRACTO TECHNOLOGIES | 
+| 8 | 107Z1AO420 | KODICHERLA ARUNA | ECE | Software Engineer Qa, Valuelabs | 
+| 9 | 107Z1AO426 | M SAI PRIYA | ECE | Associate Software Engineer, Accenture | 
+| 10 | 107Z1AO431 | MENDI ROOP KARAN | ECE | It Developer, Invecas Technologies,Bangalore | 
+| 11 | 107Z1AO435 | PALTHI SAISUDHA | ECE | Schneider Electrical, India Pvt.Ltd | 
+| 12 | 107Z1AO451 | SRI LEKHA YERRAM | ECE | Software Engineer, Accenture | 
+| 13 | 107Z1AO458 | V PRIYA | ECE | Unisys, DLF Cyber City, Gachibowli | 
+| 14 | 107Z1AO459 | VARLA RAMAKRISHNA | ECE | ECIL-GEA | 
+| 15 | 107Z1A0519 | CHEREDDY NITHYA REDDY | CSE | GENPACT | 
+| 16 | 107Z1A0578 | PALSAM THARALA GOUD | CSE | GENPACT | 
+| 17 | 097Z1A0450 | MAHESH VEMULA | ECE | GLOBAL EDGE | 
+| S.No | Roll No | Name of the Student | Branch | Name of the Employer | 
+|---|---|---|---|---|
+| 1 | 097Z1A0409 | G. Mahendranath | ECE | TBSS | 
+| 2 | 097Z1A0427 | Nazeema sulthana | ECE | WIPRO | 
+| 3 | 097Z1A0509 | BADAM SHIVA KUMAR REDDY | CSE | Reliance | 
+| 4 | 097Z1A0524 | KARANAM KEERTHI | CSE | IBM | 
+| 5 | 097Z1A0528 | MAHESHWARAM UDAY KIRAN | CSE | WIPRO | 
+| 6 | 097Z1A0218 | GANDLA ARCHANA | EEE | Power Tech. Transformer | 
+| 7 | 097Z1A0222 | GUGULOTH JERU | EEE | IPL-DLF | 
+| 8 | 097Z1A0333 | MUNUKUNTLA GOWRI PARAMESHWARI | MECH | Dubai |

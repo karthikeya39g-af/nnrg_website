@@ -1,0 +1,529 @@
+NPTEL CERTIFICATION
+| S.No | Roll Number | Name of the Student | Year | Name of the NPTEL course | Organized | Date(s) | Duration | 
+| 1 | 247Z5A0108 | III | GOGU HEMANTH | soil mechanics / Geotechnical Engineering | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 2 | 247Z5A0117 | III | NELLIKONDA ANANYA | Pavement Construction Technology | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 3 | 247Z5A0121 | III | SANGEM TEJASHWINI | Pavement Construction Technology | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 4 | 247Z5A0123 | III | TANNIRU MAHITHA | Pavement Construction Technology | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 5 | 247Z5A0102 | III | ALE YASHASHWINI | Pavement Construction Technology | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 6 | 247Z5A0104 | III | CHAMAKURA NAVITHA | Pavement Construction Technology | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 7 | 247Z5A0109 | III | GURTHURI ANUHYA | Pavement Construction Technology | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 8 | 247Z5A0111 | III | K NAVEEN KUMAR | Pavement Construction Technology | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 9 | 247Z5A0106 | III | DASI SRIRAM | Pavement Construction Technology | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 10 | 247Z5A0105 | III | CH SIMHAVARDHAN | pavement construction technology | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 11 | 247Z5A0112 | III | K SRAVAN | Building Materials as a Cornerstone to Sustainability | IIT Madras | Jul-Oct | 12 weeks | 
+| 12 | 247Z5A0112 | III | K SRAVAN | Basic Environmental Engg and Pollution Abatement | IIT Roorkee | Jul-Oct | 12 weeks | 
+| 13 | 247Z5A0107 | III | GADDA MOUNIKESWARI | Sustainable Transportation System | IIT Roorkee | Jul-Oct | 12 weeks | 
+| 14 | 247Z5A0103 | III | BHAVANI | Sustainable Transportation System | IIT Roorkee | Jul-Oct | 12 weeks | 
+| 15 | 247Z5A0115 | III | M SREEKANTH | Building Materials as a Cornerstone to Sustainability | IIT Madras | Jul-Oct | 12 weeks | 
+| 16 | 237Z5A0121 | IV | P NAVYA | Building materials and composite | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 17 | 237Z5A0105 | IV | CHENNOJI RUTHISH KUMAR | Building Materials as a Cornerstone to Sustainability | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 18 | 237Z5A0112 | IV | KONDABOINA ROHITH | Soil Mechanics/Geotechnical Engg I | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 19 | 237Z5A0103 | IV | A LOKESH | Waste Water Treatment and Recycling | IIT Kharagpur | Jul-Oct | 12 weeks | 
+| 20 | 237Z5A0108 | IV | GADIPELLY MYTHRESH | Ground Improvemt | IIT Kharagpur | Jul-Oct | 12 weeks | 
+Publications
+| S.No | Roll Number | Name of the Student | Title | Name of the Journal / Conference | ISSN / ISBN | Date | 
+| 1 | 217Z5A0134 | M. Sai Kiran | Structural Health Monitoring Using Non-Destructive Testing | Critical Infrastructure and Sustainable Development | 978-93-6128-599-8 | 22-23 March 2024 | 
+| 2 | 217Z5A0127 | K. Mokshitha | Structural Health Monitoring Using Non-Destructive Testing | Critical Infrastructure and Sustainable Development | 978-93-6128-599-8 | 22-23 March 2024 | 
+| 3 | 217Z5A0101 | A. Hari Prasad | "Determining Bearing Capacity of Soil Samples in Laboratory Assessment of Ghatkesar Mandal | Critical Infrastructure and Sustainable Development | 978-93-6128-599-8 | 22-23 March 2024 | 
+| 4 | 217Z5A0119 | E. Shekar | "Determining Bearing Capacity of Soil Samples in Laboratory Assessment of Ghatkesar Mandal | Critical Infrastructure and Sustainable Development | 978-93-6128-599-8 | 22-23 March 2024 | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Year | Name of the Event | Name of Host Institution | Achievement details | Date(s) | 
+| 1 | 217Z5A0118 | D SAI JAGADEESHWAR | IV | Preparationof Self Compacting Concrete as per EFNARC specifications | Geethanjali College of Engineering and Technology | Participated | 09-09-2023 | 
+| 2 | 217Z5A0139 | MOHAMMAD ABDUL JALEEL | IV | Preparationof Self Compacting Concrete as per EFNARC specifications | Geethanjali College of Engineering and Technology | Participated | 09-09-2023 | 
+| 3 | 217Z5A0148 | PENTAM UDAY KUMAR | IV | Preparationof Self Compacting Concrete as per EFNARC specifications | Geethanjali College of Engineering and Technology | Participated | 09-09-2023 | 
+| 4 | 217Z5A0149 | PONNAGANI CHANDU | IV | Preparationof Self Compacting Concrete as per EFNARC specifications | Geethanjali College of Engineering and Technology | Participated | 09-09-2023 | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Name of the Event | Name of Host Institution | Prize details | Date(s) | 
+| 1 | 187Z1A0130 | Rachakonda sai varun | Cadathon | Vellore institute of technolgy chennai | Participated | 27-11-2021 | 
+| 2 | 187Z1A0136 | yende akshita | Cadathon | Vellore institute of technolgy chennai | Participated | 27-11-2021 | 
+| 3 | 217Z5A0113 | B.Anoshkumar | Youth and sustainable dovelopment | Presidency university, bangore | Participated | 01-12-2022 | 
+| 4 | 217Z5A0132 | Machavi soujanya | Youth and sustainable dovelopment | Presidency university, bangore | Participated | 02-12-2022 | 
+| 5 | 217Z5A0101 | Aili hari prasad | Youth and sustainable dovelopment | Presidency university, bangore | Participated | 03-12-2022 | 
+| 6 | 217Z5A0133 | Madhunala srikanth | Youth and sustainable dovelopment | Presidency university, bangore | Participated | 04-12-2022 | 
+| 7 | 217Z5A0118 | Jhanavi | Youth and sustainable dovelopment | Presidency university, bangore | Participated | 05-12-2022 | 
+Publications
+| S.No | Roll NUmber | Name of the Student | Title | Name of the Journal | ISSN | Date | 
+| 1 | 177Z1A0120 177Z1A0138 | G. Jyothirmai P. Sahika Reddy | Generation of Base Map for Tarnaka area using ArcGis | The International Journal of Analytical And Experimental Modal Analysis | 0886-9367 | May-21 | 
+NPTEL ONLINE CERTIFICATION
+| S.No | Roll Number | Name of the Student | Year | Name of the NPTEL course | Date(s) | Score | 
+| 1 | 197Z5A0109 | K Bhavana | III | NPTEL-Design of Reinforced Concrete Structures | Sep-Dec 2020 | 83(Elite +Silver) | 
+| 2 | 197Z5A0120 | V Srija | III | NPTEL-Design of Reinforced Concrete Structures | Sep-Dec 2020 | 75(Elite +Silver) | 
+| 3 | 187Z1A0137 | Y Vishnu Bhagath | III | NPTEL-Design of Reinforced Concrete Structures | Sep-Dec 2020 | 55 | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Name of the Event | Name of Host Institution | Prize details | Date(s) | 
+| 1 | 177Z1A0117 | G Shivaditya | WEBINAR | ICI HYDC & UltraTech Cement Ltd | Participated | 7th Sep 2020 | 
+| 2 | 197Z1A0106 | B Sridhar | Australia Virtual Learning Program | Forage | Successfully Completed | 26th July 2020 | 
+| 3 | 197Z1A0106 | B Sridhar | Developer Program | Forage | Successfully Completed | 25th July 2020 | 
+| 4 | 197Z1A0106 | B Sridhar | Engineering Virtual Program | Forage | Successfully Completed | 25th July 2020 | 
+| 5 | 197Z5A0102 | Bhavaya Pratiksha Lode | E QUIZ on Design of RCC Structures | K.S.RANGASAMY COLLEGE OF TECHNOLOGY | Participated | 24th JUNE 2020 | 
+| 6 | 197Z5A0102 | Bhavaya Pratiksha Lode | National Level E-QUIZ on Olympic Games | ST.CLARET COLLEGE | Participated | 8th JUNE 2020 | 
+| 7 | 197Z5A0102 | Bhavaya Pratiksha Lode | National Level NCC E - QUIZ | GOVERNMENT ARTS COLLEGE | Participated | 1-3 JUNE 2020 | 
+| 8 | 187Z1A0135 | VISHNU PRIYA | WEBINAR | OSMANIA UNIVERSITY | Participated | 21-23 May 2020 | 
+| 9 | 187Z1A0136 | Y AKSHITA | WEBINAR | OSMANIA UNIVERSITY | Participated | 21-23 May 2020 | 
+NPTEL ONLINE CERTIFICATION
+| S.No | Roll Number | Name of the Student | Year | Name of the NPTEL course | Date(s) | Score | 
+| 1 | 177Z1A0144 | S.Sai Ram | III | Design of Reinforced Concrete Structures | Jul-Oct 2019 | 91 (Elite+Gold) | 
+| 2 | 177Z1A0112 | CH.Dharani Reddy | III | Design of Reinforced Concrete Structures | Jul-Oct 2019 | 88 (Elite+ Silver) | 
+| 3 | 177Z1A0138 | P.Sahika Reddy | III | Design of Reinforced Concrete Structures | Jul-Oct 2019 | 78 (Elite+ Silver) | 
+| 4 | 157Z1A0125 | K.Kavya | III | Design of Reinforced Concrete Structures | Jul-Oct 2019 | 79 (Elite+ Silver) | 
+| 5 | 167Z1A0128 | M.Sai Krishna | IV | Reinforced Concrete Road Bridges | Aug-Sep 2019 | 76 (Elite+ Silver) | 
+| 6 | 187Z1A0126 | Nawab Ikram Harish | II | Fluid Mechanics | Aug-Oct 2019 | 61 | 
+INTERNSHIP
+| S.NO | ROLL NUMBER | NAME OF THE STUDENT | TITLE OF THE PROJECT | COMPANY/INSTITUTION/FIRM | 
+| 1 | 187Z1A0101 | AILNENI ROHITH RAO | Planning and execution of Culvert at Parvathapur | GHMC UPPAL | 
+| 2 | 187Z1A0105 | B HANUMANTHU | Planning and execution of Culvert at Parvathapur | GHMC UPPAL | 
+| 3 | 187Z1A0132 | SANDU LASYA | Planning and execution of Culvert at Parvathapur | GHMC UPPAL | 
+| 4 | 197Z5A0120 | V.SRIJA | Planning and execution of Culvert at Parvathapur | GHMC UPPAL | 
+| 5 | 187Z1A0102 | B VAMSHI KRISHNA | Planning and execution of Culvert at Parvathapur | GHMC UPPAL | 
+| 6 | 187Z1A0110 | G HARSHAVARDHAN CHOWDARY | Planning and execution of Culvert at Parvathapur | GHMC UPPAL | 
+| 7 | 197Z5A0101 | B.RAJASHEKAR | Planning and execution of Culvert at Parvathapur | GHMC UPPAL | 
+| 8 | 187Z1A0131 | S.VIKRAM | Planning and execution of Culvert at Parvathapur | GHMC UPPAL | 
+| 9 | 187Z1A0103 | BANOTHU SUMAN | Construction of S.W. Drain from Mallikarjun Nagar to Major Nalla at chilka nagar Grass fields | GHMC UPPAL | 
+| 10 | 187Z1A0120 | LAKAVATH DIVAKAR | Construction of S.W. Drain from Mallikarjun Nagar to Major Nalla at chilka nagar Grass fields | GHMC UPPAL | 
+| 11 | 187Z1A0127 | PATI MAHITHA REDDY | Construction of S.W. Drain from Mallikarjun Nagar to Major Nalla at chilka nagar Grass fields | GHMC UPPAL | 
+| 12 | 197Z5A0107 | G.VINEETH SAI | Construction of S.W. Drain from Mallikarjun Nagar to Major Nalla at chilka nagar Grass fields | GHMC UPPAL | 
+| 13 | 187Z1A0104 | B.SAI SAMPREETH | Construction of S.W. Drain from Mallikarjun Nagar to Major Nalla at chilka nagar Grass fields | GHMC UPPAL | 
+| 14 | 187Z1A0107 | D KRISHNA SRAVYA | Construction of S.W. Drain from Mallikarjun Nagar to Major Nalla at chilka nagar Grass fields | GHMC UPPAL | 
+| 15 | 187Z1A0135 | VISHNU PRIYA | Construction of S.W. Drain from Mallikarjun Nagar to Major Nalla at chilka nagar Grass fields | GHMC UPPAL | 
+| 16 | 197Z5A0104 | CH.SRUJAN | Construction of S.W. Drain from Mallikarjun Nagar to Major Nalla at chilka nagar Grass fields | GHMC UPPAL | 
+| 17 | 187Z1A0106 | BODHE SRIDHAR | Study of Micro Tunneling on drain works at Madhura Nagar | GHMC Secunderabad | 
+| 18 | 187Z1A0115 | KALLEM AKHILA | Study of Micro Tunneling on drain works at Madhura Nagar | GHMC Secunderabad | 
+| 19 | 187Z1A0109 | G RASHMITHA REDDY | Study of Micro Tunneling on drain works at Madhura Nagar | GHMC Secunderabad | 
+| 20 | 197Z5A0114 | P.PRANAY KUMAR | Study of Micro Tunneling on drain works at Madhura Nagar | GHMC Secunderabad | 
+| 21 | 187Z1A0111 | GODDETI HARISH | Study of Micro Tunneling on drain works at Madhura Nagar | GHMC Secunderabad | 
+| 22 | 187Z1A0112 | GUGULOTH NAVEEN | Study of Micro Tunneling on drain works at Madhura Nagar | GHMC Secunderabad | 
+| 23 | 187Z1A0113 | G TEJASWI REDDY | Study of Micro Tunneling on drain works at Madhura Nagar | GHMC Secunderabad | 
+| 24 | 187Z1A0114 | G SANNITH REDDY | Study of Micro Tunneling on drain works at Madhura Nagar | GHMC Secunderabad | 
+| 25 | 177Z1A0118 | J. MURALI | Building Construction & Elevation | Dayanand Rao Construction and Development Secunderabad | 
+| 26 | 177Z1A0127 | K. SAI RAM | Building Construction & Elevation | Dayanand Rao Construction and Development Secunderabad | 
+| 27 | 177Z1A0128 | K. NAVEEN KUMAR | Building Construction & Elevation | Dayanand Rao Construction and Development Secunderabad | 
+| 28 | 177Z1A0129 | K.CHANDANA PRIYA | Building Construction & Elevation | Dayanand Rao Construction and Development Secunderabad | 
+| 29 | 177Z1A0121 | KVS KEERTHANA | Building Construction & Elevation | Dayanand Rao Construction and Development Secunderabad | 
+| 30 | 177Z1A0138 | PALVAI SAHIKA REDDY | Building Construction & Elevation | Dayanand Rao Construction and Development Secunderabad | 
+| 31 | 177Z1A0130 | M. VAMSHI KRISHNA REDDY | Building Construction & Elevation | Dayanand Rao Construction and Development Secunderabad | 
+| 32 | 187Z1A0128 | M.PRIYADHARSHINI | Laying of CC road and widening Works at chaitanyapuri | GHMC Saroornagar | 
+| 33 | 187Z1A0122 | M SHIVA PRIYA REDDY | Laying of CC road and widening Works at chaitanyapuri | GHMC Saroornagar | 
+| 34 | 197Z5A0111 | M.PRATHYUSHA | Laying of CC road and widening Works at chaitanyapuri | GHMC Saroornagar | 
+| 35 | 197Z5A0116 | R.RAVALI | Laying of CC road and widening Works at chaitanyapuri | GHMC Saroornagar | 
+| 36 | 187Z1A0117 | KASAM VANDANA REDDY | Laying of CC road and widening Works at chaitanyapuri | GHMC Saroornagar | 
+| 37 | 187Z1A0130 | R SAIVARUN | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 38 | 197Z5A0119 | T.SAHITHI | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 39 | 197Z5A0118 | S.SAI PRAKASH | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 40 | 187Z1A0133 | THAMMALA BINDU | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 41 | 187Z1A0134 | V SHIVA SHANTH | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 42 | 197Z5A0112 | M.SHARATH KUMAR | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 43 | 187Z1A0136 | YANDE AKSHITA | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 44 | 187Z1A0137 | Y VISHNU BHAGATH | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 45 | 197Z5A0121 | V.KRISHNA VAMSI | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 46 | 197Z5A0102 | BHAVYA P L | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 47 | 197Z5A0103 | B.NAVEEN REDDY | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 48 | 197Z5A0115 | P.SAI VIJITHA | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 49 | 197Z5A0105 | C.KEERTHANA | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 50 | 197Z5A0106 | G.VIKRAM | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 51 | 197Z5A0113 | N..ANIL KUMAR | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+| 52 | 197Z5A0108 | M.MAHIPAL REDDY | Applications of ARC GIS | Navayuga Spatial Technologies Pvt.Ltd. | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Name of the Event | Name of Host Institution | Prize details | Date(s) | |
+|---|---|---|---|---|---|---|---|
+| 1 | 197Z5A0121 | V. Krishna Vamsi | Model Exhibition | NNRESGI | 1st prize | 28th and 29th Feb 2020 | |
+| 2 | 197Z5A0117 | R.Udaykiran | Model Exhibition | NNRESGI | 1st prize | 28th and 29th Feb 2020 | |
+| 3 | 197Z5A0110 | K. Shiva Kumar | Model Exhibition | NNRESGI | 1st prize | 28th and 29th Feb 2020 | |
+| 4 | 197Z5A0104 | C.Srujan | Model Exhibition | NNRESGI | 1st prize | 28th and 29th Feb 2020 | |
+| 5 | 197Z5A0109 | K. bhavana | Model Exhibition | NNRESGI | 3rd prize | 28th and 29th Feb 2020 | |
+| 6 | 197Z5A0120 | V srija | Model Exhibition | NNRESGI | 3rd prize | 28th and 29th Feb 2020 | |
+| 7 | 197Z5A0115 | P. sai vijitha | Model Exhibition | NNRESGI | 3rd prize | 28th and 29th Feb 2020 | |
+| 8 | 197Z5A0111 | M. prathyusha | Model Exhibition | NNRESGI | 3rd prize | 28th and 29th Feb 2020 | |
+| 9 | 177Z1A0112 | CH.Dharani Reddy | Table Tannies | Vignana Bharathi Institute Of Technology | Runner | 18th Feb, 2020 | |
+| 10 | 177Z1A0112 | CH.Dharani Reddy | Kabaddi | Sreenidhi Institute of Science & Technology | Participated | 23rd Sep,2019 | |
+| 11 | 177Z1A0138 | P.Sahika Reddy | Kabaddi | Sreenidhi Institute of Science & Technology | Participated | 23rd Sep,2019 | |
+| 12 | 157Z1A0125 | K.Kavya | Kabaddi | Sreenidhi Institute of Science & Technology | Participated | 23rd Sep,2019 | |
+| 13 | 187Z1A0107 | D.N.K.Sravya | Paper Presentation | Talla Padmavathi College of Engineering | Participated | 8th & 9th Nov, 2019 | |
+| 14 | 187Z1A0110 | G.Harsha Vardhan | Paper Presentation | Talla Padmavathi College of Engineering | Participated | 8th & 9th Nov, 2019 | |
+| 15 | 187Z1A0128 | M.Priyadarshini | Paper Presentation | Talla Padmavathi College of Engineering | Participated | 8th & 9th Nov, 2019 | |
+| 16 | 187Z1A0129 | R.Rohith Singh | Paper Presentation | Talla Padmavathi College of Engineering | Participated | 8th & 9th Nov, 2019 | |
+| 17 | 187Z1A0136 | Y.Akshitha | Paper Presentation | Talla Padmavathi College of Engineering | Participated | 8th & 9th Nov, 2019 | |
+| 18 | 197Z5A0102 | L.P.Bhavya | Paper Presentation | Talla Padmavathi College of Engineering | Participated | 8th & 9th Nov, 2019 | |
+| 19 | 197Z5A0121 | V.Krishna Vamshi | Paper Presentation | Talla Padmavathi College of Engineering | Participated | 8th & 9th Nov, 2019 | |
+| 20 | 177Z1A0129 | K.Chandana Priya | Paper Presentation | Talla Padmavathi College of Engineering | Participated | 8th & 9th Nov, 2019 | 
+GATE-2019
+⇨ Hearty Congratulations to Mr V. Sai Swaraj-157Z1A0151 for Qualifying in GATE-2019 (GATE SCORE-270) Department of Civil Engineering
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Name of the Event | Name of Host Institution | Prize details | Date(s) | |
+|---|---|---|---|---|---|---|---|
+| 1 | 157Z1A0106 | Ch. Sai rakesh | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 2 | 157Z1A0130 | Md. Adilnawaz | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 3 | 167Z1A0130 | M.Nagaraju | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 4 | 167Z1A0118 | Jatavath Ramesh | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 5 | 177Z5A0106 | M.Deepa | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 6 | 167Z1A0141 | T prasanna kumar | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 7 | 167Z1A0128 | M.saikrishna | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 8 | 177Z1A0112 | C. Dharani reddy | paper presentation | NNRESGI | 2nd prize | 10th & 11th Jan , 2019 | |
+| 9 | 177Z1A0144 | Sara sai ram | paper presentation | NNRESGI | 2nd prize | 10th & 11th Jan , 2019 | |
+| 10 | 177Z1A0149 | V. Mahender reddy | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 11 | 177Z1A0125 | K. Kavya | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 12 | 177Z1A0138 | P. Sahika reddy | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 13 | 187Z5A0112 | P. Yashaswini | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 14 | 177Z1A0137 | Palsam pavan | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 15 | 177Z1A0126 | K. Narender rao | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 16 | 177Z1A0109 | B. Bhuvana | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 17 | 187Z5A0102 | Arkla amulya | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 18 | 177Z1A0104 | A. Desharaju | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 19 | 177Z1A0120 | G. Jyothirmai | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 20 | 177Z1A0101 | A srivani | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 21 | 177Z1A0116 | G.prathyuusha | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 22 | 177Z1A0128 | K. Naveen kumar | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 23 | 177Z1A0113 | G .ravisharan reddy | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 24 | 177Z1A0129 | K.chandana priya | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 25 | 177Z1A0133 | M. Pragna | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 26 | 177Z1A0134 | M purnachander | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 27 | 177Z1A0108 | B obul naidu | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 28 | 177Z1A0131 | M anjali | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 29 | 177Z1A0127 | K v s keerthana | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 30 | 177Z1A0135 | P.devender | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 31 | 177Z1A0110 | Ch.shiva | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 32 | 187Z5A0114 | Y. Raghuram | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 33 | 177Z1A0115 | G. Pranay | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 34 | 177Z1A0117 | G. Shivadithya | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 35 | 177Z1A0140 | P. Narasimha yathish | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 36 | 177Z1A0106 | B.balraj | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 37 | 177Z1A0142 | R.dhamodar | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 38 | 177Z1A0130 | M.vamshikrishna | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 39 | 177Z1A0123 | K. Siddiram | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 40 | 177Z1A0107 | B. Kumar | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 41 | 187Z5A0107 | K. Subhan reddy | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 42 | 187Z5A0108 | K.ramesh reddy | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 43 | 177Z1A0102 | A. Pradeep | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 44 | 157Z1A0128 | M.prashanth | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 45 | 167Z1A0139 | T. Rohith | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 46 | 167Z1A0140 | T. Mohith | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 47 | 187Z5A0103 | B. Jai sheela | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 48 | 177Z1A0103 | A.latha | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 49 | 187Z5A0106 | G. Uma saraswathi | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 50 | 187Z5A0109 | N.madhavi | paper presentation | NNRESGI | Participated | 10th & 11th Jan , 2019 | |
+| 51 | 177Z1A0112 | CH.Dharani Reddy | Kabaddi | KPRIT | Participated | 7th-8th Feb,2019 | |
+| 52 | 177Z1A0138 | P.Sahika Reddy | Kabaddi | KPRIT | Participated | 7th-8th Feb,2019 | |
+| 53 | 157Z1A0123 | K.Naresh | Kabaddi | KPRIT | Participated | 7th-8th Feb,2019 | |
+| 54 | 177Z1A0112 | CH.Dharani Reddy | Kabaddi | CVSR Sports Bout | Participated | 4th-5th Jan ,2019 | |
+| 55 | 177Z1A0138 | P.Sahika Reddy | Kabaddi | CVSR Sports Bout | Participated | 4th-5th Jan ,2019 | |
+| 56 | 167Z1A0115 | G.Yashwanth | Cricket | CVSR Sports Bout | Participated | 4th-5th Jan ,2019 | |
+| 57 | 157Z1A0151 | V.Swaraj | Cricket | CVSR Sports Bout | Participated | 4th-5th Jan ,2019 | |
+| 58 | 157Z1A0144 | T.Sunil | Sport Bout | CVSR Sports Bout | Participated | 4th-5th Jan ,2019 | |
+| 59 | 157Z1A0144 | T.Sunil | Kho-Kho | NNRESGI | Runner | 15th Nov, 2018 | |
+| 60 | 177Z1A0112 | CH.Dharani Reddy | Kho-Kho | NNRESGI | Runner | 16th Nov, 2018 | |
+| 61 | 177Z1A0138 | P.Sahika Reddy | Kho-Kho | NNRESGI | Runner | 16th Nov, 2018 | |
+| 62 | 177Z1A0112 | CH.Dharani Reddy | Kabaddi | NNRESGI | 1st Prize | 12th Nov,2018 | |
+| 63 | 177Z1A0138 | P.Sahika Reddy | Kabaddi | NNRESGI | 1st Prize | 12th Nov,2018 | |
+| 64 | 177Z1A0112 | CH.Dharani Reddy | Table Tennnis | NNRESGI | 1st Prize | 4th oct,2018 | |
+| 65 | 157Z1A0130 | MD Aadil | Models on Civil Engineering Structure | NNRESGI | 1st Prize | 15th September,2018. | |
+| 66 | 157Z1A0153 | Y. Santosh | Models on Civil Engineering Structure | NNRESGI | 1st Prize | 15th September,2018. | |
+| 67 | 157Z1A0118 | J. Praveen | Models on Civil Engineering Structure | NNRESGI | 1st Prize | 15th September,2018. | |
+| 68 | 157Z1A0110 | D Sai Laksmi Prasanna | Models on Civil Engineering Structure | NNRESGI | 1st Prize | 15th September,2018. | |
+| 69 | 167Z5A0110 | S.Srinivas | Models on Civil Engineering Structure | NNRESGI | 2nd prize | 15th September,2018. | |
+| 70 | 157Z1A0144 | T.Sunil | Vollyball | Thirumala Engg College | Participated | 20th Feb,2018 | 
+INTERNSHIP
+| S.NO | ROLL NUMBER | NAME OF THE STUDENT | NAME OF THE ORGANIZATION | 
+| 1 | 167Z1A0101 | A KSHEERAJA | GHMC UPPAL | 
+| 2 | 167Z1A0102 | B SATHISH | GHMC UPPAL | 
+| 3 | 167Z1A0103 | B BALAJI | GHMC UPPAL | 
+| 4 | 167Z1A0142 | Y SOWMYA | GHMC UPPAL | 
+| 5 | 167Z1A0104 | B HARIKA | GHMC UPPAL | 
+| 6 | 167Z1A0108 | D SHASHIVANTH | GHMC UPPAL | 
+| 7 | 167Z1A0138 | S SARITHA | GHMC UPPAL | 
+| 8 | 177Z5A0102 | CH.MOUNIKA | GHMC UPPAL | 
+| 9 | 177Z5A0104 | G.SUMANTH | PANCHAYAT RAJ ENGG DEPT, BHADRADRI KOTHAGUDEM | 
+| 10 | 177Z5A0105 | K.UMA SRI | PANCHAYAT RAJ ENGG DEPT, BHADRADRI KOTHAGUDEM | 
+| 11 | 167Z1A0130 | M.NAGARAJU | PANCHAYAT RAJ ENGG DEPT, BHADRADRI KOTHAGUDEM | 
+| 12 | 167Z1A0135 | SHAIK YOUSUF | PANCHAYAT RAJ ENGG DEPT, BHADRADRI KOTHAGUDEM | 
+| 13 | 167Z1A0122 | K.MADHAVI | GHMC SECUNDERABAD | 
+| 14 | 167Z1A0107 | B.ANIL KUMAR | GHMC SECUNDERABAD | 
+| 15 | 177Z5A0101 | R.BHARGAV | GHMC SECUNDERABAD | 
+| 16 | 177Z5A0109 | D.KALYANI | GHMC SECUNDERABAD | 
+| 17 | 167Z1A0118 | J.RAMESH | IRRIGATION DEPT, ERRAMANZIL, HYD | 
+| 18 | 167Z1A0115 | G.YESHWANTH | IRRIGATION DEPT, ERRAMANZIL, HYD | 
+| 19 | 167Z1A0116 | G.NAVEEN | IRRIGATION DEPT, ERRAMANZIL, HYD | 
+| 20 | 177Z5A0108 | P.SREEKANTH | IRRIGATION DEPT, ERRAMANZIL, HYD | 
+| 21 | 177Z5A0106 | M.DEEPA | GHMC UPPAL | 
+| 22 | 167Z1A0127 | K.JAGADEESH REDDY | GHMC UPPAL | 
+| 23 | 167Z1A0125 | K.MAHASWI | GHMC UPPAL | 
+| 24 | 167Z1A0132 | MD.ANWAR | GHMC UPPAL | 
+| 25 | 167Z1A0110 | G.REVATHI | GHMC SAROORNAGAR | 
+| 26 | 167Z1A0129 | M.SARITHA | GHMC SAROORNAGAR | 
+| 27 | 167Z1A0134 | NIKHIL RATHOD | GHMC SAROORNAGAR | 
+| 28 | 167Z1A0141 | PRASANNA KUMAR | GHMC SAROORNAGAR | 
+| 29 | 167Z1A0106 | C.MOURYA | DAYANAND RAO CONSTRUCTION AND DEVELOPMENT SECUNDERABAD | 
+| 30 | 167Z1A0119 | J.NAVEEN | DAYANAND RAO CONSTRUCTION AND DEVELOPMENT SECUNDERABAD | 
+| 31 | 157Z1A0126 | M.SATHWIK | DAYANAND RAO CONSTRUCTION AND DEVELOPMENT SECUNDERABAD | 
+| 32 | 177Z5A0103 | E.SANJU KUMAR | DAYANAND RAO CONSTRUCTION AND DEVELOPMENT SECUNDERABAD | 
+| 33 | 167Z1A0128 | M.SAI KRISHNA | RAIL VIKAS NIGAM IMITED | 
+| 34 | 177Z5A0107 | MD.AKRAM | RAIL VIKAS NIGAM IMITED | 
+| 35 | 177Z5A0111 | Y.NAGARJUNA | RAIL VIKAS NIGAM IMITED | 
+| 36 | 167Z1A0109 | D.DEEKSHITH | KNR CONSTRUCTIONS LIMITED | 
+| 37 | 167Z1A0111 | G.AKSHAY GOUD | KNR CONSTRUCTIONS LIMITED | 
+| 38 | 167Z1A0112 | G.ARAVIND REDDY | KNR CONSTRUCTIONS LIMITED | 
+| 39 | 177Z5A0110 | T.BHANU PRASAD | KNR CONSTRUCTIONS LIMITED | 
+| 40 | 167Z1A0136 | S.LOKESH KUMAR | KNR CONSTRUCTIONS LIMITED | 
+| 41 | 167Z1A0131 | M.VINAY GOUD | KNR CONSTRUCTIONS LIMITED | 
+| 42 | 167Z1A0137 | S.ROHITH REDDY | KNR CONSTRUCTIONS LIMITED | 
+| 43 | 167Z1A0124 | K.SURENDER REDDY | KNR CONSTRUCTIONS LIMITED | 
+| 44 | 177Z1A0101 | A SRIVANI | GHMC UPPAL | 
+| 45 | 177Z1A0103 | ALLAKONDA LATHA | GHMC UPPAL | 
+| 46 | 177Z1A0104 | ANURITHA DESHARAJU | GHMC UPPAL | 
+| 47 | 177Z1A0105 | BACHUPALLI BHARATH | GHMC UPPAL | 
+| 48 | 177Z1A0107 | BHUKYA KUMAR | GHMC UPPAL | 
+| 49 | 177Z1A0109 | BOLLOJU BHUVANA | GHMC UPPAL | 
+| 50 | 177Z1A0112 | CHIDURUPPA DHARANI REDDY | PANCHAYAT RAJ ENGG DEPT, BHADRADRI KOTHAGUDEM | 
+| 51 | 177Z1A0113 | GADDAM RAVISHARAN REDDY | PANCHAYAT RAJ ENGG DEPT, BHADRADRI KOTHAGUDEM | 
+| 52 | 177Z1A0116 | GOWRAVARAPU PRATHYUUSHA | PANCHAYAT RAJ ENGG DEPT, BHADRADRI KOTHAGUDEM | 
+| 53 | 177Z1A0117 | GUVVA SHIVADITHYA | GHMC SECUNDERABAD | 
+| 54 | 177Z1A0120 | JYOTHIRMAI GOVVALA | GHMC SECUNDERABAD | 
+| 55 | 177Z1A0121 | K VENKATA SAI KEERTHANA | GHMC SECUNDERABAD | 
+| 56 | 177Z1A0123 | KAMALAPURE SIDDIRAM | IRRIGATION DEPT, ERRAMANZIL, HYD | 
+| 57 | 177Z1A0125 | KATTA KAVYA | IRRIGATION DEPT, ERRAMANZIL, HYD | 
+| 58 | 177Z1A0126 | KESANI NARENDER RAO | IRRIGATION DEPT, ERRAMANZIL, HYD | 
+| 59 | 177Z1A0131 | MAIDAM ANJALI | RAIL VIKAS NIGAM IMITED | 
+| 60 | 177Z1A0133 | MUDDAM PRAGNA | RAIL VIKAS NIGAM IMITED | 
+| 61 | 177Z1A0134 | M PURNACHANDER REDDY | RAIL VIKAS NIGAM IMITED | 
+| 62 | 177Z1A0137 | PALSAM PAVAN | KNR CONSTRUCTIONS LIMITED | 
+| 63 | 177Z1A0138 | PALVAI SAHIKA REDDY | KNR CONSTRUCTIONS LIMITED | 
+| 64 | 177Z1A0139 | PASULA NAVEEN KUMAR REDDY | KNR CONSTRUCTIONS LIMITED | 
+| 65 | 177Z1A0140 | PAYALA NARASIMHA YATISH | KNR CONSTRUCTIONS LIMITED | 
+| 66 | 177Z1A0141 | RAMASANI SAI TEJA REDDY | GHMC UPPAL | 
+| 67 | 177Z1A0144 | SARA SAI RAM | GHMC UPPAL | 
+| 68 | 177Z1A0149 | VAKITI MAHENDER REDDY | GHMC UPPAL | 
+| 69 | 187Z5A0102 | ARKALA AMULYA | GHMC UPPAL | 
+| 70 | 187Z5A0103 | BADDIPUDI JAISHEELA | KNR CONSTRUCTIONS LIMITED | 
+| 71 | 187Z5A0104 | BONAKURTHI VANI | KNR CONSTRUCTIONS LIMITED | 
+| 72 | 187Z5A0105 | BOODIDA ANUSHA | KNR CONSTRUCTIONS LIMITED | 
+| 73 | 187Z5A0106 | GUDIMETLA UMA SARASWATHI | KNR CONSTRUCTIONS LIMITED | 
+| 74 | 187Z5A0107 | KAMANOLA SUBHAN REDDY | GHMC SAROORNAGAR | 
+| 75 | 187Z5A0108 | KORA RAMESH REDDY | GHMC SAROORNAGAR | 
+| 76 | 187Z5A0109 | NALLA MADHAVI | GHMC SAROORNAGAR | 
+| 77 | 187Z5A0110 | NEELA NAVYA | GHMC SAROORNAGAR | 
+| 78 | 187Z5A0112 | POTHAMSHETTI YASHASWINI | GHMC SAROORNAGAR | 
+| 79 | 187Z5A0114 | Y RAGHURAM | GHMC SAROORNAGAR | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Name of the Event | Name of Host Institution | Prize details | Date(s) | |
+|---|---|---|---|---|---|---|---|
+| 1 | 157Z1A0123 | K Naresh | Tournament (KABBADI) | MVSR Engineering College | Participated | 20th & 21st Mar, 2018 | |
+| 2 | 177Z1A0112 | Ch. Dharani reddy | JNTUH D ZONE Tournament[THROW BALL] | V.B.I.T college | Participated | 8th & 9th Mar, 2018 | |
+| 3 | 157Z1A0144 | T.sunil | JNTUH D ZONE Tournament [VOLLEY BALL] | V.B.I.T college | Participated | 8th & 9th Mar, 2018 | |
+| 4 | 157Z1A0151 | V.sai swaraj | Sakshi Cricket Tournament | Holy mary group of institution | Participated | 1st Mar, 2018 | |
+| 5 | 167Z1A0127 | k. jagidish | Sakshi Cricket Tournament | Holy mary group of institution | Participated | 1st Mar, 2018 | |
+| 6 | 157Z1A0123 | K.Naresh | JNTUH central ZONE KABBADITournament] | Narsimha Reddy Engg College | Participated | 26th & 27th Feb, 2018 | |
+| 7 | 157Z1A0144 | T.sunil | Volley Ball | Thirumala engineering college | Participated | 19th &21st Feb, 2018 | |
+| 8 | 177Z1A0111 | Ch. sudha kiran teja | Volley Ball | Thirumala engineering college | Participated | 19th &21st Feb, 2018 | |
+| 9 | 167Z1A0125 | K.mahaswini | Throw Ball | vignan institute of engineering and technology for womens | Participated | 1st & 2nd Feb, 2018 | |
+| 10 | 177Z1A0138 | P.sahika reddy | Kabbadi | vignan institute of engineering and technology for womens | Participated | 1st & 2nd Feb, 2018 | |
+| 11 | 177Z5A0102 | ch Mounica | Kabbadi | vignan institute of engineering and technology for womens | Participated | 1st & 2nd Feb, 2018 | |
+| 12 | 157Z1A0123 | K.Naresh | Kabbadi | CVSR | Participated | 5th & 6th Jan, 2018 | |
+| 13 | 157Z1A0125 | K. Sai harish | paper presentation | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 14 | 157Z1A0133 | Padakanti premchary | paper presentation | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 15 | 167Z5A0102 | Birru Shivadithya | paper presentation | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 16 | 167Z5A0106 | Nareddy Nikhil Reddy | paper presentation | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 17 | 167Z5A0105 | Muthyala Prashanth | paper presentation | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 18 | 167Z5A0110 | Sriramoju Srinivas | paper presentation | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 19 | 157Z1A0151 | Vankudotu Sai Swaraj | paper presentation | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 20 | 157Z1A0130 | Mohammed Aadil Nawaz | paper presentation | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 21 | 157Z1A0152 | Wadluri Sai Prasad | paper presentation | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 22 | 157Z1A0153 | Yenugula santhosh | paper presentation | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 23 | 167Z1A0101 | A. Kshkeeraja | paper presentation | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 24 | 167Z1A0141 | T.Prasanna kumar | Model Exhibition | NNRESGI | Participated | 5th & 6th Jan , 2018 | |
+| 25 | 157Z1A0123 | K.Naresh | Kabbadi | ACE Engineering College | Participated | 29th & 30th Dec, 2017 | |
+| 26 | 177Z1A0112 | CH.Dharani | Throwball | ACE Engineering College | Participated | 29th & 30th Dec, 2017 | |
+| 27 | 157Z1A0151 | V.sai swaraj | Sakshi Cricket Tournament | Holy mary group of institution | Participated | 29th Dec, 2017 | |
+| 28 | 167Z1A0127 | k. jagidish | Sakshi Cricket Tournament | Holy mary group of institution | Participated | 29th Dec, 2017 | |
+| 29 | 157Z1A0123 | K.Naresh | Sakshi Tournament | NNRESGI | Participated | 23rd & 24th Dec, 2017 | |
+| 30 | 157Z1A0144 | T.Sunil | Sakshi Tournament | NNRESGI | Participated | 23rd & 24th Dec, 2017 | |
+| 31 | 157Z1A0105 | B.Kiran | Sakshi Tournament | NNRESGI | Participated | 23rd & 24th Dec, 2017 | |
+| 32 | 157Z1A0136 | P.Akhil | Sakshi Tournament | NNRESGI | Participated | 23rd & 24th Dec, 2017 | |
+| 33 | 157Z1A0138 | S.Dilip | Sakshi Tournament | NNRESGI | Participated | 23rd & 24th Dec, 2017 | |
+| 34 | 157Z1A0103 | B. Vineel Babu | Model Exhibition | NNRESGI | 1st prize | 28th to 30th Oct,2017 | |
+| 35 | 157Z1A0151 | V. Sai Swaraj | Model Exhibition | NNRESGI | 1st prize | 28th to 30th Oct,2017 | |
+| 36 | 157Z1A0152 | W.Sai Prasad | Model Exhibition | NNRESGI | 1st prize | 28th to 30th Oct,2017 | |
+| 37 | 157Z5A0101 | A.Sukanya | Model Exhibition | NNRESGI | SPecial prize | 28th to 30th Oct,2017 | |
+| 38 | 177Z1A0104 | D.Anuritha | Kabbadi | Sreenidhi Institute of Science & Technology | Participated | 11th & 12th Sep, 2017 | |
+| 39 | 177Z1A0112 | CH.Dharani | Kabbadi | Sreenidhi Institute of Science & Technology | Participated | 11th & 12th Sep, 2017 | |
+| 40 | 177Z1A0111 | Ch. Sudha kiran teja | Volley Ball | Sreenidhi Institute of Science & Technology | Participated | 11th & 12th Sep, 2017 | |
+| 41 | 157Z1AO144 | T.Sunil | Volley Ball | Sreenidhi Institute of Science & Technology | Participated | 11th & 12th Sep, 2017 | 
+INTERNSHIP
+| S.NO | ROLL NUMBER | NAME OF THE STUDENT | NAME OF THE ORGANIZATION | 
+| 1 | 157Z1A0101 | AKARAM SANDEEP | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 2 | 157Z1A0103 | BERLA VINEEL BABU | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 3 | 157Z1A0104 | B VINAY KUMAR REDDY | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 4 | 157Z1A0110 | D SAILAXMIPRASANNA | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 5 | 157Z1A0111 | D RAMYA KRISHNA | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 6 | 157Z1A0112 | G UDAY KUMAR | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 7 | 157Z1A0115 | GUGULOTHU CHANDAR | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 8 | 157Z1A0123 | KALLEM NARESH | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 9 | 157Z1A0124 | KATTA RAJU | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 10 | 157Z1A0125 | K SAI HARISH | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 11 | 157Z1A0127 | MADURI SWAPNA | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 12 | 157Z1A0135 | PASHYA NAVEEN REDDY | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 13 | 157Z1A0137 | PERUMANDLA AMULYA | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 14 | 157Z1A0138 | S DILIP KUMAR | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 15 | 157Z1A0139 | S SHARATH KUMAR | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 16 | 157Z1A0146 | TELU SHASHIKUMAR | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 17 | 157Z1A0148 | THOTA VINOD | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 18 | 157Z1A0149 | THOTAPALLI SRIKANTH | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 19 | 157Z1A0151 | VANKUDOTU SAI SWARAJ | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 20 | 157Z1A0153 | YENUGULA SANTHOSH | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 21 | 157Z5A0102 | B PRASANTH YADAV | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 22 | 167Z5A0101 | B SAI VIKAS | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 23 | 167Z5A0102 | B SHIVA ADITHYA | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 24 | 167Z5A0104 | K RAJENDER REDDY | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 25 | 167Z5A0105 | M PRASHANTH | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 26 | 167Z5A0106 | N NIKHIL REDDY | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 27 | 167Z5A0107 | P PARSHURAMULU | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 28 | 167Z5A0108 | P ARPANA | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 29 | 167Z5A0109 | R VENKANNA | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+| 30 | 167Z5A0110 | S SRINIVAS | SMART INFRASTRUCTURAL ENGG SERVICES TRUST, KHAIRATHABAD, HYD | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Name of the Event | Name of Host Institution | Prize details | Date(s) | |
+|---|---|---|---|---|---|---|---|
+| 1 | 137Z1A0101 | Afreen Haq | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 2 | 137Z1A0115 | Bingi Vani | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 3 | 137Z1A0104 | Alwala Priyanka | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 4 | 137Z1A0111 | Banothu Kiran Babu Nayak | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 5 | 137Z1A0117 | Dingary Ujwal Kumar | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 6 | 137Z1A0120 | Junaid Bin Ali | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 7 | 137Z1A0108 | Avula Sai Kiran | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 8 | 137Z1A0130 | Manchala Prashanth | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 9 | 137Z1A0136 | Munelli Harinadha Reddy | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 10 | 137Z1A0141 | Pilli Tejaswini | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 11 | 137Z1A0155 | Velma Vivek Reddy | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 12 | 157Z1A0135 | Pashya Naveen Reddy | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 13 | 157Z1A0105 | Bodanapu Kiran | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 14 | 157Z1A0130 | Mohammed Aadil Nawaz | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 15 | 157Z1A0127 | Maduri Swapna | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 16 | 167Z5A0108 | Polepally Arpana | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 17 | 157Z5A0108 | Varikuppala Bhupal | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 18 | 167Z5A0110 | Sriramoju Srinivas | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 19 | 157Z1A0125 | Kurumaddali Sai Harish | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 20 | 147Z5A0101 | Bojja Bhavani | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 21 | 137Z1A0148 | G Shravani | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 22 | 157Z1A0141 | Sikilambatla Vinod Kumar | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 23 | 157Z5A0103 | Banoth Naresh | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 24 | 157Z1A0111 | Devarai Ramya Krishna | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 25 | 157Z1A0137 | Perumandla Amulya | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 26 | 167Z5A0104 | K Rajendar Reddy | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 27 | 157Z1A0144 | Taaduri Sunil | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 28 | 167Z5A0112 | Yengandula Rajesh | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 29 | 167Z5A0106 | Nareddy Nikhil Reddy | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 30 | 157Z1A0108 | Chinthakindi Arun | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 31 | 157Z1A0133 | Padakanti Premchary | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 32 | 157Z1A0106 | Chakrala Sairakesh | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 33 | 147Z5A0105 | Bunni Pranaya | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 34 | 137Z1A0105 | Arroju Chaitanya Naresh | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 35 | 157Z5A0101 | A sukanya | paper presentation | NNRESGI | Participated | 6th & 7th Jan, 2K17 | |
+| 36 | 157Z1A0123 | K Naresh | Kabaddi | CVSR | Participated | 9th Dec, 2016 | |
+| 37 | 157Z1A0144 | T Sunil | Volley Ball | CVSR | Participated | 9th Dec, 2016 | |
+| 38 | 157Z1A0123 | K Naresh | Kabaddi | HITAM | Participated | 10th Aug, 2016 | |
+| 39 | 157Z1A0144 | T Sunil | Volley Ball | HITAM | Participated | 10th Aug, 2016 | |
+| 40 | 157Z1A0151 | V. Sai Swaraj | Cricket | Student olymic Association, Harayana | Participated | 9th Mar, 2015 | |
+| 41 | 137Z1A0157 | Y. Shiva Kumar | Cricket | Student olymic Association, Harayana | Participated | 9th Feb, 2015 | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Name of the Event | Name of Host Institution | Prize details | Date(s) | |
+|---|---|---|---|---|---|---|---|
+| 1 | 127Z1A0108 | B Jeevan kumar goud | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 2 | 127Z1A0121 | G vishwanath | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 3 | 127Z1A0123 | Jai jitendra parekh | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 4 | 127Z1A0126 | K kiran kumar | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 5 | 127Z1A0132 | K ratnakar reddy | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 6 | 127Z1A0135 | Maduri harish | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 7 | 127Z1A0139 | Mukesh kumar p | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 8 | 127Z1A0140 | M prashanth | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 9 | 127Z1A0143 | Navya v | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 10 | 127Z1A0145 | P sowmya | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 11 | 127Z1A0146 | P shivacharan | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 12 | 127Z1A0147 | P neharika | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 13 | 127Z1A0151 | T laxminarsaiah | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 14 | 127Z1A0152 | T satwika | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 15 | 127Z1A0153 | T vinod reddy | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 16 | 127Z1A0154 | U prashanthkumar | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 17 | 137Z1A0104 | A. Priyanka | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 18 | 137Z1A0117 | D .ujwal | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 19 | 137Z1A0125 | K.Rohit yadav | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 20 | 137Z1A0128 | M goutham | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 21 | 137Z1A0141 | P tejaswini | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 22 | 137Z1A0148 | G shravani | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 23 | 137Z1A0130 | M prashanth | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 24 | 137Z1A0115 | Bingi vani | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 25 | 137Z1A0111 | B.kiran babu | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 26 | 137Z1A0154 | V vinay reddy | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 27 | 147Z51A0101 | B.bhavani | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 28 | 147Z51A0105 | B pranaya | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 29 | 147Z51A0102 | E sai charan | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 30 | 157Z5A0101 | A sukanya | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 31 | 157Z5A0103 | Banoth naresh | paper presentation | NNRESGI | Participated | 8th & 9th Jan, 2016 | |
+| 32 | 137Z1A0123 | K.Vinith Reddy | Poster Presentation | SNIST | Participated | 7th Aug, 2015 | |
+| 33 | 127Z1A0132 | K.Ratnakar Reddy | Poster Presentation | SNIST | Participated | 7th Aug, 2015 | |
+| 34 | 127Z1A0132 | K.Ratnakar Reddy | Paper Presesntation | SNIST | Participated | 7th Aug, 2015 | |
+| 35 | 127Z1A0123 | Jai Jitendra Parekh | Poster Presentation | SNIST | Participated | 7th Aug, 2015 | |
+| 36 | 127Z1A0123 | Jai Jitendra Parekh | Paper Presesntation | SNIST | Participated | 7th Aug, 2015 | |
+| 37 | 127Z1A0132 | K.Ratnakar Reddy | Poster Presentation | Sreyas Engg College | Participated | 6th Aug, 2015 | |
+| 38 | 127Z1A0132 | K.Ratnakar Reddy | Paper Presesntation | Sreyas Engg College | Participated | 6th Aug, 2015 | |
+| 39 | 127Z1A0123 | Jai Jitendra Parekh | Poster Presentation | Sreyas Engg College | Participated | 6th Aug, 2015 | |
+| 40 | 127Z1A0123 | Jai Jitendra Parekh | Paper Presesntation | Sreyas Engg College | Participated | 6th Aug, 2015 | |
+| 41 | 157Z1AO153 | Y Santosh | Archery | Punjabi University, Patiyala | Participated | 2nd May, 2015 | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Name of the Event | Name of Host Institution | Prize details | Date(s) | |
+|---|---|---|---|---|---|---|---|
+| 1 | 127Z1A0120 | D. Nagarjuna | Kabaddi | University Level | Participated | 1st Apr, 2015 | |
+| 2 | 137Z1A0117 | D. Ujwal | Kabaddi | University Level | Participated | 1st Apr, 2015 | |
+| 3 | 137Z1A0136 | M. Harinath | Kabaddi | University Level | Participated | 1st Apr, 2015 | |
+| 4 | 127Z1A0123 | Jai Jitendra Parekh | Paper Presesntation | KPRIT | Participated | 31st Mar, 2015 | |
+| 5 | 127Z1A0132 | K.Ratnakar Reddy | Paper Presesntation | KPRIT | Participated | 31st Mar, 2015 | |
+| 6 | 137Z1A0123 | K.Vinith Reddy | Postal Presentation | KPRIT | Participated | 30th Mar, 2015 | |
+| 7 | 137Z1A0123 | K.Vinith Reddy | Postal Presentation | HITAM | Participated | 30th Mar, 2015 | |
+| 8 | 127Z1A0132 | K.Ratnakar Reddy | Poster Presentation | KPRIT | Participated | 30th Mar, 2015 | |
+| 9 | 127Z1A0123 | Jai Jitendra Parekh | Poster Presentation | KPRIT | Participated | 30th Mar, 2015 | |
+| 10 | 137Z1A0123 | K.Vinith Reddy | paper presentation | Bharath Group of Institutions | Participated | 13th Mar, 2015 | |
+| 11 | 117Z1A0115 | ISLAVATH BALAKRISHNA | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 12 | 117Z1A0107 | BEEMIDI MADHU SUDAN REDDY | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 13 | 117Z1A0111 | ESLAVATH RAJU | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 14 | 117Z1A0104 | B. VINOD | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 15 | 117Z1A0109 | CHALLLA PRADEEP | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 16 | 117Z1A0106 | BATHULA NARAHARI | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 17 | 117Z1A0121 | NUNAVATH GOPAL | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 18 | 117Z1A0123 | NAGAPURI SHIVA KUMAR | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 19 | 117Z1A0105 | B. SOWMYA PRASANNA | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 20 | 117Z1A0103 | B. BRAMHANANDA REDDY | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 21 | 117Z1A0107 | BEEMIDI MADHU SUDAN REDDY | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 22 | 117Z1A0115 | ISLAVATH BALAKRISHNA | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 23 | 117Z1A0111 | ESLAVATH RAJU | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 24 | 127Z1A0108 | B JEEVAN KUMAR GOUD | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 25 | 127Z1A0135 | Maduri harish | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 26 | 127Z1A0143 | Navya v | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 27 | 127Z1A0152 | T SATWIKA | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 28 | 127Z1A0145 | P.SOWMYA | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 29 | 127Z1A0147 | P.NEHARIKA | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 30 | 127Z1A0152 | T.SATWIKA | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 31 | 127Z1A0116 | D PRUTHVI RAJ | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 32 | 127Z1A0126 | KANALA KIRAN KUMAR | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 33 | 137Z1A0154 | V VINAY REDDY | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 34 | 147Z51A0101 | B.bhavani | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 35 | 137Z1A0141 | P TEJASWINI | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 36 | 137Z1A0115 | Bingi vani | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 37 | 137Z1A0104 | A. PRIYANKA | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 38 | 137Z1A0120 | JUNAID BIN ALI | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 39 | 137Z1A0119 | JATOTH PAVANKUMAR | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 40 | 137Z1A0108 | AVULA SAI KIRAN | paper presentation | NNRESGI | Participated | 26th & 27th Feb, 2015 | |
+| 41 | 137Z1A0123 | K.Vinith Reddy | 200 m Running | Secunderabad | Participated | 13th Jan, 2015 | |
+| 42 | 137Z1A0123 | K.Vinith Reddy | 100m Running | Secunderabad | Participated | 13th Jan, 2015 | 
+| S.No | Roll. No. | Name of the student | Year | Name of the Program | Host Institution | Prize Details | Date(s) | 
+|---|---|---|---|---|---|---|---|
+| 1 | 127Z1A0132 | K.Ratnakar Reddy | II | Poster Presentation | Sreyas Engg College | Participated | 16th Aug, 2014 | 
+| 2 | 127Z1A0123 | Jai Jitendra Parekh | II | Poster Presentation | Sreyas Engg College | Participated | 16th Aug, 2014 | 
+| 3 | 127Z1A0120 | D. Nagarjuna | II | Kabaddi | University Level | Participated | 10th Apr, 2014 | 
+| 4 | 107Z1A0150 | Y. Kavya | IV | Volly Ball | University Level | Participated | 10th apr, 2014 | 
+| 5 | 107Z1A0147 | V Srikanth | IV | Volly Ball | JNIT | Participated | 5th Feb ,2014 | 
+Sports
+| S.No | Roll. No. | Name of the student | Year | Name of the Program | Host Institution | Prize Details | Date(s) | 
+|---|---|---|---|---|---|---|---|
+| 1 | L Mahesh | III | Kabaddi | Madras University | Participated | 2nd May, 2013 | |
+| 2 | 107Z1A0150 | Y. Kavya | III | Volly Ball | University Level | Participated | 5th Mar, 2013 | 
+| 3 | 107Z1A0147 | V Srikanth | III | Volly Ball | JNIT | Participated | 28th Feb ,2013 | 
+| 4 | J. Bhavani | III | Volly Ball | University Level | Participated | 5th feb, 2013 | |
+| 5 | 107Z1A0138 | P. Vooha | III | Volly Ball | University Level | Participated | 5th Jan,2013 | 
+| 6 | 107Z1A0101 | A Shashank | III | Kick Boxing | Delhi kickboxing association | Participated | 20th May,2012 | 
+| 7 | 107Z1A0102 | A Shashank | III | Kick Boxing | Vishakapatnam | Participated | 5th May,2012 |

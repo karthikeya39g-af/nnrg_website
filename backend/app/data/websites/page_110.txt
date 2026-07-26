@@ -1,0 +1,11 @@
+ALUMNI ACCOUNT DETAILS
+| Account Number | 33172010003339 | 
+| Account Name | ALUMNI ASSN NNRGI | 
+| Account Type | SAVINGS BANK METRO URBAN | 
+| Branch | CANARA BANK, NARAPALLY | 
+| IFCS Code | CNRB0013317 | 
+| Account Number | 33172010003339 | 
+| Account Name | ALUMNI ASSN NNRGI | 
+| Account Type | SAVINGS BANK METRO URBAN | 
+| Branch | CANARA BANK, NARAPALLY | 
+| IFCS Code | CNRB0013317 |

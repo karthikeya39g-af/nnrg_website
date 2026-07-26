@@ -1,0 +1,118 @@
+{
+    "id": 47,
+    "url": "https://nnrg.edu.in/cselabs.php",
+    "title": "CSE Dept Laboratories",
+    "headings": [
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER I / I"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER I / II"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER III"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER IV"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER V"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER VI"
+        },
+        {
+            "level": "H3",
+            "text": "COMPUTER CENTER VII"
+        }
+    ],
+    "content": "ABOUT DEPARTMENT\nVISION, MISSION & PEOs\nPOs & PSOs\nBOARD OF STUDIES\nCOURSE STRUCTURE\nCOURSE OUTCOMES\nPOs & PSOs ATTAINMENT\nDEPARTMENT HEAD PROFILE\nDEPARTMENT FACULTY\nDEPARTMENT LABS\nDEPARTMENT ACTIVITIES\nFACULTY ACHIEVEMENTS\nSTUDENTS ACHIEVEMENTS\nSTUDENT ACADEMIC PERFORMANCE\nFEEDBACK\nFAQ'S\nCOMPUTER CENTER I / I\nName of the Laboratory\nWeb Technologies & Linux Programming\nNumber of systems\n30\nSystems configuration\nHP DX G2\nIntel Core I3 - 9100/9\nth\nGen\n4GB DDR4\n1TB Hard Disk\nHP 18.5” LED Monitor\nHP Keyboard\nHP Optical Mouse\nCOMPUTER CENTER I / II\nIT Workshop & Software Engineering\nCOMPUTER CENTER III\nComputer Networks & Cryptography and Network Security\n60\nHP 4000 SFF Desktop\nIntel Core2 Duo 2.93GHZ Processor\n2GB DDR3\n500 GB Hard Disk\nCOMPUTER CENTER IV\nResearch and Development\nHP 280 G3(LHM24AV)\nCore i5 7500/ 7 th Generation\n4GB DDR4,\n1 TB Hard Disk\n21.5” LED Monitor\nCOMPUTER CENTER V\nObject Oriented Programming through Java,\nDatabase Management Systems &\nDesign and Analysis of Algorithms\nLenovo ThinkCentre\nIntel Dual Core 2.90GHZ Processor\nLenovo 18.5” LED Monitor\nLenovo Keyboard\nLenovo Optical Mouse\nCOMPUTER CENTER VI\nData Structures through C++,\nOperating Systems &\nData Warehousing and mining\n32\nHP Dx 2400 Desktop\nIntel Dual Core 2 duo 2.8GHZ Processor\n2GB DDR2\n160 GB Hard Disk\nHP 18.5” LCD Monitor\nCOMPUTER CENTER VII\nAdvanced Algorithms & Internet Technologies and Services\n28\n8GB DDR4\n2GB Graphic Card",
+    "links": [
+        {
+            "text": "ABOUT DEPARTMENT",
+            "url": "https://nnrg.edu.in/computer-science-and-engineering.php"
+        },
+        {
+            "text": "VISION, MISSION & PEOs",
+            "url": "https://nnrg.edu.in/cse-vision-mission.php"
+        },
+        {
+            "text": "POs & PSOs",
+            "url": "https://nnrg.edu.in/cse_po_pso.php"
+        },
+        {
+            "text": "BOARD OF STUDIES",
+            "url": "https://nnrg.edu.in/csebos.php"
+        },
+        {
+            "text": "COURSE STRUCTURE",
+            "url": "https://nnrg.edu.in/csesyllabus.php"
+        },
+        {
+            "text": "COURSE OUTCOMES",
+            "url": "https://nnrg.edu.in/PDF\\CO\\cse\\cse_cos.pdf"
+        },
+        {
+            "text": "POs & PSOs ATTAINMENT",
+            "url": "https://nnrg.edu.in/PDF\\CSEPOsPSOsAttainment.pdf"
+        },
+        {
+            "text": "DEPARTMENT HEAD PROFILE",
+            "url": "https://nnrg.edu.in/cseheadprofile.php"
+        },
+        {
+            "text": "DEPARTMENT FACULTY",
+            "url": "https://nnrg.edu.in/csestaff.php"
+        },
+        {
+            "text": "DEPARTMENT LABS",
+            "url": "https://nnrg.edu.in/cselabs.php"
+        },
+        {
+            "text": "DEPARTMENT ACTIVITIES",
+            "url": "https://nnrg.edu.in/cseevents.php"
+        },
+        {
+            "text": "FACULTY ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/csefacultyachievement.php"
+        },
+        {
+            "text": "STUDENTS ACHIEVEMENTS",
+            "url": "https://nnrg.edu.in/csestudentachievements.php"
+        },
+        {
+            "text": "STUDENT ACADEMIC PERFORMANCE",
+            "url": "https://nnrg.edu.in/spr/"
+        },
+        {
+            "text": "FEEDBACK",
+            "url": "https://nnrg.edu.in/csefd.php"
+        },
+        {
+            "text": "FAQ'S",
+            "url": "https://nnrg.edu.in/faq.php"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/cselabs.php",
+        "domain": "nnrg.edu.in",
+        "title": "CSE Dept Laboratories",
+        "word_count": 227,
+        "character_count": 1427,
+        "reading_time_minutes": 2,
+        "heading_count": 7,
+        "link_count": 16,
+        "department": "Computer Science",
+        "category": "Departments",
+        "language": "en",
+        "crawled_at": "2026-07-18T19:36:57.954580"
+    },
+    "checksum": "39a45c1b1dce22fdbf08db0a6fcda45dd0059f0f9a08421b8c8aebd92f685ab5",
+    "saved_at": "2026-07-18T19:36:57.954650"
+}

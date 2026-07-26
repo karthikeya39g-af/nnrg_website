@@ -1,0 +1,44 @@
+BOARD OF STUDIES - PHYSICS
+| S.No. | Name | Designation | Position | 
+| 1 | Dr. E Chandra Shekar | HOD, H&S, NNRG, Hyderabad | Head of the Department | 
+| 2 | Dr. Suresh Sripada | Assistant Professor, JNTUHCEJ | JNTUH Nominee | 
+| 3 | Dr. Md. Shareefuddin | Professor, Department of Physics, University College of Science, Osmania University, Hyderabad | Academic Council Nominee | 
+| 4 | Dr. D. Sreenivasu | Associate Professor, Department of Physics, University College of Science, Osmania University, Hyderabad | Academic Council Nominee | 
+| 5 | Dr.Y. Purushotham | Scientist-D, CMET, Hyderabad | Industry Nominee | 
+| 6 | Dr. B. Nagalakshmi | Associate Professor, NNRG | Internal Member | 
+| 7 | Dr. Rasmita Sahoo | Associate Professor, NNRG | Internal Member | 
+| 8 | Dr. D.V. Acharyulu | Associate Professor, NNRG | Internal Member | 
+| 9 | Ms. T. Josephine | Assistant Professor, NNRG | Internal Member | 
+| 10 | Mr. K.Venkateswara Rao | Assistant Professor, NNRG | Internal Member | 
+BOARD OF STUDIES - CHEMISTRY
+| S.No. | Name | Designation | Position | 
+| 1 | Dr. E. Chandra Shekar, | HOD,H&S,NNRG, Hyderabad | Head of the Department | 
+| 2 | Dr. K. Vidya | Associate Professor of Chemistry, JNTUH UCESTH | JNTUH Nominee | 
+| 3 | Dr.B.Yadagiri | Professor of Chemistry,Osmania University | Academic Council Nominee | 
+| 4 | Dr. P. Muralidhar Reddy | Assistant Professor of Chemistry,Osmania University | Academic Council Nominee | 
+| 5 | Dr. A. Venugopal | Chief Scientist,IICT | Industry Nominee | 
+| 6 | Dr. Rashmi Trivedi | Associate Professor,NNRG | Internal Member | 
+| 7 | Dr. P. Sudha | Associate Professor,NNRG | Internal Member | 
+| 8 | Dr. V. Nagaveni | Associate Professor,NNRG | Internal Member | 
+| 9 | Dr. Ch. Swathi | Assistant Professor,NNRG | Internal Member | 
+BOARD OF STUDIES - MATHEMATICS
+| S.No. | Name | Designation | Position | 
+| 1 | Dr. E Chandra Shekar | HOD, H&S, NNRG, Hyderabad | Head of the Department | 
+| 2 | Dr. M. N. Raja Shekar | Professor of Mathematics, JNTU, Hyderabad | JNTUH Nominee | 
+| 3 | Dr. B. Krishna Reddy | Professor, Department of Mathematics, University College of Science, Osmania University, Hyderabad | Academic Council Nominee | 
+| 4 | Dr.Abdul Majeed | Professor,Muffakham Jah College of Engineering &Technology,Hyderabad | Academic Council Nominee | 
+| 5 | Dr. K. Sasank Mouli | Sr. Associate II, Infrastructure Specialist,IBM-kyndryl, Hyderabad | Industry Nominee | 
+| 6 | Dr. Y.V. Sitavani | Assistant Professor, NNRG | Internal Member | 
+| 7 | Mr. SK. Baba Naseeruddin | Associate Professor, NNRG | Internal Member | 
+| 8 | Mr. M. Sateesh Kumar Reddy | Assistant Professor, NNRG | Internal Member | 
+| 9 | Mrs. K. Varalaxmi | Assistant Professor, NNRG | Internal Member | 
+BOARD OF STUDIES - ENGLISH
+| S.No. | Name | Designation | Position | 
+| 1 | Dr. E Chandra Shekar | HOD, H&S, NNRG, Hyderabad | Head of the Department | 
+| 2 | Dr. V. Parvathi | Professor of English, JNTUH | JNTUH Nominee | 
+| 3 | Dr. M. Udaya | Associate Professor of English, EFLU, Hyderabad | Academic Council Nominee | 
+| 4 | Dr. Govindaiah Godavarthi | Department of English, MANUU, Hyderabad | Academic Council Nominee | 
+| 5 | Mrs. Jasmine Damani | Senior Marketing Communications Administration, Conduent, Hyderabad, Telangana | Industry Nominee | 
+| 6 | Dr. I. Sirisha | Associate Professor, NNRG | Internal Member | 
+| 7 | Ms. Jisha Cletus Joseph | Assistant Professor, NNRG | Internal Member | 
+| 8 | Ms. Y Rajya Laxmi | Assistant Professor, NNRG | Internal Member |

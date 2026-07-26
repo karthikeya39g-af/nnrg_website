@@ -1,0 +1,939 @@
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Publication Date | Application No | Status | 
+| 1 | Jisha Cletus Joseph | AI-Powered Platform for Personalized English Language Learning and Proficiency Assessment | 202541065173 A | 07-11-2025 | Published | 
+| 2 | Jisha Cletus Joseph | System and Method for Utilizing English Songs to Teach Phonetics for Language Acquisition | 202541080292 A | 09-05-2025 | Published | 
+| 3 | Mr M Shankar | Multi-band rf power amplifier with dynamic gain control for high-fidelity signal transmission | 2.02611E+11 | 29-05-2026 | Published | 
+| 4 | Dr.Rashmi Trivedi | SYNTHESIS OF GOLD NANOPARTICLES FOR PH SENSING APPLICATIONS | 202541078884 A | 29-08-2025 | PUBLISHED | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr.D.V.Acharyulu | NiCd-bimetallic MOF as a bifunctional electrocatalyst for efficient alkaline water splitting | Journal of alloys and Compounds | 1893-4669 | 28-06-2026 | 
+| 2 | Swathi Chirra | one-pot synthesis and biological evaluation of (1,2,3)triazolo (1'5':1,5)pyrrolo (3,4-d) pyrimidines | Russian journal of bio-organic chemistry | ISSN:1068-1620 | Dec-25 | 
+| 3 | Dr M.Sudha | Development of Novel Indole-1,3,4-Oxadiazole Hybrids Targeting EGFR in Lung Cancer: Synthesis, Anticancer Evaluation,and Computational Study | Russian Journal of Organic Chemistry, | 1070-4280 | April 2, 2025 | 
+| 4 | Dr M.Sudha | Cd-doped ZnO nanostructures: Structural, optical properties with efficient photocatalytic performance | Ceramics International | 1873-3956 | April, 2026 | 
+| 5 | Dr. I.Sirisha | The Relatable Stories of Chetan Bhagat: A Significant Impact on Young Indians | International Journal of Research | ISSN NO. 2236-6124 | May-25 | 
+| 6 | Dr. I.Sirisha | The Helplessness of Love amid the AIDS Crisis: Louis and Prior's Fractured Bond in Tony Kushner's Angels in America | Scope (SCOPUS INDEXED) | - | Mar-26 | 
+| 7 | Dr.K.Swathi | Extending battery life and reducing charging costs in electric vehicles through converter selection for on-board chargers | International Journal of Applied Power Engineering. | 1876-1100 | Mar-26 | 
+| 8 | T Josephine | Design and evaluation of TiO2 enhanced phosphate glasses for dual functionality: photonic applications and radiation safety | Physica B: Condenced Matter | 0921-4526 | 28-Aug-25 | 
+| 9 | Dr M.Sudha | Synergetic Effect of Fe Decorated Mn2O3 Support in Application of Aerobic Benzyl Alcohol Oxidation Reaction | Catalysis Surveys from Asia | 1571-1013 | Jul-25 | 
+| 10 | Dr M.Sudha | Synthesis of Novel 14-ethyl-14H Dibenzo[A,J]Xanthine &3-ethyl-2-methyl-1-(2-methyl naphthalen-1-yl)-2,3-dihydro-1H-benzo[F]Chromene | Rasayan Journal of Chemistry | 0974-1496 | Jul-25 | 
+| 11 | Dr M.Sudha | Design, synthesis, and In silico studies of novel benzimidazole, benzoxazole,and benzothiazole analogues as EGFR-targeting anticancer agents against breast cancer | Biochemical and Biophysical Research Communications | 0006-291X | Sep-25 | 
+| 12 | SK.Baba Naseeruddin | A Study of Selective English Language Lab Activities Towards Honing Softskills by using analytical hierarchy method | boletim da sociedade paranaense de mathematica | 0037 8712 | 25-Nov | 
+| 13 | Dr.Rashmi Trivedi | construction of N-5TRIFLUOROMETHYLE-1Z-IODOZOLE-3-YL ACETAMIDE DERIVATIVES:THEIR ANTICANCER ACTIVITIES AND MOLECULAR DOCKING INTERACTIONS | Rusian journal of chemistry | 1070-3632 | 01-Dec-25 | 
+| 14 | Dr.Rashmi Trivedi | Green Light Luminescence Study of Ce/Ho Doped GdPO4 Nanomaterials Synthesized by Solid State Technique Using Ethylene Glycol (EG) | AIP Conference . Proceedings. | 3361, 030022 (2025) | 12-Nov-25 | 
+Book Chapters
+| S.No | Name of the Faculty | Title of the Book | Publisher | ISBN | |
+| 0 | Dr K Swathi | Energy Storage Systmes and Power Electronics Integration | SCICRAFTHUB INTERNATIONAL PUBLICATIONS | 978-81-686703-7-2 | Jun-26 | 
+| 1 | Mr M Shankar | Energy Storage Systmes and Power Electronics Integration | SCICRAFTHUB INTERNATIONAL PUBLICATIONS | 978-81-686703-7-2 | Jun-26 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | Date | |
+| 1 | Anuradha Vemuri | Integrating Deep Learning and Natural language processing to enhance spoen english proficiency among EFL students n higher education | International conference on ICCMC - | 979-8-3315-1212-5 | 04-Sep-25 | 
+| 2 | Mr G Sandeep Rao | SCADA With Remote Monitoring System Using GSM Technology | ICICNIS-2025 | 979-8-3315-1520-1 | 15-17 DEC 2025 | 
+| 3 | Mr G Sandeep Rao | Ultra-Gain single- inductor Boost DC-DC Conveter | ECCE-Asia | 1876-1100 | 11-14 MAY 2026 | 
+| 4 | Dr.K.Sridhar | Risk assessment through goal programming for diagnostic equipment supply chains integrated with product management. | International conference on Applications of Mathematics in Modern science & Technology(ICAMST-2026) | 2175-1188 | 20-21FEB-2026 | 
+| 5 | N Balamurugan | Hybrid CNN-RNN Framework for Extracting Structural and Thematic Patterns in English Literature | 2nd Asia Pacific Conference on Innovation in Technology (APCIT-2025) | 19 -20, September 2025. | |
+| 6 | N Balamurugan | Solar Quest: Innovate to capture more sunlight and boost energy. | 8h International Conference on Applied Sciences, Engineering, Technology and Management (ICASETM-2025) -IFERP Academy | 21-24 August, 2025 | |
+| 7 | Anuradha Vemuri | Integrating Deep Learning and Natural language processing to enhance spoen english proficiency among EFL students n higher education | International conference on ICCMC | 979-8-3315-1212-5 | 04-Sep-25 | 
+| 8 | Dr Rashmi Trivedi | Saturday Lecture Series: Held in Online Mode | International Workshop on Energy, Environment and Sustainability | 979-8-3315-6587-9 | 19 April - 31 May 2025 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr. K. Nithya | Reimagining Literary Studies through the Blue Humanities and Eco-Critical Perspectives | Jaipur National University | 20/04/2026 to 25/04/2026 | 
+| 2 | Dr. K. Nithya | Teaching and Research Beyond Boundaries | Govindammal Aditanar College for Women, Tiruchendur, TN. | 01/06/2026 to 05/06/2026 | 
+| 3 | Y. Rajya Laxmi | Reimagining Literary Studies through the Blue Humanities and Eco-Critical Perspectives | Jaipur National University | 20/04/2026 to 25/04/2026 | 
+| 4 | Y. Rajya Laxmi | Teaching and Research Beyond Boundaries | Govindammal Aditanar College for Women, Tiruchendur, TN. | 01/06/2026 to 05/06/2026 | 
+| 5 | Jisha Cletus Joseph | Reimagining Literary Studies through the Blue Humanities and Eco-Critical Perspectives | Jaipur National University | 20/04/2026 to 25/04/2026 | 
+| 6 | Jisha Cletus Joseph | Teaching and Research Beyond Boundaries | Govindammal Aditanar College for Women, Tiruchendur, TN. | 01/06/2026 to 05/06/2026 | 
+| 7 | K.Venkateswararao | Ethics in Engineering Practice | IIT, Madras | Feb-April 2026 | 
+| 8 | Mrs. Neela Kalyani | Teaching and Research Beyond Boundaries | Govindammal Aditanar College for Women, Tiruchendur | 01/06/2026 to 05/06/2026 | 
+| 9 | Mrs. Neela Kalyani | Reimagining Literary Studies through the Blue Humanities and Eco-Critical Perspectives | Jaipur National University | 20/04/2026 to 25/04/2026 | 
+| 10 | Swathi Chirra | Advanced Transition Metal Chemistry | IIT Madras | 01/07/2025 to 01/10/2025 | 
+| 11 | Swathi Chirra | Advances in Hydrogen Fuel Cell | AICTE Training And Learning (ATAL) Academy | 18/08/2025 to23/08/2025. | 
+| 12 | Dr. Rasmita Sahoo | Quantum Computing and its applications in recent domains | South Asian University | 01/09/2025 to 06/09/2025 | 
+| 13 | Dr. Rasmita Sahoo | NEP 2020 Orientation &Sensitization Programme - 29 | UGC Malaviya Mission Teacher Training Centre, Jawaharlal Nehru Technological University Hyderabad | 04 July 2025 to 14July 2025 | 
+| 14 | Dr. Rasmita Sahoo | Education for Sustainable Development | IIT, Madras | Jan-April 2026 | 
+| 15 | Dr. Rasmita Sahoo | AI DRIVEN SEMICONDUCTOR FOR HEALTHCARE, LOT AND EDGE COMPUTING | NIT Warangal | 15th JUNE- 25th JUNE, 2026 | 
+| 16 | Y. Rajya Laxmi | NEP 2020 Orientation &Sensitization Programme - 30 | UGC Malaviya Mission Teacher Training Centre, Jawaharlal Nehru Technological University Hyderabad | 22/07/2025-31/07/2025 | 
+| 17 | Jisha Cletus Joseph | NEP 2020 Orientation &Sensitization Programme - 30 | UGC Malaviya Mission Teacher Training Centre, Jawaharlal Nehru Technological University Hyderabad | 22/07/2025-31/07/2026 | 
+| 18 | Y. Rajya Laxmi | Ethics and values in professional practice towards building an ethical culture across sectors | AICTE Training and Learning (ATAL) Academy & MAHARISHI MARKANDESHWAR INSTITUTE OF MANAGEMENT | 25 - 30 August 2025. | 
+| 19 | Jisha Cletus Joseph | Ethics and values in professional practice towards building an ethical culture across sectors | AICTE Training and Learning (ATAL) Academy & MAHARISHI MARKANDESHWAR INSTITUTE OF MANAGEMENT | 26 - 30 August 2025. | 
+| 20 | Dr.I.Sirisha | Teaching and Research Beyond Boundaries | Govindammal Aditinar College For Women, Tiruchendur | 01/06/2026 to 05/06/2026 | 
+| 21 | Dr.I.Sirisha | Reimagining literary studies through the blue Humanities and Eco Critical Perspectives | Jaipur National University | 20/04/2026 to 25/04/2026 | 
+| 22 | Anuradha Vemuri | converging Teaching,Technology,& Reasearch:A Road map for English Faculty | Vardhaman College of Engineering | 5-11-January 2026 | 
+| 23 | Anuradha Vemuri | Augmented Reality and virtual Reality | CVR College of Engineering | 19-24-January 2026 | 
+| 24 | Jisha Cletus Joseph | AI-Integrated English Classroom: A Transition to Digital Literacy | Anurag University | 16-20 June 2026 | 
+| 25 | Mrs. Neela Kalyani | AI-Integrated English Classroom: A Transition to Digital Literacy | Anurag University | 16-20 June 2026 | 
+| 26 | Mr M Shankar | Driving the Future: Sustainable Mobility through Electric Vehicle Technologies and MATLAB Simulations | SHRI VISHWAKARMA SKILL UNIVERSITY | 08/12/2025 to 13/12/2025 | 
+| 27 | Mr M Shankar | Role of Power Electronics in Sustainable Transportation Systems | VNR VIGNANA JYOTHI INSTITUTE OF ENGINEERING & TECHNOLOGY | 02/02/2026 to 07/02/2026 | 
+| 28 | Mr M Shankar | Emerging Trends and Future Prospects in Advanced Energy Conversion Technologies and Applications | VISHNU INSTITUTE OF TECHNOLOGY | 10/11/2025 to 15/11/2025 | 
+| 29 | Mr M Shankar | The role of Artificial Intelligence in Space Exploration: Vision, Opportunities and Challenges for the Defence Sector | SHADAN COLLEGE OF ENGINEERING & TECHNOLOGY | 18/09/2025 to 20/09/2025. | 
+| 30 | Mr M Shankar | Climate Responsive Design and Sustainable Energy Systems in Civil Engineering | UNIVERSITY OF VISVESVARAYA COLLEGE OF ENGINEERING | 20/10/2025 to 25/10/2025 | 
+| 31 | Mr M Shankar | Sustainable Energy and Climate Change | STANLEY COLLEGE OF ENGINEERING & TECHNOLOGY FOR WOMEN | 01/09/2025 to 06/09/2025. | 
+| 32 | Mr M Shankar | Smart Device-Driven Energy Solutions for a Sustainable and climate Resilient India | ST.PETER'S INSTITUTE OF HIGHER EDUCATION AND RESEARCH | 27/10/2025 to 01/11/2025. | 
+| 33 | Mr M Shankar | Next-Gen Communication and IoT: Advancing the Connected Future | Shadan college of Engineering and Technology | 25/08/2025 to 30/08/2025. | 
+| 34 | Mr M Shankar | Advances in Renewable Energy Technologies for Sustainable Future | S B JAIN INSTITUTE OF TECHNOLOGY, MANAGEMENT AND RESEARCH | 01/12/2025 to 06/12/2025 | 
+| 35 | Mr M Shankar | Innovations in Space and Defense: Integrating Artificial Intelligence, Cybersecurity, Advanced Materials, and Energy Solutions | R.L.JALAPPA INSTITUTE OF TECHNOLOGY | 03/11/2025 to 08/11/2025. | 
+| 36 | Mr M Shankar | Quantum Communication: Recent Progress and Future Research Direction | National Institute of Technology, Tiruchirappalli | 19/01/2026 to 24/01/2026 | 
+| 37 | Mr M Shankar | Emerging Trends in Digital Twin Technology for Hydrogen Production, Storage and Transport | KRISHNASAMY COLLEGE OF ENGINEERING & TECHNOLOGY | 15/12/2025 to 20/12/2025. | 
+| 38 | Mr M Shankar | Role of Artificial Intelligence and Machine Learning in Smart Grids | INDIAN INSTITUTE OF TECHNOLOGY PATNA | 22/09/2025 to 27/09/2025. | 
+| 39 | Mr M Shankar | Advanced Power Converter Technologies for Next-Generation Electric and Hydrogen Fuel Cell Vehicles | National Institute of Technology Manipur | 13/10/2025 to 18/10/2025. | 
+| 40 | Mr M Shankar | Clean Mobility Revolution: Electric & Hydrogen-Powered Vehicles | GODAVARI GLOBAL UNIVERSITY | 17/11/2025 to 22/11/2025. | 
+| 41 | Mr M Shankar | Advances in Hydrogen Fuel Cell Vehicles: Challenges, Research & Innovation | GEETHANJALI COLLEGE OF ENGINEERING AND TECHNOLOGY | 18/08/2025 to 23/08/2025 | 
+| 42 | Mr M Shankar | Advance Computing | University Institute of Engineering and Technology | 19/01/2026 to 24/01/2026 | 
+| 43 | Mr M Shankar | Sustainable Energy Technologies for Climate Mitigation | ECHELON INSTITUTE OF TECHNOLOGY | 09/02/2026 to 14/02/2026. | 
+| 44 | Mr M Shankar | Introduction to mrubyfor Electric Vehicle control System: A Lightweight Approach to Battery Management | Christ College of Engineering and Technology | 08/09/2025 to 13/09/2025 | 
+| 45 | Mr M Shankar | AI&ML Applications in NextGen Wireless Communications of 5G & 6G | BVRIT HYDERABAD COLLEGE OF ENGINEERING FOR WOMEN | 06/10/2025 to 11/10/2025 | 
+| 46 | Mr M Shankar | Sustainable Development through Renewable Energy Integration (SDREI) | ENGINEERING COLLEGE BIKANER | 24/11/2025 to 29/11/2025. | 
+| 47 | Mr M Shankar | AI-Powered Optimization Strategies for Sustainable Electric and Fuel Cell Vehicles | ADITYA UNIVERSITY | 21/12/2025 to 26/12/2025. | 
+| 48 | Mr M Shankar | Recent Trends in Solar Energy Conversion: From Silicon to Perovskite Photovoltaics | JAWAHAR EDUCATION SOCIETY'S A. C. PATIL COLLEGE OF ENGINEERING | 05/01/2026 to 10/01/2026. | 
+| 49 | Mr M Shankar | Electric Vehicle & Charging Station Technology for Sustainable Development | NIT Jamshedpur | 13/01/2025 to 18/01/2025. | 
+| 50 | Mr M Shankar | AI DRIVEN FULL STACKS INNOVATION: FROM MICROSERVICES TO INTELLIGENT AUTOMATION AND CLOUD SCALABILITY | SRI INDU COLLEGE OF ENGINEERING & TECHNOLOGY | 20/01/2025 to 25/01/2025 | 
+| 51 | Mr M Shankar | Emerging trends in optimal design of Electric Vehicles and Hydrogen fuel cell Vehicles for sustainable futures | SRM MADURAI COLLEGE FOR ENGINEERING & TECHNOLOGY | 27/01/2025 to 01/02/2025. | 
+| 52 | Dr K Swathi | Driving the Future: Sustainable Mobility through Electric Vehicle Technologies and MATLAB Simulations | SHRI VISHWAKARMA SKILL UNIVERSITY | 08/12/2025 to 13/12/2025 | 
+| 53 | Dr K Swathi | Role of Power Electronics in Sustainable Transportation Systems | VNR VIGNANA JYOTHI INSTITUTE OF ENGINEERING & TECHNOLOGY | 02/02/2026 to 07/02/2026 | 
+| 54 | Dr K Swathi | Emerging Trends and Future Prospects in Advanced Energy Conversion Technologies and Applications | VISHNU INSTITUTE OF TECHNOLOGY | 10/11/2025 to 15/11/2025 | 
+| 55 | Dr K Swathi | The role of Artificial Intelligence in Space Exploration: Vision, Opportunities and Challenges for the Defence Sector | SHADAN COLLEGE OF ENGINEERING & TECHNOLOGY | 18/09/2025 to 20/09/2025. | 
+| 56 | Dr K Swathi | Climate Responsive Design and Sustainable Energy Systems in Civil Engineering | UNIVERSITY OF VISVESVARAYA COLLEGE OF ENGINEERING | 20/10/2025 to 25/10/2025 | 
+| 57 | Dr K Swathi | Sustainable Energy and Climate Change | STANLEY COLLEGE OF ENGINEERING & TECHNOLOGY FOR WOMEN | 01/09/2025 to 06/09/2025. | 
+| 58 | Dr K Swathi | Smart Device-Driven Energy Solutions for a Sustainable and climate Resilient India | ST.PETER'S INSTITUTE OF HIGHER EDUCATION AND RESEARCH | 27/10/2025 to 01/11/2025. | 
+| 59 | Dr K Swathi | Next-Gen Communication and IoT: Advancing the Connected Future | Shadan college of Engineering and Technology | 25/08/2025 to 30/08/2025. | 
+| 60 | Dr K Swathi | Advances in Renewable Energy Technologies for Sustainable Future | S B JAIN INSTITUTE OF TECHNOLOGY, MANAGEMENT AND RESEARCH | 01/12/2025 to 06/12/2025 | 
+| 61 | Dr K Swathi | Innovations in Space and Defense: Integrating Artificial Intelligence, Cybersecurity, Advanced Materials, and Energy Solutions | R.L.JALAPPA INSTITUTE OF TECHNOLOGY | 03/11/2025 to 08/11/2025. | 
+| 62 | Dr K Swathi | Quantum Communication: Recent Progress and Future Research Direction | National Institute of Technology, Tiruchirappalli | 19/01/2026 to 24/01/2026 | 
+| 63 | Dr K Swathi | Emerging Trends in Digital Twin Technology for Hydrogen Production, Storage and Transport | KRISHNASAMY COLLEGE OF ENGINEERING & TECHNOLOGY | 15/12/2025 to 20/12/2025. | 
+| 64 | Dr K Swathi | Role of Artificial Intelligence and Machine Learning in Smart Grids | INDIAN INSTITUTE OF TECHNOLOGY PATNA | 22/09/2025 to 27/09/2025. | 
+| 65 | Dr K Swathi | Advanced Power Converter Technologies for Next-Generation Electric and Hydrogen Fuel Cell Vehicles | National Institute of Technology Manipur | 13/10/2025 to 18/10/2025. | 
+| 66 | Dr K Swathi | Clean Mobility Revolution: Electric & Hydrogen-Powered Vehicles | GODAVARI GLOBAL UNIVERSITY | 17/11/2025 to 22/11/2025. | 
+| 67 | Dr K Swathi | Advances in Hydrogen Fuel Cell Vehicles: Challenges, Research & Innovation | GEETHANJALI COLLEGE OF ENGINEERING AND TECHNOLOGY | 18/08/2025 to 23/08/2025 | 
+| 68 | Dr K Swathi | Advance Computing | University Institute of Engineering and Technology | 19/01/2026 to 24/01/2026 | 
+| 69 | Dr K Swathi | Sustainable Energy Technologies for Climate Mitigation | ECHELON INSTITUTE OF TECHNOLOGY | 09/02/2026 to 14/02/2026. | 
+| 70 | Dr K Swathi | Introduction to mrubyfor Electric Vehicle control System: A Lightweight Approach to Battery Management | Christ College of Engineering and Technology | 08/09/2025 to 13/09/2025 | 
+| 71 | Dr K Swathi | AI&ML Applications in NextGen Wireless Communications of 5G & 6G | BVRIT HYDERABAD COLLEGE OF ENGINEERING FOR WOMEN | 06/10/2025 to 11/10/2025 | 
+| 72 | Dr K Swathi | Sustainable Development through Renewable Energy Integration (SDREI) | ENGINEERING COLLEGE BIKANER | 24/11/2025 to 29/11/2025. | 
+| 73 | Dr K Swathi | AI-Powered Optimization Strategies for Sustainable Electric and Fuel Cell Vehicles | ADITYA UNIVERSITY | 21/12/2025 to 26/12/2025. | 
+| 74 | Dr K Swathi | Recent Trends in Solar Energy Conversion: From Silicon to Perovskite Photovoltaics | JAWAHAR EDUCATION SOCIETY'S A. C. PATIL COLLEGE OF ENGINEERING | 05/01/2026 to 10/01/2026. | 
+| 75 | Mr G Sandeep Rao | Energy storage solutions for sustainable future(UGC-MMTTC) | JNTUH | 22/9/2025 TO 29/9/2025 | 
+| 76 | Mr G Sandeep Rao | Advances in Hydrogen Fuel Cell Vehicles: Challenges, Research and Innovation (ATAL-Online) | GEETHANJALI COLLEGE OF ENGINEERING AND TECHNOLOGY | 18/8/2025 TO 23/8/2025 | 
+| 77 | Mr G Sandeep Rao | Recent Advancements in Energy Storage and Charging Technologies (ATAL-Ofline) | TEEGALA KRISHNA REDDY ENGINEERING COLLEGE, HYDERABAD | 15/9/2025 TO 20/9/2025 | 
+| 78 | Mr G Sandeep Rao | Sustainable energy and Climate change (ATAL-Online) | STANLAY COLLEGE OF ENGINEERING AND TECHNOLOGY | 1/9/2025 TO 6/9/2025 | 
+| 79 | Mr G Sandeep Rao | Programming in Java(FDP) | IIT MADRAS | JUL-OCT 2025 | 
+| 80 | Mr G Sandeep Rao | Programming, Data structures and algorithms using python(FDP) | IIT MADRAS | JUL-SEPT 2025 | 
+| 81 | Mr G Sandeep Rao | Programming in Modern C++(FDP) | IIT, KHARAGPUR | JAN-APRIL 2026 | 
+| 82 | Mrs P Saijyothi | energy stortage solutions for sustainable future | GEETHANJALI COLLEGE OF ENGINEERING AND TECHNOLOGY | 18/08/2025 to 23/08/2025 | 
+| 83 | Mrs P Saijyothi | cloud computing | NPTEL | 19/01/2026 to 3/03/2026 | 
+| 84 | K. Varalaxmi | Computational Mathematics using Python | VMTW, Hyderabad | 6/9/2026-6/13/2026 | 
+| 85 | M. Sateesh Kumar Reddy | Computational Mathematics using Python | VMTW, Hyderabad | 6/9/2026-6/13/2027 | 
+| 86 | Mr.Sk. Baba Nazeeruddin | Computational Mathematics using Python | VMTW, Hyderabad | 6/9/2026-6/13/2028 | 
+| 87 | V. Srinivas | Computational Mathematics using Python | VMTW, Hyderabad | 6/9/2026-6/13/2029 | 
+| 88 | V. Srinivas | Faculty Development Program on Computational Mathematics using Python | GCET, Hyderabad | 5/4/2026-5/8/2026 | 
+| 89 | Dr.Y.V.Sita vani | Faculty Development Program on Computational Mathematics using Python | GCET, Hyderabad | 5/4/2026-5/8/2027 | 
+| 90 | Dr.K.Sridhar | Computational Mathematics using Python | VMTW, Hyderabad | 6/9/2026-6/13/2030 | 
+| 91 | V.Archana | Computational Mathematics using Python | VMTW, Hyderabad | 6/9/2026-6/13/2031 | 
+| 92 | Dr. Thirupathi Saire | Teaching and Research Beyond Boundaries | Govindammal Aditanar College for Women, Tiruchendur, TN. | 01/06/2026 to 05/06/2026 | 
+| 93 | T Josephine | Advances in Hydrogen Fuel Cell Vehicles: Challenges, Research & Innovation (ATAL) | Geetanjali Cleege of Engineering and Technology | 18/08/2025 to 23/08/2025. | 
+| 94 | N Balamurugan | Ethics and values in professional practice towards building an ethical culture across sectors | AICTE Training and Learning (ATAL) Academy & MAHARISHI MARKANDESHWAR INSTITUTE OF MANAGEMENT | 25 - 30 August 2025. | 
+| 95 | N Balamurugan | NEP 2020 Orientation & Sensitization Programme - 30 | UGC Malaviya Mission Teacher Training Centre, Jawaharlal Nehru Technological University Hyderabad | 22 - 31 July 2025 | 
+| 96 | Dr M. Sudha | Advances in Hydrogen Fuel Cell Vehicles: Challenges, Research & Innovation(ATAL) | Geethanjali College Of Engineering and Technology | 18/08/2025 to 23/08/2025 | 
+| 97 | Dr M. Sudha | Microplastics as Emerging Pollutants: Analytical and Monitoring Perspectives(ATAL) | KPRIT College of Engineering | 22/09/2025 to 27/09/2025. | 
+| 98 | Dr M. Sudha | Advanced Transition Metal Chemistry | NPTEL | Jul-Oct 2025(12 weeks) | 
+| 99 | Dr.S.Thirupathi | NEP 2020 Orientation & Sensitization Programme - 31 | UGC Malaviya Mission Teacher Training Centre, Jawaharlal Nehru Technological University Hyderabad | 20-30 August-25 | 
+| 100 | Neela Kalyani | Ethics and values in professional practice towards building an ethical culture across sectors | AICTE Training and Learning (ATAL) Academy & MAHARISHI MARKANDESHWAR INSTITUTE OF MANAGEMENT | 25 - 30 August 2025. | 
+| 101 | Neela Kalyani | NEP 2020 Orientation & Sensitization Programme - 30 | UGC Malaviya Mission Teacher Training Centre, Jawaharlal Nehru Technological University Hyderabad | 22 - 31 July 2025 | 
+| 102 | Y.Ramani | ATAL FDP on Advances in hydrogen fuel cell | Geethanjali college of Engineering and technoloy | 18Aug to 23 Aug-2025 | 
+| 103 | Y Ramani | NPTEL on Advanced transition metal complexes | IIT, Bombay | July-october | 
+| 104 | Anuradha Vemuri | converging Teaching,Technology,& Reasearch:A Road map for English Faculty | Vardhaman College of Engineering | 5-11-January 2026 | 
+| 105 | Anuradha Vemuri | Augmented Reality and virtual Reality | CVR College of Engineering | 19-24-January 2026 | 
+| 106 | Anuradha Vemuri | Ethics and values in Professional Practice towars building in Ethical culture. | ATAL-AICTE | 25-30-August 2025 | 
+| 107 | Dr.S.Thirupathi | Ethics and values in professional practice towards building an ethical culture across sectors | AICTE Training And Learning (ATAL) Academy Faculty Development Program at Maharishi Markandeshwar Institute of Management | 25-30-August 2025 | 
+| 108 | Dr.Ch.Swathi | ATAL FDP on Advances in hydrogen fuel cell | Geethanjali college of Engineering and technoloy | 18Aug to 23 Aug-2025 | 
+| 109 | Dr.Ch.Swathi | NPTEL on Advanced transition metal complexes | IIT, Bombay | July-october | 
+| 110 | Dr.Ch.Swathi | Virtual Labs in Engineering Medicine, Science and Arts Applications | ACE engineering college | 19-Dec-25 | 
+| 111 | Dr.V.Nagaveni | ATAL FDP on Advances in hydrogen fuel cell | Geethanjali college of Engineering and technoloy | 18Aug to 23 Aug-2025 | 
+| 112 | Dr.V.Nagaveni | NPTEL on Analytical chemistry | IIT, Kharagpur | July-october | 
+| 113 | Dr.V.Nagaveni | Recent Advances in Chemistry and Materials Science" | CVR College of Engineering | 21-26 April 2025 | 
+| 114 | Dr.V.Nagaveni | Virtual Labs in Engineering Medicine, Science and Arts Applications | ACE engineering college | 19-Dec-25 | 
+| 115 | Dr.D.Vani | ATAL FDP on Advances in hydrogen fuel cell | Geethanjali college of Engineering and technoloy | 18Aug to 23 Aug-2025 | 
+| 116 | Dr.D.Vani | Virtual Labs in Engineering Medicine, Science and Arts Applications | ACE engineering college | 19-Dec-25 | 
+| 117 | Dr. K. Nithya | ATAL Faculty Development Program - Ethics and Values in Professional Practice towards Building an Ethical Culture across Sectors | Maharishi Markandeshwar Institute of Management, Haryana | 25/08/2025 to 30/08/2025 | 
+| 118 | Dr. K. Nithya | Innovative Pedagogical & Research Practices for English Language Teaching | St. Joseph College (Arts & Science), Chennai | 18/08/2025 to 25/08/2025 | 
+| 119 | Dr. K. Nithya | Empower, Transform, Lead: A New Era in Educator Development | NPSBCET, Chennai | 25/08/2025 to 29/08/2025 | 
+| 120 | Dr. K. Nithya | NEP 2020 Orientation & Sensitization Programme - 31 | UGC Malaviya Mission Teacher Training Centre, Jawaharlal Nehru Technological University Hyderabad | 20/08/2025 to 30/08/2025 | 
+| 121 | Dr. K. Nithya | From Theory to Practice: A Guide to Task Based Language Teaching ( National Level Capacity Building Prgogramme) | Progrezz Academy (Training and Research Institute), Tiruppur, Tamilnadu | 24/08/2025 | 
+| 122 | V.Archana | Applied Numerical Methods | IIT,Kanpur | Jul-OCT2025 | 
+| 123 | P.Tulasi | Applied Numerical Methods | IIT,Kanpur | Jul-OCT2025 | 
+| 124 | K.Varalaxmi | Applied Numerical Methods | IIT,Kanpur | Jul-OCT2025 | 
+| 125 | Dr B Nagalakshmi | Python for data science | IIT Madras | July-august 25 | 
+| 126 | Dr B Nagalakshmi | Introduction to quantum computing_ Quantum algorithms and qiskit | IIT Madras | July-august 25 | 
+| 127 | Dr B Nagalakshmi | Cruogenic electronics for quantum computing | IIT Madras | July-Oct 25 | 
+| 128 | Dr Rashmi Trivedi | Advance Course in Organizational Behavior | IIT,ROORKEE | July -Oct 2025 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | T Josephine | Ethics in Engineering Practice | IIT, Kharagpur | Jan-April 2026 | 8 weeks | 
+| 2 | K.Venkateswararao | Ethics in Engineering Practice | IIT, Madras | Feb-April 2026 | 8 weeks | 
+| 3 | Dr. Rasmita Sahoo | Education for Sustainable Development | IIT, Madras | Jan-April 2026 | 12 weeks | 
+| 4 | Dr P.Sudha | Ethics in Engineering Practice | IIT Kharagpur | Feb-April 2026 | 8 weeks | 
+| 5 | Swathi Chirra | Advanced Transition Metal Chemistry | IIT Madras | July-Oct2025 | 12 weeks | 
+| 6 | Dr K Swathi | computer networks internet protocol | IIT, Kharagpur | Jan-Apr 2026 | 12 weeks | 
+| 7 | Dr K Swathi | operarting systmes fundamentals | IIT, Kharagpur | Jul-Oct 2025 | 12 weeks | 
+| 8 | Dr K Swathi | Introduction to database systems | IIT, Kharagpur | Jul-Oct 2025 | 12 weeks | 
+| 9 | Mr M Shankar | operarting systmes fundamentals | IIT, Kharagpur | Jul-Oct 2025 | 12 weeks | 
+| 10 | Mr M Shankar | computer networks internet protocol | IIT, Kharagpur | Jan-Apr 2026 | 4weeks | 
+| 11 | Mr L Vijay Kumar | Python for Data Science | IIT, Madras | Jan-Apr 2026 | 4weeks | 
+| 12 | Mr G Sandeep Rao | Programming in Java | IIT, Kharagpur | JUL-OCT 2025 | 12 weeks | 
+| 13 | Mr G Sandeep Rao | Programming, Data structures and algorithms using python | IIT, Madras | JUL-SEPT 2025 | 12 weeks | 
+| 14 | Mrs P Saijyothi | Cloud Computing | IIT, Kharagpur | Jan-Apr 2026 | 12 weeks | 
+| 15 | Mrs P Saijyothi | Introduction to internet of things | IIT, Kharagpur | Jan-Apr 2026 | 12 weeks | 
+| 16 | L.Vijay Kumar | Data Base Management Systems | IIT,Kharagpur | Jul-Sep 2025 | 8 Weeks | 
+| 17 | Dr M. Sudha | Advanced Transition Metal Chemistry | IIT,Bombay | Jul-Oct 2025 | 12 weeks | 
+| 18 | Y Ramani | NPTEL on Advanced transition metal complexes | IIT, Bombay | July-october | 12 weeks | 
+| 19 | Dr.Ch.Swathi | NPTEL on Advanced transition metal complexes | IIT, Bombay | July-october | 12 Weeks | 
+| 20 | Dr.V.Nagaveni | NPTEL on Analytical chemistry | IIT, Kharagpur | July-october | 12 Weeks | 
+| 21 | V.Archana | Applied Numerical Methods | IIT,Kanpur | Jul-OCT2025 | 12 Weeks | 
+| 22 | P.Tulasi | Applied Numerical Methods | IIT,Kanpur | Jul-OCT2025 | 12 Weeks | 
+| 23 | K.Varalaxmi | Applied Numerical Methods | IIT,Kanpur | Jul-OCT2025 | 12 Weeks | 
+| 24 | Dr B Nagalakshmi | Python for data science | IIT Madras | July-august 25 | 4 weeks | 
+| 25 | Dr B Nagalakshmi | Introduction to quantum computing_ Quantum algorithms and qiskit | IIT Madras | July-august 25 | 4 weeks | 
+| 26 | Dr B Nagalakshmi | Cruogenic electronics for quantum computing | IIT Madras | July-Oct 25 | 12 weeks | 
+| 27 | Dr Rashmi Trivedi | Advance Course in Organizational Behavior | IIT,ROORKEE | July -Oct 2025 | 12 Weeks | 
+OTHER ACHIEVEMENTS
+| S.No | Name of the Faculty | Panel Expert | Title | Hosted By | Date(s) | 
+| 1 | Dr. K. Nithya | International level webinar | Giving Effective Written Feedback on Students' Writings | ELTAI Hyderabad Central Chapter | 25/05/2026 | 
+| 2 | Dr. K. Nithya | National webinar | Gender Inclusivity in Higher Education | Governament Degree College, Khairatabad | 27/04/2026 | 
+| 3 | Dr. K. Nithya | State level webinar | Comic Misremembering: Memory, Mistaken Identity, and Social Restoration in Shakespeare's Comedies | Govindammal Aditanar College for Women, Tiruchendur, TN | 16/04/2026 | 
+| 4 | Y. Rajya Laxmi | International level webinar | Giving Effective Written Feedback on Students' Writings | ELTAI Hyderabad Central Chapter | 25/05/2026 | 
+| 5 | Y. Rajya Laxmi | National webinar | Gender Inclusivity in Higher Education | Governament Degree College, Khairatabad | 27/04/2026 | 
+| 6 | Y. Rajya Laxmi | State level webinar | Comic Misremembering: Memory, Mistaken Identity, and Social Restoration in Shakespeare's Comedies | Govindammal Aditanar College for Women, Tiruchendur, TN | 16/04/2026 | 
+| 7 | Jisha Cletus Joseph | International level webinar | Giving Effective Written Feedback on Students' Writings | ELTAI Hyderabad Central Chapter | 25/05/2026 | 
+| 8 | Jisha Cletus Joseph | State level webinar | Comic Misremembering: Memory, Mistaken Identity, and Social Restoration in Shakespeare's Comedies | Govindammal Aditanar College for Women, Tiruchendur, TN | 16/04/2026 | 
+| 9 | Jisha Cletus Joseph | National webinar | Gender Inclusivity in Higher Education | Governament Degree College, Khairatabad | 27/04/2026 | 
+| 10 | Mrs. Neela Kalyani | Paper Presentation in International Conference | Rewriting women's power: Silence, Reistance and Leadership in Indian Women's Fiction | Kakatiya University, Warangal | 09-10 March, 2026 | 
+| 11 | Mrs. Neela Kalyani | Attended a National Level Webinar | Gender Inclusivity in Higher Education | Government Degree College, Khairatabad | 27-Apr-26 | 
+| 12 | Mrs. Neela Kalyani | Attended a State Level Webinar | Comic Misremembering: Memory, Mistaken Identity, and Social Restoration in Shakespeare's Comedies | Govindammal Aditanar College for Women, Tiruchendur | 16-Apr-26 | 
+| 13 | Mrs. Neela Kalyani | Attended a International Level Webinar | Giving Effective Written Feedback on Student's Writings | ELTAI Hyderabad Central Chapter | 25-May-26 | 
+| 14 | Dr. Rasmita Sahoo | CNT and CNTFET-Based Nanosensors: Enabling Technologies for a Sustainable and Self-Reliant Viksit Bharat 2047 | International conference on Nanomaterials and Green Technology (ICNMGT-2025) | Uttaranchal University, Dehradun, Uttarakhand | 28-29th NOV, 2025 | 
+| 15 | Dr. Rasmita Sahoo | Protecting Innovation in Smart Farming: Intellectual Property Strategies for AI, Renewable Energy, and Embedded Systems | INTERNATIONAL CONFERENCE ON AGRIVOLTAIC INNOVATIONS FOCUSSING ON SMART FARMING WITH RENEWEBLE ENERGY, MACHINE LEARNING AND EMBEDDED TECHNOLOGIES (IC-AISMART-2025) | JSS Academy of Technical Education, Bengaluru | Dec-25 | 
+| 16 | Neela Kalyani | International level webinar | Giving Effective Written Feedback on Students' Writings | ELTAI Hyderabad Central Chapter | 25/05/2026 | 
+| 17 | Dr.I.Sirisha | Paper Presentation | Gender, Identity and self representation in the stories and Autobiography of Kamala Das | International Online Conference - ELTAI Rethinking Humanities and Social Sciences, Literature Language Culture, Technology and Global Futures | 23-May-26 | 
+| 18 | Dr.I.Sirisha | Invited as a Resource Person | Research Methodology to PhD Scholars | BEST I University | 17/8/2025 | 
+| 19 | Dr.I.Sirisha | Under the guidence of Dr.I.Sirisha , a scholar has been awarded with a Ph.D | The study and analysis of themes and symbols in the selected novels of kazuo Ishiguro in comparison to Timothi Mo | BESTIU, Ananthapur | 25-Dec | 
+| 20 | T Josephine | Attended Conference | Creativity and Innovation in Research | BEST Innovation University | 25/04/2026-26/04/2026 | 
+| 21 | Dr. Thirupathi Saire | Paper Presentation | Adaptive AI-Driven ELT Pedagogy: Enhancing Professional Communicative Competence, Employability Capital, and Career Readiness among Engineering Students | OU,Hyderabad | 2- 3 july 2026 | 
+| 22 | Dr.I.Sirisha | under the guidence of Dr.I.Sirisha , a scholar has been awarded with a Ph.D | the study and analysis of themes and symbols in the selected novels of kazuo Ishiguro in comparison to Timothi Mo | BESTIU, Ananthapur | 25-Dec | 
+| 23 | Dr.S.Thirupathi | Received 'Doctor of Philosophy in English' | Awarded Doctorate in English Language Teaching "Using ICT to Enable Language skills in creating Employability among Professional students of Rural Engineering colleges in Telangana state | Osmania University,Hyderabad. | Jan-26 | 
+| 24 | Dr. K. Nithya | Received 'Doctor of Philosophy in English' | Viabilities and Vulnerabilities of Nagas in the Transitioning Milieux: Delineating the Dissembled Naga Society through Easterine Kire's Select Novels | Awarded from Manonmaniam Sundaranar University, Tirunelveli, Tamilnadu. | 15/12/2025 | 
+| 25 | Dr. K. Nithya | Capacity Building Programme | From Theory to Practice: A Guide to Task Based Language Teaching | Progrezz Academy (Training and Research Institute), Tiruppur, Tamilnadu | 24/08/2025 | 
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Publication Date | Status | 
+| 1 | Ms V Anuradha | Analysis of How Language Can Be Learned Through Literature | 04 March 2025 | PUBLISHED | 
+| 2 | N Balamurugan | Empowering Students with Ml-Driven Soft Skills for A Seamless Transition from Education to Employment | 14 Feb 2025 | PUBLISHED | 
+| 3 | Dr.D.V.Acharyulu | Advanced Nanocomposite Materials for Enhanced Humidity Sensing Performance | 04 April 2024 | PUBLISHED | 
+| 4 | K.Venkateswararao | Deep Learning Approaches for Bandgap and Efficiency Estimation in Perovskite Solar Cells | 05 March 2024 | PUBLISHED | 
+Book Chapters
+| S.No | Name of the Faculty | Title of the Book | Publisher | ISBN | 
+| 1 | N Balamurugan | "Human- Centric Integration of Next-Generation Data Science and Blockchain Technology Chapter- Navigating the digital frontier: data privacy and security challenges in society 5.0" | sciencedirect.com | 978-0-443-33498-6 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr I. Sirisha | Challenging Gender and Sexuality: A Comparative Study of Mahesh Dattani and Tony Kushner's Theatrical Narratives | International Journal of Engineering Science and Advanced Technology (IJESAT) | 2250-3676 | 01 June 2025 | 
+| 2 | Dr B. Nagalakshmi | Internet of Things Integration Based on Electronics Applications | International Journal of Engineering and Techniques | 2395-1303 | 01 June 2025 | 
+| 3 | N Balamurugan | Execution of Natural Language Processing via Squabble to Enhance Students' Essay Writing Cognition | Springer | 978-3-031-78946-5 | 28 May 2025 | 
+| 4 | N Balamurugan | Implementation of Machine Learning-Assisted Group Discussions for Improving Spoken English Proficiency | Springer | 978-3-031-78946-5 | 27 May 2025 | 
+| 5 | N Balamurugan | Application of Natural Language Processing to Explore Philosophical Themes in Nissim Ezekiel's Literary Works | Springer | 978-3-031-81086-2 | 06 May 2025 | 
+| 6 | N Balamurugan | From Standards to Rankings: Understanding the Evolution of Quality Assessment in Higher Education | Journal of Neonatal Surgery | 2226-0439 | 23 April 2025 | 
+| 7 | Ms V Anuradha | Language, Culture and Identity | LANGLIT | 349-5189 | 01 March 2025 | 
+| 8 | N Balamurugan | Sankhya Philosophy: Its Essence in Modern Education | Springer | 978-981-99-2832-3 | 05 January 2025 | 
+| 9 | N Balamurugan | Techniques of Applied Linguistics for Language Learning | Springer | 978-981-99-2832-3 | 05 January 2025 | 
+| 10 | SK Baba Naseeruddin | A Note on Gengenburg Polynomials | Novyi Mir Research Journal (UGC- Approved) | 0130- 7673 | 01 December 2024 | 
+| 11 | Dr M. Sudha | Influence of Sodium Lauryl Sulfate Anionic Micelles on the Complex Equilibria of Divalent Metal Ions with Isoleucine Amino Acid | Research Journal of Chemistry & Environment | 2811rjce07015 | 01 November 2024 | 
+| 12 | Dr Rashmi Trivedi | Design, Synthesis of Flurbiprofen-Based 1,3,4-Oxadiazoles and Constrained Anticancer, Antioxidant Agents: In Silico Docking Analysis | Chemistry & Biodiversity | 202401313 | 04 October 2024 | 
+| 13 | Dr I. Sirisha | Gender Dynamics in the Plays of Tony Kushner's Angels in America and Mahesh Dattani's Dance Like a Man | Literary Herald | 2454-3365 | 01 August 2024 | 
+| 14 | Dr M. Sudha | Influence of Sodium Dodecyl Sulfate Anionic Micelles on the Complex Equilibria of Divalent Metal Ions with L-Leucine Amino Acid | Research Journal of Pharmacy & Technology | 0974-360X | 01 August 2024 | 
+| 15 | Dr I. Sirisha | Rhythms of Remembrance: Ishiguro's Postmodern Exploration of Human Experience | High Technology Letters | 1006-6748 | 01 July 2024 | 
+| 16 | Dr V. Nagaveni | Synergistic Effect of Pd-Decorated CeO₂ Support Application in Total Oxidation of Propane | Russian Journal of Inorganic Chemistry | 0036-0236 | 17 July 2024 | 
+| 17 | Mr Vemula Srinivas | A Comprehensive Analysis of Discrete and Continuous Probability Distributions: Applications and Implications | IRJMETS | 2582-5208 | 01 June 2024 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | Date | 
+| 1 | Dr Rashmi Trivedi | Saturday Lecture Series: Held in Online Mode | International Workshop on Energy, Environment and Sustainability | 19 April - 31 May 2025 | 
+| 2 | T. Josephine | Structure, Physical and Radiation Shielding Studies of Cr₂O₃-Doped Li₂O-PbO-B₂O₃-SiO₂ Glasses | Creativity and Innovation in Research | 15-18 May 2025 | 
+| 3 | Ms V Anuradha | Evolution of Language in a Digitally Interconnected World | International conference on Reimaging Existence: Emerging perspectives in world literatures and Language. | 10-11 March 2025 | 
+| 4 | Ms V Anuradha | Language, Culture and National Identity | A Two-Day International Conference on Transformations. | 06-07 March 2025 | 
+| 5 | Ms V Anuradha | Patriotism and Nationhood in Literature | A two-day online national conference on youth development and nation-building through literature. | 04-05 March 2025 | 
+| 6 | Dr Rasmita Sahoo | The Role of Intellectual Property to Empower Women in Academia | ABRSM Women's Conference, Osmania University | 04-05 March 2025 | 
+| 7 | Dr I. Sirisha | Impact of Online Learning in 21st-Century Classrooms | Literature and Social Sciences: Trends, Technology and Transformation, Chennai | 01 January 2025 | 
+| 8 | Dr M. Sudha | Electrochemical Performances of Na₂O-Bi₂O₃ Glass Anode Network Mixed with GeO₂ Nanocrystals | International conference on Multifunctional materials | 20-21 December 2024 | 
+| 9 | Dr. Rasmita Sahoo | The Importance of Interdisciplinary Research in Enhancing Intellectual Property | National Conference on Interdisciplinary Research in Humanities and Sciences | 19-21 December 2024 | 
+| 10 | Dr I. Sirisha | Women's Suppression and Search for Identity with Reference to Kamala Das and Gogu Shyamala's Selected Works | English Studies in India: A Paradigm Shift in Language and Literary Discourse | 24 September 2024 | 
+| 11 | Y. Ramani | Women in Academics | ABRSM Conference | 01 September 2024 | 
+| 12 | Dr I. Sirisha | Strategies for Empowering Women Students | All Indian Women Academicians Conference Envisioning New Bharath | 01 September 2024 | 
+| 13 | Dr D. V. Acharyulu | Thermo-Optical Characterisation of Schiff-Based Liquid Crystals | International Conference on Advancements in Humanities, Management, Science and Technology (ICAHMST) 2024 | 24 July 2024 | 
+| 14 | Dr D. V. Acharyulu | Cluster-Based Approach for Energy-Efficient Routing in Wireless Sensor Networks | Springer, Singapore | 28 March 2024 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr M. Sudha | Recent Advances in Chemistry and Materials Science" | CVR College of Engineering | 21-26 April 2025 | 
+| 2 | Dr Nagaveni | Recent Advances in Chemistry | CVR College of Engineering | 21-26 April 2025 | 
+| 3 | Dr B. Nagalakshmi | Quantum Computing | CVR College of Engineering | 20-24 April 2025 | 
+| 4 | SK. Baba Naseeruddin | Research Methodology | IIT, Madras | 07-12 April 2025 | 
+| 5 | K. Venkateswara Rao | NBA Accreditation and Teaching and learning in Engineering | IIT, Madras | February-April 2025 | 
+| 6 | T. Josephine | NBA Accreditation and Teaching and Learning in Engineering (NATE) | IISC, Bangalore | January-April 2025 | 
+| 7 | Dr Rasmita Sahoo | NBA Accreditation and Teaching and Learning in Engineering (NATE) | IISc, Bangalore | January-April 2025 | 
+| 8 | Neela Kalyani | NBA accreditation and Teaching and Learning in Engineering. (NATE) | IIT, Madras | January-April 2025 | 
+| 9 | Ms V Anuradha | NBA Accreditation and Teaching and Learning in Engineering. (NATE) | IIT, Madras | January-April 2025 | 
+| 10 | N. Balamurugan | Current Issues, Trends and Challenges: Generative Artificial Intelligence and ELT | Vasavi College of Engineering | January-April 2025 | 
+| 11 | S Thirupathi | Current Issues, Trends and Challenges: Generative Artificial Intelligence and ELT | Vasavi College of Engineering | 17-22 March 2025 | 
+| 12 | K. Varalaxmi | Current Issues, Trends and Challenges: Generative Artificial Intelligence and ELT | Vasavi College of Engineering | 17-22 March 2025 | 
+| 13 | Pabbu Tulasi | Current Issues, Trends and Challenges: Generative Artificial Intelligence and ELT | Vasavi College of Engineering | 17-22 March 2025 | 
+| 14 | Ms V Anuradha | Current Issues, Trends and Challenges: Generative Artificial Intelligence and ELT | Vasavi College of Engineering | 17-22 March 2025 | 
+| 15 | Voladri Archana | Current Issues, Trends and Challenges: Generative Artificial Intelligence and ELT | Vasavi College of Engineering | 17-22 March 2025 | 
+| 16 | K. Venkateswara Rao | Current Issues, Trends and Challenges: Generative Artificial Intelligence and ELT | Vasavi College of Engineering | 17-22 March 2025 | 
+| 17 | Chepuri Yadagiri | Current Issues, Trends and Challenges: Generative Artificial Intelligence and ELT | Vasavi College of Engineering | 17-22 March 2025 | 
+| 18 | Dr I. Sirisha | Current Issues, Trends and Challenges: Generative Artificial Intelligence and ELT | Vasavi College of Engineering | 17-22 March 2025 | 
+| 19 | Y. Rajya Laxmi | Current Issues, Trends and Challenges: Generative Artificial Intelligence and ELT | Vasavi College of Engineering | 17-22 March 2025 | 
+| 20 | Jisha Cletus | Current Issues, Trends and Challenges: Generative Artificial Intelligence and ELT | Vasavi College of Engineering | 17-22 March 2025 | 
+| 21 | Neela Kalyani | Current issues, trends and challenges: generative artificial intelligence and ELT | Vasavi College of Engineering | 17-22 March 2025 | 
+| 22 | Ms V Anuradha | Humanities in the AI Era: Teaching Innovations, Research Directions, and Funding Pathways | SR University, Warangal | 17-22 March 2025 | 
+| 23 | N Balamurugan | Research Methodology and Research Writing: An Icebreaking Discussion | MITS, Madanapalle | 17-22 February 2025 | 
+| 24 | Ms V Anuradha | Teaching of English Pronunciation for Indian Learners | Malla Reddy College of Engineering, Dulapally | 20-24 January 2025 | 
+| 25 | Ms V Anuradha | Integrating AI In Research Writing | Ivarin Publication Chennai-MSME | January-April 2025 | 
+| 26 | Dr D. V. Acharyulu | National Level One Week FDP on NEP 2020 -Challenges in Implementation in Higher Education | CBIT and IEEE | 06-12 January 2025 | 
+| 27 | Dr B. Nagalakshmi | AIML | Malavya Mission, OU | 01 January 2025 | 
+| 28 | Y. Rajya Laxmi | Interdisciplinary Approaches for Professional Excellence | Sreyas Institute Of Technology -Bandlaguda | 09-14 December 2024 | 
+| 29 | Dr Nagaveni | Accelerating Drug Discovery through AI: Machine Learning Applications in Chemistry | Guru Nanak College of Engineering | 09-14 December 2024 | 
+| 30 | Dr B. Nagalakshmi | Ethics in Engineering Practice | IIT, Kharagpur | 09-14 December 2024 | 
+| 31 | Dr B. Nagalakshmi | NBA Accreditation and Teaching and Learning in Engineering (NATE) | IISc, Bangalore | 09-14 December 2024 | 
+| 32 | Dr B. Nagalakshmi | An Introduction to Lasers and Laser Systems | IIT, Bombay | 09-14 December 2024 | 
+| 33 | Dr B. Nagalakshmi | Artificial Intelligence and Machine Learning | OU (Malavya Mission Training Program) | 09-14 December 2024 | 
+| 34 | Dr Rasmita Sahoo | Ethics in Engineering Practice | IIT, Kharagpur | 09-14 December 2024 | 
+| 35 | T. Josephine | Accelerating Drug Discovery through AI: Machine Learning Applications in Chemistry | Guru Nanak Institute of Technical Campus (ATAL) | 09-14 December 2024 | 
+| 36 | Dr. M. Sudha | Accelerating Drug Discovery through AI: Machine Learning Applications in Chemistry | Guru Nanak Institute of Technical Campus (ATAL) | 09-14 December 2024 | 
+| 37 | Dr. M. Sudha | Basic Environmental Engineering and Pollution Abatement | IIT, Madras | 28 November - 01 December 2024 | 
+| 38 | Dr. M. Sudha | National Intellectual Property Awareness Mission | Intellectual Property Office | 05-09 October 2024 | 
+| 39 | Dr D. Vani | Accelerating Drug Discovery through AI: Machine Learning Applications in Chemistry | Guru Nanak Institute of Technical Campus (ATAL) | July-October 2024 | 
+| 40 | Dr D. Vani | Basic Environmental Engineering and Pollution Abatement | IIT, Madras | July-October 2024 | 
+| 41 | Dr Ch. Swathi | Accelerating Drug Discovery through AI: Machine Learning Applications in Chemistry | Guru Nanak Institute of Technical Campus (ATAL) | July-October 2024 | 
+| 42 | Dr Ch. Swathi | Basic Environmental Engineering and Pollution Abatement | IIT, Madras | July-October 2024 | 
+| 43 | P. Kamala | Accelerating Drug Discovery through AI: Machine Learning Applications in Chemistry | Guru Nanak Institute of Technical Campus (ATAL) | July-October 2024 | 
+| 44 | Y. Ramani | Accelerating Drug Discovery through AI: Machine Learning Applications in Chemistry | Guru Nanak Institute of Technical Campus (ATAL) | July-October 2024 | 
+| 45 | Y. Ramani | Basic Environmental Engineering and Pollution Abatement | IIT, Madras | July-October 2024 | 
+| 46 | Ms V Anuradha | Soft skills | IIT, Roorkee | July-October 2024 | 
+| 47 | Ms V Anuradha | Interdisciplinary Approaches for Professional Excellence | Sreyas Institute of Technology -Bandlaguda | July-October 2024 | 
+| 48 | Neela Kalyani | Soft Skills | IIT, Roorkee | July-October 2024 | 
+| 49 | N. Balamurugan | Soft Skills | IIT, Roorkee | July-October 2024 | 
+| 50 | Jisha Cletus Joseph | Soft Skills | IIT, Roorkee | July-October 2024 | 
+| 51 | Y. Rajya Laxmi | Soft Skills | IIT, Roorkee | 05-09 August 2024 | 
+| 52 | Dr I. Sirisha | Soft Skills | IIT, Roorkee | 05-09 August 2024 | 
+| 53 | S. Thirupathi | Soft Skills | IIT, Roorkee | 05-09 August 2024 | 
+| 54 | Chepuri Yadagiri | Soft Skills | IIT, Roorkee | 05-09 August 2024 | 
+| 55 | Chepuri Yadagiri | One Week National Level Virtual Faculty Development Program on Interdisciplinary Approaches for Professional Excellence | Sreyas Institute of Engineering and Technology | 05-09 August 2024 | 
+| 56 | Chepuri Yadagiri | Teaching of English Pronunciation for Indian Learners | Malla Reddy College of Engineering, Dulapally | 05-09 August 2024 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | N. Kalyani | NBA Accreditation and Teaching and Learning in Engineering. (NATE) | IIT, Madras | January-April 2025 | 12 Weeks | 
+| 2 | Ms V Anuradha | NBA Accreditation and Teaching and learning in Engineering | IIT, Madras | January-April 2025 | 12 Weeks | 
+| 3 | K. Venkateswara Rao | NBA Accreditation and Teaching and learning in Engineering | IISC, Bangalore | January-April 2025 | 12 Weeks | 
+| 4 | T. Josephine | NBA Accreditation and Teaching and Learning in Engineering (NATE) | IISC, Bangalore | January-April 2025 | 12 Weeks | 
+| 5 | Dr Rasmita Sahoo | NBA Accreditation and Teaching and Learning in Engineering (NATE) | IISc, Bangalore | January-April 2025 | 12 Weeks | 
+| 6 | Dr Rashmi Trivedi | NBA Accreditation and Teaching and Learning in Engineering (NATE) | IISc, Bangalore | January-April 2025 | 12 Weeks | 
+| 7 | Mr. Vemula Srinivas | Introduction to Research Methodology | Aligarh Muslim University | January-April 2025 | 12 Weeks | 
+| 8 | Mr. Vemula Srinivas | Computational Fluid Dynamics | IIT Madras | January-April 2025 | 12 Weeks | 
+| 9 | Dr B. Nagalakshmi | Ethics in Engineering Practice | IIT Madras | 01 November 2024 | 12 Weeks | 
+| 10 | Dr Rashmi Trivedi | Ethics in Engineering Practice | IIT Madras | 01 November 2024 | 12 Weeks | 
+| 11 | Pabbu Tulasi | Probability Theory for Data Science | IIT Tirupathi | July-October 2024 | 12 Weeks | 
+| 12 | K. Varalaxmi | Probability Theory for Data Science | IIT Tirupathi | July-October 2024 | 12 Weeks | 
+| 13 | S. Thirupathi | Soft Skills | IIT Roorkee | July-October 2024 | 12 Weeks | 
+| 14 | T. Josephine | Solid State Physics | IIT, Kharagpur | July-October 2024 | 12 Weeks | 
+| 15 | Dr M. Sudha | Basic Environmental Engineering and Pollution Abatement | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 16 | Dr D. Vani | Basic Environmental Engineering and Pollution Abatement | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 17 | Dr Ch. Swathi | Basic Environmental Engineering and Pollution Abatement | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 18 | P. Kamala | Basic Environmental Engineering and Pollution Abatement | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 19 | Y. Ramani | Basic Environmental Engineering and Pollution Abatement | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 20 | V Anuradha | Soft Skills | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 21 | Neela Kalyani | Soft Skills | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 22 | N. Balamurugan | Soft Skills | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 23 | Jisha Cletus Joseph | Soft Skills | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 24 | Y. Rajya Laxmi | Soft Skills | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 25 | Dr I. Sirisha | Soft Skills | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 26 | S. Thirupathi | Soft Skills | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 27 | Chepuri Yadagiri | Soft Skills | IIT, Roorkee | July-October 2024 | 12 Weeks | 
+| 28 | Sateesh Kumar Reddy | Probability Theory for Data Science (NPTEL) | IIT Tirupati | July-October 2024 | 12 Weeks | 
+| 29 | K. Venkateswara Rao | Solid State Physics | IIT, Kharagpur | July-October 2024 | 12 Weeks | 
+| 30 | Dr. Nagaveni | Basic Environmental Engineering and Pollution Abatement | IIT Roorkee | July-October 2024 | 12 Weeks | 
+| 31 | Dr B. Nagalakshmi | Ethics in Engineering Practice | IIT, Kharagpur | July-October 2024 | 12 Weeks | 
+| 32 | Dr B. Nagalakshmi | Solid State Physics | IIT, Kharagpur | July-October 2024 | 12 Weeks | 
+| 33 | M Sateesh Kumar Reddy | Probability Theory for Data Science | IIT, Tirupati | July-October 2024 | 5 days | 
+| 34 | Dr Rasmita Sahoo | Ethics in Engineering Practice | IIT, Kharagpur | July-October 2024 | 12 Weeks | 
+| 35 | Dr B. Nagalakshmi | NBA Accreditation and Teaching and Learning in Engineering (NATE) | IISc, Bangalore | 05-09 August 2024 | 12 Weeks | 
+| 36 | Dr B. Nagalakshmi | An Introduction to Lasers and Laser Systems | IIT, Bombay | 05-09 August 2024 | 5 days | 
+OTHER ACHIEVEMENTS
+| S.No | Name of the Faculty | Panel Expert | Title | Hosted By | Date(s) | 
+| 1 | Dr I. Sirisha | Panel Expert | Indian International Conference on Industrial Engineering and Operations Management | JNTUH | 07-09 November 2024 | 
+| 2 | Dr I. Sirisha | Resource Person-Workshop | 21st Century Competencies for Effective Teaching | Nalla Narasimha Reddy Group of Institutions | 31 July - 02 August 2024 | 
+| 3 | Y. Rajyalaxmi | Resource Person-Workshop | 21st Century Competencies for Effective Teaching | Nalla Narasimha Reddy Group of Institutions | 31 July - 02 August 2024 | 
+| 4 | Ms V Anuradha | Resource Person-Workshop | 21st Century Competencies for Effective Teaching | Nalla Narasimha Reddy Group of Institutions | 31 July - 02 August 2024 | 
+| 5 | N. Balamurugan | Resource Person-Workshop | 21st Century Competencies for Effective Teaching | Nalla Narasimha Reddy Group of Institutions | 31 July - 02 August 2024 | 
+| 6 | Jisha Cletus | Resource Person-Workshop | 21st Century Competencies for Effective Teaching | Nalla Narasimha Reddy Group of Institutions | 31 July - 02 August 2024 | 
+| 7 | Thirupathi Patel | Resource Person-Workshop | 21st Century Competencies for Effective Teaching | Nalla Narasimha Reddy Group of Institutions | 31 July - 02 August 2024 | 
+| 8 | Neela Kalyani | Participant-Workshop | 21st Century Competencies for Effective Teaching | Nalla Narasimha Reddy Group of Institutions | 31 July - 02 August 2024 | 
+| 9 | Chepuri Yadagiri | Participant-Workshop | 21st Century Competencies for Effective Teaching | Nalla Narasimha Reddy Group of Institutions | 31 July - 02 August 2024 | 
+| 10 | Dr B. Nagalakshmi | Participant-Workshop | 21st Century Competencies for Effective Teaching | Nalla Narasimha Reddy Education Society's Group of Institutions | 31 July - 02 August 2024 | 
+| 11 | Dr Rasmita Sahoo | Participant-Workshop | 21st Century Competencies for Effective Teaching | Nalla Narasimha Reddy Education Society's Group of Institutions | 31 July - 02 August 2024 | 
+| 12 | Dr Rashmi Trivedi | Participant-Workshop | 21st Century Competencies for Effective Teaching | Nalla Narasimha Reddy Group of Institutions | 31 July - 02 August 2024 | 
+| 13 | Dr I. Sirisha | Conference Chair | International Conference ICCIR Creativity and Innovation in Research | BEST Innovation University Zonal Office, Hyderabad | 01 May 2024 | 
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Application/Patent No | Publication Date | Status | 
+| 1 | Dr. Rashmi Trivedi | Developing Bio Degree Level Polymer based Adsorbents for Heavy Metal removal from Industrial Waste Water | 202441017467 | 3/11/2024 | Published | 
+| 2 | Dr. P. Sudha | Clearing the waters through Innovative Sludge Dewatering techniques using Bamboo Charcoal | 3637 | 11/22/2023 | Published | 
+| 3 | Mr. K. Venkateswara Rao | Enhanced Bioelectricity Generation in Microbial Fuel Cells using Bismuth Ferrite Nanoparticles mixed | 202331078145 | 3/8/2024 | Published | 
+| 4 | Mr. N. Balamurugan | A framework on the cultural influence on English Language Learning. | 202341038668 | 8/18/2023 | Published | 
+| 5 | Dr. Sirisha Iruvuri | Methods for Enhancing Intermediate English Language Learners' Creative Writing Skills. | 202341041293A | 30/06/2023 | Published | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr. I. Sirisha | Ishiguro and the Abandoned Child: The Parody of International crisis and representation in when and where orphans. | International Journal of English Language , Literatureand Translation Studies. (IJELR), Vol. 11 Issue 01, 2024 | ISSN-2395-2628 (print) 2349-9451(Online) | Jan-24 | 
+| 2 | Dr. P. Sudha | Smart Laboratories: Integrating AI for efficient Chemical Analysis | Journal of Chemical Health Risks, Vol 14 Issue 02, 2024 | 2251-6727 | Mar-24 | 
+| 3 | Mr. N. Balamurugan | The Impact of Blended Instruction on Secondary School Students' Academic Growth and Critical Thinking | BioGecko, Vol 12 Issue 03 2023 | 2230-5807 | Jun-23 | 
+| 4 | Mr. N. Balamurugan | Analysis of Sociological Facets in Nissim Ezekiel’s Writings | Tuijin Jishu/Journal of Propulsion Technology, Vol. 44 No. 4 (2023) | 1001-4055 | Nov-23 | 
+| 5 | Ms. K. Varalaxmi | Analysis of Cloud Computing with Apache Spark and Machine Learning Algorithms for the Sentimental analysis Technique | International Journal of Computer Techniques, Vol 11 Issue 02 | 2394-2231 | Mar-24 | 
+| 6 | Ms. Ch. Swathi | "Synthesis of [1,2,4]triazolo[3,4-b][1,3,4]thiadiazine-1,2,3-triazoles aspotent EGFR targeting anti-breast cancer agents" | ELSEVIER (Journal of molecular structure), Vol 1306 (2024) 137803-Paper No. | 0022-2860 | Feb-24 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr. I. Sirisha | Women’s Suppressionb and Search for Identity with reference to Kamala Das and Gogu Shyamala’s life and Selected works. | English Studies in India : A Paradigm Shift In Language And Literary Discourse | ----- | February 01, 2024 | 
+| 2 | Ms. Ch. Swathi | Synthesis and Biological Evaluation of 1,2,3 Triazole Derivatives of Tolbutamide as Potent Antibacterial agent | Emerging Trends in Chemical Synthesis | ----- | October 6-7, 2023 | 
+| 3 | Ms. Y. Ramani | New Dimensions in Applied Chemistry | One Day Online Conference on New Dimensions in Applied Chemistry, JNTU, Hyderabad | ----- | September 27, 2023 | 
+| 4 | Mr. N. Balamurugan | The Sway of Group Discussions on the Enhancement of Spoken English Proficiency | 14th Innovations in Bio-Inspired Computing and Applications {IBICA'23} | ----- | December 14-15, 2023 | 
+| 5 | Mr. N. Balamurugan | Squabble Helping Students Cognize Essay Writing | 14th Innovations in Bio-Inspired Computing and Applications {IBICA'23} | ----- | December 14-15, 2023 | 
+| 6 | Mr. N. Balamurugan | Analysis of Philosophical Facets in Nissim Ezekiel's Writings | 15th Nature and Biologically Inspired Computing {NaBIC'23} | ----- | December 14-15, 2023 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr. Rashmi Trivedi | Orientation and Sensation Programme-6 | UGC Malvia mission Teacher Traning Centre MMTTC, JNTUH, Hyderabad | 16-02-2024 to 2-02-2024 | 
+| 2 | Dr. I. Sirisha | Developing Soft Skills and Personality | AICTE, New Delhi | July to September 2023 | 
+| 3 | Dr. P. Sudha | Research Funding Opportunities | ACE Engineering College, Hyderabad | 2/14/2024 | 
+| 4 | Dr. P. Sudha | New Dimensions in Applied Chemistry | JNTUH University College of Engineering, Science & Technology, Hyderabad | 9/27/2023 | 
+| 5 | Dr. Rasmita Sahoo | Orientation and Sensation Programme-6 | UGC Malvia mission Teacher Traning Centre MMTTC, JNTUH, Hyderabad | 16-02-2024 to 2-02-2024 | 
+| 6 | Mr. SK. Baba Naseeruddin | Advancements in Medical Imaging through MI & DL Techniques Applications and Chanlleges | KL University, Hyderabad | 11-03-2024 to 15-03-2024 | 
+| 7 | Mr. SK. Baba Naseeruddin | Developments in Statistics and Its Application in Data Science | VIT, Chennai | 27-03-2024 to 3-03-2024 | 
+| 8 | Mr. Sateesh Kumar Reddy | Advancements in Medical Imaging through MI & DL Techniques Applications and Chanlleges | KL University, Hyderabad | 11-03-2024 to 15-03-2024 | 
+| 9 | Ms. Ch. Swathi | Research Funding Opportunities | Research and Development Cell, ACE Engineering College, Hyderabad | 2/14/2024 | 
+| 10 | Ms. Jisha Cletus Joseph | Online Refresher Course on "English Language (STTP) | Human Resource Development Centre, JNTUH | 13-11-2023 to 25-11-2023 | 
+| 11 | Ms. Y Rajya Laxmi | Online Refresher Course on "English Language (STTP) | Human Resource Development Centre, JNTUH | 13-11-2023 to 25-11-2023 | 
+| 12 | Ms. P. Tulasi | Foundations of R Software | IIT, Khanpur | July 2023 to Oct 2023 | 
+| 13 | Ms. P. Tulasi | Applicability of Mathematical Sciences in Emerging World | Satyabhama Institute of Science & Technology, Chennai | 07-08-2023 to 12-08-2023 | 
+| 14 | Ms. P. Tulasi | Recent Develpments in Statistics and its Applications in Data Science | Vellore Institute of Technology Chennai | 27-03-2024 to 31-03-2024 | 
+| 15 | Ms. P. Tulasi | Advancements in Medical Imaging through MI & DL Techniques Applications and Chanlleges | KL University, Hyderabad | 11-03-2024 to 15-03-2024 | 
+| 16 | Ms. G. Shanakarajyothi | Graph Theory | IISER, Pune | January to Mar 2024 | 
+| 17 | Ms. G. Shanakarajyothi | Advancements in Medical Imaging through MI & DL Techniques Applications and Chanlleges | KL University, Hyderabad | 11-03-2024 to 15-03-2024 | 
+| 18 | Ms. K. Varalaxmi | Advancements in Medical Imaging through MI & DL Techniques Applications and Chanlleges | KL University, Hyderabad | 11-03-2024 to 15-03-2024 | 
+| 19 | Ms. V. Archana | Advancements in Medical Imaging through MI & DL Techniques Applications and Chanlleges | KL University, Hyderabad | 11-03-2024 to 15-03-2024 | 
+| 20 | Ms. V. Archana | Recent Develpments in Statistics and its Applications in Data Science | Vellore Institute of Technology, Chennai | 27-03-2024 to 31-03-2024 | 
+| 21 | Ms. V. Archana | Quality Stem Education for a Sustainable Future | Vellore Institute of Technology, Chennai | 04-04-2024 to 05-04-2024 | 
+| 22 | Ms. K. Anupama | Online Refresher Course on "English Language (STTP) | Human Resource Development Centre, JNTUH | 13-11-2023 to 25-11-2023 | 
+| 23 | Ms. Neela Kalyani | Online Refresher Course on "English Language (STTP) | Human Resource Development Centre, JNTUH | 13-11-2023 to 25-11-2023 | 
+| 24 | Ms. V. Anuradha | Online Refresher Course on "English Language (STTP) | Human Resource Development Centre, JNTUH | 13-11-2023 to 25-11-2023 | 
+| 25 | Ms. V. Anuradha | ICT and Language Learning | Satyabhama Institute of Science & Technology, Chennai | 14-08-2023 to 18-08-2023 | 
+| 26 | Ms. V. Anuradha | Teaching Language through Literature | Gokul Global University, Chennai | 21-08-2023 to 27-08-2023 | 
+| 27 | Ms. V. Anuradha | Neurobics for Professional Growth | Gokul Global University, Chennai | 28-08-2023 to 03-09-2023 | 
+| 28 | Ms. V. Anuradha | Lives in Transition - Dias for a Nattatives in Literature | Gokul Global University, Chennai | 18-09-2023 to 24-09-2023 | 
+| 29 | Ms. V. Anuradha | Leadership essentials for Personnal and Professional Growth | Gokul Global University, Chennai | 25-09-2023 to 01-10-2023 | 
+| 30 | Ms. V. Anuradha | National Level Short Term Course on the Art of Story Telling | Gokul Global University, Chennai | 04-09-2023 to 10-09-2023 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Dr. Rashmi Trivedi | Air Pollution and Control | IIT, Rurkee | Janaury-April 2024 | 12 Weeks | 
+| 2 | Dr. I. Sirisha | Developing Soft Skills and Personality | MoE Government of India, IIT Madras | July-September 2023 | 8 Weeks | 
+| 3 | Dr.P.Sudha | Metals in Biology | IIT, Bombay | July-September 2023 | 8 Weeks | 
+| 4 | Dr. Rasmita Sahoo | Patent Law for Engineers and Scientists | IIT, Madras | Janaury-April 2024 | 12 Weeks | 
+| 5 | Mr. SK. Baba Naseeruddin | Research Methodology | IIT, Madras | February-April 2023 | 8 Weeks | 
+| 6 | Mr. M. Sateesh Kumar Reddy | Introduction to Group Theory | IISC, Bangalore | January- April 2024 | 12 Weeks | 
+| 7 | Ms. Ch. Swathi | Metals in Biology | IIT, Bombay | July-September 2023 | 8 Weeks | 
+| 8 | Ms. T Josephine | Physics of Materials | IIT, Madras | July-October 2023 | 12 Weeks | 
+| 9 | Ms. Jisha Cletus Joseph | Developing Soft Skills and Personality | IIT, Madras | July-September 2023 | 8 Weeks | 
+| 10 | Ms. Y Rajya Laxmi | Developing Soft Skills and Personality | IIT, Madras | July-September 2023 | 8 Weeks | 
+| 11 | Ms. Y. Ramani | Metals in biology | IIT, Bombay | July-September 2023 | 8 Weeks | 
+| 12 | Ms. P. Tulasi | Foundations of R Software | IIT, Khanpur | July-October 2023 | 12 weeks | 
+| 13 | Ms. G. Shankarajyothi | Graph Theory | IISER, Pune | January-March 2024 | 8 weeks | 
+| 14 | Ms. K. Anupama | Developing Soft Skills and Personality | IIT, Madras | July-September 2023 | 8 Weeks | 
+| 15 | Ms. Neela Kalyani | Developing Soft Skills and Personality | IIT, Madras | July-September 2023 | 8 Weeks | 
+| 16 | Ms. V. Anuradha | Developing Soft Skills and Personality | IIT, Madras | July-September 2023 | 8 Weeks | 
+BOOK/BOOK CHAPTER PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Publisher | ISBN | Date | 
+| 1 | Dr. Rashmi Trivedi | Nanomaterials | Infinite Research(IR)- Book Publication | 978-81-965046-3-2 | September, 2023 | 
+| 2 | Dr. Rashmi Trivedi | Unveling The Hidden Spectroscopy The Art of Science &Chromatography | Book Rivers- Book Publication | ISBN-13: 978-9358421927 ISBN -10:9358421924 | December, 2023 | 
+| 3 | Dr. P.Sudha | A mini-review on Benzimidazole Derivatives: A pharmacore agent | Futuristic trends in Chemical Material Sciences & Nano Technology | IIP Series, Volume 3 | 20th September, 2023 | 
+| 4 | Mr. N. Balamurugan | Communication Skills | Good Writers Publishing | 978-93-5756-056-6 | 2023 | 
+| 5 | Mr. N. Balamurugan | Diagnosis of heart disease using improved genetic algorithm-based Naive Bayes classifier | IGI Global | DOI: 10.4018/978-1-6684-5741-2.ch008 | 2023 | 
+| 6 | Ms. K. Varalaxmi | Number Theory | LULU Publication | 9781312346895 | 14th July, 2023 | 
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Application/Patent No | Publication Date | Status | 
+| 1 | Dr Rashmi Trivedi | Systematic Approach to Analyse the Impact of Utilising the aspects of Green Building in Construction Technology | 202241048680 | 25/08/2022 | Published | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr Rashmi Trivedi | Microfluidic revolution and its impact on PharmaceuticalMaterials:A Review | Materials Today: Proceedings | 2214-7853 | March 2023 | 
+| 2 | Dr Sirisha Iruvuri | Situating Kazuo Ishiguro within the Realms of Memory, Identity and the Suffering of Existence in "NEVER LET ME GO" | A Journal of Composition Theory | 0731-6755 | Nov 2022 | 
+| 3 | Dr Bhaskar Pittala | Synthesis and biological evaluation of 1,2,3-triazole derivatives of sulfonylurea as potent antibacterial and antioxidant agents | Russian Journal of Bioorganic Chemistry | 1068-1620 | July 2022 | 
+| 4 | Dr Bhaskar Pittala | Environmentally Benign Synthesis of 2,3,7-Substituted 1,8-Naphthyridines Devoid of Catalyst | Elsevier: Materials today proceedings | 2214-7853 | Nov 2022 | 
+| 5 | Dr Bhaskar Pittala | Synthesis of New Imidazopyridine based 1,2,3 Triazoles: Evaluation of Antibacterial, Antibiofilm and Time kill studies | Indian Journal of Chemistry -Section B (IJC-B) | 0975-0983 | Feb 2023 | 
+| 6 | Dr Bhaskar Pittala | Synergetic synthesis of Pyrrolo [2, 3-d] pyrimidine derivative | Journal of Xi'an Shiyou University, Natural Science Edition | 1673-064X | March 2023 | 
+| 7 | Dr Bhaskar Pittala | Development of methodologies for synthesis of 4-hydroxy-[1,5]naphthyridine-3-carbonitriles | Elsevier: Materials today proceedings | 2214-7853 | April 2023 | 
+| 8 | Ch Swathi | Synthesis of 1,2,3 Triazoles | Russian journal of bioorganic chemistry | 1068-1620 | Oct 2022 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr Bhaskar Pittala | Benign Synthesis of 2,3,7-Substituted 1,8 Naptharidenes devoid of catalyst | Global Conference on Recent Advancements in Sustainable Materials | ISSN:2214-7853 | July 2022 | 
+| 2 | Dr Bhaskar Pittala | "One pot Multicomponent Synthesis of Iminothiazolidinones using Tetrabutylammonium Peroxy disulfate as a Catalyst" | International Conference on Chemistry and Allied Sciences | Aug 2022 | |
+| 3 | Dr P Sudha | Chemical Speciation of Ca(II), Mg(II) and Zn(II) Binary Complexes of L- Leucine in CTAB -Water Mixtures | Emerging Materials for Technological Applications | Nov 2022 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr Rashmi Trivedi | Two weeks AICTE Training & Learning( ATAL) FDP on Leadership Excellence | DCRUST,Murthal,Haryana | 2nd - 7th Jan 2023 (Online) 16th - 20th Jan 2023 (Offline) | 
+| 2 | Dr Rashmi Trivedi | Five days Short term Traning Program"Recent Advancement in Medicinal Chemistry and Material Science" | Vardhaman College of Engineeing, Hyderabad | 24th - 28th April 2023 | 
+| 3 | Dr Rashmi Trivedi | Online Short term Training Course "Recent Advances in Chemical Sciences" | Department of Chemistry, SNIST,Hyderabad In Association with CCE ,NIT Warangal | 10th - 14th Oct 2022 | 
+| 4 | Dr Bhaskar Pittala | STC on Nanomaterials and Their Green Applications through ICT | Applied Science Department, National Institute of Technical Teachers Training & Research, Chandigarh | 28th March - 1st April 2022 | 
+| 5 | Dr Bhaskar Pittala | FDP on Smart Materials Processing and Applications | Applied Science Department, National Institute of Technical Teachers Training & Research, Chandigarh | 25th - 29th July 2022 | 
+| 6 | Dr Bhaskar Pittala | FDP on Nanosensors & Devices | Applied Science Department, National Institute of Technical Teachers Training & Research, Chandigarh | 22nd - 26th Aug 2022 | 
+| 7 | Dr Bhaskar Pittala | Two weeks AICTE Training & Learning (ATAL) FDP on Leadership Excellence | DCRUST,Murthal,Haryana | 2nd - 7th Jan 2023 (Online) 16th - 20th Jan 2023 (Offline) | 
+| 8 | Dr P Sudha | Recent Advancements in Medicinal Chemistry & Material Science | Vardhaman College of Engineering, Hyderabad | 24th - 28th April 2023 | 
+| 9 | Sk Baba Naseeruddin | Effective Pedagogy for Science | JMJ College for Women (Autonomous),Tenali | 29th Nov - 3rd Dec 2022 | 
+| 10 | M Sateesh Kumar Reddy | Effective Pedagogy for Science | JMJ College for Women (Autonomous),Tenali | 29th Nov - 3rd Dec 2022 | 
+| 11 | V Archana | Effective Pedagogy for Science | JMJ College for Women (Autonomous),Tenali | 29th Nov - 3rd Dec 2022 | 
+| 12 | Ch Swathi | Recent Advancements in Medical Chemistry and Material Science (STTP) | Vardhaman Institute of Technology, Hyderabad | 24th - 28th April 2023 | 
+| 13 | G Raghava Reddy | Online FDP on Virtual Lab | Amrita Viswa Vidyapeetham, Amritapuri | 20th Oct 2022 | 
+| 14 | T Josephine | Online FDP on Virtual Lab | Amrita Viswa Vidyapeetham, Amritapuri | 20th Oct 2022 | 
+| 15 | Dr. E. Chandra Shekar | Online FDP on Virtual Lab | Amrita Viswa Vidyapeetham, Amritapuri | 20th Oct 2022 | 
+| 16 | G Shankarajyothi | Descriptive Statistics with R Software | IIT Kanpur | 1st Aug - 30th Oct 2022 | 
+| 17 | G Shankarajyothi | Effective Pedagogy for Science | JMJ College for Women (Autonomous),Tenali | 29th Nov - 3rd Dec 2022 | 
+| 18 | Y Ramani | Recent Advancement in Medical Chemistry | Vardhaman College of Engineering, Hyderabad | 24th - 28th April 2023 | 
+| 19 | P Tulasi | Descriptive Statistics with R Software | Prof Satyaki Roy IIT Kanpur | 1st Aug - 30th Oct 2022 | 
+| 20 | P Tulasi | Effective Pedagogy for Science | JMJ College for Women (Autonomous),Tenali | 29th Nov - 3rd Dec 2022 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Dr Rashmi Trivedi | Basic Environmental & Engineering &Pollution Abatement | IIT,Roorkee | July-Oct 2022 | 12 weeks | 
+| 2 | Dr Rashmi Trivedi | MEVE-001: Environmental Impact Assessment for Environmental Health | Indira Gandhi National Open University(IGNOU), New Delhi | Feb-April 2022 | 12 weeks | 
+| 3 | Dr P Sudha | Biological Inorganic Chemistry | IIT Kharagpur | July-October 2022 | 12 weeks | 
+| 4 | G Shankarajyothi | Descriptive Statistics with R Software | IIT Kanpur | AUG-OCT 2022 | 8 weeks | 
+| 5 | Ch Swathi | Biological Inorganic Chemistry | IIT Kharagpur | July-Oct 2022 | 12 weeks | 
+| 6 | T Josephine | Introduction to Research | IIT Madras | Aug-Oct 2022 | 8 weeks | 
+| 7 | Y Ramani | Biologycal inorganic chemistry | IIT Kharagpur | JUL-OCT 2022 | 12 Weeks | 
+| 8 | P Tulasi | Descriptive Statistics with R Software | Prof Satyaki Roy IIT Kanpur | AUG-OCT 2022 | 8 Weeks | 
+BOOK/BOOK CHAPTER PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Publisher | 
+| 1 | Dr Rashmi Trivedi | Environmental Pollution and Science | Academis Guru Publishing House (AGPH) | 
+| 2 | Dr P Sudha | Computer-assisted Potentiometric Analysis of L-leucine and Isoleucine Protonation Equilibria in SLS-water System (Chapter-3) | BP International Publishers | 
+Other Achievement
+| S.No | Name of the Faculty | Name of the events | AS A | Date/ Year | 
+| 1 | Dr. Sirisha Iruvuri | International Conference ICCIR Creativity and Innovation in Research, BEST Innovation University Zonal Office, Hyderabad | CONFERENCE PANEL EXPERT | 13th April 2023 | 
+| 2 | Dr. E. Chandra Shekar | Malla Reddy College of Engineering & Technology, Dhulapally, Hyderabad | BOS MEMBER (PHYSICS) | 2022-23 | 
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Application/Patent No | Publication Date | Status | 
+| 1 | Dr.Sirisha Iruvuri Dr. Maria Justina Gre | Teacher's Existing Understandings of Trans Bilingualism in India's English Medium Classrooms, Along with outlook for the future | 202241008736 A | 4/3/2022 | Published | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr. E. Chandra Shekar | Study of Some Physicochemical Properties of Microwave Sintered Al3+ doped Ni Zn Ferrites for Gas Sensor Applications | Journal of Super Conductivity and Novel Magnetisim | 15571947 | April 2021 | 
+| 2 | Dr.Rashmi Trivedi | Hydrogen peroxide assisted electrocoagulation treatment of rice gain based biodigester effluent: mechanism, performance, and cost analysis | International Journal of Chemical Reactor Engineering | 15426580 | Aug 2021 | 
+| 3 | Dr.Sirisha Iruvuri | Narrating Self in Kamala Das Life and Selected Writings | Writings on Feminism from Margin to centre | 978-93-5529-401-2 | May 2022 | 
+| 4 | Dr.Sirisha Iruvuri | Kamala Das and the Element of Death in her Selected Writings | Womens writings in English | 978-93-9115-65-4 | Nov 2021 | 
+| 5 | Dr Bhaskar Pittala | Green Synthesis, Molecular Docking Studies and Anticancer Effects of 3-Methyl-2-(((1-Methyl-1HBenzo[d]imidazol-2-yl) thio) Methyl) Quinazolin-4(3H)-One | Research journal of chemistry and Environment | 2278-4527 | July 2021 | 
+| 6 | Dr Bhaskar Pittala | Anti-cancer docking invistigations, anti-oxidant properties and microwave assisted synthesis of 1-(4-((7-hydroxy-1,8 napthayridin-2-yl) amino)-6-phenylpyridin-4-yl)amino)phenyl)-3-arylprop-2-en-1-ones | Heterocyclic Letters | 2230 - 9632 | Jan 2021 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr. Sirisha Iruvuri | Importance of Speaking and Reading Skills in Enhancing the Employability of Engineering Graduates | INTERNATIONAL CONFERENCE on 'Newer Perspectives on LSRW Practices' | Feb 2022 | |
+| 2 | Dr. Sirisha Iruvuri | The search for Self in Kamala Das life and Selected writings | Emerging Trends in English Language, Literature and Linguistics | Dec 2021 | |
+| 3 | Dr. Sirisha Iruvuri | Kamala Das and the Element of Death in her Selected Writings | "Women‟s Writing in English" WWE-2021 | 978-93-9115-65-4 | Nov 2021 | 
+| 4 | Dr Bhaskar Pittala | One Pot Multicomponent Synthesis of Pyrrole Containing Imidazoles using TBAPDS as a Catalyst | International Conference on Chemistry for Health, Hygiene and Environment 2022,lucknow | March 2022 | |
+| 5 | Dr. Maria Justina Grey | Teachers' Attitude Affecting the Writing Skills of Arabic Medium EFL Learners at Undergraduate College Level in Oman | Emerging Trends in English Language, Literature and Linguistics | Dec 2021 | |
+| 6 | Dr. Maria Justina Grey | Online classes: challenges and solutions | Digital Evolution in English Language Teaching and Learning in Higher Education | Feb 2022 | |
+| 7 | Dr. Maria Justina Grey | Listening Skills Development to Enhance English Language Learning | Newer perspectives on LSRW practices | Feb 2023 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr.Rashmi Trivedi | ATAL FDP-Plastics Recycling and Waste Management | Central Institute of Petrochemicals Engineering and Technology (CIPET), Chennai | 14th - 18th June 2021 | 
+| 2 | Dr.Rashmi Trivedi | ATAL FDP-Green Technology and Sustainability Management | Engineering College, Bikaner | 1st - 5th July 2021 | 
+| 3 | Dr.Rashmi Trivedi | Research Confront and Document Preparation Using Latex | National Institute of Technolgy, Kurukshetra | 2nd - 6th Aug 2021 | 
+| 4 | Dr.Rashmi Trivedi | Recent Trends in Chemical and Allied Industries | Government Polytechnic, Daman | 21st - 25th June 2021 | 
+| 5 | Dr. Sirisha Iruvuri | One Week -ONLINE STTP on Teaching English | AICTE Sponsered STTP, JNTU, Hyderabad | 8th - 15th Nov 2021 | 
+| 6 | Dr.P. Sudha | ATAL-FDP - Green Technology and Sustainability | Engineering College, Bikaner | 5th - 9th July 2021 | 
+| 7 | Dr.P. Sudha | Applied Chemistry to Design Smart Materials | Geethanjali College of Engineering and Technology, Hyderabad | 20th - 24th Oct 2021 | 
+| 8 | Dr.P. Sudha | AICTE sponsored Short Term Course on Nanomaterial's and their Green Applications through ICT | NITTTR, Chandigarh | 28th March - 1st April 2022 | 
+| 9 | Dr.P. Sudha | FDP on Recent advances in Learning Chemical Sciences | JNTU, Hyderabad | 29th April 2022 | 
+| 10 | Dr.P. Sudha | NPTEL FDP - Air Pollution & Control | IIT, Roorkee | 24th Jan - 24th April 2022 | 
+| 11 | Dr. Bhaskar Pittala | FDP on Non-Thermal Processing of Food Products | College of Food Processing Technology & Bio-Energy, New Delhi | 29th June - 3rd July 2021 | 
+| 12 | Dr. Bhaskar Pittala | STTP on Emerging Trends in Nanometerials for electronic and Optoelectronic Devices | Department of Electronics and Communication Engineering, Swarnndra College of Engineering and Technology, Kakinada | 24th - 29th May 2021 | 
+| 13 | Dr. Bhaskar Pittala | FDP on Accelerating Innovations in Material Science - Surface Characterization | Department of Chemistry, BMS Institute of Technology & Management, Bengaluru, India | 18th - 22nd May 2021 | 
+| 14 | Dr. Maria Justina Grey | One Week Online STTP on "Teaching English" | JNTU, Hyderabad | 8th - 15th Nov 2021 | 
+| 15 | Sk.Baba Naseeruddin | Advanced Mathematical Techniques for Engineering and Technology | ATAL FDP - Maharshi Dayanand University, Rohtak | 18th - 22nd Oct 2021 | 
+| 16 | Sk.Baba Naseeruddin | Data Science with Statistical methods using R programming- Basic course | ATAL FDP - Amit University, Lucknow Campus, UP | 21st - 25th June 2021 | 
+| 17 | Sk.Baba Naseeruddin | Achieving Leadership Exllence for Teachers of Higher Eductional Inistitution | ATAL FDP - Shri Rama Krishna Mission Vidyalaya College of Education, Coimbatore | 27th Sep - 1st Oct 2021 | 
+| 18 | Sk.Baba Naseeruddin | NEP 2020 Impletation: Creativity with Mathematics & Science | ATAL FDP - IIT, Jammu | 5th - 9th Sep 2021 | 
+| 19 | M. Sateesh Kumar Reddy | Data Science with Statistical Methods using R-Programming | ATAL FDP - Amit University, Lucknow Campus, UP | 21st - 25th June 2021 | 
+| 20 | M. Sateesh Kumar Reddy | Data Science | ATAL FDP - Graphic Era (Deemed to be Univeristy), Dehradun | 4th - 8th Oct 2021 | 
+| 21 | Ch. Swathi | Recent Advancements in Medical Chemistry and Material Science (STTP) | Vardhaman Institute of Technology, Hyderabad | 18th - 24th April 2021 | 
+| 22 | T.Josephine | Modern Simulation Techniques for Engineering | ATAL FDP - Kamala Nehru Institute of Technology, Sulthanpur | 26th - 30th July 2021 | 
+| 23 | Kandukuri Venkateswara Rao | Modern Simulation Techniques for Engineering | ATAL FDP - Kamala Nehru Institute of Technology, Sulthanpur | 27th - 30th July 2021 | 
+| 24 | Kandukuri Venkateswara Rao | Fuel Powered , Hybrid Electric and Modern Vehicles | VNR VJIET, Hyderabad | 19th - 24th July 2021 | 
+| 25 | G.Raghava Reddy | NBA Accredation Process | ATAL FDP - JNTU, Ananthapur | 28th June - 2nd July 2021 | 
+| 26 | V.John Reddy | NBA Accredation Process | ATAL FDP - JNTU, Ananthapur | 28th June - 2nd July 2021 | 
+| 27 | V.John Reddy | Modern Simulation Techniques for Engineering | ATAL FDP - Kamala Nehru Institute of Technology, Sulthanpur | 26th - 30th July 2021 | 
+| 28 | Y.Ramani | AICTE recognised short term course on nanomaterial's and their green applications through ICT | NITTTR, Chandigarh | 28th March - 1st April 2022 | 
+| 29 | Y.Ramani | ATAL-FDP on Green Technology and Sustainability | Engineering College, Bikaner | 5th - 9th July 2021 | 
+| 30 | Y.Ramani | Applied Chemistry to Design Smart Materials | Geethanjali College of Engineering and Technology, Hyderabad | 20th - 24th Oct 2021 | 
+| 31 | Y. Ramani | FDP on Recent advances in Learning Chemical Sciences | JNTU, Hyderabad | 29th April 2022 | 
+| 32 | A. Shyamala | Advanced Mathematical Techniques for Engineering and Technology | Maharshi Dayanand University,Rohtak | 18th - 22nd Oct 2021 | 
+| 33 | A. Shyamala | Data Science with Statistical methods using R programming- Basic course | Amity University Uttar Pradesh,Lucknow Campus | 21st - 25th June 2021 | 
+| 34 | A. Shyamala | Mathematical tools and Recent Advances in Applied Mathematics | Madan Mohan Malaviya University of Technology, Gorakhpur | 16th - 20th Aug 2021 | 
+| 35 | P. Tulasi | Computational Mathematics and Artificial Intelligence for Engineers | AICTE-ATAL FDP Dayananda Sagar College of Engineering, Bangalore | 13th - 17th Dec 2021 | 
+| 36 | P. Tulasi | FDP in Management | AICTE ATAL Dept of Management of North Bengal, North Bengal | 6th - 12th Dec 2021 | 
+| 37 | Dr.K.Kashaiah | Advanced Mathematical Techniques for Engineering and Technology | Maharshi Dayanand University, Rohtak | 18th - 22nd Oct 2021 | 
+| 38 | Dr.K.Kashaiah | Mathematical tools and Recent Advances in Applied Mathematics | Madan Mohan Malaviya University of Technology, Gorakhpur | 16th - 20th Aug 2021 | 
+| 39 | Dr.K.Kashaiah | Introduction to Software Robots and Auotmation | Bharatiya Centenary Memorial Govermnet Womens Polytechnic College, Rohtak | 7th - 11th June 2021 | 
+| 40 | Dr.K.Kashaiah | Emerging Trends in Applied Mathematics | Dayanandasagar College of Engineering, New Delhi | 6th - 10th Dec 2021 | 
+| 41 | Dr.K.Kashaiah | Effective Pedagagy for Science | JMJ College for Women, Tenali | 29th Nov to 3rd Dec 2021 | 
+| 42 | Ms. Jisha Cletus Joseph | One-week Online STTP on "Teaching English" | JNTU, Hyderabad | 8th - 15th Nov 2021 | 
+| 43 | Ms.Y.Rajya Laxmi | One-week Online STTP on "Teaching English" | JNTU, Hyderabad | 8th - 15th Nov 2021 | 
+| 44 | P Srikanth | Artifical Intellegence & Machine Learning | ATAL Academy at Rajiv Gandhi Proudyogiki Vishwavidyalaya,Bhopal | 25th Oct - 29th Oct 2021 | 
+| 45 | Mr. P. Srikanth | Big Data and Analytics | ATAL Academy at BNM Institute of Technology | 20th Sep - 24th Sep 2021 | 
+| 46 | Mr. E. Saikrishna Reddy | Advanced Mathematical Techniques in Engineering and Technology | AICTE-ATAL FDP at Maharshi Dayanand University Rohtak | 18th Octo-22nd Oct 2021 | 
+| 47 | Mr. E. Saikrishna Reddy | Computational Oriented Numerical Analysis | AICTE-ATAL FDP at Samrat Ashok Technological Institute | 23rd Aug - 28th Aug 2021 | 
+| 48 | E. Saikrishna Reddy | Mathematics for Data Sciences Data Sciences | AICTE-ATAL FDP at Kumaraguru College of Technology | 26th July - 30th July 2021 | 
+| 49 | E. Saikrishna Reddy | Role of Mathematics in Future Technologies | AICTE-ATAL FDP at Stanley College of Engineering and Technology for Women | 12th July - 16th July 2021 | 
+| 50 | Dr A Umamaheswari | FDP on "Remote Sensing and GIS" | AICTE - ATAL: at KLS Gogte Institute of Technology, Belagavi. | 13th Sep -17th Sep 2021 | 
+| 51 | Dr A Umamaheswari | FDP on "Hyper spectral remote sensing and its applications" | AICTE - ATAL: CMR Institute of Technology | 6th Sep - 10th Sep 2021 | 
+| 52 | Dr A Umamaheswari | FDP on "GIS & REMOTE SENSING AND ITS APPLICATIONS" | AICTE - ATAL: PUNJAB REMOTE SENSING CENTRE | 9th Aug - 13th Aug 2021 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Dr. Bhaskar Pittala | Outcome Based Pedagogic Principles for Effective Teaching | IIT Kharagpur | Feb-March 2022 | 4 Weeks | 
+| 2 | Sk. Baba Naseeruddin | Multivariable Calculus | IIT Roorkee | Jan-March 2022 | 8 Weeks | 
+| 3 | M. Sateesh Kumar Reddy | Multivariable Calculus | IIT Roorkee | Jan-March 2023 | 8 Weeks | 
+| 4 | Ch. Swathi | Air pollution and control | IIT Roorkee | Jan-April 2022 | 12 Weeks | 
+| 5 | T. Josephine | Research Ethics Course-Swayam | Central University of Himachal Pradesh | July-Oct 2022 | 16 Weeks | 
+| 6 | Mr. Kandukuri Venkateswararao | Outcome Based Pedagogic Principles for effective teaching | IIT Kharagpur | Feb-Mar 2022 | 4 Weeks | 
+| 7 | Y. Ramani | Outcome Based pedagogic principles for effective teachng | IIT Kharagpur | Feb-Mar 2022 | 4 Weeks | 
+| 8 | A. Shyamala | Multivariable Calculus | IIT Roorkee | Jan-March 2022 | 8 Weeks | 
+| 9 | P. Tulasi | Outcome based pedagogic principles for effective teaching | IIT Karagpur | Feb-March 2022 | 4 Weeks | 
+| 10 | Dr.K.Kashaiah | Outcome Based Pedagogic Principles for Effective Teaching | IIT Kharagpur | Feb-March 2022 | 4 Weeks | 
+BOOK/BOOK CHAPTER PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Publisher | 
+| 1 | Dr Bhaskar Pittala | Stratergies In synthesis of N-Heterocyclic compounds | Notion Press; 1st edition | 
+| 2 | Dr Bhaskar Pittala | A facile synthesis of 2-Cyclopropyl-3-Pyrazolo-1,8-Naptharidine derivatives(Chapter 4) | SciEng Publications | 
+| 3 | Dr Sirisha Iruvuri | Narrating Self in Kamala Das Life and Selected Writings (Chapter 12) | Authors Press | 
+| 4 | Dr. Maria Justina Grey | Frame work of language, literature and communication: tracing harmony and culture through english- chapter 26 | Authors Press | 
+| 5 | Dr. Maria Justina Grey | Post-humanism and Post-pandemic- Chapter 7 | Authors Press | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | A.Madhavi Latha | Class Consciousness and Socio-Economical Conflict: A Cogitation of Katherine Mansfield's "The Doll's House" | Turkish Journal of Computer and Mathematics Education | Vol.12 No.2 (2021), 1135-1139 | 5 April 2021 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mr. P. Srikanth | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 2 | Mr.E. Chandra Shekar | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 3 | Dr.I.Sirisha | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 4 | Mrs. A.Shyamala | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 5 | Mrs.A.Madhavi Latha | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 6 | Dr.Rashmi Trivedi | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 7 | Dr Maria Justina Grey | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 8 | Mrs. P. Aruna | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 9 | Mrs. Y.Ramani | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 10 | Mr. SK Baba Naseeruddin | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 11 | Mr.Sateesh Kumar Reddy .M | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 12 | Mrs.Jisha Cletus Joseph | "Outcome Based Educations and NBA SAR Filling" | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 13 | Ega Chnadra shekar | Teaching and Learning Strategies for Online Education (TLSOE-2020) | NNRESGI | 28.09.2020 to 03.10.2020 | 
+| 14 | P. Srikanth | Teaching and Learning Strategies for Online Education (TLSOE-2020) | NNRESGI | 28.09.2020 to 03.10.2021 | 
+| 15 | M. Sateesh kumar reddy | Teaching and Learning Strategies for Online Education (TLSOE-2020) | NNRESGI | 28.09.2020 to 03.10.2022 | 
+| 16 | Ms. A.Shyamala | Teaching and Learning Strategies for Online Education (TLSOE-2020) | NNRESGI | 28.09.2020 to 03.10.2023 | 
+| 17 | Md.Baba Naseerudin | Teaching and Learning Strategies for Online Education (TLSOE-2020) | NNRESGI | 28.09.2020 to 03.10.2024 | 
+| 18 | Ms. Aruna | Teaching and Learning Strategies for Online Education (TLSOE-2020) | NNRESGI | 28.09.2020 to 03.10.2025 | 
+| 19 | Mr.E. Chandra Shekar | Inculcating Universal Human Values in Technical Education" | All India Council for Technical Education Nelson Mandela Marg, Vasant Kunj, New Delhi | 18/07/2020 to 22/07/2020 | 
+| 20 | E.Sai Krishna Reddy | Development of Novel Engineering Devices to control The Impact of Covid - 10 panademic | Nalla Narasimha Reddy Education Society's Group of Institutions, NSS Cell | 07-04-2020 | 
+| 21 | Dr.I.Sirisha | "Empowerment as Enrichment: The Language Teacher and the New Order | SRM Institute of Science and Technology, Ramapuram Campus, Chennai-89, | 06/07/2020 - 07/07/2020 | 
+| 22 | Dr.I.Sirisha | Inculcating Universal Human Values in Technical Education" | All India Council for Technical Education Nelson Mandela Marg, Vasant Kunj, New Delhi | 24/08/2020 - 28/08/2020 | 
+| 23 | A.Shyamala | Essential mathematics for Machine Learning | VNRVJIET | 27/07/2020 - 31/07/2020 | 
+| 24 | Mrs.A.Madhavi Latha | Blending Innovative methods and strategies for Teaching of English to UG students | Telangana Soial Welfare Residential Degree College for women Mahendrahills | 14/9/2020 | 
+| 25 | Mrs.A.Madhavi Latha | Literary criticism | TUVCAS,Kallakaruchi,Tamilnadu | 30/6/2020 - 5/8/2020 | 
+| 26 | Mrs.A.Madhavi Latha | Language and Literature-A pragmatic Approach | VET Institute of Arts and Science,Erode | 20/7/2020 - 26/7/2020 | 
+| 27 | Mrs.A.Madhavi Latha | Going Online:Classroom,Field Work and Research | Jawaharlal Nehru University,New Delhi | 11/7/2020 - 12/7/2020 | 
+| 28 | Mrs.A.Madhavi Latha | Four-day softskills Online Training Program | Krantiguru Shyamji krishna verma kachh University,Bhuj-Kachh | 24/7/2020 - 27/7/2020 | 
+| 29 | Dr.Rashmi Trivedi | Recent trends in technology and teaching learning methodology | SAGE University,Indore,M.P. | 9/07/2020 to 11/07/2020 | 
+| 30 | Dr.Rashmi Trivedi | Orienting applications and conceptualised aspects of Science and Humanities | Balaji institute of technology and science,Warangal | 21/07/2020 to 25/07/20 | 
+| 31 | Dr.Rashmi Trivedi | Advance concept for developing MOOCS(Online teaching learning &weekly asscement) | Department of Chemistry,University college for Women,Koti,Hyderabad | 27/07/2020 to 02/08/2020 | 
+| 32 | Dr.Rashmi Trivedi | Inculcating Universal Human values in Technical Education. | AICTE,Delhi | 19/08/2020 to 23/08/2020 | 
+| 33 | P. Sudha | Materials-Recent trends & Engineering applications | Gokaraju Rangaraju Institue of Engineering & Technology | 02/07/2020 to 07/07/2020 | 
+SHORT TERM TRAINING PROGRAM
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Ega Chnadra shekar | Entrepreneurship, Innovation & Incubation | NNRESGI | 05.10.2020 to 10.10.2020 | 
+| 2 | P. Srikanth | Entrepreneurship, Innovation & Incubation | NNRESGI | 05.10.2020 to 10.10.2020 | 
+BOOK PUBLICATION
+| S.No | Name of the Faculty | Title | Name of the Publisher | 
+| 1 | Mrs. A. Madhavilatha | Aurika | Ravi publishing house | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr.I.Sirisha | Mother tongue influence on the English language teaching/ Remedies | LangLit | 2349/5189 | Aug-2019 | 
+| 2 | Dr.I.Sirisha | Influence of short story on Canadian Literature with reference to Alice Munro's writings | Alochana Chakra UGC CARE | 2231/3990 | May-2020 | 
+| 3 | Dr.I.Sirisha | Strategies : To improve effective reading skills | Language in India | 1930/2940 | Jun-2020 | 
+| 4 | Dr Maria Justina Grey | Activating L2 Speaking Skills in Regional Medium Learners at Undergraduate College Level | LangLit | ISSN 2349/5189 | Aug-2019 | 
+| 5 | P.Srikanth | Travel Intention / Based Attraction Network Security for Destinations | IJAEMA | 0886/9367 | Mar-2020 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr.I.Sirisha | Strategies : To improve effective reading skills | 5 AINET Association English in Multi Lingual Context | International | 10-01-20 to 11-01-20 | 
+| 2 | Dr.I.Sirisha | Influence of short story on Canadian Literature with reference to Alice Munro's writings | UNDERSTANDING LITERATURE IN THE CONTEXT OF CONTEMPORARY THEORIES- INDIAN AND WESTERN PERSPECTIVES | International | 07-05-20 to 08-05-20 | 
+| 3 | Dr.I.Sirisha | Enhancing Soft Skills in the Student Community( Through Language | Imparting Value-Based Education Through Literature and Language | National | 08-06-20 to 09-06-20 | 
+| 4 | Dr.I.Sirisha | Impact of Human values on COVID/19 | National E - Conference on "Human Values : Post Covid - 19" | National E/conference | 14-06-20 | 
+| 5 | Dr.I.Sirisha | Mother tongue influence on the English language teaching- Remedies | New Directions in English Language Teaching | National | 29-08-2019 | 
+| 6 | Dr Maria Justina Grey | Activating L2 Speaking Skills in Regional Medium Learners at Undergraduate College Level | New Directions in English Language Teaching | National | 29-08-2019 | 
+| 7 | Dr Maria Justina Grey | Attitude of Male and Female Learners towards ESL/EFL in Oman | 5th AINET Association / English in Multilingual Contexts | International | 10-01-20 to 11-01-20 | 
+| 8 | Mrs.A.Madhavi Latha | Impact of COVID/19 on Human Values | JNTUA college of Engineering | National | 14-06-2020 | 
+| 9 | P.Srikanth | Travel Intention / Based Attraction Network Security for Destinations | CETCSE / 2K20 | 978-93-5396-991-2 | 01-03-2020 | 
+| 10 | V. John Reddy | Raman, FTIR and XPS Studies of oxyfluoro / phosphosilicate glasses | ICMM / 2019 | International | 01-12-2019 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mr. E. Chandra Shekar | The Use of Virtual Physics Labs / Creating Next Generation Teachers | Geethanjali College of Engineering and Technology, Hyderabad | 20/05/2020 to 24/05/2020 | 
+| 2 | Mr. E. Chandra Shekar | Advaned NDT Techniques & Applications in industry | Indian Society for Non Destructive Testing, Hyderabad | 25/05/2020 to 29/05/2020 | 
+| 3 | P. Aruna | Video Tutorial Education and Online Assesment | Anil Neerukonda Institute of Technology and Sciences | 28/06/2020 | 
+| 4 | P. Aruna | Learning English as a Second Language / Methodologies for acquiring proficiency | Rise Krishna sai Gandhi Group of Institutions, Ongole | 18/06/2020 to 19/06/2020 | 
+| 5 | P. Aruna | Innovative Techniques in Effective Teaching online & Offline | Mahatma Gandhi Institute of Technology | 12/06/2020 / 13/06/2020 | 
+| 6 | P. Aruna | An Annual Refresher Programmev On English language Teaching | Swayam | 10/09/2019 to 16/02/2020 | 
+| 7 | Dr.I.Sirisha | An Annual Refresher Programmev On English language Teaching | Swayam | 10/09/2019 to 16/02/2020 | 
+| 8 | Dr.I.Sirisha | "Challenges and Opportunities in Higher Education in COVID 19 Scenario: The Way Forward | St. Joseph's College for Women (Autonomous) Vishakapatnam | 27/05/2020/ 28/05/2020 | 
+| 9 | Dr.I.Sirisha | Professional Ethics and Life Skills to Enhance the teaching/Learning Graph | Gokaraju Rangaraju Institute of Technology HYD | 05/06/2020 / 06/06/2020 | 
+| 10 | Dr.I.Sirisha | Innovative Techniques for Effective Teaching Online and Offline | Mahatma Gandhi Institute of Technology, Hyde | 12/06/2020 / 13/06/2020 | 
+| 11 | A.Shyamala | Introduction to Abstract Group Theory | NPTEL SWAYAM | Aug/oct 2019 | 
+| 12 | A.Shyamala | Importance of Mathematics in Science & Technology | GMRIT | 25/6/2020 to 29/6/2020 | 
+| 13 | Jisha Cletus Joseph | Communication Skills and Digital Literacy, Imparting Professional Ethics and Life Skills | Department of Humanities & Sciences, Faculty of English, GRIET | 05/06/2020 to 06/06/2020 | 
+| 14 | Jisha Cletus Joseph | Innovative Techniques for Effective Online and Offline Teaching | Mahatma Gandhi Institute of Technology, Hyderabad | 12/06/2020 to 13/06/2020 | 
+| 15 | Jisha Cletus Joseph | Path to success through Language skills | St.Aloysius Institute of Technology | 15/06/20 to 21/06/20 | 
+| 16 | Dr.I.Sirisha | An Annual Refresher Programmev On English language Teaching | Swayam | 10/09/2019 to 16/02/2020 | 
+| 17 | Mrs.A.Madhavi Latha | Cyber Security | TUVCAS,Kallakaruchi,Tamilnadu | 14/05/2020 . | 
+| 18 | Mrs.A.Madhavi Latha | Challenges and Opportunities in Higher Education in COVID/19 Scenario | VBIT | 27/5/2020 to 28/5/2020 | 
+| 19 | Mrs.A.Madhavi Latha | Possessing the two wardrobes/Communication and Writing | St.Joseph's College for women | 25/5/2020 to 31/5/2020 | 
+| 20 | Mrs.A.Madhavi Latha | video Tutorial and Online Assesment | BVRIT | 28/6/2020 | 
+| 21 | Mrs.A.Madhavi Latha | ARPIT SWAYAM | Anil Neerukonda Institute of Technology and Sciences | 09-10-2019 | 
+| 22 | Mrs.A.Madhavi Latha | Updating Communication,Professional ethics and life skills to enhance the teaching/learning graph | GRIET | 5/6/2020 to 6/6/2020 | 
+| 23 | Mrs.A.Madhavi Latha | Innovative techniques for effective teaching online and offline | MGIT | 12/6/2020 to 13/6/2020 | 
+| 24 | Mr.K Venkateswara Rao | Building your own computer controlled Robotics | Saveetha Engineering college , Chennai | 13/05/2020 to 17/05/2020 | 
+| 25 | Mr.K Venkateswara Rao | The Use of Virtual Physics Labs / Creating Next Generation Teachers | Geethanjali College of Engineering and Technology, Hyderabad | 20/05/2020 to 24/05/2020 | 
+| 26 | Mr.K Venkateswara Rao | Materials: Recent Trends & Engineering Applications | GOKARAJU RANGARAJU Institute of Engineering and Technology, Hyderabad | 02/06/2020 to 07/06/2020 | 
+| 27 | Mr.K.Venkateswara Rao | "Design Services in Advanced Manufacturing" | MAHAVEER INSTITUTE OF SCIENCE AND TECHNOLOGY, HYDERABAD. | 22/06/2020 to 27/06/2020 | 
+| 28 | Mr.K.Venkateswara Rao | Applied Research in Electric Vehicle Technologies" | Gudlavalleru Engineering College, Gudlavalleru | 15/06/2020 to 20/06/2020 | 
+| 29 | Mr.K.Venkateswara Rao | "Recent Challenges and Emerging Techniques on Microgrid" | G. Narayanamma Institute of Technology and Science (For Women), Hyderabad | 16/06/2020 to 20/06/2020 | 
+| 30 | Dr.Rashmi Trivedi | "Managing online classes and co/creating MOOCS/2.0" | Teaching Learning Centre,Ramanujan College,University of Delhi | 18/05/2020 to 05/06/2020 | 
+| 31 | Dr.Rashmi Trivedi | FDP on Sustainable Development with Green Technology: Precovid, Covid and Postcovid times | Anurag University,HYDERABAD | 11/06/2020 to 13/06/2020 | 
+| 32 | Dr.Rashmi Trivedi | Design Develop & Deliver THE ONLINE courses | NIEPA,New Dehli | 22/06/2020 to 26/06/2020 | 
+| 33 | L.Vandana | Machine Learning with Matlab | Malla Reddy Engineering College, Dhulapally | 23/5/2020 to 24/5/2020 | 
+| 34 | L.Vandana | Machine Learning Algorithms, application & Advantages | Kamala Institute of Technology and Science | 25/5/2020 to 30/5/2020 | 
+| 35 | L.Vandana | Internet of things | Anurag University | 2/6/2020 to 6/6/2020 | 
+| 36 | L.Vandana | Machine Learning with Python | JIS college of Engineering, West Bengal | 8/6/2020 to 24/06/2020 | 
+| 37 | L.Vandana | Blockchain Technology | KMIT | 12/06/2020 to 13/06/2020 | 
+| 38 | P. Srikanth | Internet Of Things | Anurag University,Hyderabad | 02/06/2020 to 06/06/2020 | 
+| 39 | P. Srikanth | Ruby & Perl Programming | St.Peter's Engineering Coolege | 03/06/2020 to 08/06/2020 | 
+| 40 | P. Srikanth | Technical Workshop on Angular JS to Develop Web Apps Faster | GMR institute of Technology | 26/06/2020 | 
+| 41 | P. Srikanth | Trainign Program on Machine Learning Using Python / Beginner's Level | JIS college of Engineering, West Bengal | 8/6/2020 to 24/06/2020 | 
+| 42 | P. Sudha | FDP on Advanced concepts for developing MOOCS | University college for women | 27/07/2020 to 2/08/2020 | 
+| 43 | P. Sudha | Scope of virtual labs in UG Physics, Chemistry & IQAC | Sarojini Naidu College for women,Kolkata | 30-06-2020 | 
+| 44 | P. Sudha | Recent advances in chemical sciences | JB Institute of Engineering & Technology | 25/06/2020 to 26/06/2020 | 
+| 45 | P. Sudha | Sustainable development with Green Technology, Precovid,covid & Postcovid times | Anurag University | 11/06/2020 to 13/06/2020 | 
+| 46 | P. Sudha | Corrosion & traditional practices of its prevention | Vaageswari college of Engineering | 13-06-2020 | 
+| 47 | P. Sudha | How to get research grants from UGC & AICTE | MBITS & SMBS | 06-09-2020 | 
+| 48 | P. Sudha | Workshop on Materials Processing & Technology | MGIT | 27/6/2020 | 
+| 49 | P. Sudha | Advancement in Science & its applications in Engineering | HITAM | 22/06/2020to26/06/2020 | 
+| 50 | E. SaiKrishna Reddy | National Levek FDP on Tools for online class room post covid / 19 | P B SIDDHARTHA COLLEGE OF ARTS & SCIENCE | 18/05/2020 to 20/05/2020 | 
+| 51 | E. SaiKrishna Reddy | 5 Days online FDP on Introduction to Data Science | Guntur Engineering College | 18/05/2020 to 22/05/2020 | 
+| 52 | Mr.V.John Reddy | The Use of Virtual Physics Labs / Creating Next Generation Teachers | Geethanjali College of Engineering and Technology, Hyderabad | 20/05/2020 to 24/05/2020 | 
+| 53 | Mr.V.John Reddy | Materials: Recent Trends & Engineering Applications | GOKARAJU RANGARAJU Institute of Engineering and Technology, Hyderabad | 02/06/2020 to 07/06/2020 | 
+| 54 | Mrs.T.Josephine | The Use of Virtual Physics Labs / Creating Next Generation Teachers | Geethanjali College of Engineering and Technology, Hyderabad | 20/05/2020 to 24/05/2020 | 
+| 55 | Mrs.T.Josephine | Materials: Recent Trends & Engineering Applications | GOKARAJU RANGARAJU Institute of Engineering and Technology, Hyderabad | 02/06/2020 to 07/06/2020 | 
+| 56 | Mrs.T.Josephine | Virtual Teachning Learing MOODLE the efficient way | Dr.MGR Educational and Research Institute,Chennai | 29/05/2020 to 30/05/2020 | 
+| 57 | Mrs.T.Josephine | Virtual Physics Labs | Malla Reddy Institute of Engineering and Technology , Dhulapally | 04/06/2020 to 06/06/2020 | 
+| 58 | Y.Ramani | 3 Days online FDP on Sustainable development with green technology, pre covid,covid,post covid | Anurag University | 11/6/2020to13/6/2020 | 
+| 59 | Y.Ramani | Engineering Chemistry | JNTUH | 02.12.2019 to 16.12.2019 | 
+NPTEL/SET/SWAYAM CERTIFICATIONS
+| S.No | Name of the Faculty | Topic | CERTIFICATION | 
+| 1 | Ms. A.Shyamala | Introduction To Abstract Group Theory | NPTEL | 
+| 2 | Dr.Maria Justina Grey | English | SET | 
+| 3 | Ms.Jisha Cletus Joseph | English | NET | 
+| 4 | Jisha Cletus Joseph | ARPIT/ Annual Refresher Programme in English Language Teaching | NPTEL SWAYAM | 
+| 5 | Dr.I.Sirisha | ARPIT/ Annual Refresher Programme in English Language Teaching | NPTEL SWAYAM | 
+| 6 | P. Aruna | ARPIT/ Annual Refresher Programme in English Language Teaching | NPTEL SWAYAM | 
+| 7 | Dr.Maria Justina | ARPIT/ Annual Refresher Programme in English Language Teaching | NPTEL SWAYAM | 
+| 8 | A.Madhavi Latha | ARPIT/ Annual Refresher Programme in English Language Teaching | NPTEL SWAYAM | 
+| 9 | P.Srikanth | Problem Solving through Programming in C | NPTEL | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | E.Chandra Shekar | Correlation Between Structural, Magnetic and Dielectric Properties of Microwave Sintered Ni-Zn-Al Nanoferites | Journal of superconductivity and novel magnetism | ISSN 1557 - 1939 | Apr - 2019 | 
+| 2 | P. Sudha | Impact of C-TAB on Protonation Equilibria of L-Leucine and Isoleucine | International Journal of Research and Analytical Reviews | 2348-1269 | 24th August,2018 | 
+| 3 | Dr.I.Sirisha | Every day Problems in Teaching English Language to Young Learners | international journal - Language in India | ISSN 1930-2940 | Volume 18:6 June 2018 | 
+| 4 | P. Sudha | Effect of Non-Ionic Micelles on Protonation Equilibria of, L-Leucine and Isoleucine | Journal of Applicable Chemistry | 2278-1862 | 25th April, 2018 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr.I.Sirisha | Alienation in the life and Selected Stories of Katherine Mansfield | Andhra University | 2017 | |
+| 2 | G.Venkateswara Rao | RTADE-2018 | Recent Trends In Applications of Differential Equations | 2018 | |
+| 3 | SK Baba Naseeruddin | RTADE-2018 | Recent Trends In Applications of Differential Equations | 2018 | |
+| 4 | P.SRIKANTH | Improvement for Security of Network with the Least, MANET Mobilty | CETCSE2K19 | 2018-19 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mr. Baba Naseeruddin | Statistics and data analysis for engineers and researchers | NIT Warangal | 27th May to 1st June 2019 | 
+| 2 | Mr.Sateesh Kumar Reddy .M | Statistics and data analysis for engineers and researchers | NIT Warangal | 28th May to 1st June 2019 | 
+| 3 | Mr. G. Venkateswara Rao | Statistics and data analysis for engineers and researchers | NIT Warangal | 29th May to 1st June 2019 | 
+| 4 | Ms. A Shyamala | Statistics and data analysis for engineers and researchers | NIT Warangal | 30th May to 1st June 2019 | 
+| 5 | Mr. E.Chandra Shekar | Teaching with Technology - 2019 a one week Refresher programme | NNRG | 27th May to 1st June 2019 | 
+| 6 | Mr. P.Srikanth | Teaching with Technology - 2019 a one week Refresher programme | NNRG | 27th May to 1st June 2019 | 
+| 7 | Ms. L.Vandana | Teaching with Technology - 2019 a one week Refresher programme | NNRG | 27th May to 1st June 2019 | 
+| 8 | Dr. I. Sirisha | Student Centered Teaching Methods and Strategies in Higher Education (SCTMSHE-2019) | NIT Warangal | 3rd Juneto 8th June 2019 | 
+| 9 | Ms. Jisha Cletus Joseph | Student Centered Teaching Methods and Strategies in Higher Education (SCTMSHE-2019) | NIT Warangal | 3rd Juneto 8th June 2019 | 
+| 10 | Ms. Y. Rajya Laxmi | Student Centered Teaching Methods and Strategies in Higher Education (SCTMSHE-2019) | NIT Warangal | 3rd Juneto 8th June 2019 | 
+| 11 | Dr. Maria Justina Grey | Student Centered Teaching Methods and Strategies in Higher Education (SCTMSHE-2019) | NIT Warangal | 3rd Juneto 8th June 2019 | 
+| 12 | Ms. A. Madhavi Latha | Student Centered Teaching Methods and Strategies in Higher Education (SCTMSHE-2019) | NIT Warangal | 3rd Juneto 8th June 2019 | 
+| 13 | Ms. P. Aruna | Student Centered Teaching Methods and Strategies in Higher Education (SCTMSHE-2019) | NIT Warangal | 3rd Juneto 8th June 2019 | 
+| 14 | Ms.L.Vandana | Computer Vision and Image Processing – Research Focus | NIT Warangal | 11th Juneto 16th June 2019 | 
+| 15 | Mr.P.Srikanth | Computer Vision and Image Processing – Research Focus | NIT Warangal | 11th Juneto 16th June 2019 | 
+| 16 | E.CHANDRA SHEKAR | Pedagogical Perspectives of SWAYAM - MOOCs | JNTUH | 15th to 16th May 2019 | 
+| 17 | E.CHANDRA SHEKAR | Hands-on Experience Workshop on Fabrication of Nanocomposite Materials for Engineering Applications | NIT, Warangal | 6th to 10th May, 2019 | 
+| 18 | DR. RASHMI TRIVEDI | Hands-on Experience Workshop on Fabrication of Nanocomposite Materials for Engineering Applications | NIT, Warangal | 6th to 10th May, 2019 | 
+| 19 | P. SUDHA | Hands-on Experience Workshop on Fabrication of Nanocomposite Materials for Engineering Applications | NIT, Warangal | 6th to 10th May, 2019 | 
+| 20 | CH. SWATHI | Hands-on Experience Workshop on Fabrication of Nanocomposite Materials for Engineering Applications | NIT, Warangal | 6th to 10th May, 2019 | 
+| 21 | G.M.MALATHI | Hands-on Experience Workshop on Fabrication of Nanocomposite Materials for Engineering Applications | NIT, Warangal | 6th to 10th May, 2019 | 
+| 22 | G.SUJATA | Hands-on Experience Workshop on Fabrication of Nanocomposite Materials for Engineering Applications | NIT, Warangal | 6th to 10th May, 2019 | 
+| 23 | P.SRIKANTH | Hands-on Experience Workshop on Fabrication of Nanocomposite Materials for Engineering Applications | NIT, Warangal | 6th to 10th May, 2019 | 
+| 24 | K.VENKATESWARA RAO | Hands-on Experience Workshop on Fabrication of Nanocomposite Materials for Engineering Applications | NIT, Warangal | 6th to 10th May, 2019 | 
+| 25 | T.JOSEPHINE | Hands-on Experience Workshop on Fabrication of Nanocomposite Materials for Engineering Applications | NIT, Warangal | 6th to 10th May, 2019 | 
+| 26 | G.RAGHAVA REDDY | Hands-on Experience Workshop on Fabrication of Nanocomposite Materials for Engineering Applications | NIT, Warangal | 6th to 10th May, 2019 | 
+| 27 | V.JOHN REDDY | Hands-on Experience Workshop on Fabrication of Nanocomposite Materials for Engineering Applications | NIT, Warangal | 6th to 10th May, 2019 | 
+| 28 | JISHA CLETUS JOSEPH | Enhancing Soft skills and personality | NPTEL | 25th Feb to 27th Apr, 2019 | 
+| 29 | DR.I.SIRISHA | Enhancing Soft skills and personality | NPTEL | 25th Feb to 27th Apr, 2019 | 
+| 30 | Y.RAJYA LAXMI | Enhancing Soft skills and personality | NPTEL | 25th Feb to 27th Apr, 2019 | 
+| 31 | P.ARUNA | Enhancing Soft skills and personality | NPTEL | 25th Feb to 27th Apr, 2019 | 
+| 32 | A.MADHAVI LATHA | Romantic Literature | NPTEL | 25th Feb to 27th Apr, 2019 | 
+| 33 | SHAIK BABA NASEERUDDIN | Advanced Engineering Mathematics | NPTEL/AICETE | Jan to Apr 2019 | 
+| 34 | E.SAIKRISHNAREDDY | Advanced Engineering Mathematics | NPTEL/AICETE | Jan to Apr 2019 | 
+| 35 | G.VENKATESWARA RAO | Advanced Engineering Mathematics | NPTEL/AICETE | Jan to Apr 2019 | 
+| 36 | M.SATEESH KUMAR REDDY | Advanced Engineering Mathematics | NPTEL/AICETE | Jan to Apr 2019 | 
+| 37 | A.SHYAMALA | Advanced Engineering Mathematics | NPTEL/AICETE | Jan to Apr 2019 | 
+| 38 | M.SATEESH KUMAR REDDY | Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13th to 15th Dec, 2018 | 
+| 39 | DR.RASHMI SHARMA | Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13th to 15th Dec, 2018 | 
+| 40 | K.VENKATESWARA RAO | Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13th to 15th Dec, 2018 | 
+| 41 | G.VENKATESWARA RAO | Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13th to 15th Dec, 2018 | 
+| 42 | G.RAGHAVA REDDY | Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13th to 15th Dec, 2018 | 
+| 43 | E. Chandra shekar | Intellectual Property Intelligence & Patent Drafting | NNRG | 17/12/18 - 22/12/18 | 
+| Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13/12/18-15/12/18 | ||
+| 44 | A.MADHAVI LATHA | Abhinaya:Conversations around Aesthetics | EFLU | 15-04-19 | 
+| 45 | P.SRIKANTH | Programming datastructures and algorithms using python | NPTEL | MAR- APR 2019(1 WEEK) | 
+| Intellectual Property Intelligence & Patent Drafting | NNRG | 17/12/18 - 22/12/18 | ||
+| Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13/12/18-15/12/18 | ||
+| 46 | L.VANDANA | Programming datastructures and algorithms using python | NPTEL | MAR- APR 2019(1 WEEK) | 
+| Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13/12/18-15/12/18 | ||
+| Intellectual Property Intelligence & Patent Drafting | NNRG | 17/12/18-22/12/18 | ||
+| 47 | E.SAIKRISHNA REDDY | Introduction to Abstract and Linear Algebra | NPTEL/AICTE | Aug-Oct 2018 | 
+| Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13/12/18-15/12/18 | ||
+| ADVANCED ENGINEERING MATHEMATICS | NPTEL/AICTE | MAR- APR 2019 | ||
+| 48 | PARVATHI SRIKANTH | Intellectual Property Intelligence & Patent Drafting | NNRES | 17/12/18-22/12/18 | 
+| OBE & CQI | NNRES | 12/13/2018 | ||
+| 49 | P.SUDHA | OBE & CQI | NNRG | 13-15th DEC | 
+| CONFERENCE ON PURE & APPLIED CHEMISTRY | KLU | 8 & 9TH MARCH | ||
+| 50 | G.M.MALATHI | OBE & CQI | NNRG | 13-15th DEC | 
+| 51 | CH.SWATHI | OBE & CQI | NNRG | 13-15th DEC | 
+| 52 | T.JOSEPHINE | OBE & CQI | NNRG | 13-15th DEC | 
+| 53 | A.SHYAMALA | Introduction to Abstract and Linear Algebra | NPTEL/AICTE | Aug-Oct 2018 | 
+| Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13/12/18-15/12/18 | ||
+| Intellectual Property Intelligence & Patent Drafting | NNRG | 17/12/18-22/12/18 | ||
+| 54 | G.SUJATA | Outcome Based Education & Continuous Quality Improvement | NNRG | 13/12/18-15/12/18 | 
+| Intellectual Property Rights & Innovations | NNRG | 27/11/17-02/12/17 | ||
+| Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13/12/18-15/12/18 | ||
+| Organometallic Chemistry | NPTEL/AICTE | Jan-Mar 2019 | ||
+| 55 | SK.BABA NASEERUDDIN | Introduction to Abstract and Linear Algebra | NPTEL/AICTE | Aug-Oct 2018 | 
+| Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13/12/18-15/12/18 | ||
+| 56 | Dr.I.SIRISHA | Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13/12/18-15/12/18 | 
+| 57 | Dr MARIA JUSTINA GREY | Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13/12/18-15/12/18 | 
+| 58 | Ms.JISHA CLETUR JOSEPH | Outcome Based Education & Continuous Quality Improvement(CQI) | NNRG | 13/12/18-15/12/18 | 
+NPTEL/SET CERTIFICATIONS
+| S.No | Name of the Faculty | Topic | Place/Organization | 
+| 1 | JISHA CLETUS JOSEPH | Enhancing Soft skills and personality | NPTEL | 
+| 2 | DR.I.SIRISHA | Enhancing Soft skills and personality | NPTEL | 
+| 3 | Y.RAJYA LAXMI | Enhancing Soft skills and personality | NPTEL | 
+| 4 | P.ARUNA | Enhancing Soft skills and personality | NPTEL | 
+| 5 | A.MADHAVI LATHA | Romantic Literature | NPTEL | 
+| 6 | SHAIK BABA NASEERUDDIN | Advanced Engineering Mathematics | NPTEL | 
+| 7 | E.SAIKRISHNAREDDY | Advanced Engineering Mathematics | NPTEL | 
+| 8 | G.VENKATESWARA RAO | Advanced Engineering Mathematics | NPTEL | 
+| 9 | M.SATEESH KUMAR REDDY | Advanced Engineering Mathematics | NPTEL | 
+| 10 | A.SHYAMALA | Advanced Engineering Mathematics | NPTEL | 
+| 11 | P.SRIKANTH | Programming datastructures and algorithms using python | NPTEL | 
+| 12 | L.VANDANA | Programming datastructures and algorithms using python | NPTEL | 
+| 13 | E.SAIKRISHNA REDDY | Introduction to Abstract and Linear Algebra | NPTEL | 
+| 14 | E.SAIKRISHNA REDDY | Advanced Engineering Mathematics | NPTEL | 
+| 15 | Ms. A.Shyamala | Introduction to Abstract and Linear Algebra | NPTEL | 
+| 16 | G.Sujatha | Organometallic Chemistry | NPTEL | 
+| 17 | SK.BabaNaseeruddin | Introduction to Abstract and Linear Algebra | NPTEL | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | E.Chandra Shekar | Structural, magnetic and dielectric properties of conventional and microwave sintered Ni0.6Zn0.4-xCuxFe204 | Journal of superconductivity and novel magnetism | A.Y. 2017-18 | |
+| 2 | Ms.A.Madhavi Latha | Importance of English Language in India: It's Role in Present Scenario. | International Journal of Advanced Engineering and Research Development (IJAERD) | e-ISSN[O]:2348-4470, P-ISSN[P]2348-6406, Volume 5,special Issue 02[UGC]Approved Scientific Journal of Impact(SJIF):5.71 | Nov-17 | 
+| 3 | Ms.A.Madhavi Latha | Problems in Teaching and Learning English for English. | International Journal of Advanced Engineering and Research Development (IJAERD) | e-ISSN[O]:2348-4470, P-ISSN[P]2348-6406, Volume 5,special Issue 02[UGC]Approved Scientific Journal of Impact(SJIF):5.71 | Nov-17 | 
+| 4 | Ms.A.Madhavi Latha | The Point of View in Khushwant Singh's "Posthumous" | International Journal of Advanced Engineering and Research Development (IJAERD) | e-ISSN[O]:2348-4470, P-ISSN[P]2348-6406, Volume 5,special Issue 02[UGC]Approved Scientific Journal of Impact(SJIF):5.71 | Nov-17 | 
+| 5 | Ms.A.Madhavi Latha | A Study On Enhancing English Speaking Skills Of Students In Rural Telangana | Monthly Multidisciplinary Research Journal, Review of Research Journal | ISSN-2249-894X, Vol 7Issue 1 Impact Factor:5.2331(UIF) | Oct-17 | 
+| 6 | Ms.A.Madhavi Latha | A Study On Place Of English Language Teaching In Rural Telangana State | International multidisciplinary research journal, Research Directions | ISSN-2321-5488, Vol 5 Issue 3 Impact Factor:5.1723(UIF) | Sep-17 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Ms.A.Madhavi Latha | Importance of Listening skills over other skills. | International Journal of Advanced Engineering and Research Development (IJAERD) | ISBN:978-93-85100-18-5 , page number-191-196 | Nov-17 | 
+| 2 | Dr.I.Sirisha | representation of Dalit Women in the story 'Mother' by Baburao Bagul | National Conference. Department of English Post Graduate College, Secunderabad , Osmania University | 2017 | |
+| 3 | Dr.I.Sirisha | Marginalization of women with special reference to Gender equality in Alice Munro's Boys & Girls | International Conference, OUCIP ISCS | 2017 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | E.Chandra shekar | ISTE WORKSHOP ON INTELLECTUAL PROPERTY RIGHTS & INNOVATIONS | NNRG | 27/11/2017 - 2/12/2017 | 
+| 2 | Dr.I.SIRISHA | ICT IN ENGLISH LANGUAGE TEACHING | Geethanjali College of Engg&Technoiogy | 14/07/2107 - 15/07/2017 | 
+| 3 | P.SRIKNATH | ISTE WORKSHOP ON INTELLECTUAL PROPERTY RIGHTS & INNOVATIONS | NNRG | 27/11/2017 - 2/12/2017 | 
+| SOFTWARE PROJECT MANAGEMENT | E&ICT, NIT WARANGAL | 2/7/2017 - 7/7/2017 | ||
+| 4 | L.VANDANA | Engineering Research Methodology | OSMANIA | 11th to 14th dec 2017 | 
+| ISTE WORKSHOP ON INTELLECTUAL PROPERTY RIGHTS & INNOVATIONS | NNRG | 27/11/2017 - 2/12/2017 | ||
+| 5 | P.SUDHA | OBE | NNRG | |
+| ISTE WORKSHOP ON INTELLECTUAL PROPERTY RIGHTS & INNOVATIONS | 27/11/2017 - 2/12/2017 | |||
+| 6 | G.M.MALATHI | OBE | NNRG | |
+| ISTE WORKSHOP ON INTELLECTUAL PROPERTY RIGHTS & INNOVATIONS | 27/11/2017 - 2/12/2017 | |||
+| 7 | CH.SWATHI | OBE | NNRG | |
+| 8 | T.JOSEPHINE | OBE | NNRG | |
+| 9 | SK.BABA NASEERUDDIN | A Two day national seminar on Recent Trends in Applications of Differential Equations (RTADE-2018) | Guru Nanak Inistitutions Technical Campus | 19th&20th Jan'2018 | 
+NPTEL/SET CERTIFICATIONS
+| S.No | Name of the Faculty | Topic | CERTIFICATION | 
+| 1 | Dr.I.Sirisha | English | SET | 
+| 2 | Ms.A.Madhavi Latha | English | SET | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | P.SRIKANTH | Key Issuses And Challenges With Web Crawlers | International Journal of Engineering Reasearch and Applications | ISSN-2248-9622 | Dec - 2017 | 
+| 2 | Dr Maria Justina Grey | Use of WhatsApp to enhance reading and writing skills at undergraduate colege level | Language In India | ISSN-1930-2940 | Nov - 2016 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Ms.A.Madhavi Latha | Importance of Soft Skills For Engineering Students. | General Proceedings International Conference on Advances in Humanities Sciences and Management (ICAHSM) | ISBN:978-93-851010-26-7, Page number-42-45 | Nov-16 | 
+| 2 | Dr.I.Sirisha | quotidian problems in teaching English language to young learners | State level conference | Mar-17 | |
+| 3 | Dr.I.Sirisha | representation of women in Canadian stories | National level conference | BVRIT | 2016 | 
+| 4 | Dr.I.Sirisha | Autobiographical Elements in the stories Katherine Mansfield, Kamala Das and Alice Munro | International Conference, OUCIP ISCS | 2016 | |
+| 5 | Y.Rajyalaxmi | INDIAN WOMEN AS ENTREPRENEUR | WOMEN IN HIGHER EDUCATION 2016 | 5447 | 2016 | 
+| 6 | Y.Rajyalaxmi | SOCIAL NETWORKS IN LANGUAGE TEACHING AND LEARNING ELTAI | @CHAPTER TIRUPATI INTERNATIONAL CONFERENCE | 5634 | 2016 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | E.Chandra Shekar | Ultrasonic studies on molecular interaction in Ternary Liquid Mixture of Dimethyl Sulphoxide at different frequencies | Golden Research thoughts | A.Y. 2015-16 | |
+| 2 | Dr.I.Sirisha | Portrayal of Women in the Selected Stories of Katherine Mansfield, Kamala Das and Alice Munro | International Online Journal Cyber Literature | ISSN 0972-0901. | A.Y. 2015-16 | 
+| 3 | Dr.Rashmi Trivedi | Green Technology to manage business & save the Planet | INTERNATIONAL CONFERENCE ON Chllenges &EmerGING Trends in Managements &Technology | ICCEMT-2015 ISSN-23489510 | 2015-2016 | 
+| 4 | L.VANDANA | AN ADAPTIVE STRATEGY FOR VIDEO MULTICAST IN HYBRID CELLULAR AND AD HOC NETWORKS | International Journal Of Technical & Scientific Research | ISSN Online: 2319-9245 | Aug 2015 | 
+| 5 | Y.Rajyalaxmi | A Quest for the self and love: Kamala Das's My Story | INDIAN FEMINISM | 3442 | 2016 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr.I.Sirisha | Women in the Selected Stories of Katherine Mansfield, Kamala Das and Alice Munro | Osmania University conference for International Programs. ISCS | 2015-2016 | |
+| 2 | Dr.Rashmi Trivedi | Green Technology to manage business & save the Planet | INTERNATIONAL CONFERENCE ON Chllenges &EmerGING Trends in Managements &Technology | ICCEMT-2015 ISSN-23489510 | 2015-2016 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr.I.Sirisha | Autobiographical elements in the selected stories of Katherine Mansfild, Munro and Kamala Das | (Research scholar), Impact Factor 0.998(IIFS) | ISSN-2520-6101 | Jun-15 | 
+| 2 | P.SRIKANTH | A Frame Work for Topical Collections Make the Focused and Accelerated Focused Crawlers | International Journal of Computer Applications | ISSN-0975-8887 | MAY - 2015 | 
+| 3 | L.VANDANA | A HOP GREEDY METHOD-A METHOD TO REDUCE DELAY IN VANETS | International Journal of Application or Innovation in Engineering & Management | ISSN 2319 - 4847 | 2015 April | 
+| 4 | Y.Rajyalaxmi | Second-generation immigrant's conflict | INDIAN DIASPORA | 1337 | 2015 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr.I.Sirisha | Class room challenges in English Language Teaching | National level conference | Vikrama Simhapuri University, Nellore | 2015 | 
+| 2 | Dr.I.Sirisha | Psycho Analytical aspects in the stories of Kamala Das | UGC sponsored National level conference | Sri Durga Malleswara Siddhartha Mahila Kalasala Vijayawada. | 2015 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | P.SUDHA | REFRESHER COURSE ON INNOVATIVE METHODS IN GREEN & APPLIED CHEMISTRY | JNTUH | 28/7/2014-18/8/2014 | 
+| 2 | P.SRIKANTH | RESEARCH METHODOLOGIES AND PREPARATION OF RESEARCH PROPOSALS | CMRTC | 24/01/2015 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | P.Srikanth | Weighted Support Based Mining Association Rules: A Computational Approach Without Pre - Assigned Weights | International Journal Of Computer Science & Technology | ISSN : 2229-4333 | MAR - 2013 | 
+| 2 | L.Vandana | Distributed Challenge Response Protocol for error Localization | International Journal of Computer Organization Trends | ISSN: 2249-2593 | 2013 | 
+| 3 | L.Vandana | Recognizing the languages in WebPages-A framework for NLP | IEEE International Conference on Computational Intelligence and Computing Research | ISBN: 978-1-4799-1594-1 | 2013 | 
+| 4 | L.Vandana | Profit and Preferable Itemsets-A Study | International Journal of Engineering Research and Development | p-ISSN: 2278-800X | APR - 2014 | 
+| 5 | L.Vandana | Byzantine-Resilient Protected Multicast Routing In MultihopWireless Networks | Journal of Engineering Research and Applications | ISSN : 2248-9622 | Mar-14 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr.I.Sirisha | Mother Tongue Influence on English Language Teaching | National Conference | K L University, Vijayawada | 2014 | 
+| 2 | Dr.I.Sirisha | Strategies in English Language Teaching | National Conference | Andhra Loyola College in Vijayawada. | 2013 | 
+| 3 | P.Srikanth | A Frame work for Recognizing Hand Written Digits with Multi Zone Approach | IEEE | ISBN-978-1-4799 -1579-2 | Dec-13 | 
+| 4 | L.Vandana | Distributed Challenge Response Protocol for error Localization | National Conference on Information System and Knowledge Engineering | ISSN: 2249-2593 | 2013 | 
+| 5 | L.Vandana | Recognizing the languages in WebPages-A framework for NLP | IEEE International Conference on Computational Intelligence and Computing Research | ISBN: 978-1-4799-1594-1 | 2013 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | L.VANDANA | TIZEN OPERATING SYSTEM | TASK, KMIT | 2013 | 
+| 2 | P.SUDHA | TRENDS IN HUMANITIES & SCIENCES FOR PROFESSIONALISM IN STUDENTS | VBIT | 13-14 AUG 2013 | 
+| 3 | CH.SWATHI | TRENDS IN HUMANITIES & SCIENCES FOR PROFESSIONALISM IN STUDENTS | VBIT | 13-14 AUG 2013 |

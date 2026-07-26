@@ -1,0 +1,676 @@
+PATENTS
+| S.No | Name of the Author | Tittle of the paper | Patent Name | Field of Invention | Month/Year | 
+| 1 | Dr.T.Ravindra Reddy | A Method for Securing and Efficient Digital Payment Processing using Block chain Technology | IPR | Block Chain technology | 30/01/2026 | 
+| 2 | Sudheer Aloori | A Business Intelligence System for Predictive Analytics and Decision-making Using Big Data | IPR | 26/12/2025 | |
+| 3 | Dr.P.GopinadhRao | Method and System for Optimizing Supply Chain Logistics Using Artificial Intelligence | IPR | 28/11/2025 | |
+| 4 | K SRIKANTH | A Study on the effective use of collaboration Tools in Remote Tech Startups | IPR | Computer science | 13/10/2025 | 
+| 5 | Dr.VVYR.THULASI | An AI based device for web-based marketing and campaign management | IPR | Computer science | 05-09-2025 | 
+JOURNALS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Volume & Issue/Year | 
+| 1 | Sudheer Aloori | "Cryptocurrency Integration In Corporate Treasury management: Opportunities And Risks | International Journal of Innovation Studies | ISSN 2096-2487 | Volume 10 No. 01, 2026 | 
+| 2 | Dr.T.Ravindra Reddy | Macro econmic factors and stock market volatility- An empirical study | International journal of change mangement | ISSN 2327-9176 | Vol 26 issue-1-2026 | 
+| 3 | Dr.P.Gopinadh Rao | Effect of Machine Learning on Human Resources, Marketing and Financial Aspects of E-Commerce | Journal of Informatics Education and Research (ABDC Journal) | ISSN 1526-4726 | Vol 6 Issue 1-2026 | 
+CONFERENCES
+| S.No | Name of the Faculty | Title | Name of the Conference | ISSN | Date | 
+|---|---|---|---|---|---|
+| 1 | Dr.P Meena Kumari | A study on Accountable Artificial Intelligence and Digital Dharma: A Moral Framework for Sustainable Marketing | SAMAROH-2026 Digital Dharma – Responsible AI for a Sustainable Future | 11th and 12th of February 2026 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | K Venkat Raju | transforming management education through AI, innovation and sustainability | MLRIT | 25th to 29th May 2026 | 
+| 2 | Sudheer Aloori | Fundamentals of Digital Marketing | NPTEL | Febuary - April 2026 | 
+| 3 | Sudheer Aloori | Management of New Products and Services | NPTEL | January - Febuary 2026 | 
+| 4 | Mora Swathi | ideas for publication: using AI and statistical tools | School of Management Studies, GNITC | 27th April to 01st May 2026 | 
+| 5 | Dr.P Meena Kumari | Transforming management education through AI, innovation and sustainability | School of Management Studies, GNITC | 28th April to 01st May 2026 | 
+| 6 | Dr.P Meena Kumari | MOOC Development and Digital Course Design' | TAMILNADU TEACHER'S EDUCATION UNIVERSITY and Dr.MbG R EDUCATION &RESEARCH | 08th to 13th June 2026 | 
+| 7 | k venkat raju | "MOOC Development and Digital Course Design' | TNTEU | 9th to 13th June 2026 | 
+| 8 | Mora swathi | Next- Gen management applications of AI and Data analytics in Business Strategy | ATAL ( AICTE) | Dec 1 2025 to Dec 6 2025 | 
+| 9 | Dr.VVYR.Thulasi | Next- Gen management applications of AI and Data analytics in Business Strategy | ATAL ( AICTE) | Dec 1 2025 to Dec 6 2025 | 
+| 10 | Dr. T. Ravindra reddy | Cost Accounting | NPTEL | July- August 2025 | 
+| 11 | Sudheer Aloori | Design Thinking | NPTEL | July- August 2025 | 
+| 12 | Mora swathi | Retail marketing | NPTEL | July- September 2025 | 
+| 13 | Mrs.Talapaka Soujanya | AI in Education : Tools and Trends in Teaching | AICTE-ATAL | Sept 15- 20 2025 | 
+| 14 | K SRIKANTH | Human Centric and Sustainable Manufacturing in Industrial 5.0 | AICTE-ATAL | 06/10/2025 to 11/10/2025 | 
+| 15 | A.Sridivya | Product and Brand Management | NPTEL | July-Dec 2025 | 
+| 16 | Mrs.Talapaka Soujanya | Entrepreneurship | NPTEL | july-september 2025 | 
+| 17 | Mrs.Talapaka Soujanya | AI Driven Technologies for Innovation, Research, Education, Healthcare, and Business Applications | ATAL ( AICTE) | Oct 6 2025- Oct 11 2025 | 
+| 18 | Sudheer Aloori | Research for Marketing Decisions | NPTEL | August - October 2025 | 
+| 19 | Sudheer Aloori | BRAINS : Building Research Advancement & Innovation with Next-gen AI for Socio Economic Transformation | ATAL ( AICTE) | 13.10.2025 - 18.10.2025 | 
+| 20 | Dr.P Meena Kumari | Principles of Economics | NPTEL | July - October 2025 | 
+| 21 | Dr.T.RAVINDRA REDDY | BRAINS : Building Research Advancement & Innovation with Next-gen AI for Socio Economic Transformation | ATAL ( AICTE) | 13.10.2025 - 18.10.2025 | 
+| 22 | Dr.T.RAVINDRA REDDY | Entrepreneurship Development | ATAL ( AICTE) | 03.11.2025 to 08.11.2025 | 
+| 23 | K SRIKANTH | Marketing Management | NPTEL | August - October 2025 | 
+| 24 | K SRIKANTH | Enterpreneurship Development | ATAL ( AICTE) | 03.11.2025 to 08.11.2025 | 
+| 25 | K SRIKANTH | Transitioning to green Economy: Policy, Finanace, and Innovation | ATAL ( AICTE) | 27.10.2025 to 01.11.2025 | 
+| 26 | K SRIKANTH | Circular Economy and Product Service | ATAL ( AICTE) | 13.10.2025 to 18.10.2025 | 
+| 27 | Dr.VVYR.Thulasi | Learning and Development in Organizations | NPTEL | July - October 2025 | 
+| 28 | Sudheer Aloori | Innovation and Entrepreneurship for India's Sustainable Future at National Institute of Technology Patna | ATAL ( AICTE) | 10.11.2025 to 15.11.2025 | 
+| 29 | Mrs.Talapaka Soujanya | Innovation and Entrepreneurship for India's Sustainable Future at National Institute of Technology Patna | ATAL ( AICTE) | Nov 10 2025 to 15 Nov 2025 | 
+| 30 | Dr.T.RAVINDRA REDDY | Innovation and Entrepreneurship for India's Sustainable Future at National Institute of Technology Patna | ATAL ( AICTE) | Nov 10 2025 to 15 Nov 2026 | 
+| 31 | K SRIKANTH | Innovation and Entrepreneurship for India's Sustainable Future at National Institute of Technology Patna | ATAL ( AICTE) | Nov 10 2025 to 15 Nov 2027 | 
+| 32 | A.Sridivya | Next- Gen management applications of AI and Data analytics in Business Strategy | ATAL ( AICTE) | 1st to 6th Dec 2025 | 
+| 33 | Dr.P Meena Kumari | Next- Gen management applications of AI and Data analytics in Business Strategy | ATAL ( AICTE) | 1st to 6th Dec 2025 | 
+| 34 | Dr Padmaja P | Next- Gen management applications of AI and Data analytics in Business Strategy | ATAL ( AICTE) | 1st to 6th Dec 2025 | 
+| 35 | Dr.P.GopinadhRao | Next- Gen management applications of AI and Data analytics in Business Strategy | ATAL ( AICTE) | 1st to 6th Dec 2025 | 
+| 36 | Mrs.Talapaka Soujanya | Next- Gen management applications of AI and Data analytics in Business Strategy | ATAL ( AICTE) | 1st to 6th Dec 2025 | 
+| 37 | Sudheer Aloori | Emerging Trends in Management Processes, Driven By AI | Guru Nanak Institute Of Technology. | 06.01.2026 to 10.01.2026 | 
+| 38 | Sudheer Aloori | Exploratory Data Analytics (EDA)-Tools and Techniques | ATAL ( AICTE) | 24.11.2025 TO 29.11.2025 | 
+| 39 | K SRIKANTH | Innovative trends in data science and electric mobility : IPR Opportunities and challenges | ATAL ( AICTE) | 8th to 13th Dec 2025 | 
+| 40 | Dr.P.GopinadhRao | Yoga and Positive Psychology for Managing Career and Life | NPTEL | August - October, 2025 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Sudheer Aloori | Fundamentals of Digital Marketing (Topper - Top 5%) | NPTEL | Febuary - April | 8 Weeks | 
+| 2 | Sudheer Aloori | Management of New Products and Services (Topper - Top 1%) | NPTEL | January - Febuary | 4 Weeks | 
+| 3 | Dr. T. Ravindra reddy | Cost Accounting | NPTEL | July- August 2025 | 4 weeks | 
+| 4 | Sudheer Aloori | Design Thinking | NPTEL | July- August 2026 | 4 weeks | 
+| 5 | Mora swathi | Retail marketing | NPTEL | July- September 2025 | 8 weeks | 
+| 6 | A.Sridivya | Product and Brand Management | NPTEL | July-Dec 2025 | 12 weeks | 
+| 7 | Mrs.Talapaka Soujanya | Entrepreneurship | NPTEL | july-september 2025 | 12 weeks | 
+| 8 | Sudheer Aloori | Research for Marketing Decisions | NPTEL | August - October, 2025 | 8 weeks | 
+| 9 | Dr.P Meena Kumari | Principles of Economics | NPTEL | July - October 2025 | 12 weeks | 
+| 10 | K SRIKANTH | Marketing Management - 1 | NPTEL | August - October, 2025 | 8 weeks | 
+| 11 | Dr.VVYR.Thulasi | Learning and Development in Organizations | NPTEL | July - October 2025 | 12 weeks | 
+| 12 | Dr.P.GopinadhRao | Yoga and Positive Psychology for Managing Career and Life | NPTEL | August - October, 2025 | 8 weeks | 
+PATENTS
+| S.No | Name of the Author | Tittle of the paper | Patent Name | Field of Invention | Month/Year | 
+| 1 | Dr.T.Ravindra Reddy | Artifical Intelligence influence on indian political science- Trends, challenges and oppurtunities | IPR | Social Science | 25-04-2025 | 
+| 2 | Dr.T.Ravindra Reddy | Transforming HR practices -Integrating employee engagement and analytics for organizational success | IPR | Social Science | 9.8.2024 | 
+| 3 | DR.VVYR.Thulasi | Impact of Virtual Leadership Interventions on Team Emotional Intelligence with a Mixed Approach | IPR | Social Science | 13-12-2024 | 
+| 5 | Mr.A.Sudheer | The influence of employee feedback on innovation and productivity | IPR | Social Science | 9.8.2024, Issue no. 32/2024 | 
+| 6 | Dr.P.MeenaKumari | Consumer Perception And Behavior Towards Sustainability In Product Development | IPR | Social Science | 18.10.2024, Journal No. 42/2024 | 
+| 7 | Dr.P.Padmaja | Consumer Perception And Behavior Towards Sustainability In Product Development | IPR | Social Science | 18.10.2024, Journal No. 42/2024 | 
+JOURNALS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Volume & Issue/Year | 
+| 1 | Dr.T.Ravindra Reddy | AI for Sustainable Marketing: Promoting Green Consumer Behavior | Pegem Journal of Education and Instruction (WoS) | 2146-0655 | Vol.15,No.4,April-2025(pp.153-164) | 
+| 2 | Dr Padmaja P | Greening the Textile Industry:Sustainable Solutions and Practices | Asian Textile Journal | 0971-3425 | Vol 33, Nov 2024 | 
+| 3 | Sudheer Aloori | Innovation Digital Library Solutions for Enhancing Access to Business Information in Commerce | Library Progress International | 2320 317X | Volume 44, No. 03 Jul-Dec 2024 | 
+CONFERENCES
+| S.No | Name of the Faculty | Title | Name of the Conference | ISSN | Date | 
+|---|---|---|---|---|---|
+| 1 | Mrs.Talapaka Soujanya | Artificial Intelligence in Finance: Transforming Investment Strategies, Ethical Challenges, and future opportunities | Rajagiri management conference-2025 | Feb 14-15, 2025 | |
+| 2 | Sudheer Aloori | A Study on Impact of Behavioural Biases on Investment Decisions - A Case Study of Hyderabad Region | ISDSI Global Conference,Pune Institute of Business Management, | 26.12.2024 to 29.12.2024 | |
+| 3 | Sudheer Aloori | Brand Evangelism in the Digital Era: Impact of Data Driven Influencer Marketing | Leveraging Emerging Technologies and Analytics for Development(LEAD), Indian Institute of Management, Shillong. | ISBN : 978-93-341-6692-7 | 10.12.2024 to 12.12.2024 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mrs.A.Sridivya | Contemporary Reasearch Practice: Innovations and Methodologies | School of Management Studies, GNITC | 21st to 25th April, 2025 | 
+| 2 | Dr.P.Meena kumari | Contemporary Reasearch Practice: Innovations and Methodologies | School of Management Studies, GNITC | 21st to 25th April, 2025 | 
+| 3 | K SRIKANTH | Contemporary Reasearch Practice: Innovations and Methodologies | School of Management Studies, GNITC | 21st to 25th April, 2025 | 
+| 4 | Dr.P.Meena kumari | 7-Day Management Development Programme on "AI-Driven Pedagogy and Digital Competence for STEM Educators" | Department of Management Studies, Geethanjali College of Engineering and Technology. | June 09 - 15 , 2025 | 
+| 5 | Dr.P.Meena kumari | 5day online FDP on SEM on smart PLSI andAI:A Hands on Approach | "SHIV SHIVANI INSTITUTE OF MANAGEMENT | 21st to 25th April, 2025" | 
+| 6 | Mrs.Mora swathi | E Business | NPTEL | Jan- April,2025 | 
+| 7 | Dr.P.Gopinadh Rao | Business Law for Managers | NPTEL | Jan - Mar 2025 | 
+| 8 | Sudheer Aloori | Business Statistics | NPTEL | Jan - April , 2025 | 
+| 9 | T.Soujanya | Ethics in Engineering | IIT Madras | August to October | 
+| 10 | Dr.P. GopinathRao | Brand Management (NPTEL) | IIT Bombay | July to September 2024 | 
+| 11 | SudheerAloori | Brand Management (NPTEL) | IIT Bombay | July to September 2024 | 
+| 12 | SudheerAloori | Innovation, Business models and Entrepreneurship | IIT Roorkey | August to October 2024 | 
+| 13 | Mrs.Talapaka Soujanya | "AI Tools and Techniques for Research" | IQAC, Andhra Loyola College | 9th to 13th December, 2024 | 
+| 14 | Mrs.Talapaka Soujanya | ENTREPRENEURIAL STRATEGIES FOR SUCCESS IN THE EMERGING BLUE ECONOMY | AICTE Training and Learning (ATAL) Academy | 09/12/2024 to 14/12/2024. | 
+| 15 | Mrs.Talapaka Soujanya | Artificial Intelligence and its Applications in Business Management | AICTE Training and Learning (ATAL) Academy | 16/12/2024 to 21/12/2024 | 
+| 16 | Mrs.Talapaka Soujanya | Innovation management, technology commercialization and techno-entrepreneurship on agri-biotechnology for sustainable future | AICTE Training and Learning (ATAL) Academy | 06/01/2025 to 11/01/2025. | 
+| 17 | Mrs.Talapaka Soujanya | Role of Generative AI and it's applications in today's era | AICTE Training and Learning (ATAL) Academy | 13/01/2025 to 18/01/2025. | 
+| 18 | Mrs.Talapaka Soujanya | Innovative Design Thinking Strategies for Next Generation AI Solutions | AICTE Training and Learning (ATAL) Academy | 03/02/2025 to 08/02/2025 | 
+| 19 | Mrs.Talapaka Soujanya | Strategic Leadership in Manufacturing & Industry 4.0: Driving Innovation for Future | AICTE Training and Learning (ATAL) Academy | 10/02/2025 to 15/02/2025. | 
+| 20 | Sudheer Aloori | "AI Tools and Techniques for Research" | IQAC, Andhra Loyola College | 9th to 13th December, 2024 | 
+| 21 | Sudheer Aloori | Data Analytics for Decision Making: Tools, Techniques, Applications | ATAL | 03.02.2025 TO 08.02.2025 | 
+| 22 | Sudheer Aloori | Transforming manufacturing through Innovation | ATAL | 24.02.2025 to 01.03.2025 | 
+| 23 | Dr Padmaja P | Statistics for Industrial Data Analysis | ATAL | 13.01.2025 to 18.01.2025 | 
+| 24 | Dr Padmaja P | Data Analytics for Decision Making: Tools, Techniques, Applications | ATAL | 03.02.2025 TO 08.02.2025 | 
+| 25 | Sudheer Aloori | Business Law for Managers | NPTEL | Jan - March, 2025 | 
+| 26 | Mrs.A.Sridivya | "AI Tools and Techniques for Research" | IQAC, Andhra Loyola College | 9th to 13th December, 2024 | 
+| 27 | Mrs.A.Sridivya | Leadership and Team Effectiveness | NPTEL | Jan- April,2025 | 
+| 28 | Dr.P.Meena kumari | "AI Tools and Techniques for Research" | IQAC, Andhra Loyola College | 9th to 13th December, 2024 | 
+| 29 | K SRIKANTH | Global Scenario of sustainable Energy and climate change | AICTE Training and Learning (ATAL) Academy | 27.01.2025 to 01.02.2025 | 
+| 30 | K SRIKANTH | "AI Tools and Techniques for Research" | IQAC, Andhra Loyola College | 9th to 13th December, 2024 | 
+WORKSHOPS
+| S.No | Name of the Faculty | Name of the Event | Place/Organization | Dates / Duration | 
+| 1 | Dr.T.Ravindra Reddy | Outcome based education and accrediation | JNTUH | 19.03.2025 | 
+| 2 | Sudheer Aloori | Forecasting using machine learning tools | NPTEL | 11.01.2025 | 
+| 3 | Dr.VVYR.Thulasi | Skill-Based Curriculum in Higher Education: Benefits, Strategies and Challenges | Yogi Vemana University | 26-27 September | 
+| 4 | Dr.P.MeenaKumari | Bibiliometric Analysis Using VOS Viewer | ESSGEE Digi skills | 02-09-2024 to 12-09-2024 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Dr P Meena Kumari | AI in Investments | NPTEL | Jan- April,2025 | 12 Weeks | 
+| 2 | Mrs.Mora Swathi | E Business | NPTEL | Jan- April,2025 | 12 Weeks | 
+| 3 | Dr Padmaja P | AI in HRM | NPTEL | Jan - April, 2025 | 12 weeks | 
+| 4 | Sudheer Aloori | Business Statistics | NPTEL | Jan - April, 2025 | 12 Weeks | 
+| 5 | Mrs.Talapaka Soujanya | Ethics in Engineering Practice | NPTEL | Aug-oct 2024 | 8 WEEKS | 
+| 6 | Sudheer Aloori | Discipline Star | NPTEL | Aug-oct 2025 | 9 WEEKS | 
+| 7 | Dr Padmaja P | HR Analytics | NPTEL | Jul-Oct 2024 | 12 weeks | 
+| 8 | Dr Padmaja P | Stress Management | NPTEL | Aug-Sep 2024 | 4 Weeks | 
+| 9 | Dr.P.GopinadhRao | Business Law for Managers | NPTEL | Jan - March, 2025 | 8 WEEKS | 
+| 10 | Sudheer Aloori | Business Law for Managers | NPTEL | Jan - March, 2025 | 8 WEEKS | 
+| 11 | Dr.VVYR.THULASI | Introduction to Marketing Essentials | IIT Roorkee | July - Oct 2024 | 12 Weeks | 
+| 12 | Dr.P. GopinathRao | Brand Management (NPTEL) | IIT Bombay | July to September 2024 | 8 Weeks | 
+| 13 | SudheerAloori | Brand Management (NPTEL) | IIT Bombay | July to September 2024 | 8 Weeks | 
+| 14 | Dr. P.MeenaKumari | Market Research and Consumer Behavior (Coursera) | IE Business School | Oct 25 2024 | |
+| 15 | SudheerAloori | Innovation, Business models and Entrepreneurship | IIT Roorkey | August to October 2024 | 8 Weeks | 
+| 16 | T. Soujanya | Ethics in Engineering | IIT Madras | August to October 2024 | 8 Weeks | 
+JOURNALS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Volume & Issue/Year | 
+| 1 | Dr.T. Ravindra Reddy | AN EMPIRICAL STUDY ON OPEN SKY POLICY IN INDIA - A CRITICAL ANALYSIS | IJEMMASSS | 2581-9925 | Volume 6, No. 02 (1) April - June 2024 | 
+| 2 | Dr.T. Ravindra Reddy | ARTIFICIAL INTELLIGENCE APPLIED TO DIGITAL MARKRTING | YUGATO (WOS) | 0387 - 5695 | Volume 76, No. 01 , 2024 | 
+| 3 | Dr.Padmaja P | Optimizing Production Efficiency And Enhancing Performance In Textile Industry | Asian Textile Journal(Vol 32) | 0971-3425 | 8-9 Oct 2023 | 
+| 4 | Dr.Padmaja P | Experimenting Advanced Analytics Techniques Using Business Intelligence Tool | Community publications (Vol 20) | 1462-2815 | 6 Sep 2023 | 
+| 5 | Dr.V.V.Y.R.Thulasi | Relationship between Leadership Effectiveness and Organizational Performance and Its Effect on Human Resource Management | Journal of Informatics Education and Research (Vol 3) | 1526-4726 | 2 Oct 2023 | 
+| 6 | B.Rajender Goud | Impact of Brand Image on Consumer Buying Behaviour of FMCG Brands in Hyderabad, Telangana | International Journal of Research and Analytical Reviews (IJRAR)(Vol 10) | 2348-1269 | December 2023 | 
+| 7 | B.Rajender Goud | Brand Association as an Influence of Brand Image of FMCG Brands in Hyderabad | Anveshana's International Journal of Research in Regional Studies, Law, Social Sciences, Journalism and Management Practices | 2455-6602 | December 2023 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr.P.Padmaja | Innovation Ambassador (AI) Training | MoE’s Innovation Cell & AIC | 30 Contact Hours, April 2024 | 
+| 2 | Dr.T.Ravindra Reddy | Intellectual Property Rights and Sustainable Development Goals | NNRESGI | 26th to 30th April 2024 | 
+| 3 | Dr.P.Gopinadh Rao | Intellectual Property Rights and Sustainable Development Goals | NNRESGI | 26th to 30th April 2024 | 
+| 4 | B. Rajender Goud | Intellectual Property Rights and Sustainable Development Goals | NNRESGI | 26th to 30th April 2024 | 
+| 5 | K.Srikanth | Intellectual Property Rights and Sustainable Development Goals | NNRESGI | 26th to 30th April 2024 | 
+| 6 | Dr.T.Ravindra Reddy | Transforming Higher Education- NEP-2020 (THENEP-2020) | NNRESGI | 20th to 25th May 2024 | 
+| 7 | Dr.P.Gopinadh Rao | Transforming Higher Education- NEP-2020 (THENEP-2020) | NNRESGI | 20th to 25th May 2024 | 
+| 8 | Dr.T. Ravindra Reddy | Design Thinking - Primer | IIT Madras | Jul- Aug 2023 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Dr.T. Ravindra Reddy | How to guide post graduate students in their research | IIT Bombay | May 4th and 5th 2024 | 2 days | 
+| 2 | Sudheer Aloori | How to guide post graduate students in their research | IIT Bombay | May 4th and 5th 2024 | 2 days | 
+| 3 | T.soujanya | Financial Institutions and Markets | IIT Kharagpur | Jan- April 2024 | 12 week | 
+| 4 | Dr.T. Ravindra Reddy | Design Thinking - Primer | IIT Madras | Jul- Aug 2023 | 4 Weeks | 
+| 5 | Dr.T. Ravindra Reddy | Effective Teaching | IIT Madras | 9ht Oct 2023 | 1 Day | 
+| 6 | Sudheer Aloori | Effective Teaching | IIT Madras | 9ht Oct 2023 | 1 Day | 
+| 7 | Sudheer Aloori | Training of Trainers | IIT Roorke | Jul- Oct 2023 | 12 weeks | 
+| 8 | Mr. B. Rajender Goud | Master Business communications & Strategic thinking/ Unstoppable success | IIT Madras | 21st Oct 2023 | 1 Day | 
+| 9 | Mrs.A. Shubhananda | Finance for Non Finanace Executives | IIT Delhi | 28 Jan-19th May 2023 | 5 Months | 
+| 10 | Mr.K.Srikanth | Master Business communications & Strategic thinking/ Unstoppable success | IIT Madras | 21st Oct 2023 | 1 Day | 
+| 11 | Dr.VVYR.Thulasi | Organizational Behaviour | IIT Hyderabad | Jul- Oct 2023 | 12 Weeks | 
+| 12 | Dr.P.Padmaja | Entrepreneurship | IIT Madras | Jul- Oct 2023 | 12 Weeks | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Volume & Issue/Year | 
+| 1 | Dr.Padmaja P | Women Empowerment through Entrepreneurship in India: A Literature Review | Journal for the study of Research(WoS) | 1781-7838 | Sep,2022 | 
+| 2 | Dr.Padmaja P Dr V V Y R Thulasi | Impact of Quality Work Life on Employee Commitment: Mediating Role of Job Satisfaction in Startups, Hyderabad | Journal of positive School Psychology(Scopus) | 2717-7564 | Aug,2022 | 
+| 3 | Dr V V Y R Thulasi | Assessment of Research Skills in Undergraduates Students | Journal of positive School Psychology(Scopus) | 2717-7564 | Jun,2022 | 
+| 4 | Dr T Ravindra Reddy | Woman Awareness and Participation inStock Market- A Study with special reference to Hyderabad City | Journal of Management & Entrepreneurship | 2229-5348 | Jun,2022 | 
+| 5 | Dr P Gopinadh Rao | An Analysis of Festivals Impact on Stock Market | Journal of Management & Entrepreneurship | 2229-5348 | Jun,2022 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISSN | Date | 
+| 1 | Dr.T.Ravindra Reddy | A STUDY ON WORKING CAPITAL MANAGEMENT | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 2 | Dr.T.Ravindra Reddy | ELECTRONIC PAYMENTS IN PRESENT SCENARIO A STUDY IN HYDERABAD CITY | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 3 | Dr.P.Padmaja | A STUDY ON EMPLOYEE ENGAGEMENT AT TATA MOTORS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 4 | Dr.T.Ravindra Reddy | IMPACT OF GENDER AND AGE ON INVESTMENT BEHAVIOUR OF INVESTORS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 5 | Dr.P.Gopinath Rao | MUTUAL FUND PERFORMANCE REFERENCE TO INDEX FUNDS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 6 | Mr.V.Jalender Reddy | A STUDY ON WORKING CAPITAL MANAGEMENT AT INFOSYS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 7 | Dr.T.Ravindra Reddy | A STUDY ON WOMEN INVESTMENT BEHAVIOR IN HYDERABAD CITY | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 8 | Mr.V.Jalender Reddy | THE STUDY ON PERFORMANCE OF STOCK MARKET WITH REFERENCE TO SELECTIVE FMCG COMPANY | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 9 | Dr.V.V.Y.R Thulasi | A STUDY ON VOLATILITY OF SHARES IN PAINTS SECTOR IN SHAREKHAN LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 10 | Mrs.T.Soujanya | A STUDY ON ASSET LIABILITY MANAGEMENT OF ICICI BANK LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 11 | Mr.K.Srikanth | TRAINING AND DEVELOPMENT AT HERITAGE FOOD PVT LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 12 | Mr. B. Rajender Goud | A STUDY ON EMPLOYEES SATISFACTION TOWARDS PERFORMANCE APPRAISAL PRACTICES IN DR | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 13 | Mrs.T.Soujanya | CRITICAL ANALYSIS OF RISK AND RETURN ON SELECTIVE EQUITY MUTUAL FUNDS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 14 | Dr.P.Padmaja | A STUDY ON EFFECTIVE COMMUNICATION AND IT'S EFFECT ON COMPANY'S SUCCESS IN HERITAGE FOODS LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 15 | Dr.P.Gopinath Rao | A STUDY ON CAPM WITH REFERENCE TO SELECTIVE BANKING SECTOR COMPANIES | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 16 | Dr.P.Padmaja | IMPACT OF RETENTION STRATEGIES ON EMPLOYEE RETENTION | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 17 | Mr.V.Jalender Reddy | A STUDY ON PORTFOLIO MANAGEMENT WITH RESPECT TO CEMENT SECTOR | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 18 | Dr.V.V.Y.R Thulasi | A_STUDY ON RECRUITMENT AND SELECTION PROCESS PROJECT | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 19 | Dr.P.Gopinath Rao | A STUDY ON CAPITAL STRUCTURE AT ULTRATECH CEMENT PVT LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 20 | Dr.V.V.Y.R Thulasi | A STUDY ON FINANCIAL PERFORMANCE OF ASIAN PAINTS LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 21 | Mr.V.Jalender Reddy | AN APPRISAL OF FINACIAL PERFORMANCE ANALYSIS OF HDFC BANK AND ICICI BANK | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 22 | Mr.K.Srikanth | A STUDY ON EMPLOYEE RELATIONSHIP IN ULTRA TECH | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 23 | Mr.K.Srikanth | THE STUDY ON EFFECT OF REWARD POLICY ON EMPLOYEE SATISFACTION | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 24 | Mr. A. Sudheer | SATISFACTORY LEVEL OF WORKING WOMEN IN THE INFORMATION TECHNOLOGY SECTOR | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 25 | Mr.K.Srikanth | A COMPARATIVE ANALYSIS OF FINACIAL STATEMENTS BTWEEN SBI&ICICI BANKS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 26 | Dr.P.Gopinath Rao | COMPARATIVE FINANCIAL PERFORMANCE ANYLYSIS OF HIDUSTAN UNILIVER & NESTLE LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 27 | Dr.P.Gopinath Rao | A STUDY ON FINANCIAL ANALYSIS OF TATA STEEL LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 28 | Mr.V.Jalender Reddy | A STUDY ON ASSET LIABILITY MANAGEMENT OF HDFC BANK IN IIFL SECURITIES LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 29 | Mrs.T.Soujanya | A STUDY OF FINANCIAL ANALYSIS IN SBI | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 30 | Mrs.T.Soujanya | PERFORMANCE EVALUATION OF PHARMA COMPANIES WITH REFERENCE TO CAPM IN ANGEL ONE LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 31 | Dr.P.Gopinath Rao | A STUDY ON INVESTORS PERCEPTION TOWARDS MUTUAL FUNDS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 32 | Dr.P.Gopinath Rao | THE STUDY ON PORTFOLIO MANAGEMENT WITH RESPECTIVE TO AUTOMOBILE SECTOR | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 33 | Mr. A. Sudheer | A STUDY ON EMPLOYEE SATISFACTION | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 34 | T.Soujanya | A STUDY ON PERFORMANCE EVALUATION OF SELECTIVE MUTUAL FUNDS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 35 | Mr. B. Rajender Goud | A STUDY ON PERFORMANCE APPRAISAL AT AVANTHI FEEDS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 36 | Mr.K.Srikanth | A STUDY ON EQUITY ANALYSIS WITH RESPECTIVE TO SELECTIVE IT SECTOR STOCKS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 37 | Mr.V.Jalender Reddy | A STUDY ON RATIO ANALYSIS OF TATA MOTORS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 38 | Dr.V.V.Y.R Thulasi | A STUDYON JOB_DESCRIPTION AND ITS EFFECT ON EMPLOYEE PERFORMANCE | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 39 | Mrs.T.Soujanya | A STUDY ON EQUITY ANALYSIS WITH REFERENCE TO BANKING SECTOR | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 40 | Mr.V.Jalender Reddy | A COMPARATIVE FINANCIAL STATEMENT ANALYSIS | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 41 | Mrs.T.Soujanya | A STUDY ON FIXED ASSET MANAGEMENT OF BAJAJ AUTO LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 42 | Mr. B. Rajender Goud | A COMPARATIVE ANALYSIS OF SELECTIVE IT COMPANIES USING CAPITAL ASSET PRICING MODEL | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 43 | Mrs.A. Shubhananda | A STUDY ON TRAINING NEEDS OF AN EMPLOYEE AT BIGBAZAAR | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 44 | Mrs.A. Shubhananda | IMPACT OF CAREER OPPORTUNITIES ON EMPLOYEE LOYALTY IN IT SECTOR | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 45 | Mr. B. Rajender Goud | A STUDY ON IMPACT FDI ON INDIAN ECONOMY | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 46 | Mr. A. Sudheer | A STUDY ON WORKING CAPITAL MANAGEMENT OF DR.REDDY'S LABORATORIES LTD | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 47 | Mrs.T.Soujanya | A STUDY ON FINANCIAL PERFORMANCE OF BRITANNIA INDUSTRIES LIMITED | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+| 48 | Mr.V.Jalender Reddy | A STUDY ON NPA OF UNION BANK OF INDIA | IETMS-2023 | 9789359156736 | 18th & 19th August 2023 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr.T. Ravindra Reddy | Outcome Based Education for Effective Learning and Teaching | Association of Indian Universities & AMET University | 19th - 27th July 2023 | 
+| 2 | Dr.Padmaja | Foundation course in managerial economics | IIT Kharagpur | Jan-Mar 2023 | 
+| 3 | Sudheer Aloori | Foundation course in managerial economics | IIT Kharagpur | Jan-Mar 2023 | 
+| 4 | Dr.P.Gopinadh Rao | Principles of Management | IIT Kharagpur | Jul - Oct 2022 | 
+| 5 | Talapaka Soujanya | filing a national and international patent and understanding the procedure for the same | Sri vishnu Engineering college, IIC CELL | 08-06-2022 | 
+| 6 | Talapaka Soujanya | Smart tools and methodologies for academic research | Mahatma Gandhi Institute of Technology (Virtual mode) | 01-05 Aug 2022 | 
+| 7 | Talapaka Soujanya | Real time societal problems for conduct of Research | Sri vishnu Engineering college, IIC CELL (webinar) | 30-07-2022 | 
+| 8 | Sudheer Aloori | National Intellectual Property awareness mission | Intellectual property office, GOI | 07-08-2022 | 
+| 9 | Sudheer Aloori | Operation Research | IIT Roorke | July -Sep 2022 | 
+| 10 | Dr.T Ravindra Reddy | Innovation Ambassador (IA) training 'Advanced Level | Ministry of Education | Oct-22 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Dr.T. Ravindra Reddy | Introduction to Design Thinking & its creative tools | IESEG School of Management, Paries ,& IIT Madras | 29th & 30th July 2023 | Two days | 
+| 2 | Sudheer Aloori | Introduction to Design Thinking & its creative tools | IESEG School of Management, Paries & IIT Madras | 29th & 30th July 2023 | Two days | 
+JOURNALS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr. V.V. Y. R. Thulasi | Moderating effect on self-efficacy and employee attitude on reaction and learning of the employees: Evidence from Indian Steel Industry | International Journal of Research in Commerce, Economics and Management | 2231-4245 | 1st Sep,2021 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISSN | Date | 
+| 1 | Venkata Purna Gudavalli | E- Commerce and M-Commerce: A Global Scenario as a trending Perspective-A Study | International Conference on Research and Development in Science, Technology, Engineering, Management, Applied Sciences, Pharmacy, Education Law and Humanities: The Futuristic Approach | 2349-6002 | 5th Feb.22 | 
+| 2 | V. Jalender Goud | Commercialization of Electric Vehicles in India | AICTE Sponsored International Conference (Online) on Future Electric Vehicular Mobility and its Challenges (ICFEVMC)-2021, JBREC, Hyderabad | 21,22 December 2021 | |
+| 3 | K. Srikanth | Women Empowerment-Global Scenario | UGC Sponsored Two day National Seminar on Role of financial inclusion on Women Empowerment, ANU Ongole | 25,26 February 2022 | |
+| 4 | Venkata Purna Gudavalli | Economic Development of Women-India's Initiatives | UGC Sponsored Two day National Seminar on Role of financial inclusion on Women Empowerment, ANU Ongole | 25,26 February 2022 | |
+| 5 | V Jalender Reddy | ASTUDYONFIXEDASSETSMANAGEMENT | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 6 | Mr. V Jalender Reddy | A COMPARATIVE STUDY OF PORTFOLIO MANAGEMENT OF SELECTIVE BANKING SECTOR COMPANIES WITH SPECIAL REFERENCE TOCAPM | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 7 | Mr. Dr. P Gopinadh Rao | ASTUDYONPERFORMANCEEVALUATION OFSELECTEDMUTUALINDEXFUND | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 8 | Mrs. Talapaka Soujanya | Factors that Determine and Influences Foreign Exchange Rates | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 9 | Mrs. Talapaka Soujanya | A COMPARATIVE ANALYSIS BETWEEN MARUTI SUZUKI AND TATA MOTORS | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 10 | Mrs. Talapaka Soujanya | PERFORMANCE EVALUATION OF SELECT MUTUAL FUNDS IN INDIA | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 11 | Dr.T.Ravindra Reddy | Employability skills through Personality Traits - A Study with Special Reference to Management Students in Hyderabad City | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 12 | Mrs.TSoujanya | A STUDY ON TRENDS IN THE GLOBAL FINANCIAL MARKET | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 13 | B RajenderGoud | A STUDY ON SALES PROMOTION ACTIVITIES OF VOLKSWAGEN INDIA | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 14 | S.Shubhananda | A Study on the Personality Traits and Leadership Behaviors of Heads in Secondary School | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 15 | Dr.T.Ravindra Reddy | PURCHASE DECISION OF HEALTH INSURANCE AND IMPACT OF SOCIO-ECONOMIC FACTORS A STUDYIN HYDERABAD CITY, TELANGANA | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 16 | Dr.T.RavindraReddy | Impact of Financial Literacy on Financial Behavior of Salaried Women - AStudy with Reference to Hyderabad City | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 17 | V Jalender Reddy | ASSET LIABILITY MANAGEMENT IN ICICI BANK | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 18 | Dr. VVYR Thulasi | A Study on Stress and its Impact on IT Professionals | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 19 | Dr. VVYR Thulasi | A Study on Employee Retention Strategies in IT Sector | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 20 | Dr.P.Gopinadh Rao | TREND ANALYSIS OF APOLLO MICROSYSTEMS LTD | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 21 | Dr.P Gopinadh Rao | A STUDY ON TRADING STRATEGIES USING NEFTY SECTORIAL INDICES FUTURE | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 22 | K. Srikanth | IMPACT OF AI ON HR | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 23 | Mr. V Jalender Reddy | A STUDY ON TECHNICAL ANALYSIS OF SELECTIVE IT SECTOR COMPANIES USING MACD INDICATORS | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 24 | A.Shubhananda | A STUDY ON LEADERSHIP DEVELOPMENT | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 25 | K. Srikanth, | A STUDY ON "EMPLOYEE MOTIVATION" AT DMART | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 26 | Sudheer Aloori | A Case Study on Customer Relationship Management at Hero Motors Hyderabad | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 27 | A.Shubhananda | A STUDY ON TRAINING AND DEVELOPMENT | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 28 | B Rajender Goud | Study on CONSUMER BUYING BEHAVIOUR AT HERITAGE FOODS INDIA LIMITED | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 29 | DR. V.V.Y.R Thulasi | AN ANALYSIS ON EMPLOYEE MOTIVATIONAND HOW IT AFFECTS PERFORMANCE | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 30 | Dr Padmaja P | A STUDY ON EFFECT OF QUALITY OF WORK LIFE IN ENHANCING ORGANIZATION PERFORMANCE | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 31 | Dr Padmaja P | ROLE OF HR IN QUALITY MANAGEMENT | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 32 | Dr. VVYR. Thulasi | A STUDY ON RECURITMENT POLICIES IN AUTOMOBILE INDUSTRIES | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 33 | Dr.P Gopinadh Rao | A Study on Performance of Home Loans With Respect To HDFC Bank. | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 34 | Mrs. Talapaka Soujanya | A COMPARATIVE ANALYSIS OF FINANCIAL PERFORMANCE BETWEENMARUTISUZUKIAND TATA MOTORS | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 35 | Dr.Padmaja P | A Study on Employees Attitude Towards The Organization | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+| 36 | S.Shubhananda | WORK LIFE BALANCE OF WOMEN EMPLOYEES | IETMS-2022 | 978-93-5679-924-0 | 26th & 27th AUG, 2022 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | A. Sudheer | Marketing Management | IIT Kanpur | Aug-Oct 2021 | 8 Weeks | 
+| 2 | A. Sudheer | Principles of Management | IIT Kharagpur | July-Oct 2021 | 12 Weeks | 
+| 3 | Dr. P.Gopinadh Rao | Commodity Derivatives and Risk Management | IIT Kharagpur | Jul-Sep 2021 | 8 Weeks | 
+| 4 | Dr.T. Ravindra Reddy | Financial Accounting | IIT Bombay | July-Sep 2021 | 8 Weeks | 
+| 5 | Suresh kumar Nayak | Corporate Finanace | IIT kharagpur | July-Sep 2021 | 8 Weeks | 
+| 6 | Suresh kumar Nayak | Principals of Management | IIT kharagpur | July-Oct 2021 | 12 Weeks | 
+| 7 | B.Rajender Goud | Innovation and Startup Policy | IIM B | Feb-April 2021 | 8 Weeks | 
+| 8 | Dr.P. Gopinadh Rao | commodity derivatives and risk management | IIT kharagpur | July-Sep 2021 | 8 Weeks | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | A. Sudheer | Marketing Management | IIT Kanpur | Aug-Oct 2021 | 
+| 2 | A. Sudheer | Principles of Management | IIT Kharagpur | July-Oct 2021 | 
+| 3 | Dr. P.Gopinadh Rao | Commodity Derivatives and Risk Management | IIT Kharagpur | 8 Weeks | 
+| 4 | Dr.T. Ravindra Reddy | Financial Accounting | IIT Bombay | July-Sep 2021 | 
+| 5 | Suresh kumar Nayak | Corporate Finanace | IIT kharagpur | July-Sep 2021 | 
+| 6 | Suresh kumar Nayak | Principals of Management | IIT kharagpur | July-Oct 2021 | 
+| 7 | B.Rajender Goud | Innovation and Startup Policy | IIM B | Feb-April 2021 | 
+| 8 | Dr.P. Gopinadh Rao | commodity derivatives and risk management | IIT kharagpur | July-Sep 2021 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISSN | Date | 
+| 1 | Dr.T.Ravindra Reddy | Critical Dimensions Of Job Satisfaction Of Academicians A Study With Reference To Hyderabad City | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 2 | Dr.T.Ravindra Reddy | Impact Of Socio Economic Factors On Purchase Decision Of Health Insurance-A Study With Reference To Hyderabad City,Telangana | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 3 | Dr.T.Ravindra Reddy | Impact Of Private Sector Banks On Public Sector Banks | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 4 | Dr.T.Ravindra Reddy | Awareness And Stock Market Participation Of Women In Hyderabad City | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 5 | Dr.P.Gopinadh Rao | The, Application, Of, The, Capital, Asset, Pricing, Model, (Capm) | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 6 | Dr.P.Gopinadh Rao | A Comparative Analysis Of Equity Stocks At Sbi And Icici Bank | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 7 | Dr.P.Gopinadh Rao | An Analysis Of Festivals Impact On Stock Market | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 8 | Dr.P.Gopinadh Rao | A Comparative Performance Evaluation Of Bitcoin With US Dollar | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 9 | Mr. L. Srikanth | A Study On Employee Retention Technique | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 10 | Sudheer Aloori | A study on effect of reward policy on employee job satisfaction in Gland Pharma Ltd, Hyderabad | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 11 | Sudheer Aloori | A, Study, On, Effectiveness, Of, Recruitment, Organizational, Support | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 12 | Sudheer Aloori | A Study On The Impact Of Emotional Intelligence On Quality Of Life Among Secondary School Teachers | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 13 | B Rajender Goud | A Review Of E - Commerce In India Markets And How To Start A E-Commerce Business | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 14 | Ms E. Sowmya Reddy | Technical Analysis By Macd | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 15 | Ms E. Sowmya Reddy | A Study On Fixed Assets Management | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 16 | A. Vineetha | A Study On Impact Of Performance Appraisal On Productivity In Hero Moto Corp Ltd | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 17 | Mr. L. Srikanth | A Study On Electronic Payment System | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 18 | Dr. T. Ravindra Reddy | Impact Of Pay Satisfaction On The Performance Of College Teachers- A Study With Reference To Hyderabad City, Telangana | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 19 | Ms E. Sowmya Reddy | A Report On Asset And Liability Management | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 20 | Suresh Kumar Nayak | A Comparative Performance Analysis Of Selected Equity Mutual Fund | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 21 | Suresh Kumar Nayak | A Comparative Financial Performance Analysis Of TCS And Infosys By Applying Ratio Analysis | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 22 | V Jalender Reddy | Impact Of Credit Risk Management On Performance Of Banks | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 23 | V Jalender Reddy | Impact, Of, Working, Capital, Management, On, Profitability | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 24 | V Jalender Reddy | A Comparative Analysis Of Selective Companies: Using Capital Asset Pricing Model | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 25 | K Srikanth | A Study On Employee Welfare Measures At Cement Corporation Of India Units | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 26 | L. Srikanth | A Study On Employee Welfare Measures | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 27 | B Rajender Goud | Impact Of Employee Motivation On Employee Performance | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 28 | Venkatapurna. G | Employee Perception Towards Green Human Resource Management Practices In It Sector | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 29 | Suresh Kumar Nayak | A Study On Performance Of Various Sectors In Indian Stock Market Post Covid-19 | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 30 | B Rajender Goud | Consumers Purchase Behavior Towards Green Products | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 31 | Dr. V V Y R Thulasi | Impact Of Employee Motivation On Work Performance | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 32 | Dr. V V Y R Thulasi | A Study On Job Satisfaction Of Employees Of Heritage Foods - Hyderabad | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 33 | K. Srikanth | A Study On Employee Training And Development | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 34 | K. Srikanth | A Study On Motivation Factors In Sumega Technologies | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+| 35 | B Rajender Goud | A Study On customer Satisfaction At Automotive Manufacturers Private Limited | IETMS-2021 | 978-93-5493-760-6 | 16th & 17th July, 2021 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Suresh kumar Nayak | Behavioral and Personal Finance | IIT, Kharagpur | Jan-Mar 2021 | 8 Weeks | 
+| 2 | Dr.T. Ravindra Reddy | Introduction to Psychology | IIT, Kharagpur | Jan-Mar 2021 | 8 Weeks | 
+| 3 | Suresh kumar Nayak | Marketing Management-I | IIT, Kanpur | Sep-Nov 2020 | 8 Weeks | 
+| 4 | Suresh kumar Nayak | Financial accounting - IIT Mandi | IIT, Mandi | Sep-Dec 2020 | 12 Weeks | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Suresh kumar Nayak | Marketing Management-I | IIT, Kanpur | Sep-Nov 2020 | 
+| 2 | Suresh kumar Nayak | Financial accounting - IITMandi | IIT, Mandi | Sep-Dec 2020 | 
+| 3 | Suresh kumar Nayak | Behavioral and Personal Finance | IIT, Kharagpur | Jan-Mar 2021 | 
+| 4 | Dr.T. Ravindra Reddy | Introduction to Psychology | IIT, Kharagpur | Jan-Mar 2021 | 
+| 5 | Dr.T.Ravindra Reddy | ISTE Approved, and Atal Incubation Center, SK University Ananthpur, One Week Online Short Term Training Program on Entrepreneurship, innovation and incubation | NNRG | 5th Oct to 10th October2020 | 
+| 6 | Dr.P.Gopinadh Rao | ISTE Approved One Week Online Short Term Training Program on Entrepreneurship, innovation and incubation | NNRG | 5th Oct to 10th October2020 | 
+| 7 | Suresh Kumar Nayak | ISTE Approved One Week Online Short Term Training Program on Entrepreneurship, innovation and incubation | NNRG | 5th Oct to 10th October2020 | 
+| 8 | B.Rajender Goud | ISTE Approved One Week Online Short Term Training Program on Entrepreneurship, innovation and incubation | NNRG | 5th Oct to 10th October2020 | 
+| 9 | K.Srikanth | ISTE Approved One Week Online Short Term Training Program on Entrepreneurship, innovation and incubation | NNRG | 5th Oct to 10th October2020 | 
+| 10 | A.Sudheer | ISTE Approved One Week Online Short Term Training Program on Entrepreneurship, innovation and incubation | NNRG | 5th Oct to 10th October2020 | 
+| 11 | G.Prashanth Kumar | ISTE Approved One Week Online Short Term Training Program on Entrepreneurship, innovation and incubation | NNRG | 5th Oct to 10th October2020 | 
+| 12 | A. Swathi | ISTE Approved One Week Online Short Term Training Program on Entrepreneurship, innovation and incubation | NNRG | 5th Oct to 10th October2020 | 
+| 13 | Dr.T.Ravindra Reddy | ISTE Approved One Week Online Short Term Training Program onTeaching and Learning Strategies for Online Education (TLSOE-2020) | NNRG | 28-09-2020 to 3-10-2020 | 
+| 14 | Dr.P.Gopinadh Rao | ISTE Approved One Week Online Short Term Training Program onTeaching and Learning Strategies for Online Education (TLSOE-2020) | NNRG | 28-09-2020 to 3-10-2020 | 
+| 15 | Suresh Kumar Nayak | ISTE Approved One Week Online Short Term Training Program onTeaching and Learning Strategies for Online Education (TLSOE-2020) | NNRG | 28-09-2020 to 3-10-2020 | 
+| 16 | Dr.P.Gopinadh Rao | Rural Entrepreneurship Development (RED) Action plan | MGNCRE, Hyderabad | 26-09-2020 | 
+| 17 | Suresh Kumar Nayak | Rural Entrepreneurship Development (RED) Action plan | MGNCRE, Hyderabad | 26-09-2020 | 
+| 18 | Dr.T.Ravindra Reddy | A Trans-Disciplinary One Week National eFDP on "Resilience, Resurgence and Revival Measures for Unorganised Sector, A Roadmap to Self Reliant India" | Department of Commerece Rajiv Gandhi University Itanagar, Arunachal Pradesh, India | 24-08-2020-29-08-2020 | 
+| 19 | Dr.T.Ravindra Reddy | YOGA-Know your caliber | School of Management studies - JNTUH | 18-08-2020 | 
+| 20 | Dr.T.Ravindra Reddy | Start,Run,Grow: The NittyGritty of Entrepreneurship | University of Madras Entrepreneurship and Career Hub | 17-08-2020-21-08-2020 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr.T.Ravindra Reddy | A Study on student awareness towards entrepreneurship and startup India w.r.t Hyderabad city | UGC Sponsored National seminar on emerging trends and challenges of economic reform in India/acharya Nagarjuna university/Pg campus/Ongole | 978-1-79472-447-1 | 12-13th December 2019 | 
+| 2 | Dr.T.Ravindra Reddy | Wealth Management a Study with reference to women investors in Hyderabad city | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 3 | Dr.T.Ravindra Reddy | E Banking A Study in Indian Context w.r.t. Rural Customer | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 4 | Dr.T.Ravindra Reddy | A study on investors perception towards online trading at JRG Securities Fixed Asset Management w.r.t. Ultra Tech Cement | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 5 | Dr.T.Ravindra Reddy | Fixed Asset Management w.r.t.Ultra Tech Cement | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 6 | Dr.P.Gopinadh Rao | Evaluation of Venture Capital in India with select sector | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 7 | Dr.P.Gopinadh Rao | Evaluation of Venture Capital - Indian perspective | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 8 | Dr.P.Gopinadh Rao | Impact of exchange rate on balance of payment in Indian perspective | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 9 | Dr.P.Gopinadh Rao | A study on working capital management of Britannia Company Ltd | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 10 | Dr.P.Gopinadh Rao | Impact of Micro finance in empowering socio-economic status | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 11 | Dr.P.Gopinadh Rao | A study of venture capital w.r.t. ICICI Venture | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 12 | Dr.P.Gopinadh Rao | A study on market market mutual funds | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 13 | Dr.P.Gopinadh Rao | A study on currency fluctuations impact on forex reserves | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 14 | Suresh kumar Nayak | Marketing research and Analysis | NPTEL | - | August-October2019 | 
+| 15 | Suresh kumar Nayak | Financial Derivatives and risk management | NPTEL | July-October2019 | |
+| 16 | Suresh Kumar Nayak | A Comparative Analysis of Financial Performance of ICICI Bank and HDFC Bank | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 17 | Suresh Kumar Nayak | Identifying factors causing stock price volatility - An observation of selected stocks in Nifty | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 18 | Suresh Kumar Nayak | Technical Analysis of Selected bank Nifty stocks by using RSI & amp: MACD | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 19 | Suresh Kumar Nayak | A study on Indicators of Indian Economy | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 20 | Suresh Kumar Nayak | A study on the performance of IPO listed in NSE sectoral indices during 2018 | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 21 | B.Rajender Goud | A study on marketing mix of services at SBI | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 22 | B.Rajender Goud | Advertising management at Honda Motors | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 23 | B.Rajender Goud | Distributor satisfaction levels at Maha Cement | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 24 | B.Rajender Goud | Consumers Attitude towards Branded apparel: Gender perspective | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 25 | B.Rajender Goud | Retail sales management at Big Bazaar | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 26 | B.Rajender Goud | Consumer buying behavior w.r.t. Philips bulbs at Big Bazaar | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 27 | Sudheer Aloori | A study on consumer buying behavior towards Bajaj Auto Ltd | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 28 | Sudheer Aloori | A Study on Compensation Management at Dr.Reddy's Laboratories | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 29 | Sudheer Aloori | A Study on Impact of Advertising on Customer at Hero Moto Corp Pvt Ltd | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 30 | Sudheer Aloori | A study on stress management at COCA-COLA | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 31 | K.Srikanth | A study on Employee retention at Wipro Ltd | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 32 | K.Srikanth | A study of employees satisfaction at India Bulls | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 33 | K.Srikanth | A study on marketing strategies at coca-cola | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 34 | K.Srikanth | A study on performance appraisal at heritage foods India Ltd | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 35 | K.Srikanth | A study on workers participation w.r.t.part itme workers in the organisations Essan Industries Ltd Hyderabad | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 36 | K.Srikanth | A study on recruitment and selection process at Karvy company | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 37 | L.Srikanth | A study on portfolio management | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 38 | L.Srikanth | A study on funds flow statement analysis | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 39 | L.Srikanth | A study on gold loan market as on alternative source of credit for low income households | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 40 | L.Srikanth | A study on improving brand awareness and its impact on consumer behavior | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 41 | V.Jalender Reddy | A Report of foreign exchange risk management at religare securities | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 42 | V.Jalender Reddy | A Study on capital structure at Indian Oil Corporation at India Bulls | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 43 | V.Jalender Reddy | study on shares buyback at Indian companies | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 44 | V.Jalender Reddy | A paper on post IPO performance of Indian companies | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 45 | V.Jalender Reddy | A study on investment pattern & preference retailer investor at India Bulls | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 46 | G.Prashanth Kumar | A study on customer relationship management at India Bulls securities | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 47 | G.Prashanth Kumar | A study on Human Resource Information system | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 48 | G.Prashanth Kumar | A study on quality of work life at My Home Industries Ltd | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 49 | G.Prashanth Kumar | A Study of employee welfare measures | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 50 | G.Prashanth Kumar | A study on training and development at Mahindra & Mahindra | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 51 | G.Prashanth Kumar | A study on digital marketing in Indian Hostings | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 52 | E.Sowmya | A study on capital market investments at Angle Broking | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 53 | E.Sowmya | comparative analysis of mutual funds with equity shares | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 54 | E.Sowmya | A paper on health insurance awareness preferences and buying pattern in Hyderabad | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 55 | E.Sowmya | Investment strategy in Mutual funds | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 56 | E.Sowmya | A study on online trading clearing and settlements | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 57 | E.Sowmya | A project report on currency derivatives | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 58 | E.Sowmya | A paper on health insurance awareness preferences and buying pattern in Hyderabad. | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 59 | A.swathi Reddy | Motivation in the workplace to improve the employee performance | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 60 | A.swathi Reddy | A study on knowledge management at PENFO SYSTEMTS Pvt Ltd | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 61 | A.swathi Reddy | A report on customer feedback on maruthi Suzuki | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+| 62 | A.swathi Reddy | A study on employee safety and measures Essen Industries Pvt Ltd | IETMS-2020 | 978-93-5406-250-6 | 9th - 10th July 2020 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | B.Rajender Goud | Post covid - 19: Strategies to Sustain Emloyability | Dept of Business Management, Palamur Univeristy | 23-06-2020 | 
+| 2 | K.Srikanth | Industry 4.0- Transformating Industries and Digital Revaluation | NNRG, Hyderabad | 22-06-2020 | 
+| 3 | K.Srikanth | Research Paper writing and Citation Manager | P.E.S College of Engineering, Aurangabad | 21/06/2020 | 
+| 4 | A.Sudheer | VOCAL FOR LOCAL- Entrepreneruship as a career Option | Dept of Business Management, Dadruka College P.G.Center, Hyderabad | 18-06-2020 | 
+| 5 | A.Swathi Reddy | Artuculating students project into research Article | V consultancy Hyderabad | 8-06-2020 to 12-06-2020 | 
+| 6 | A.Sudheer | Carono lockdown a boon or bane- conerting challenges into opportunities | Vijaya School of Business Management, Hyderabad | 11-06-2020 | 
+| 7 | Dr.T.Ravindra Reddy | Online workshop on school psycology | Indian School Psychology Association, Pondicherry | 3-6-2020 to 4-6-2020 | 
+| 8 | G.Prashanth Kumar | Achieving Excellence in Higher Education in India in the 21st Century: challenges and Opportunities | School of Business Studies, Sharada Univeristy | 03-06-2020 | 
+| 9 | A.Sudheer | Technology Enabled Teaaching and Remote Learning | Department of Business Management, St. Ann's College for Women, Hyderabad | 30-05-2020 | 
+| 10 | L Srikanth | New Challenges in Business Management Post Covid-19 Pendamic Scenario | Department of MBA, CMR Technical Campus, Hyderabad. | 25-05-2020 to 30-05-2020 | 
+| 11 | B.Rajender Goud | LaTeX and Technical Report writing | Dept of Mathematics, Kakatiya Univeristy, Warnagal | 25-5-2019 to 30-5-2020 | 
+| 12 | A.Swathi Reddy | Emerging challenges in Core Management | Santhiram Engineering College, Nandyal, Ananthapuram | 23-05-2020 to 29-05-2020 | 
+| 13 | A.Sudheer | Emerging Challenges in Core Management | Santhiram Engineering College, Nandyal, Ananthapuram | 23-5-2020 to 29-5-2020 | 
+| 14 | B.Rajender Goud | Women in Higher Education: Issues and Challenges during Corona Pendemic | GuruAngad Dev Teaching Learning Centre SGTB, Khalsa College, University of Delhi | 27-05-2020 | 
+| 15 | G.Prashanth Kumar | Women in Higher Education: Issues and Challenges during Corona Pendemic | GuruAngad Dev Teaching Learning Centre SGTB, Khalsa College, University of Delhi | 27-05-2020 | 
+| 16 | A.Swathi Reddy | New Challenges in Business Management Post Covid-19 Pendamic Scenario | Department of MBA, CMR Technical Campus, Hyderabad. | 25-05-2020 | 
+| 17 | A.Swathi Reddy | Design thinking and digital marketing | Vignan's University Hyderabad | 24-05-2020 | 
+| 18 | Dr.T.Ravindra Reddy | Innovative knowledge tuning for academicians | St Peters Institute of Higher Education and Research, Avandi, Chenni | 18-5-2020 to 27-5-2020 | 
+| 19 | A.Sudheer | Creation of Google sites and OER | RBVR Womens college, Hyderabad | 26-05-2020 | 
+| 20 | A.Sudheer | Design thinking and digital marketing | Vignan's University Hyderabad | 24-05-2020 | 
+| 21 | G.Prashanth Kumar | e-content developmentMethodology: Four Quadrant Model, OERs and Copy right issues | GuruAngad Dev Teaching Learning Centre SGTB, Khalsa College, University of Delhi | 15-05-2020 | 
+| 22 | G.Prashanth Kumar | Use of Elsevier Tools in Research Workflow | Department of Commerce, University of Madras, Chenni | 05-05-2020 | 
+| 23 | G.Prashanth Kumar | Corona Pendamic and Economic Challenges in India | GuruAngad Dev Teaching Learning Centre SGTB, Khalsa College, University of Delhi | 04-05-2020 | 
+| 24 | B.Rajender Goud | Challenges and Opportunities before Indian Higher education due to Covid-19 | GuruAngad Dev Teaching Learning Centre SGTB, Khalsa College, University of Delhi | 02-05-2020 | 
+| 25 | G.Prashanth Kumar | Challenges and Opportunities before Indian Higher education due to Covid-19 | GuruAngad Dev Teaching Learning Centre SGTB, Khalsa College, University of Delhi | 02-05-2020 | 
+| 26 | B.Rajender Goud | Towards Excellenn in Higher Education in India in 21st Century: Challenges and Oppurtunities | GuruAngad Dev Teaching Learning Centre SGTB, Khalsa College, University of Delhi | 01-05-2020 | 
+| 27 | G.Prashanth Kumar | Towards Excellenn in Higher Education in India in 21st Century: Challenges and Oppurtunities | GuruAngad Dev Teaching Learning Centre SGTB, Khalsa College, University of Delhi | 29-04-2020 | 
+| 28 | G.Prashanth Kumar | Roles of Teachers in Technology driven Higher Education | GuruAngad Dev Teaching Learning Centre SGTB, Khalsa College, University of Delhi | 25-04-2020 | 
+| 29 | G.Prashanth Kumar | ICT Enabled Higher Education in India: Challenges and Opportunities | GuruAngad Dev Teaching Learning Centre SGTB, Khalsa College, University of Delhi | 15-04-2020 | 
+| 30 | G.Prashanth Kumar | Research Methodology and experimental data analysis | School of Business Studies, Sharada Univeristy | 25-11-2019 to 30-11-2019 | 
+| 31 | Dr.P.Gopinadh Rao | Research Methodology and experimental data analysis | NNRG, Hyderabad | 25-11-2019 to 30-11-2019 | 
+| 32 | Dr.T.Ravindra Reddy | Research Methodology and experimental data analysis | NNRG, Hyderabad | 25-11-2019 to 30-11-2019 | 
+| 33 | Suresh kumar Nayak | Marketing Research Analysis | NPTEL | Aug-Oct 2019 NPTEL | 
+| 34 | Suresh kumar Nayak | Financial Derivatives and Risk Management | NPTEL | July-Oct 2019 NPTEL | 
+| 35 | Suresh kumar Nayak | Decision Making using Financial Accounting | NPTEL | July-Sept 2019 NPTEL | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr.T.Ravindra Reddy | Customers attitude towards modern retailing an Empirical study | Asian Journal of Multidimensional Research (AJMR) (UGC approved Journal No.47638 | ISSN-2278-4853 (Impact Factor: SJIF 2017=5.443) volume-7, issue-11, | Volume -7 Issue -11, November, 2018 | 
+| 2 | M.Narsing Rao | “Technical Analysis of Tata Consulatancy Services Limited in Indian Equity Market- A Study” | Asian Journal of Multidimensional Research | 2278-4853 | ISSN(online): 2278-4853 Volume.7, Issue 6, June 2018, | 
+| 3 | B.Rajender Goud | Personality Development | Research India Publications | 978-93-87374-76-8 | Dec 2018 | 
+| 4 | Dr.T.Ravindra Reddy | Rural investor behavior with particular reference to Yadadri District TS | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 5 | Dr.T.Ravindra Reddy | A comparative analysis of Equity large Cap diversified Mutual Fund | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 6 | Dr.T.Ravindra Reddy | A Comparative Financial Statement Analysis of JK Cement and Deccan Cement | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 7 | Dr.T.Ravindra Reddy | Impact of Demonetization on Consumer buying behavior through online payments with special reference to FMCG | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 8 | Dr.T.Ravindra Reddy | Customer Satisfaction about Home loans in India w.r.t ICICI | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 9 | Dr.P.Gopinadh Rao | Perforamnce of Primary Market w.r.t Green shoe Option | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 10 | Dr.P.Gopinadh Rao | Fed Rate Change Impact of Select Global Indies performance | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 11 | Dr.P.Gopinadh Rao | Role of Technology on Banking Sector w.r.t. S.B.I. | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 12 | Dr.P.Gopinadh Rao | Impact of International Stock Markets on Indian Stock Markets | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 13 | Dr.P.Gopinadh Rao | A Study on Iron Condor Butterfly Strategy with Option | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 14 | Dr.M.Narsing Rao | Fundamental Analysis of Selected IT compnies shares India | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 15 | Dr.M.Narsing Rao | A Study on review literature candlestick trading strategies | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 16 | Dr.M.Narsing Rao | A comparative analysis of Equity large Cap diversified Mutual Fund | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 17 | Dr.M.Narsing Rao | A study on women investors awareness towards in stock investment | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 18 | Dr.M.Narsing Rao | A Study on Customer perception towards personal loan at Hyderabad | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 19 | Dr.M.Narsing Rao | A Study on Indian Mutual Funds | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 20 | Dr.M.Narsing Rao | A Study on RSI for Two-Wheeler Companies | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 21 | Dr.M.Narsing Rao | A study on farmer perception towards Agriculture Insurance | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 22 | Suresh Kumar nayak | Technical Analysis of Selected IT Companies in India by suing MACD &BBW | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 23 | Suresh Kumar nayak | Fundamental analysis of Selected Indian Pharmaceutical companies Listed in NSE 95 | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 24 | Suresh Kumar nayak | A comparative Analysis of Indian balance of payments w.r.t. pre and post Modi Government | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 25 | Suresh Kumar nayak | The Study on Technocal Analysis of Selected stocks of Public and Private Sector Banks in Nifty Bank Index | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 26 | Suresh Kumar nayak | Impact of Foreign Exchange Reserve on NSE Market Caitalization in India | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 27 | Suresh Kumar nayak | "Do Return on Assets and NPA go together" an evidence from PSU Banks in India | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 28 | B.Rajender Goud | Package as a Silent Sales Person - A Study | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 29 | B.Rajender Goud | A Study on Green Marketing Practices in Indian Automobile Industry | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 30 | K.Srikanth | Employee wareness towards ESI benefits in Telangana | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 31 | K.Srikanth | Level of stisfaction and its influence on Job performance | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 32 | K.Srikanth | Impact of Employee Motivation on Performance | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 33 | L.Srikanth | A study on Analysis of Usage of Plastic Money | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 34 | L.Srikanth | Women Empowerment through Micro Finance - A Study w.r.t.Telangana Region | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 35 | L.Srikanth | A Study on Hedging Tools and Techniques for Foreign Exchange Exposure in India | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 36 | L.Srikanth | Customer Perception towards Life Insurance in India | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 37 | L.Srikanth | A Study on Credit Appraisal in Banking Sector | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 38 | A.Sudheer | A Study on Customer Retention Strategies at Honda | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 39 | A.Sudheer | A Study on Brand Awareness | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 40 | E.Sowmya Reddy | A Project on Capital Market Instrument | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 41 | E.Sowmya Reddy | A Study on Credit Risk Management | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 42 | E.Sowmya Reddy | A Study on Performance Evaluation of Equity Funds | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 43 | E.Sowmya Reddy | A Study on Mutual Funds Classification and Performance | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 44 | E.Sowmya Reddy | A Study on Receivables Management in Automobiles Industry | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 45 | V.Jalendar Reddy | A Study on Assets and Liabilities Management in HDFC Bank | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 46 | V.Jalendar Reddy | A Study on Impact of Demonetization on SBI Bank | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 47 | V.Jalendar Reddy | A study on Portfolio Management | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 48 | V.Jalendar Reddy | A Study on Indian Tax Ploicy | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 49 | V.Jalendar Reddy | A Study on Fixed Assets Management in Asain Paints | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+| 50 | G.Prashanth Kumar | A study on Human Resource Information system & its Emerging trends | Asian Journal of Multidimensional Research | 2278-4853 | Vol 8, Spl Issue 1, April 2019 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr.T.Ravindra Reddy | Consumes Attitude towards Mobile Advertising-A Factor Analysis Approach | 71st All India Commerce Conference on innovations, entrepreneurship and sustainable development by Indian Commerce Association (ICA) at Osmania University Campus Hyderabad, Telangana | 20 to 22nd Dec-2018 | |
+| 2 | Dr.T.Ravindra Reddy | Investor Behaviour on Mutual Funds A Study in Nellore City, Andhra Pradesh | 71st All India Commerce Conference on innovations, entrepreneurship and sustainable development by Indian Commerce Association (ICA) at Osmania University Campus Hyderabad, Telangana | 20 to 22nd Dec-2018. | |
+| 3 | M.Narsing Rao | A Study on Financial Performance of Mergers and Acquisitions in Select Indian Banks”. | .All India Commerce Conference | 20 to 22nd Dec-2018 | |
+| 4 | M.Narsing Rao | “Fundamental Analysis of Select IT Companies performance in Indian stock Market” | .All India Commerce Conference | 20 to 22nd Dec-2018 | |
+| 5 | M.Narsing Rao | Role of innovation and Technology in Entrepreneurship development | National Conference on Emerging Trends and Innovation in Science | 9788193924822 | on 27 Oct 2018 | 
+| 6 | M.Narsing Rao | Demonetization impact on Indian Economy | International Conference on Emerging Business Strategies for Business Advancements at Malla Reddy Engineering College for Women | 20 to 22nd December 2018 | |
+| 7 | M.Narsing Rao | “Fundamental Analysis of Select IT Companies performance in Indian stock Market” | National Seminar on Commerce and Technology (Com-Tech) – The Changing Patterns at Telangana University | 27th March2019 | |
+| 8 | M.Narsing Rao | Performance of Mutual Funds in India | National Seminar on Commerce and Technology (Com-Tech) – The Changing Patterns at Telangana University | 28th March2019 | |
+| 9 | M.Narsing Rao | Technical Analysis of Select Automobile Companies performance in Indian Stock Market | National Seminar on Commerce and Technology (Com-Tech) – The Changing Patterns at Telangana University | 29th March2019 | |
+| 10 | V.Jalender Reddy | A Study on Applications of Statistics in Business Management | National Conference on Emerging Trends and innovations in Science, Engineering &Management (ETISEM - 2018) | 9788193924822 | 27-10-2018 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Suresh Kumar Nayak | Emerging Issues and Challenges in Education | CoE,Bhubaneswar | 22.06.2019-26.06.2019 (05 Days) | 
+| 2 | G Prashanth Kumar | Blended Learning Pedagogy using MOOCS | IIM BANGALORE | 22.06.2019 | 
+| 3 | G Prashanth Kumar | Faculty Induction Training Programme | IIT Hyderabad | 20.05.2019-08-06.2019 ( 20 Days) | 
+| 4 | E Sowmya Reddy | Student Centred Teaching Methods and Strategies in Higher Education | NIT, Warangal | 03.06.2019-08.06.2019 ( 06 Days) | 
+| 5 | B.Rajender Goud | Statistics and Data Analysis for Engineers and Researchers | NIT, Warangal | 27.05.2019-01.06.2019 ( 06 Days) | 
+| 6 | K.Srikanth | Statistics and Data Analysis for Engineers and Researchers | NIT, Warangal | 27.05.2019-01.06.2019 ( 06 Days) | 
+| 7 | A.Sudheer | Statistics and Data Analysis for Engineers and Researchers | NIT, Warangal | 27.05.2019-01.06.2019 ( 06 Days) | 
+| 8 | L Srikanth | Statistics and Data Analysis for Engineers and Researchers | NIT, Warangal | 27.05.2019-01.06.2019 ( 06 Days) | 
+| 9 | v Jalender Reddy | Statistics and Data Analysis for Engineers and Researchers | NIT, Warangal | 27.05.2019-01.06.2019 ( 06 Days) | 
+| 10 | Dr. M Narsing Rao | Research Methodology | JNTUH (Sponsored by UGC) | 26.11.2018-01.12.2018 ( 06 Days) | 
+| 11 | Dr.T.Ravindra Reddy | Outocme based Education | E & ICT Academy, NIT warangal at IIITDM,Kurnool | 6-05-2019 to 11-5-2019 | 
+| 12 | Dr.T.Ravindra Reddy | AICTE-ISTE approved program on Intellectual property intellegence & patent drafting | NNRGESGI | 17-12-2018 to 22-12-2018 | 
+| 13 | Dr.T.Ravindra Reddy | FDP on Out Come based Education and Continuous Quality Improvement | NNRGESGI | 13,15 Dec 2018 | 
+| 14 | Dr.M.Narsing Rao | Research Methodology | UGC,HRDC, JNTU H | 26-11-2018 to 1-12-2018 | 
+| 15 | Dr.M.Narsing Rao | FDP on Out Come based Education and Continuous Quality Improvement | NNRGESGI | 13,15 Dec 2018 | 
+| 16 | L.Srikanth | AICTE-ISTE approved program on Intellectual property intellegence & patent drafting | NNRGESGI | 17-12-2018 to 22-12-2018 | 
+| 17 | Suresh kumar nayak | AICTE-ISTE approved program on Intellectual property intellegence & patent drafting | NNRGESGI | 17-12-2018 to 22-12-2018 | 
+| 18 | Suresh kumar nayak | FDP on Out Come based Education and Continuous Quality Improvement | NNRGESGI | 13,15 Dec 2018 | 
+| 19 | A.Sudheer | FDP on Out Come based Education and Continuous Quality Improvement | NNRGESGI | 13,15 Dec 2018 | 
+| 20 | E.Sowmyaa Reddy | FDP on Out Come based Education and Continuous Quality Improvement | NNRGESGI | 13,15 Dec 2018 | 
+| 21 | Dr.P.Gopinadh Rao | FDP on Out Come based Education and Continuous Quality Improvement | NNRGESGI | 13,15 Dec 2018 | 
+| 22 | K Srikanth | FDP on Out Come based Education and Continuous Quality Improvement | NNRGESGI | 13,15 Dec 2018 | 
+| 23 | B Rajender Goud | FDP on Out Come based Education and Continuous Quality Improvement | NNRGESGI | 13,15 Dec 2018 | 
+| 24 | G Prashanth kumar | FDP on Out Come based Education and Continuous Quality Improvement | NNRGESGI | 13,15 Dec 2018 | 
+| 25 | V jalender Reddy | FDP on Out Come based Education and Continuous Quality Improvement | NNRGESGI | 13,15 Dec 2018 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr. T. Ravindra Reddy | Customers attitude towards retail outlets, A Study in Nellore City, Andhra Pradesh. | Asian Journal of Multidimensional(AJMR) Research | 2278-4853 | December 2017, issue 12 | 
+| 2 | Dr. T. Ravindra Reddy | Morale of Lecturers and the impact on Higher Education and Productivity, Innovative practices n teaching ,lerning and evaluation | International Journal of Research culture Society, | 2456-6683 | 4-Feb | 
+| 3 | Dr.V.Venkata Rao | A Study on Sales Force Compensation Practices in Automobile Industry | Global Journal of Commerce & Management Perspective | 2319-7285 | |
+| 4 | Dr.V.Venkata Rao | Relationship between Quality of work life and Organization Commitment | International Journal of Commerce, Business and Management | 2319-2828 | |
+| 5 | Dr.V.Venkata Rao | A Study on Work Life Balance Practices in Automobile Industry | International Journal of Commerce, Business and Management | 2319-2828 | |
+| 6 | Dr.P.Gopinadh Rao | Construction of Portfolio with Different Asset Classes | International Journal of Engineering Technology, Management and Applied Sciences | 2349-4476 | |
+| 7 | M.Narsing Rao | Innovativ Practices in Teaching, Lerning and Evaluation | International Journal of Research Culture Society | 2456-6683 | Feb-18 | 
+| 8 | M.Narsing Rao | Role of Innovation and Technology in Entrepreneurship Development | ICTACT Journal on Management Studies | 2395-1664 | Feb-18 | 
+| 9 | V.Jalender Reddy | A Study On Applications Of Statiscs In Business Management | ICTACT Journal on Management Studies | 2395-1664 | Feb-18 | 
+| 10 | B.Rajender Goud | Consumer Purchase Intention w.r.t. Brand Image of Products- A Review | Internationa Journal and Magazine of Engineering, Technology, Management & Research | 2348-4845 | Nov-17 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr.T.Ravindra Reddy | Morale of Lecturers and the impact on Higher Education and productivity | NAAC,TSCHE sponsored national seminar on Innovative Practices in Teaching, Learning and Evaluation Organised by IQAC, A.V.Collegeof Arts Science& Commerce, Hyd | 9789385782503 | 6th Feb 2018 | 
+| 2 | Mr.M.Narsing Rao | Technical Analysis of Tata Consulatancy Services Limited in Indian Equity Market- A Study | National Conference on Indian Financial Services | 16 and 17th Feb 2018 | |
+| 3 | Mr.M.Narsing Rao | Innovations in Indian higher education system | NAAC,TSCHE sponsored national seminar on Innovative Practices in Teaching, Learning and Evaluation Organised by IQAC, A.V.Collegeof Arts Science& Commerce, Hyd | 9789385782503 | 6th Feb 2018 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr. T. Ravindra Reddy | Effective Research and Project Funding | St.Martins Eng College | 20th Jan 2018 | 
+| 2 | Dr.P.Gopinadh Rao | Train the trainers workshop | Impact Foundation, Hyd | 26-1-2018 | 
+| 3 | M.Narsing Rao | Effective Research and Project Funding | St.Martins Eng College | 20th Jan 2018 | 
+| 4 | Dr.P.Gopinadh Rao | Effective Research and Project Funding | St.Martins Eng College | 20th Jan 2018 | 
+| 5 | Mr.A.Sudheer | Effective Research and Project Funding | St.Martins Eng College | 20th Jan 2018 | 
+| 6 | Ms.E.Sowmyaa Reddy | Effective Research and Project Funding | St.Martins Eng College | 20th Jan 2018 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr.P.Gopinadh Rao | A Study on Volatility of Shares in Information Technology Sector | International Journal of Decision Making in Management | 2319-6793 | |
+| 2 | Dr. V. Venkata Rao | Social Integratio in Work place-A study on Sales Force of Pharmaceutical Industry | International Journal in Management and Social Science | 2321-1784 | May-2017 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr.P.Gopinadh Rao | Construction of portfolio with different asset classes - A study | 4th International Conference on Research Trends in Engineering, Applied Science and Management (ICRTESM-2017), OU Campus, Hyderabad | IISN23494476 | 24th June 2017 | 
+| 2 | M.Narsing Rao | Fraudulent Financial Practices in Indian Capital Market- Issues and Concerns | Fraudulent Financial Practices in Indian Capital Market- Issues and Concerns/OU/Hydeabad | __ | 30-31 Aug 2016 | 
+| 3 | M.Narsing Rao | Quality Education:Emerging Trends and Challenges for 21st Century | Restructure Indian Higher Education system/Telangana Univeristy/Nizambad | __ | 18th &19th Aug 2016 | 
+| 4 | B.Pramodha Holy Star | A Study on Role of Ditigal Marketing in Micro Finance | Indian Institue of Management and Commerce Degree and PG College/Hyderabad | __ | 30th December 2016 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mr. M. Narsing Rao | Indian Financial Market | Karvy Stock Broking Ltd, Hyderabad | 24,25th March 2017 | 
+| 2 | Mr. M. Narsing Rao | Ideal Teacher for Ideal Nation | Rama Krishna Mutt, Hyderabad | 9th Sept,2016 | 
+| 3 | B.Rajender Goud | Indian Financial Market | Karvy Stock Broking Ltd, Hyderabad | 24,25 March 2017 | 
+| 4 | B.Rajender Goud | Teacher Convention | Rama Krishna Mutt, Hyderabad | 9th Sept,2016 | 
+| 5 | Suresh Kumar Nayak | Entreprenuership Development | NSIC, ECIL, Hyd | 22-8-2016 | 
+| 6 | Mr. K. Srikanth | HR Expectations from Gen Next | IPE Hyd | 5/2/2016(2) | 
+| 7 | Mr. K. Srikanth | Teacher Convention | Karvy Stock Broking Ltd, Hyderabad | 24,25 March 2017 | 
+| 8 | k.Ravi Kiran | A panacea to Enhance Excellence in Management Education | St Martin Engineering College | 30,31-8-2016 | 
+| 9 | A.Sudheer | A panacea to Enhance Excellence in Management Education | St Martin Engineering College | 30,31-8-2017 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | M.Narsing Rao | A Study on Investor Behavour towards IT Share in Indian Stock Market | International confernce on challenges and emerging trends in management and technology/Hyderabad | ISSN:23485677 | DEC12,2015 | 
+| 2 | Suresh Kumar Nayak | Business strategies from the strategies of chess | Internaltional conference on challenges and emerging trends in managemdnt & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | DEC12,2015 | 
+| 3 | L.Srikanth | A Study on cyber crime- A threat to the society | Internaltional conference on challenges and emerging trends in managemdnt & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | DEC12,2015 | 
+| 4 | B.Pramodha Holy Star | Emerging role of Micro Finance in Povrty reduction and its related challenges in Telangana Region | Internaltional conference on challenges and emerging trends in managemdnt & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | 12th December 2015 | 
+| 5 | A.Sudheer | A Study on customer satisfaction level towards smart phone | Internaltional conference on challenges and emerging trends in management & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | 12th December 2015 | 
+| 6 | P Rajashkar reddy | challenges and emerging trends in management and tecgnology | Internaltional conference on challenges and emerging trends in management & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | 12th December 2015 | 
+| 7 | A.Tulasi | challenging trends and emerging trends | Internaltional conference on challenges and emerging trends in managemdnt & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | 12th December 2015 | 
+| 8 | K.Srikanth | Make In India an initiative in transforming India into global Manfacturing Hub | Internaltional conference on challenges and emerging trends in managemdnt & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | 12th December 2015 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | M.Narsing Rao | A Study on Investor Behavour towards IT Share in Indian Stock Market | International confernce on challenges and emerging trends in management and technology/Hyderabad | ISSN:23485677 | DEC12,2015 | 
+| 2 | Suresh Kumar Nayak | Business strategies from the strategies of chess | Internaltional conference on challenges and emerging trends in managemdnt & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | DEC12,2015 | 
+| 3 | L.Srikanth | A Study on cyber crime- A threat to the society | Internaltional conference on challenges and emerging trends in managemdnt & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | DEC12,2015 | 
+| 4 | B.Pramodha Holy Star | Emerging role of Micro Finance in Povrty reduction and its related challenges in Telangana Region | Internaltional conference on challenges and emerging trends in managemdnt & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | 12th December 2015 | 
+| 5 | A.Sudheer | A Study on customer satisfaction level towards smart phone | Internaltional conference on challenges and emerging trends in management & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | 12th December 2015 | 
+| 6 | P Rajashkar reddy | challenges and emerging trends in management and tecgnology | Internaltional conference on challenges and emerging trends in management & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | 12th December 2015 | 
+| 7 | A.Tulasi | challenging trends and emerging trends | Internaltional conference on challenges and emerging trends in managemdnt & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | 12th December 2015 | 
+| 8 | K.Srikanth | Make In India an initiative in transforming India into global Manfacturing Hub | Internaltional conference on challenges and emerging trends in managemdnt & Technology (ICCEMT - 2015)/Hyderabad | ISSN:23485677 | 12th December 2015 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | M.Narsing Rao | Investment Management in Global Scenario | Pragathi Maha Vidyalay Degree and P.G.College | 26th Sept 2016 | 
+| 2 | Mrs. B. Pramoda Holy Star | Investment Management in Global Scenario | Pragathi Maha Vidyalay Degree and P.G.College | 26/09/2015(1) | 
+| 3 | Mr. Suresh Kumar Nayak | Academic Leadership Develop Program | IPE Shamirpet | 22/8/2015(1) | 
+| 4 | Mr. P. Rajashekar Reddy | ALDP | 22/8/2015(1) | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr. Vijetha Mukkelli | Jesus Christ Leadership in Score Matrix | International Journal in Management and Social Science | 2321-1784, Vol-3,Issue-3 | March 2015. | 
+| 2 | Dr. Vijetha Mukkelli | The changing role of human resource management in 21st century challenges and opportunities | International Journal of Management research and review | ISSN:2249-7196,Vol-5,Issue-3 | March 2015. | 
+| 3 | Dr. Vijetha Mukkelli | Dr. Vijetha Mukkelli, Growth and challenges of E-tailing in India | International Journal of Advanced research in management and social sciences | ISSSN: 2278-6236 | Feb-15 | 
+| 4 | Dr. Vijetha Mukkelli | Application of Business Ethics and Values-a bibilical Perspective | International Journal of Scientific,Research in Computer Science Applications and Management Studies | ISSN:2319-1953 | Jan 2015. | 
+| 5 | Dr. Vijetha Mukkelli | Case study as a method of research methodology in Ph.D Thesis | International Journal of Management Research and Review | ISSN:2321-1709,Vol-2, Issue-11 | Nov 2014. | 
+| 6 | Dr. Vijetha Mukkelli | Social Enterprise-A new Dimension of Entrepreneurship | International Journal of Management and Commerce Innovations, | ISSN:2348-7585,Vol-2,Issue-2 | Oct-2014 to Mar-2015. | 
+| 7 | Dr. Vijetha Mukkelli | The bibilial perspective of coaching and mentoring | International Journal of core engineering and management | ISSN:2348-9510,Vol-1,Issue-7 | ,Oct-2014 | 
+| 8 | Dr. Vijetha Mukkelli | Literature review on leadership | International Journal of research in engineering, IT and Social Sciences | ISSN:2250-0588,Vol-4, Issue-10, | Oct-2014. | 
+| 9 | Dr. Vijetha Mukkelli | Innovative opportunities available for prospective technopreneurs in MSME sector in India, | International Journal of research and business innovation, | ISSN:2321-5615,Vol-2,No-4 | Oct-2014. | 
+| 10 | Dr. Vijetha Mukkelli | Henry ford Leadership - A case study and analysis | Human Relation Reflection | ISSN:2348-7518, Vol-1, Issue-4, | Sep-2014. | 
+| 11 | Dr. Vijetha Mukkelli | The relationship between creative advertising and advertising effectiveness | International Reasearch Journal of Marketing and Economics | ISSN:2349-0314,Vol-1, Issue-5 | Aug-2014. | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Mr. Suresh Kumar Nayak | Higher Education in India: Time for Quality Development | Competency Mapping among College Teachers: Problems & Prospects/Siddipet/Medak | __ | 29th and 30th Jan 2015 | 
+| 2 | Dr.Vijetha Mukkelli | Innovative Opportunities available for Prospective Technoproneurs in MSME Sector in India | BUSINESS INNOVATION/Tiruvannamalai/TN | ISSN 2321-5615 | 6th and 7th oct 2014 | 
+| 3 | Dr.Vijetha Mukkelli | The Role of Creativity in advertising w.r.t indian advertising industry Indian advertising industry - A Review Study | The Role of Creativity in advertising w.r.t Indian advertising industry - A Review Study/HBS/Hyderabad | __ | 25-Jul-14 | 
+| 4 | M Narsing rao | commodity derivative trading in india -issues and concerns | commodity derivative trading in india -Opportunities and challenges/Hyderabad | __ | 07th and 08th Aug-2014 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mr. K. Srikanth | Financial Inclusion & Entrpreneurship Opportunities for SC & ST | Department of Commerce, OU, Hyd | 29/4/2015(1) | 
+| 2 | Mr. M. Narsing Rao | Financial Inclusion & Entrpreneurship Opportunities for SC & ST | Department of Commerce, OU, Hyd | 29/4/2015(1) | 
+| 3 | Mr. Suresh Kumar Nayak | E.D.P | JNTU Hyd | 23 june - 5 July 2017(13) | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Ms. B. S. N. Devi | Education for Next Generation Entreprenuers Engineers | 10,11-03-2014(2) | |
+| 2 | Mr. Suresh Kumar Nayak | Enterpreneurship Awareness Camp | 04-01-2014(1) | |
+| 3 | Mr. Suresh Kumar Nayak | Enterpreneurship Orientation Programme | NSIC, ECIL, Hyd | 13-08-2013(1) |

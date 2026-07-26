@@ -1,0 +1,63 @@
+- ABOUT DEPARTMENT
+- VISION & MISSION
+- PEOs, POs & PSOs
+- BOARD OF STUDIES
+- COURSE STRUCTURE
+- COURSE CONTENT
+- E-CONTENT
+- INNOVATIONS BY FACULTY IN TEACHING AND LEARNING
+- FEEDBACK
+- ACADEMIC PLAN
+- COURSE OUTCOMES
+- POs & PSOs ATTAINMENT
+- DEPARTMENT HEAD PROFILE
+- DEPARTMENT FACULTY
+- DEPARTMENT LABS
+- DEPARTMENT ACTIVITIES
+- FACULTY ACHIEVEMENTS
+- STUDENTS ACHIEVEMENTS
+- FAQ'S
+- STUDENTS ROLL LIST
+BOARD OF STUDIES
+| S.No. | Name | Designation | Position | 
+| 1 | Dr. Ravi Bolimera | Associate Professor,HOD-ECE, NNRG, Hyderabad | Chairman | 
+| 2 | Dr. C V Krishna Reddy | Professor and Director,NNRG, Hyderabad | Head of the Institute | 
+| 3 | Dr. Dhiraj Sunehra | Professor of ECE,JNTUH UCER | JNTUH, Nominee Member | 
+| 4 | Dr. K. V. Sridhar | Associate Professor,Dept of ECE,NIT Warangal | Academic Council Nominee Member | 
+| 5 | Dr. M. Shyamsunder | Associate Professor, Dept .of ECE,OU, Hyderabad | Academic Council Nominee Member | 
+| 6 | Dr. R. Srinivas | Scientist-SF, NRSC/ISRO, Hyderabad | Industry Nominee Member | 
+| 7 | Mr. Nithin Kumar Pabba | Senior CPU Software Engineer, Qualcomm | Alumnus Nominee Member | 
+| 8 | Dr B.Hari Prasad Naik | Professor, NNRG | Faculty Member | 
+| 9 | Dr. Sk. Fairooz | Professor, NNRG | Faculty Member | 
+| 10 | Mr P.S.Sreenivas Reddy | Associate Professor, NNRG | Faculty Member | 
+| 11 | Dr. Sravankumar Vittapu | Associate Professor, NNRG | Faculty Member | 
+| 12 | Dr. S. Rekha | Associate Professor, NNRG | Faculty Member | 
+| 13 | Dr. S. Karthick | Associate Professor, NNRG | Faculty Member | 
+| 14 | Dr. P. Ashok Kumar | Associate Professor, NNRG | Faculty Member | 
+| 15 | Mr. Prashant Krishnaji Kulkarni | Associate Professor, NNRG | Faculty Member | 
+| 16 | Mrs. Soumya Gudepu | Assistant Professor, NNRG | Faculty Member | 
+| 17 | Mr. Koustubh Kulkarni | Assistant Professor, NNRG | Faculty Member | 
+| 18 | Mrs. K Madhavi | Assistant Professor, NNRG | Faculty Member | 
+| 19 | Mrs. N Lavanya | Assistant Professor, NNRG | Faculty Member | 
+| 20 | Mr. A Aravind | Assistant Professor, NNRG | Faculty Member | 
+| 21 | Mrs. Anuradha Kotakadi | Assistant Professor, NNRG | Faculty Member | 
+| 22 | Mr. Nitesh Gaikwad | Assistant Professor, NNRG | Faculty Member | 
+| 23 | Mr. Nagulancha Raju | Assistant Professor, NNRG | Faculty Member | 
+| 24 | Mr. K Ramesh | Assistant Professor, NNRG | Faculty Member | 
+| 25 | Mr. Suresh Nalla | Assistant Professor, NNRG | Faculty Member | 
+| 26 | Mr. Rambabu Kambhampati | Assistant Professor, NNRG | Faculty Member | 
+| 27 | Mrs. Vulasala Neelavathi | Assistant Professor, NNRG | Faculty Member | 
+| 28 | Mr. Boddupally Saidulu | Assistant Professor, NNRG | Faculty Member | 
+| 29 | Mrs. V Venkata Nandini | Assistant Professor, NNRG | Faculty Member | 
+| 30 | Mrs. Shiva Prasanna Kannagulla | Assistant Professor, NNRG | Faculty Member | 
+| 31 | Mr. Kandukuri Srinivas | Assistant Professor, NNRG | Faculty Member | 
+| 32 | Mr. Abraham Thomas | Assistant Professor, NNRG | Faculty Member | 
+| 33 | Mrs. Boddapati Naga Prasanna | Assistant Professor, NNRG | Faculty Member | 
+| 34 | Mrs. Shetty Sravanthi | Assistant Professor, NNRG | Faculty Member | 
+| 35 | Ms. Mh Sushma Mercilin | Assistant Professor, NNRG | Faculty Member | 
+| 36 | Mrs. Kurapati Hemalatha | Assistant Professor, NNRG | Faculty Member | 
+| 37 | Mrs. Kasharaboina Thrisandhya | Assistant Professor, NNRG | Faculty Member | 
+| 38 | Mrs. Potaparthini Kiranmayee | Assistant Professor, NNRG | Faculty Member | 
+| 39 | Mr. Y. Sathish | Assistant Professor, NNRG | Faculty Member | 
+| 40 | Mrs. D. Bindu Tushara | Assistant Professor, NNRG | Faculty Member | 
+| 41 | Ms. T. Sandhya | Assistant Professor, NNRG | Faculty Member |

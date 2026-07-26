@@ -1,0 +1,220 @@
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 23/08/2025 | Ms.Titli Banerjee | Centific pre placement talk | Founder:Venkat Rangapuram,The Entrepreneur and Leader of centific. | View Report | |
+| 2 | 08-03-2025 | Dr.MD Hussain | Expert Talk on "Sense of urgency to develop the preparation & implementation of operation plans in irrigation projects using the tools o AIML | Chief Empowering officer | View Report | |
+| 3 | 28-01-2026 | A.Ramakrishna | Expert Talk on Machine learning and applications in current technology | Depute General Manager Bharat Electronics Limited-Hyd | View Report | |
+| 4 | 28-01-2026 | V R D M Kaushik Agastyaraj & Mr.Shiva Sai | Expert Talk on Higher education by Assuring Competence in Engineering(ACE)-HYD | Faculty-ACE Engineering Academy | View Report | |
+| 5 | 29-01-2026 | K.Ramakrishna , A.Devendar reddy | Expert Talk on Mobile communications | Sub-divisional Engineer BSNL Hyd,Sub-divisional Engineer | View Report | 
+WORKSHOPS
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 13TH OCT TO 15TH OCT | Mr.Amit Kumar | Cyber Security | Zscalar | View Report | |
+| 2 | 28th oct to 1st nov | Ms.Navya chandrika | Artificial intelligence Fundamentals | IBM | View Report | |
+| 3 | 05-01-2026 | Prof.M L Sai Kumar | Design Thinking | former Dean of Academics, Institute of Public Enterprise, Hyderabad | View Report | |
+| 4 | 6/01/26 to 10/01/26 | Mr.Vishal Mishra | AI Certifictaion through IBM Skills Build | IBM Skill Build in collaboration with Magic Bus India | View Report | |
+| 5 | 29-01-2026 | M Vinay Reddy | AI Sparks Ideas into Impact | IBM Skill Build in collaboration with Magic Bus India | View Report | |
+| 6 | 6-02-26 to 11-02-26 | Ms.P Navya chandrika | MICROSOFT AZURE FUNDAMENTALS | IBM Skill Build in collaboration with Magic Bus India | View Report | 
+INDUSTRIAL VISITS
+| S.No | Date of Event | Name of the Industry | Year/Class | Photo | Activity Report | 
+| 1 | 05-03-2026 | Deep Tech Incubator at International Institute of Information Technology(IIIT) | IV-CSD | View Report | |
+| 2 | 13-02-2026 | India Meteorological Department | III-CSD | View Report | |
+| 3 | 06-02-2026 | Indian National Centre for Ocean Information Services (INCOIS), Hyderabad. | II-CSD | View Report | |
+| 4 | 23-10-2025 | Indian National Center for Ocean Information Services(Incois), Hyderabad | III(A & B)-CSD & IV-CSD | View Report | |
+| 5 | 26-09-2025 | National geophysical Research Institute(NGRI), Hyderabad | IV-CSD | View Report | 
+VALUE ADDED COURSES(VAC)
+| S.No | Date of Event | Name of the Resource Person | Class/Year | Topic | Photo | Activity Report | 
+| 1 | 22-10-2025 to 29-10-2025 | V. Indrani | II, III, and IV Year | AWS EKS Vs Kubernetes Challenges: Load Balancing, POD Failures and Leader Election | View Report | |
+| 2 | 28-10-2025 to 05-11-2025 | G. Sri Ramya | II, III, and IV Year | Cisco Packet Tracer - Computer Networks | View Report | |
+| 3 | 14-10-2025 to 18-10-2025 | K. Nandhini | II, III, and IV Year | Python (Pandas) | View Report | |
+| 4 | 23-03-2026 to 31-03-2026 | G. Sri Ramya | III Year | Cloud Virtual Machine | View Report | |
+| 5 | 23-03-2026 to 31-03-2026 | V. Indrani | III Year | Paper Research | View Report | |
+| 6 | 23-03-2026 to 31-03-2026 | P. Priyanka | III Year | Prompt Engineering | View Report | 
+TECHNICAL FEST
+| Date of Event | Name of the Event | Name of the Resource Persons | Photo | Activity Report | 
+| 19th and 20th of February 2025 | TECH SAMPRATHI-2K25 | Chief Guest: Padma Shri Dr. BVR Mohan Reddy Garu, Founder Chairman & Board Member of Cyient Limited, Chairman, Board of Governors, IIT Hyderabad and IIT Roorkee. | View Report | 
+HACKATHON
+| Date of Event | Name of the Event | Name of the Resource Person/Jury Member | Photo | Activity Report | 
+| 06-09-24 | INTERNAL HACKATHON for SIH2024 | Mr Anil Kumar Vishwanadhula Mr Arun Kumar | View Report | 
+ALUMNI - 2025
+| Date of Event | Name of the Event | Photo | Activity Report | 
+| 26th April 2025 | ALUMNI - 2025 | View Report | 
+CERTIFICATION PROGRAM
+| S.No | Date of Program | Name of the Program | Name of the Trainers | Photo | Activity Report | 
+| 1 | 26-03-2025 to 29-03-2025 | Certificate Course on Artificial Intelligence and Cyber Security | 1. Arepally Sai Shanthan, Managing Director, BAV Castle Private Limited 2. Nimanagoti Priya, Security Analyst, BAV Castle Private Limited 3. Madhu Sanjeevi, Generative AI, AIML, & AI Trainer, DEGEN DEN Academy | View Report | |
+| 2 | 19-08-2024 to 06-09-2024 | Certificate Course on AWS Cloud Solutions Architect | Mr. Kiran Nallamala AWS Solution Architect ATMECS Technologies | View Report | 
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 09-11-2024 | Mr. D.Jagadeesh - Lead Talent Acquision Specialist | HR CAMPUS CONNECT PROGRAM | Blue5 Green Company | View Report | 
+INDUSTRIAL VISITS
+| S.No | Date of Event | Name of the Industry | Year/Class | Photo | Activity Report | 
+| 1 | 27-01-2025 | INFOSYS, POCHARAM CAMPUS, HYDERABAD | II Year CSE | View Report | 
+VALUE ADDED COURSES(VAC)
+| S.No | Date of Event | Name of the Resource Person | Class/Year | Topic | Photo | Activity Report | 
+| 1 | 18-03-2024 to 23-03-2024 | V. Indrani | II and III Year | Paper Research | View Report | |
+| 2 | 26-03-2024 to 30-03-2024 | P. Priyanka | II and III Year | Python Scripting | View Report | |
+| 3 | 26-03-2024 to 30-03-2024 | G. Sri Ramya | II and III Year | CISO Packet Computer Network | View Report | |
+| 4 | 03-09-2024 to 08-09-2024 | P. Priyanka | II and III Year | React | View Report | |
+| 5 | 24-09-2024 to 29-09-2024 | V. Indrani | II and III Year | Docker | View Report | |
+| 6 | 17-09-2024 to 22-09-2024 | P. Srinivas | II and III Year | Django | View Report | 
+HACKATHON
+| Date of Event | Name of the Event | Name of the Resource Person/Jury Member | Photo | Activity Report | 
+| 06-07-2024 | Internal Hackathon on “Generative AI” | Mrs. B. Naga Lakshmi Mr. Vijaya Kumar Reddy | View Report | |
+| 07-10-2023 | INTERNAL HACKATHON for SIH2023 | Dr. Pardha Saradhi Gurugubelli Mr Srikanth Chavali | View Report | 
+Project Expo
+| Date of Event | Name of the Event | Year/Class | Photo | Activity Report | 
+| 26 & 27 April 2024 | Project Expo 2024 | II & III year | View Report | 
+FACULTY DEVELOPMENT PROGRAMME (FDP)
+| S.No | Date of Event | Name of the Resource Person | Resource person’s Organization | Topic | Photo | Activity Report | 
+| 1 | 07-08-2023 to 11-08-2023 | Mr.K.Raghavendra Swamy, Senior Technical Trainer | ICT Academy | Five Day FDP Program on "Data Science with Python" | View Report | |
+CERTIFICATION PROGRAM
+| S.No | Date of Program | Name of the Program | Name of the Trainers | Photo | Activity Report | 
+| 1 | 17-08-2023 to 06-09-2023 | Certificate Course on Data Analytics @ Microsoft Power BI | Mallikarjun Appani & Shourav Kr. Suman Certified MS Power BI Trainers M. V. Raja Deeraj & Simon, Soft Skills Trainers, ICT Academy | View Report | 
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 04-04-2024 | Mr. Pramod Thota - Sr.Project Manager | Leadership Talk | Cognizant Technology Solutions | View Report | 
+WORKSHOPS
+| S.No | Date of Event | Topic | Name of the Resource Person | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 06-05-24 to 07-05-24 | INFOSYS Springboard Maker Lab on Wheels | Adithya Krishna Vedamtham Karthik Rangu | System Associate, Infosys Robotics Trainer, Infosys | View Report | |
+| 1 | 28-08-23 to 01-09-23 | Real World IoT Project Development using Ardunio & Raspberry PI | Mr. Surendra Babu. P | Head of Operations, TLC Group | View Report | 
+INDUSTRIAL VISITS
+| S.No | Date of Event | Name of the Industry | Year/Class | Photo | Activity Report | 
+| 1 | 10-07-24 | INFOSYS, POCHARAM CAMPUS, HYDERABAD | II Year CSE(AIML), IT | View Report | |
+| 2 | 10-07-24 | INFOSYS, POCHARAM CAMPUS, HYDERABAD | III Year CSE (AIML), CSE(DS), IT | View Report | |
+| 3 | 21-06-24 | National Remote Sensing Centre (NRSC) ,Outreach facility, Jeedimetla, Hyderabad. | II Year CSE, CSE(AIML) | View Report | |
+| 4 | 20-05-24 | INFOSYS, Hyderabad | III Year CSE, CSE(DS) ,IT | View Report | |
+| 5 | 10-10-23 | INFOSYS, Hyderabad | III Year | View Report | 
+Alumni Meet - 2024
+| Date of Event | Name of the Event | No of the students | Photo | Activity Report | 
+| 27-01-2024 | Alumni Meet - 2024< | 104 | View Report | 
+CERTIFICATION PROGRAM
+| Date of Program | Name of the Program | Name of the Trainers | Photo | Activity Report | 
+| 19-09-2022 to 01-10-2022 | AWS Certified Cloud Practitioner (CLF-C01) | Mr. Mandar Bhalekar Mr. Siddiq Pasha AWS Trainer CloudThat | View Report | 
+WORKSHOPS
+| Date of Event | Topic | Name of the Resource Person | Resource person’s Organization | Photo | Activity Report | 
+| 03-07-23 to 07-07-23 | Design of IoT Applications | Mr. Surendra Babu. P | Head of Operations, TLC Group | View Report | 
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 19-11-2022 | Mr. Prashanth Gaddam - Sr. Advanced Project Manager Mr. Arpit Shrivastava - Sr. Project Manager Ms. Vipasha Jain - Sr. Quality Analyst | Skills for Industry | Honeywell Technology Solutions Cognizant | View Report | 
+INDUSTRIAL VISITS
+| S.No | Date of Event | Name of the Industry | Year/Class | Photo | Activity Report | 
+| 1 | 03-01-23 | INFOSYS, Hyderabad | III Year | View Report | 
+HACKATHON
+| Date of Event | Name of the Event | Name of the Resource Person/Jury Member | Photo | Activity Report | 
+| 26-03-2022 | INTERNAL HACKATHON for SIH2022 | Mr Vidya Sagar B Zakkula | View Report | 
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 25-06-2022 | Mr. Avula Hari Prasad | Introduction to Enterprise Data landscape & DDDM | Tech Lead-BI, Impressico Business Solutions Pvt Ltd | View Report | |
+| 2 | 23-06-2022 | Prof. Ramana Kumar Vinjamuri | Synergy based human-machine interfaces | University of Maryland Baltimore country, USA | View Report | 
+INDUSTRIAL VISITS
+| S.No | Date of Event | Name of the Industry | Year/Class | Photo | Activity Report | 
+| 1 | 12-05-22 | ISRO NRSC - JeediMetla ,Hyderabad | III Year | View Report | |
+| 2 | 30-04-22 | RTTC BSNL - Gachibowli,Hyderabad | II Year | View Report | 
+STTP / FDP
+| S.No | Date of Event | Name of the Resource Person | Resource person’s Organization | Topic | Photo | Activity Report | 
+| 1 | 02 to 07 Nov 2020 | Dr.Rajeev Srivastava Dr.Atul Negi Dr.A.G.Ramakrishnan Dr.P.Krishna Reddy, Dr.P.Radha Krishna | IIT-BHU UoH IISc-BNG IIIT-H NITW | One week online ISTE-STTP on "Machine Learning: Applications, Research Challenges(MLARC 2020)" | View Report | |
+| 2 | 23 to 28 Nov 2020 | Prof.Shyam Sunder Pattnaik Dr.Abul Quaiyum Ansari Dr. G.Varaprasad Dr.R.V.Ranaganath Dr.S. M. Suresh | Director NITTTR Professor, JMI University Professor,BMS Professor, BMS Registrar, IIT Guwahati & Ex Director AICTE | One week online ISTE-STTP on "Outcome Based Education and NBA SAR Filling" | View Report | 
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 02-01-2021 | Dr.K.V.Kadambari | Machine Learning | National Institute of Technology,Warangal | View Report | 
+WEBINARS
+| S.No | Date of Event | Name of the Resource Person | Resource person’s Organization | Topic | Photo | Activity Report | 
+| 1 | 03-07-20 | SK. Karimulla | CoolMath.com LLC | DynamoDB | View Report | |
+| 2 | 11-07-20 | M. Sudhavani | JP MORGAN Ltd. | Machine Learning | View Report | 
+NATIONAL CONFERENCE
+| Name of Conference | Date of conference | Key Note Speakers | Photos | Activity Report | 
+| Convergence of Emerging Technologies in Computer Science & Engineering (CETCSE-2K20) | 06-03-20 to 07-03-20 |  Dr. C. Krishna Mohan  | View Report | 
+HACKATHON
+| Date of Event | Name of the Event | Name of the Resource Person/Jury Member | Photo | Activity Report | 
+| 30-01-2020 | INTERNAL HACKATHON for SIH2020 | Dr T Bharath, Scientist KVK | View Report | 
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 14-03-20 | Mr. Rupesh Mittal | Cyber Security | Cyber Jagrithi | View Report | |
+| 2 | 07-03-20 | Mr. S.Sateesh Kumar | PHP Script | IIIT-Srikakulam, RGUKT-AP. | View Report | |
+| 3 | 04-10-19 | Mr. K. Praveen Kumar | Object Oriented Concepts through JAVA | Technology Head, DES Pvt., Ltd. Hyderabad. | View Report | 
+INDUSTRIAL VISITS
+| S.No | Date of Event | Name of the Industry | Year/Class | Photo | Activity Report | 
+| 1 | 20-9-19 | Infosys - Pocharam, Hyderabad | II Year | View Report | |
+| 2 | 17-9-19 | RTTC BSNL - Gachibowli,Hyderabad | III Year | View Report | 
+SEMINAR
+| S.No | Date of Event | Name of the Resource Person | Topic | Photo | Activity Report | 
+| 1 | 17-08-19 | Sri S. Harinath-ACP | Advocacy on Digital Safety | View Report | 
+NATIONAL CONFERENCE
+| Name of Conference | Date of conference | Key Note Speakers | Photos | Activity Report | 
+| Convergence of Emerging Technologies in Computer Science & Engineering (CETCSE-2K19) | 22-02-19 To 23-02-19 |  Dr. Aruna Malapati  | View Report | 
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 02-04-19 | Mr. Naveen | Coding Techniques | Corporate Trainer, Wipro | View Report | |
+| 2 | 25-03-19 | Mr.Mushtaq Mohammed | Smart Engineer | MOtivational Trainer | View Report | |
+| 3 | 27-12-18 | Dr. A. Murali M Rao | The Role of Defensive Programming to Secure Web Applications | Head IT Division, IGNOU, New Delhi | View Report | 
+INDUSTRIAL VISITS
+| S.No | Date of Event | Name of the Industry | Year/Class | Photo | Activity Report | 
+| 1 | 01-02-19 | Infosys - Hyderabad | II Year | View Report | |
+| 2 | 03-11-18 | CtrlS, Madhapur, Hi-Tech city, Hyderabad | III Year | View Report | 
+EXPERT LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 28-07-18 | Mr. Nivas | Software Engineering | Head, Soft Skills Campus Connect ,Infosys | View Report | 
+WORKSHOPS
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 22-03-19 to 23-03-19 | Mr. D.NAVEEN | SQL DBA | IBM | View Report | |
+| 2 | 25-02-19 to 26-02-19 | Mr. Niranjan Y | Internet of Things (IoT) | Manager,Skyfi Labs,Bangalore | View Report | |
+| 3 | 21-08-18 to 25-08-18 | Mr. Harsha Bandaru,CTO | Android Application Development | Wie labs, Hyderabad | View Report | 
+NATIONAL CONFERENCE
+| Name of Conference | Date of conference | Key Note Speakers | Photos | Activity Report | 
+| Convergence of Emerging Technologies in Computer Science & Engineering (CETCSE-2K17) | 29-12-17 To 30-12-2017 |  1. Dr. G. Mallikarjuna Rao 
+Scientist - F, RCI, DRDO, Hyderabad.  | View Report | 
+INDUSTRIAL VISITS
+| S.No | Date of Event | Name of the Industry | Year/Class | Photo | Activity Report | 
+| 1 | 03-11-17 | Infosys - Hyderabad | IV & II Year Students | View Report | 
+WORKSHOPS
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 23-10-17 to 27-10-17 | Mr. Harsha bandaru | Android Application Development | Google Hydereabad | View Report | 
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 07-10-17 | Mr. M. Vijaya Kumar Reddy | Robotic Process Automation(RPA) and Chatbots | Director, SAINGAM IT SOLUTIONS PVT. LTD, HYDERABAD - 500090 | View Report | |
+| 2 | 14-10-17 | Mr. D.NAVEEN | SQL DBA | IBM | View Report | |
+| 3 | 1-11-17 | Mr. RAJESH MODI | PYTHON | ACCENTURE | View Report | 
+INDUSTRIAL VISITS
+| S.No | Date of Event | Name of the Industry | Year/Class | Photo | Activity Report | 
+| 1 | 18-10-16 | Tata Consultancy Services Limited Deccan Park Office1,Madhapur,Hyderabad - 500 081 | IV & III Year Students | View Report | |
+| 2 | 15-04-17 | INFOSYS-HYDERABAD | II Year Students | View Report | 
+EXPERT LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 04-04-17 | Dr. B. Raju Professor, CSE | Computer Organization | NIT,Warangal | View Report | |
+| 2 | 23-07-16 | Mr. T. Vidya Sagar | Cloud Computing | Head - ECM Practice – TCS, HYDERABAD | View Report | 
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 20-01-17 | Mr. Nivas Sr. projoct manager | Latest Technologies, Recruiment Process and Product Development in Infosys | Infosys | View Report | |
+| 2 | 29-09-16 | Mr. Manikanta.K, CEO Digital linkr | Latest Technologies | Digital Lync | View Report | 
+WORKSHOPS
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 21-02-17 to 25-02-17 | Mr. RAJESH MOD | PHP | Accenture | View Report | |
+| 2 | 05-09-16 to 09-09-16 | Mr. Harsha Bandaru, Senior App Analyst | Andriod Apps Development | Google - Hyderabad | View Report | 
+INDUSTRIAL VISITS
+| S.No | Date of Event | Name of the Industry | Year/Class | Photo | Activity Report | 
+| 1 | 18-01-16 | Tech Mahindra, Hi-Tech City, Hyderabad | III Year Students | View Report | |
+| 2 | 17-10-15 | INFOSYS-HYDERABAD | IV Year Students | View Report | 
+EXPERT LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 20-02-16 | Mr. K. Praveen Kumar | Object Oriented Concepts through JAVA | Technology Head, DES Pvt., Ltd. Hyderabad. | View Report | 
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 19-12-15 | Prof. Srikanth Jadcherla | Internet of Things(IoT) | Professor and Chairman Seer Akademi, Global University of Engg., Piitech Inc. USA. | View Report | |
+| 2 | 18-12-15 | Mr. M.Vijay Kumar Reddy | Big data Analytics and Iot | Director of EAIESB | View Report | |
+| 3 | 16-12-15 | Mr. Sridhar Tirumala | True Innovations | CEO and Founder TRUPIK | View Report | 
+WORKSHOPS
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 27-07-15 to 31-07-15 | Mr. Ganesh Nag | PHP | Organized under IEEE – Student Chapter in Association with Tech Fort Inc. | View Report | 
+INDUSTRIAL VISITS
+| S.No | Date of Event | Name of the Industry | Year/Class | Photo | Activity Report | 
+| 1 | 02-04-15 | Tech Mahendra, Bahadurpally, Hyderabad | III Year Students | View Report | |
+| 2 | 13-11-14 | Tata Consultancy Services, Deccan Park, Hi-Tech City, Madhapur, Hyderabad. | IV Year Students | View Report | |
+| 3 | 01-11-14 | RTTC-BSNL, Gachibowli, Hyderabad | IV Year Students | View Report | 
+EXPERT LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 20-09-14 | Mr. Richardking Chatragadda | Software Development Life Cycle | TCS, Hyderabad. | View Report | |
+| 2 | 16-08-14 | Mr. K. Praveen Kumar | Data Structures | Technology Head, DES Pvt., Ltd. Hyderabad. | View Report | 
+GUEST LECTURES
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 24-01-15 | MR. T. Vidya Sagar | Hadoop | Head - ECM Practice – TCS, HYDERABAD | View Report | 
+WORKSHOPS
+| S.No | Date of Event | Name of the Resource Person | Topic | Resource person’s Organization | Photo | Activity Report | 
+| 1 | 25-02-15 to 26-02-15 | Mr. Sai Satish, Founder and CEO of ISAA | Ethical Hacking | Indian Server Administrators of Andhra Hackers, Hyderabad |

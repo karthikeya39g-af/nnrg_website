@@ -1,0 +1,370 @@
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr.G. Subba Rao | applying traditional and agenic AI to real-world problems at (VNRVJIET) | ATAL/(ONLINE) | 18/08/2025 TO 23/08/2025 | 
+| 2 | Mr M Karthik kumar reddy | adavancements in construction materials and practices | Gokaraju Rangaraju Rnstitutte of Engineering and Technology, Hyderabad | 18/08/2025 to 22/08/2027 | 
+| 3 | Mr Y Srinvas | adavancements in construction materials and practices | Gokaraju Rangaraju Rnstitutte of Engineering and Technology, Hyderabad | 18/08/2025 to 22/08/2028 | 
+| 4 | Mr Sivva hemanth sai | adavancements in construction materials and practices | Gokaraju Rangaraju Rnstitutte of Engineering and Technology, Hyderabad | 18/08/2025 to 22/08/2025 | 
+| 5 | Mr k suresh kumar | adavancements in construction materials and practices | Gokaraju Rangaraju Rnstitutte of Engineering and Technology, Hyderabad | 18/08/2025 to 22/08/2026 | 
+| 6 | Mr M Karthik kumar reddy | challenges in devoloping a smart city at bharati vidyapeeth institute of technology | ATAL/(ONLINE) | 01/09/2025 to 06/09/2025 | 
+| 7 | Mr Y Srinvas | smart materials and technologies for durable structures | R V R & J C college of engineering ,hyderabad | 15/09/2025 to 19/09/2026 | 
+| 8 | Mr Sivva hemanth sai | engineering technologies and sustainable practices in civilengineering | V J I T ,hyderabad | 15/09/2025 to 19/09/2025 | 
+| 9 | Mr Naresh | engineering technologies and sustainable practices in civilengineering | V J I T ,hyderabad | 15/09/2025 to 19/09/2026 | 
+| 10 | Mr Sivva hemanth sai | smart materials and technologies for durable structures | R V R & J C college of engineering ,hyderabad | 15/09/2025 to 19/09/2025 | 
+| 11 | Mr P.Satish kumar | Next-Generation Sustainable Materials for Eco-Friendly and Durable Civil Engineering Structures at MAJHIGHARIANI INSTITUTE OF TECHNOLOGY AND | ATAL/(ONLINE) | 22/09/2025 to 27/09/2025. | 
+| 12 | Mr Sivva hemanth sai | Next-Generation Sustainable Materials for Eco-Friendly and Durable Civil Engineering Structures at MAJHIGHARIANI INSTITUTE OF TECHNOLOGY AND | ATAL/(ONLINE) | 22/09/2025 to 27/09/2025. | 
+| 13 | Dr.G. Subba Rao | Next-Generation Sustainable Materials for Eco-Friendly and Durable Civil Engineering Structures at MAJHIGHARIANI INSTITUTE OF TECHNOLOGY AND SCIENCE | ATAL/(ONLINE) | 22/09/2025 to 27/09/2025. | 
+| 14 | Mr k suresh kumar | climate-responsive design and sustainable energy systems in cuvil engineering at university of vishweshvaraya college of engineering | ATAL/(ONLINE) | 20/10/2025 to 25/10/2025 | 
+| 15 | Mr Sivva hemanth sai | next-gen civil engineering : trends ,tools & technologies | M V S R engineering college ,hyderabad | 27/10/2025 to 31/10/2025 | 
+| 16 | Mr Naresh | next-gen civil engineering : trends ,tools & technologies | M V S R engineering college ,hyderabad | 27/10/2025 to 31/10/2026 | 
+| 17 | Mr k suresh kumar | next-gen civil engineering : trends ,tools & technologies | M V S R engineering college ,hyderabad | 27/10/2025 to 31/10/2027 | 
+| 18 | Mr k suresh kumar | disaster management and resilient infrastructure at chalapathi institute of technology | ATAL/(ONLINE) | 10/11/2025 to 15/11/2025. | 
+| 19 | Mr Mood Naresh | SUSTAINABLE PRACTICES AND INNOVATIVE TRENDS IN CIVIL ENGINEERING at DR LANKAPALLI BULLAYYA COLLEGE OF ENGINEERING | ATAL/(ONLINE) | 10/11/2025 to 15/11/2025. | 
+| 20 | Mr Naresh | SUSTAINABLE PRACTICES AND INNOVATIVE TRENDS IN CIVIL ENGINEERING at DR LANKAPALLI BULLAYYA COLLEGE OF ENGINEERING | ATAL/(ONLINE) | 10/11/2025 to 15/11/2025. | 
+NPTEL CERTIFICATION
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | G.Subba Rao | Availability and Management of Ground Resources | IIT Dhanbad | Jul-Oct | 12 weeks | 
+| 2 | S. Hemanth Sai | Fluid Mechanics | IIT Guwahati | Jul-Oct | 12 weeks | 
+| 3 | Mood Naresh | Fluid Mechanics | IIT Guwahati | Jul-Oct | 12 weeks | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr G. Subba Rao | Unnamed Air and Drone Technology at Maturi Venkata Subba Rao Engg College, Hyd | ATAL (online) | 27-01-25 to 01-02-25 | 
+| 2 | Dr G. Subba Rao | Importance of Artificial Intelligence in Robotics at IIIT, Kurnool | ATAL (online) | 20-01-25 to 25-01-25 | 
+| 3 | Dr G. Subba Rao | 3D printing for Biomedical Applications: Shaping the future of Healthcare in Industry at5 NIT, Kurukshetra | ATAL (online) | 13-01-25 to 18-01-25 | 
+| 4 | Dr G. Subba Rao | Sustainable civil Engg Construction materials in Infrastructure and Industry, NIT, Raipur | ATAL (online) | 06-01-25 to 11-01-25 | 
+| 5 | Mr. S. Hemanth Sai | SUSTAINABLE CIVIL | ENGINEERING CONSTRUCTION MATERIALS IN INFRASTRUCTURE AND INDUSTRY (ATAL)" National Institute of Technology, Raipur | 06/01/2025 to 11/01/2025 | 
+| 6 | Mr. P. Satish Kumar | SUSTAINABLE CIVIL | ENGINEERING CONSTRUCTION MATERIALS IN INFRASTRUCTURE AND INDUSTRY (ATAL)" National Institute of Technology, Raipur | 06/01/2025 to 11/01/2025 | 
+| 7 | Mr. S. Hemanth Sai | Sustainable Materials, Methodologies, Technologies & Applications in Civil Engineering" (S2MTACE-2K24) | CVR College of Engineering | 06/12/2024 to 11/12/2024 | 
+| 8 | Mr. Y. Srinivas | Sustainable Materials, Methodologies, Technologies & Applications in Civil Engineering" (S2MTACE-2K24) | CVR College of Engineering | 06/12/2024 to 11/12/2024 | 
+| 9 | Mr. P. Satish Kumar | Sustainable Materials, Methodologies, Technologies & Applications in Civil Engineering" (S2MTACE-2K24) | CVR College of Engineering | 06/12/2024 to 11/12/2024 | 
+| 10 | Mr.Naresh | Sustainable Materials, Methodologies, Technologies & Applications in Civil Engineering" (S2MTACE-2K24) | CVR College of Engineering | 06/12/2024 to 11/12/2024 | 
+| 11 | Mr. S. Hemanth Sai | Advanced Techniques in Civil Engineering | Anurag University | 08/07/2024 to 12/07/2024 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | S. Hemanth Sai | Structural Health Monitoring Using Non-Destructive Testing | Critical Infrastructure and Sustainable Development | 978-93-6128-599-8 | 22-23 March 2024 | 
+| 2 | M. Karthik Kumar Reddy | Determining Bearing Capacity of Soil Samples in Laboratory Assessment of Ghatkesar Mandal | Critical Infrastructure and Sustainable Development | 978-93-6128-599-8 | 22-23 March 2024 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr.G.Subba Rao | National Conference on Navigating the future with ESG | Ni-MSME, HYDERABAD | 24/01/24 to 24/01/24 | 
+| 2 | Dr.G.Subba Rao | Management Development Program Of Inn Ovation And Idea Gene Ration Through Design Thinking Approach | Ni-MSME, HYDERABAD | 27/02/2024 to 02/03/2024 | 
+| 3 | Dr.G.Subba Rao | "Intellectual Property Rights and Sustainable Development Goals (IPRSDG - 2024)" | NNRG through ISTE | 26/04/2024 to30/04/2024 | 
+NPTEL CERTIFICATION
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Dr.G.Subba Rao | Air Pollution and Control | IIT Kharagpur. | Jan-Apr 2024 | 12 Weeks | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | S. Hemanth Sai | Bacterial Concrete - A Laboratory Investigation | Sustainable Infrastructure: Challenges and Opportunities | 978-93-90951-60-4 | Apr-23 | 
+| 2 | S. Hemanth Sai | Bacterial Concrete - A Laboratory Investigation | Innovations in Civil Engineering Through Sustainable Technologies | 978-93-95944-70-0 | Jun-23 | 
+| 3 | P. Satish Kumar | Bacterial Concrete - A Laboratory Investigation | Innovations in Civil Engineering Through Sustainable Technologies | 978-93-95944-70-0 | Jun-23 | 
+| 4 | S. Hemanth Sai | Compressive strength of FRC utilizing ANN model | Advances in Sustainale Construction Materials | 978-0-7354-4515-4 | May-23 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | M. Karthik Kumar Reddy | Current Trend & Research In Civil Engineering | MVSR College Of Engineering,Hyderabad | 26.09.2022 to 30.09.2022 | 
+| 2 | Sivva Hemanth Sai | Current Trend & Research In Civil Engineering | MVSR College Of Engineering,Hyderabad | 26.09.2022 to 30.09.2022 | 
+| 3 | Dr G. Subba Rao | Current Trend & Research In Civil Engineering | MVSR College Of Engineering,Hyderabad | 26.09.2022 to 30.09.2022 | 
+| 4 | Naresh | Current Trend & Research In Civil Engineering | MVSR College Of Engineering,Hyderabad | 26.09.2022 to 30.09.2022 | 
+| 5 | Kandula Suresh Kumar | Current Trend & Research In Civil Engineering | MVSR College Of Engineering,Hyderabad | 26.09.2022 to 30.09.2022 | 
+| 6 | P. Satish kumar | Current Trend & Research In Civil Engineering | MVSR College Of Engineering,Hyderabad | 26.09.2022 to 30.09.2022 | 
+| 7 | Dr G. Subba Rao | Mentoring Institutional Social Responsibility & Facilitaion For Community Engagement | Mahatama Gandhi Gational Coucil Of Rural Education ,Hyderabad | 12.09.2022 to 17.09.2022 | 
+| 8 | Dr G. Subba Rao | Self Sustainable Buildings | Presidency University ,Banglore | 12.09.2022 to 16.09.2022 | 
+| 9 | Sivva Hemanth Sai | Publications, Projects and Patents | CVR College of Engineering,Hyderabad | 28.11.2022 to 04.12.2022 | 
+| 10 | Sivva Hemanth Sai | Sustainable Repair and Rehabilitation of Constructed facilities | Vellore Institute of Technology, Chennai | 13.02.2023 to 17.02.2023 | 
+NPTEL
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | G .SUBBARAO | Earth Scinces For Civil Engineering Parts -I & II | IIT Kharagpur. | JUN-SEP 2022 | 4 Weeks | 
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Application/Patent No | Publication Date | Status | 
+| 1 | Mr. S. Hemanth Sai Mr. K. Suresh Kumar | In - Level Stability of Uniform Steel Beams - Columns with immovablesupports on Pasternak type Elastic Ground | 202141041028 A | 17/09/2021 | Published | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | M. Karthik Kumar Reddy | Nano Materials and their Green Applications | NITTR, Chandigarh | 28.03.2022 to 01.04.2022 | 
+| 2 | Sivva Hemanth Sai | Nano Materials and their Green Applications | NITTR, Chandigarh | 28.03.2022 to 01.04.2023 | 
+| 3 | Dr G. Subba Rao | Nano Materials and their Green Applications | NITTR, Chandigarh | 28.03.2022 to 01.04.2024 | 
+| 4 | V. Nageswar Rao | Nano Materials and their Green Applications | NITTR, Chandigarh | 28.03.2022 to 01.04.2025 | 
+| 5 | Kandula Suresh Kumar | Nano Materials and their Green Applications | NITTR, Chandigarh | 28.03.2022 to 01.04.2026 | 
+| 6 | D. Soundarya | Nano Materials and their Green Applications | NITTR, Chandigarh | 28.03.2022 to 01.04.2027 | 
+| 7 | Naresh | Nano Materials and their Green Applications | NITTR, Chandigarh | 28.03.2022 to 01.04.2028 | 
+| 8 | K .Suresh Kumar | Fracture Machanics in Concrete Structure | Osmania University | 6-12-2021 to 10-12-2021 | 
+| 9 | K .Suresh Kumar | Emerging Technologies in civil engineering | Institute of Engineering and Technology | 27-07-2021 to 31-07-2021 | 
+| 10 | K .Suresh Kumar | Smart Cities | National Power Training Institute | 02-08-2021 to 06-08-2021 | 
+| 11 | Y. Srinivas | Fundamentals of Geotechnical and Structural Engineering for Sustainable Infrastructural Development | ATAL- Government Engineering College, Dahod. | 30/08/2021 to 03/09/2021 | 
+| 12 | Sivva Hemanth Sai | Design & Construction of Tall Building Structures | ATAL- Vasavi College of Engineering | 09/08/2021 to 13/08/2021 | 
+| 13 | M. Karthik Kumar Reddy | Futuristics Trends in Energy, Material and Manufacturing Technilogy | Mechanical Engineering Hindustan College of Science & Technology | 02/08/2021 to 06/08/2021 | 
+| 14 | Chilla Pavan Kumar | Advances in Pollution Control Technologies and Sustainable Development | ATAL- Malaviya National Institute of Technology | 02/08/2021 to 06/08/2021 | 
+| 15 | Kandula Suresh Kumar | Smart Cities | ATAL- National Power Training Institute - Power System Training Institute | 02/08/2021 to 06/08/2021 | 
+| 16 | Chilla Pavan Kumar | Emerging Technologies in Civil Engineering | ATAL - Institute of Engineering & Technology | 27/07/2021 to 31/07/2021 | 
+| 17 | Kandula Suresh Kumar | Emerging Technologies in Civil Engineering | ATAL - Institute of Engineering & Technology | 27/07/2021 to 31/07/2021 | 
+| 18 | M. Karthik Kumar Reddy | Advances in Earthquake Engineeering | ATAL- LBS college of Engineering, kasaragod | 26/07/2021 to 30/07/2021 | 
+| 19 | Sivva Hemanth Sai | Sustainable Construction Materials | ATAL- Rajasthan Technical University, Kota | 05/07/2021 to 09/07/2021 | 
+NPTEL
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | G .SUBBARAO | Water,Society and SustainabIlity | IIT Kharagpur. | AUG-SEP 2021 | 4 Weeks | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | S. Hemanth Sai | Generation of Base Map for Tarnaka area using ArcGis | The International Journal of Analytical And Experimental Modal Analysis | 0886-9367 | May-21 | 
+| 2 | Mr. M. Karthik Kumar Reddy | Investigational studies on beneficial effect of geosynthetic reinforcement at an interface of two layered system | Elsevier:Materials today proceedings | 1369 7021 | 21-Jan | 
+| 3 | Mr. K. Suresh Kumar | A Study on bond strength of normal concrete to high volume fly ash concrete | IOP Conference Series: Materials Science and Engineering | 1757 8981 | 20-Dec | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Mr. S. Hemanth Sai Mr. K. Suresh Kumar | Performance Evaluation of Quarry Dust by replacement of Natural Sand in terms of Compressive Strength | Sustainable Innovative Trends in Civil Engineering | 978 81 927051 0 1 | 05/02/2021 to 06/02/2021 | 
+| 2 | Mr. S. Hemanth Sai | An Experimental Study on Compressive and Flexural Strengths of Bacteria Concrete | Recent Advances in Civil Engineering RACE-2020 | 978 81 947249 1 9 | 19/09/2020 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | M. Vijaya | Green Technology & Sustainable Development | "ATAL-Amity University Rajasthan," | 14.06.2021 to 18.06.2021 | 
+| 2 | P. Kameswari | Advanced Applications of Structural Concrete in Civil Engineeering | KL University | 07.06.2021 to 12.06.2021 | 
+| 3 | Dr G. Subbarao | Design Thinking in 3D Printing | ATAL- IIT (BHU) Varanasi | 07.06.2021 to 12.06.2021 | 
+| 4 | M. Karthik Kumar Reddy | Advanced Applications of Structural Concrete in Civil Engineeering | KL University | 07.06.2021 to 12.06.2021 | 
+| 5 | M. Vijaya | Strength of Materials - An effective Teaching Methodology | NNRESGI | 05.04.2021 to 10.04.2021 | 
+| 6 | M. Karthik Kumar Reddy | Outcome Based Educations and NBA SAR Filling | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 7 | P. Kameswari | Outcome Based Educations and NBA SAR Filling | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 8 | S. Hemanth Sai | Outcome Based Educations and NBA SAR Filling | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 9 | Dr G. Subbarao | Outcome Based Educations and NBA SAR Filling | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 10 | K. Suresh Kumar | Outcome Based Educations and NBA SAR Filling | NNRESGI | 23.11.2020 to 28.11.2020 | 
+| 11 | S. Hemanth Sai | Entrepreneurship, Innovation and Incubation | NNRESGI | 05.10.2020 to 10.10.2020 | 
+| 12 | P. Kameswari | Entrepreneurship, Innovation and Incubation | NNRESGI | 05.10.2020 to 10.10.2020 | 
+| 13 | Ch. Pavan Kumar | Entrepreneurship, Innovation and Incubation | NNRESGI | 05.10.2020 to 10.10.2020 | 
+| 14 | M. Karthik Kumar Reddy | Entrepreneurship, Innovation and Incubation | NNRESGI | 05.10.2020 to 10.10.2020 | 
+| 15 | Dr G. Subbarao | Entrepreneurship, Innovation and Incubation | NNRESGI | 05.10.2020 to 10.10.2020 | 
+| 16 | K. Suresh Kumar | Engineering Geology and Landslide Studies | Geological Survey of India | 21.09.2020 to 26.09.2020 | 
+| 17 | M. Karthik Kumar Reddy | Modelling and Computing Technologies in Civil Engineering | Tontadarya College of Engineering | 17.08.2020 to 21.08.2020 | 
+| 18 | Dr G. Subbarao | Concrete Technoology and Sustainable Construction Practices | ATAL- Government Engineering College | 21.09.2020 to 25.09.2020 | 
+| 19 | M. Karthik Kumar Reddy | Recent Innovations in Civil Engineering | Nawab Shah Alam Khan College of Engineering and Technology | 15.07.2020 to 19.07.2020 | 
+| 20 | P.Kameswari | Recent Advances in Civil Engineering and Sustainable Infrastructure | Geetanjali College of Engineering | 13.07.2020 to 18.07.2020 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr Awari Mahesh Babu | An Enhanced Technology To Improve Construction Safety Management | Journal of Information and Computational Science | ISSN: 1548-7741 | Volume 10 Issue 7 - 2020 pp 781-791 | 
+| 2 | Dr Awari Mahesh Babu | "An effective composite for strengthening Concrete structures | The International journal of analytical and experimental modal analysis | ISSN NO:0886-9367 | Volume XII, Issue V, May/2020 pp 1364-1371 | 
+| 3 | Dr Awari Mahesh Babu | An enhanced mechanism of traffic congestion in regional road grid | Journal of Information and Computational Science | ISSN: 1548-7741 | Volume 10 Issue 3 - 2020 Pp 1205-1210 | 
+| 4 | Dr Awari Mahesh Babu | An efficient technique for improving the performance in pavement structure | Journal of Interdisciplinary Cycle Research | ISSN NO: 0022-1945 | Volume XII, Issue I, January/2020 Pp 1081-1092 | 
+| 5 | Dr Awari Mahesh Babu | Stability analysis of rock slopes by using an efficient approach | Journal of Information and Computational Science | ISSN: 1548-7741 | Volume 10 Issue 1 - 2020 Pp 731-736 | 
+| 6 | Dr Awari Mahesh Babu | A Reliable procedure for earth retaining walls in geotechnical engineering | Journal of Resource Management And Technology | ISSN NO: 0745-6999 | Vol 10, Issue12,DEC/ 2019 Pp 62-66 | 
+| 7 | Dr Awari Mahesh Babu | An effective performance of concrete by using chemical & mineral admixtures | Journal of engineering sciences | ISSN 0377-9254 | Vol 10, Issue 11.Nov 11 Pp 594-600 | 
+| 8 | Dr Awari Mahesh Babu | An efficient solution for rapid and affordable mass housing | The International journal of analytical and experimental modal analysis | ISSN 0886-9367 | Volume XI, Issue XI, November/2019 Pp 1797-1804 | 
+| 9 | Dr Awari Mahesh Babu | Underground and elevated metro rail | EPRA International Journal of Multidisciplinary Research (IJMR) | ISSN 2455 -3662 | "Volume: 5| Issue: 11 | November 2019 Pp 6-9 | 
+| 10 | Dr Awari Mahesh Babu | Dynamic Traffic Assignment under Multiple Vehicle Classes | International Journal of Engineering and Advanced Technology (IJEAT) | ISSN: 2249 - 8958 pp 2418-2424 | Volume-9 Issue-1, October 2019 | 
+| 11 | Dr Awari Mahesh Babu | Finding Clog Models for the Urban Traffic Blocking & Assessment of Corridors | International Journal of Innovative Technology and Exploring Engineering (IJITEE) | ISSN: 2278-3075 Pp 464-467 | Volume-8, Issue-11S2, September 2019 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr A Mahesh Babu | Smart and Sustainable Materials in Construction | Sri Venkateswara institute of science and technology, Kadapa | 04-08-2020 to 8-8-2020 | 
+| 2 | P.Kameswari | Research Advances in Civil Engineering | Mahatma Gandhi Institute of Technology | 03-08-2020 to 07-082020 | 
+| 3 | M.Karthik Kumar Reddy | Modeling and Computing Techniques in Civil Engineering | Tontadarya College of Engineering | 17-08-2020 to 21-08-2020 | 
+| 4 | V.Nageswar Rao | Learn to Design your own Solar Home System | NNRG | 13-08-2020 | 
+| 5 | Dr A Mahesh Babu | Pavement Design .Construction and Rehabilitation | VBIT, Hyderabad | 25-07-2020 to 27-07-2020 | 
+| 6 | M.Karthik Kumar Reddy | Recent Innovations in Civil Engineering | Nawab Shah Alam Khan College of Engg. & Technology | 15-7-2020 to 19-7-2020 | 
+| 7 | P.Kameswari | Recent Advances in Civil Engineering and Sustainable Infrastructure | Geethanjali College of Engineering and Technology | 13-7-2020 to 18-7-2020 | 
+| 8 | Dr A Mahesh Babu | Multi-Disciplinary Approaches in Civil Engineering | NallaNarsimha Reddy Education Society's Group of Institutions Hyderabad | 29-06-2020 to 3-7-2020 | 
+| 9 | V.Nageswar Rao | Multi-Disciplinary Approaches in Civil Engineering | NallaNarsimha Reddy Education Society's Group of Institutions Hyderabad | 29-06-2020 to 3-7-2020 | 
+| 10 | P.Kameswari | Multi-Disciplinary Approaches in Civil Engineering | NallaNarsimha Reddy Education Society's Group of Institutions Hyderabad | 29-06-2020 to 3-7-2020 | 
+| 11 | K.Suresh Kumar | Multi-Disciplinary Approaches in Civil Engineering | NallaNarsimha Reddy Education Society's Group of Institutions Hyderabad | 29-06-2020 to 3-7-2020 | 
+| 12 | S.Hemanth Sai | Multi-Disciplinary Approaches in Civil Engineering | NallaNarsimha Reddy Education Society's Group of Institutions Hyderabad | 29-06-2020 to 3-7-2020 | 
+| 13 | M.Karthik Kumar Reddy | Multi-Disciplinary Approaches in Civil Engineering | NallaNarsimha Reddy Education Society's Group of Institutions Hyderabad | 29-06-2020 to 3-7-2020 | 
+| 14 | M.Vijaya | Multi-Disciplinary Approaches in Civil Engineering | NallaNarsimha Reddy Education Society's Group of Institutions Hyderabad | 29-06-2020 to 3-7-2020 | 
+| 15 | Ch.Pavan Kumar | Multi-Disciplinary Approaches in Civil Engineering | NallaNarsimha Reddy Education Society's Group of Institutions Hyderabad | 29-06-2020 to 3-7-2020 | 
+| 16 | Dr A Mahesh Babu | Smart Engineering Technologies 2020 (IWCSET - 2020) (Conference) | Ramco Institute of Technology | 26-06-2020 to 27-06-2020 | 
+| 17 | M.Karthik Kumar Reddy | Emerging Trends in Civil Engineering & Applications | Vaageswari College of Engineering | 22/6/2020 to 26/6/2020 | 
+| 18 | M.Karthik Kumar Reddy | Technologies for Infrastructure Planning, Design, Monitoring & management | NMREC | 16/6/2020 to 20/6/2020 | 
+| 19 | Dr A Mahesh Babu | Technologies for Infrastructure Planning, Design. monitoring and Management | NallaMalla Reddy Engineering college, Hyderabad | 16-06-2020 to 20-06-2020 | 
+| 20 | Dr A Mahesh Babu | Emerging Trends in Civil Engineering | Easwari engineering college Ramapuram Chennai 600 089 | 15-06-2020 to 17-06-2020 | 
+| 21 | K.Suresh Kumar | Recent advances in civil engineering | Anurag University | 12-06-2020 to 14-06-2020 | 
+| 22 | V.Nageswar Rao | Recent advances in civil engineering | Anurag University | 12-06-2020 to 14-06-2020 | 
+| 23 | M.Karthik Kumar Reddy | Recent Advances in Civil Engineering | VJIT, Hyderabad | 10-6-2020 to 12-6-2020 | 
+| 24 | M.Vijaya | Recent Advances in Civil Engineering | VJIT, Hyderabad | 10-6-2020 to 12-6-2020 | 
+| 25 | S.Hemanth Sai | Recent Advances in Civil Engineering | VJIT, Hyderabad | 10-6-2020 to 12-6-2020 | 
+| 26 | P.Kameswari | Recent Advances in Civil Engineering | VJIT, Hyderabad | 10-6-2020 to 12-6-2020 | 
+| 27 | Dr A Mahesh Babu | Performance of engineering structures under extreme Loading | VBIT , Hyderabad | 08-06-2020 to 13-06-2020 | 
+| 28 | Dr A Mahesh Babu | Rehabilitation and Retrofitting of Structures | Sreevidyanikethan engineering college Tirupati | 04-06-2020 to 6-6-2020 | 
+| 29 | M.Karthik Kumar Reddy | Emerging Trends in Infrastructure & Structural Engineering | MLRITM | 02-6-2020 to 06-6-2020 | 
+| 30 | Dr A Mahesh Babu | Innovative Technologies in Civil Engineering & Applications (ITCA) | St. Peter's engineering college Hyderabad | 01-06-2020 to 6-6-2020 | 
+| 31 | Dr A Mahesh Babu | NAAC Assessment and Accreditation A step by Step Process (WORKSHOP) | GATES Institute of Technology,Gooty, Anantapur(D.t.). | 28-05-2020 to 30-05-2020 | 
+| 32 | S. Hemanth Sai | Global Trennds in Civil and Infrastructural Engineering | IARE, Hyderabad | 26-05-2020 to 30-05-2020 | 
+| 33 | M.Karthik Kumar Reddy | Global Trends in Civil & Infrastructural Emngineering(GTCIE-2020) | Institute of Aeronautical Engineering | 26-05-2020 to 30-05-2020 | 
+| 34 | Dr A Mahesh Babu | Civil Engineering Research- A Step Forward | Gudlavalleru Engineering College Gudlavalleru.521356 | 25-05-2020 to 30-05-2020 | 
+| 35 | M.Karthik Kumar Reddy | Civil Engineering Research - A Step Forward | Gudlavalleru Engineering College, AP | 25-05-2020 to 30-05-2020 | 
+| 36 | P.Kameswari | Civil Engineering Research- A Step Forward | Gudlavalleru Engineering College Gudlavalleru.521356 | 25-05-2020 to 30-05-2020 | 
+| 37 | Ch Pavan Kumar | Recent Advances in Concrete Technology and sustainable infrastructure | Gokaraju Rangaraju institute of Engg & Tech | 21-05-2020 TO 23-05-2020 | 
+| 38 | M.Karthik Kumar Reddy | Recent Advances in Concrete Technology and Sustainable Infrastructure | Gokaraju Rangaraju Institute of Engineering and Technology | 21-05-2020 to 23-05-2020 | 
+| 39 | S.Hemanth Sai | Recent advances in concrete technology & sustainable infrastructure | Gokarajurangaraju institute of engineering and technology | 21-05-2020 to23-05-2020 | 
+| 40 | K.Suresh Kumar | Recent advances in concrete technology & sustainable infrastructure | Gokarajurangaraju institute of engineering and technology | 21-05-2020 to23-05-2020 | 
+| 41 | Dr A Mahesh Babu | Recent advances in concrete technology & sustainable infrastructure | Gokarajurangaraju institute of engineering and technology | 21-05-2020 to23-05-2020 | 
+| 42 | P.Kameswari | Recent advances in concrete technology & sustainable infrastructure | Gokarajurangaraju institute of engineering and technology | 21-05-2020 to23-05-2020 | 
+| 43 | M.Karthik Kumar Reddy | Recent Advances in Civil Engineering | CMR Institute of Technology | 20-05-2020 to 22-05-2020 | 
+| 44 | M.Vijaya | Recent advances in civil engineering | CMR institute of technology Hyderabad | 20-05-2020 to22-05-2020 | 
+| 45 | S.Hemanth Sai | Recent advances in civil engineering | CMR institute of technology Hyderabad | 20-05-2020 to22-05-2020 | 
+| 46 | P.Kameswari | Recent advances in civil engineering | CMR institute of technology Hyderabad | 20-05-2020 to22-05-2020 | 
+| 47 | V.Nageswar Rao | Recent advances in civil engineering | CMR institute of technology Hyderabad | 20-05-2020 to22-05-2020 | 
+| 48 | Dr A Mahesh Babu | Indian Seismic Codes IS 1893:2016 & IS 13920:2016 | R.M.K. Engineering College Kavaraipettai, Gummidipoondi Taluk,Tiruvallur District,Tamil Nadu, | 18-05-2020 to 22-05-2020 | 
+| 49 | P.Kameswari | Analysis and modelling of pandemic scenarios using empirical and gis techniques" | Lakireddy Balireddy College of Engineering(A) | 18-05-2020 to 22-05-2020 | 
+| 50 | K.Suresh Kumar | OBE & NBA ACCREDITATION | Singhad Institute of Technology & Science, Pune | 11-05-2020 to 16-05-2020 | 
+| 51 | M.Karthik Kumar Reddy | Faculty Awareness Programme on Outcome Based Education & NBA Accredition | Shri Chatrapathi Sivaji College of Engineering | 12-05-2020 to 17-05-2020 | 
+| 52 | Dr A Mahesh Babu | Outcome Based Education & NBA Accreditation | Shri ChhatrapatiShivajiraje College of Engineering | 12-05-2020 to 17-05-2020 | 
+| 53 | Ch Pavan Kumar | Faculty Awareness Programme on NAAC Accredition | Shri Chatrapathi Sivaji College of Engineering | 10-05-2020 to 15-05-2020 | 
+| 54 | Dr A Mahesh Babu | Faculty Awareness Program on NAAC Accreditation | RajgadDnyanpeeth's Shri ChhatrapatiShivajiraje College of Engineering | 10-05-2020 to 15-05-2020 | 
+| 55 | M.Karthik Kumar Reddy | Faculty Awareness Programme on NAAC Accredition | Shri Chatrapathi Sivaji College of Engineering | 10-05-2020 to 15-05-2020 | 
+| 56 | K.Suresh Kumar | Faculty Awareness Program on NAAC Accreditation | RajgadDnyanpeeth's Shri ChhatrapatiShivajiraje College of Engineering | 10-05-2020 to 15-05-2020 | 
+| 57 | Ch Pavan Kumar | AICTE MARGADARSHAN FDP on Art Of Writing Papers and Research Methodoligies | Gokaraju Rangaraju institute of Engg & Tech | 07-05-2020 to 13-05-2020 | 
+| 58 | Dr A Mahesh Babu | Utilization of Iron and Steel Slag in Road Construction | CSIR-Central Road Research Institute, New-Delhi | 24-04-2020 to 25-04-2020 | 
+| 59 | Mr K.Suresh Kumar | Modeling and Control of Traffic Under Mixed Conditions | IIT Madras | 2nd -7th Dec,2019 | 
+| 60 | Dr G Subbarao | Research Methodology & Experimental Data Analysis | NNRESGI | 25th – 30th Nov, 2019 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr Awari Mahesh Babu Mr K.Suresh Kumar Mr S.Hemanth Sai | Construction of Buildings With 3D Printing Techonology | International Journal of Information and Computing Science (IJICS) | 0972-1347 | Volume 6 - ISSUE 6 - JUNE 2019 | 
+| 2 | Dr Awari Mahesh Babu Mr K.Suresh Kumar Mr S.Hemanth Sai | Effect of Copper Slag as a Fine Aggregate on Properties of Concrete | IJICS | 0972-1347 | Volume 6 - ISSUE 6 - JUNE 2019 | 
+| 3 | Mr S.Hemanth Sai | Comparative Study of Light Weight Floating Bricks with Clay Brick | IJICS | 0972-1347 | Volume 6 - ISSUE 6 - JUNE 2019 | 
+| 4 | Dr Awari Mahesh Babu V. Nageswar Rao | Irrigation Efficiency of Musi Project In Solipet (V),Suryapet (M) & (D), Telangana State | IJICS | 0972-1347 | Volume 6 - ISSUE 6 - JUNE 2019 | 
+| 5 | Mrs P.kameswari | A Laboratory Study on The Efficiency of Copper Slag And Lime on Improving the Properties Of Expansive Soil For Subgrade In Flexible Pavements | IJICS | 0972-1347 | Volume 6 - ISSUE 6 - JUNE 2019 | 
+| 6 | Mr K.Suresh Kumar Mr B.Kiran Kumar | Design of Water Distribution in Jangaon Town | IJICS | 0972-1347 | Volume 6 - ISSUE 6 - JUNE 2019 | 
+| 7 | Mr M. Karthik Kumar | Ground Improvement of a typical Soil By Admixture (Portland Pozzolana Cement) | IJICS | 0972-1347 | Volume 6 - ISSUE 6 - JUNE 2019 | 
+| 8 | Mrs P.kameswari Mr S.Hemanth Sai | Potential of Rock Flour For Use as Fill Material In Reinforced Soil Structures | IJICS | 0972-1347 | Volume 6 - ISSUE 6 - JUNE 2019 | 
+| 9 | Mr K.Suresh Kumar | A Review on Bridge Construction Technology | IJICS | 0972-1347 | Volume 6 - ISSUE 6 - JUNE 2019 | 
+| 10 | Mrs M.Sindhuja | Effective Replacement of Ceramic Waste in Cement for Establishing Sustainable Concrete | IJICS | 0972-1347 | Volume 6 - ISSUE 6 - JUNE 2019 | 
+| 11 | Dr Awari Mahesh Babu | Importance of high way divider | International Journal of Advanced in Management, Technology and Engineering Sciences | ISSN:2249-7455 | Mar-18 | 
+| 12 | Mrs V Srilaxmi | A Case study on pre-tensioning & post tensioning systems os a prestressed concrete | IJETMR | ISSN: 2454-1907 | 15t Mar, 2018 | 
+| 13 | Mr Mr S. Hemanth Sai | Usage & Properties of Recycled Concrete Aggregate | Journal of Emerging Technologies and Innovative Research | 2349:5162 | Feb-18 | 
+| 14 | Mrs M.Sindhuja | Investigation on Permeability Charecteristics of Phosphogypsum Based Concrete | IOSR-JMCE | 2278-1684 | 1st Aug,2018 | 
+| 15 | Mr Meti Karthik Kumar Reddy | Stability of Slopes | 9th International Conference (IIAR continental conferences and Journals) Latest Trends in New Era of Engineering Science, Arts, Management, Agriculture, Law, Pharmacy and Medical Science" (LTNEESAMALPMS - MARCH 2018) | 63916, 63012, 63017 & 63014 | 2018 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr G Subbarao | Aquifer characteristics based on Hydrogeological and Electrical Resistivity Methods of kalugotla (v), veldurthy (m), kurnool dist., andhra pradesh | 3rd National Conference on Recent Trends, Innovations in Civil Engg & Urban Infrastructure | 978-93-5346-955-9 | 2019 | 
+| 2 | Dr Awari Mahesh Babu | Finding clog models for the urban traffic blocking & assessment of main corridors | Recent Trends, Innovations in Civil Engineering and Urban Infrastructure RTICEUI-2K19 | 978-93-5346-955-9 | 2019 | 
+| 3 | Mrs V Srilaxmi | Study Of Rainfall, Ground Water Levels, Cropped Area And Effect of Drought in Ghatkesar Mandal , R.R Dist. | 3rd National Conference on "Recent Trends, Innovations in Civil Engineering and Urban Infrastructure" (RTICEUI - 2K19) | 978-93-5346-955-9 | 2019 | 
+| 4 | Mr K. Suresh Kumar | Design of Water Distribution in Jangaon Town | Recent Trends, Innovations in Civil Engineering and Urban Infrastructure | 978-93-5346-955-9 | 2019 | 
+| 5 | Mr K. Suresh Kumar | Effect of Copper Slag as a Fine Aggregate on properties of Concrete | Recent Trends, Innovations in Civil Engineering and Urban Infrastructure | 978-93-5346-955-9 | 2019 | 
+| 6 | Mr S. Hemanth Sai | Effect of Copper Slag as a Fine Aggregate on properties of Concrete | Recent Trends, Innovations in Civil Engineering and Urban Infrastructure | 978-93-5346-955-9 | 2019 | 
+| 7 | Mr S. Hemanth Sai | Comparative Study of Light Weight Floating Bricks with Clay Brick | Recent Trends, Innovations in Civil Engineering and Urban Infrastructure | 978-93-5346-955-9 | 2019 | 
+| 8 | Mr Mr Chetan.M.B | Performance evaluation of Quarry Dust by replacement of Natural Sand in terms of Compressive Strength | Recent Trends, Innovations in Civil Engineering and Urban Infrastructure | 978-93-5346-955-9 | 2019 | 
+| 9 | Mr S. Hemanth Sai | A Review on Bridge Construction Technology | Recent Trends, Innovations in Civil Engineering and Urban Infrastructure | 978-93-5346-955-9 | 2019 | 
+| 10 | Mrs M.Sindhuja | Effective Replacement of Ceramic Waste in Cement for Establishing Sustainable Concrete | 3rd National Conference on Recent Trends ,Innovations in Civil Engineering | 978-93-5346-955-9 | 2019 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mr V.Nageswar Rao | Recent Advances in Pile Foundation Design, Construction and Testing | IIT Bombay | 24th-28th June, 2019 | 
+| 2 | Mr K.Suresh Kumar | Recent Advances in Pile Foundation Design, Construction and Testing | IIT Bombay | 24th-28th June, 2019 | 
+| 3 | Mr M.Karthik Kumar Reddy | Recent Advances in Pile Foundation Design, Construction and Testing | IIT Bombay | 24th-28th June, 2019 | 
+| 4 | Dr G Subbarao | Teaching with Technology | NNRESGI | 27th May 2019 to 1st June 2019 | 
+| 5 | Mr V.Nageswar Rao | NBA-OBE And SAR Filling | JNTUH | 24th &25th May 2019 | 
+| 6 | Mr M.Karthik Kumar Reddy | NBA-OBE And SAR Filling | JNTUH | 24th &25th May 2019 | 
+| 7 | Dr G Subbarao | Pedagogical Perspectives of SWAYAM-MOOCs | JNTUH | 15th-16th May 2019 | 
+| 8 | Dr Awari Mahesh Babu | Pedagogical Perspectives of SWAYAM-MOOCs | JNTUH | 15th-16th May 2019 | 
+| 9 | Mrs. P. Kameswari | Effective Teaching and Learning practices for Design and Operation of Water Supply Systems | NIT Warangal | 20th -25th May 2019 | 
+| 10 | Mr. S. Hemanth Sai | Effective Teaching and Learning practices for Design and Operation of Water Supply Systems | NIT Warangal | 20th -25th May 2019 | 
+| 11 | Mr. B. Kiran Kumar | Effective Teaching and Learning practices for Design and Operation of Water Supply Systems | NIT Warangal | 20th -25th May 2019 | 
+| 12 | Mr. G. Mohan | Effective Teaching and Learning practices for Design and Operation of Water Supply Systems | NIT Warangal | 20th -25th May 2019 | 
+| 13 | Dr G Subbarao | Intellectual Property rights & Innovations | NNRESGI | 17th -22nd Dec 2018 | 
+| 14 | Mrs V Srilaxmi | Clean Technologies and sustainable Development in Civil Engineering | NIT Waranga | 24th - 28th Dec 2018 | 
+| 15 | Mrs M.Sindhuja | Clean Technologies and sustainable Development in Civil Engineering | NIT Warangal | 24th - 28th Dec 2018 | 
+| 16 | Dr G Subbarao | Outcome Based education & Continuous Quality Improvement (CQI) | IQAC , NNRESGI | 13th -15th Dec 2018 | 
+| 17 | Mrs V Srilaxmi | Outcome Based Education & Continuous Quality Improvement (CQI) | IQAC , NNRESGI | 13th -15th Dec 2018 | 
+| 18 | Mr K. Suresh Kumar | Outcome Based Education & Continuous Quality Improvement (CQI) | IQAC , NNRESGI | 13th -15th Dec 2018 | 
+| 19 | Mr S. Hemanth Sai | Outcome Based Education & Continuous Quality Improvement (CQI) | IQAC , NNRESGI | 13th -15th Dec 2018 | 
+| 20 | Mrs M.Sindhuja | Outcome Based Education & Continuous Quality Improvement (CQI) | IQAC , NNRESGI | 13th -15th Dec 2018 | 
+| 21 | Mr B.kiran kumar | Outcome Based Education & Continuous Quality Improvement (CQI) | IQAC , NNRESGI | 13th -15th Dec 2018 | 
+| 22 | Dr G Subbarao | Intellectual Property rights & Innovations | NNRESGI | 17th -22nd Dec 2018 | 
+| 23 | Dr Awari Mahesh Babu | Sustainable Mobility and Transportation: Innovative Approaches and Solutions | NIT Warangal ,GIAN Program | 10th to 14th Dec, 2018 | 
+| 24 | Mr V.Nageswar Rao | Sustainable Mobility and Transportation: Innovative Approaches and Solutions | NIT Warangal ,GIAN Program | 10th to 14th Dec, 2018 | 
+| 25 | Mrs P.kameswari | Sustainable Mobility and Transportation: Innovative Approaches and Solutions | NIT Warangal ,GIAN Program | 10th to 14th Dec, 2018 | 
+| 26 | Mr K. Suresh Kumar | Geospatial Applications in Civil Engineering | KPRIT, Hyderabad | 13th to 15th June2018 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr G Subbarao | Flotation Studies of low Grade Iron Ores of Kamatagi Area, Hunagund Schist Belt, Karnataka in Comparison With Goan Iron Ores, India. | International Journal of Research in Engineering & Advanced Technology, (IJREAT )Volume 5, Issue 5 | ISSN: 2320 - 8791 | Oct - Nov, 2017 | 
+| 2 | Dr Awari Mahesh Babu | Study of Urban Cities Traffic Problems Due to Delay and Overcrowding, | International Journal of Latest Engineering and Management Research(IJLEMR) | ISSN: 2455-4847 | Nov-17 | 
+| 3 | MrsP.Kameswari | Construction Of Precast And Prestressed Pavement In Highway | International Journal for Research in Applied Science & Engineering Technology | 2321-9653 | Sep-17 | 
+| 4 | Meti Karthik Kumar Reddy | Dessication Studies on Expansive Soils Using GGBS | Research Contribution in the New Era of Arts, Science, Engineering, Management and Pharmacy (ICRCNEASEMP-AUG 2017) | 978-1973775645 | 2017 | 
+| 5 | Mr B. Kiran Kumar Yadav | To develop the eminence for waste water by using dirt treatment | I.J.I.E.M.R | 2348 - 4470 | 1st Jan, 2018 | 
+| 6 | Mr B. Kiran Kumar Yadav | Floating column relayed rfc buildings with seismic analysis | I.J.I.E.M.R | 2456 - 5083 | 05th May 2018 | 
+| 7 | Mr B. Kiran Kumar Yadav | Capacity of RFC Tiles With The Influence of Sliced Glass Fiber | I.J.I.E.M.R | 2456 - 5083 | 18th May 2018. | 
+| 8 | Dr Awari Mahesh Babu | Importance of Highway Divider | International Journal of Advanced in Management, Technology and Engineering Sciences | 2249-7455 | Volume 8, Issue III, MARCH/2018 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Mr S. Hemanth Sai | Usage & Properties of Recycled Concrete Aggregate | Innovations in Civil Engineering through Sustainable Technologies | 2018 | |
+| 2 | Dr Awari Mahesh Babu | Challenges Caused by Traffic congestion in urban cities | International conference on "Emerging trends in engineering and management" Organized by- Spoorthy eng college, Hyderabad on 17-18 March 2017 | ISBN No:978-93-86171-32-0 | 2017 | 
+| 3 | Dr Awari Mahesh Babu | Urban congestion mitigation by using mathematical models | National Conference on "Innovative Research in Civil Engineering" Organized by Malla Reddy Engineering college Hyderabad (21st Jan 2017) | ISBN No: 9789383038527 | 2017 | 
+| 4 | Mr Mr V.Nageswar Rao | Study of Irigation Efficiency of Musi Project, Suryapet | Sustainable Measures for Advanced Research and Technology | 2017 | |
+| 5 | Mr Mr V.Nageswar Rao | Design of Single System on a Highway | Sustainable Measures for Advanced Research and Technology | 2017 | |
+| 6 | Mr Mr V.Nageswar Rao | A Report on Repairs and Rejuvation of Lakes in Hyderabad & Secunderabad | Sustainable Measures for Advanced Research and Technology | 2017 | |
+| 7 | Mrs P.kameswari | Optimum Proportions Of Mineral Admixture For Workability And Strength Of High Strength Of Concrete | International Conference on Civil Environmental Engineering | 2017 | |
+| 8 | Mr K. Suresh Kumar | Design of Water Distribution System in Medipally" | Sustainable Measures for Advanced Research and Technology | 2017 | |
+| 9 | Mr K. Suresh Kumar | "Design of Godown to Stone Grains Near Shamirpet" | Sustainable Measures for Advanced Research and Technology | 2017 | |
+| 10 | Mr K. Suresh Kumar | "Design of Water Distribution in Jangoan Town" | Sustainable Measures for Advanced Research and Technology | 2017 | |
+| 11 | Mr S. Hemanth Sai | Perfomance & Analysis of Common Effluent Treatment Plant | Sustainable Measures for Advanced Research and Technology | 2017 | |
+| 12 | Mr S. Hemanth Sai | Study of Lift Irrigation Efficiency at Alisagar Project | Sustainable Measures for Advanced Research and Technology | 2017 | |
+| 13 | Mr Chetan.M.B | Rainfall-Runoff Modelling Using Hec-Hms For Ungauged Stations In Hasur Water Shed, Karnataka,India | International Conference, ICGCSC-2017 | ISBN : 978-93-5267-355-1 | 2017 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mr V.Nageswar Rao | " Advances in Computer Aided Design and Manufacture (ACADM-2018)" | NIT Rourkela | 21st to 25th May, 2018 | 
+| 2 | Mr K. Suresh Kumar | " Advances in Computer Aided Design and Manufacture (ACADM-2018)" | NIT Rourkela | 21st to 25th May, 2018 | 
+| 3 | Mr S. Hemanth Sai | " Advances in Computer Aided Design and Manufacture (ACADM-2018)" | NIT Rourkela | 21st to 25th May, 2018 | 
+| 4 | Mr Chetan.M.B | " Advances in Computer Aided Design and Manufacture (ACADM-2018)" | NIT Rourkela | 21st to 25th May, 2018 | 
+| 5 | Mr V.Nageswar Rao | Current Trends And Sustainable Management Options In Water Sector | Ts, CGWB, INDIA | 8th Dec,2017 | 
+| 6 | Mr Chetan.M.B | Current Trends And Sustainable Management Options In Water Sector | Ts, CGWB, INDIA | 8th Dec,2017 | 
+| 7 | Dr G Subbarao | Intellectual Property rights & Innovations | NNRESG Institution | 27 th Nov to 2nd Dec 2017 | 
+| 8 | Mr K. Suresh Kumar | Intellectual Property Rights & Innovations | NNRESGI,HYD | 27th Nov to 2nd Dec ,2017 | 
+| 9 | Mr V.Nageswar Rao | Intellectual Property Rights & Innovations | NNRESGI,HYD | 27th Nov to 2nd Dec ,2017 | 
+| 10 | Mr S. Hemanth Sai | Intellectual Property Rights & Innovations | NNRESGI,HYD | 27th Nov to 2nd Dec ,2017 | 
+| 11 | Mr Chetan.M.B | Intellectual Property Rights & Innovations | NNRESGI,HYD | 27th Nov to 2nd Dec ,2017 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr G Subbarao | A study on chemical analyses of water samples from Musi River and Ground Water samples, Ghatkesar (M), RR Dist, Telangana State. | i--manager publications on JOURNAL ON CIVIL ENGINEERING, Vol.6, No:4, PP 7-13 | ISSN 2231-1068 | Sep - Nov 2016, | 
+| 2 | Dr Awari Mahesh Babu | Safety of road median barrier | International Journal of Application or Innovation in Engineering & Management (IJAIEM) | ISSN 2319 - 4847 | January 2017 | 
+| 3 | Dr Awari Mahesh Babu | Study and Importance of Fencing Guardrail for High Ways | International Journal of Advanced Engineering Research and Science (IJAERS) | ISSN No 2456-1908 (O) | Jan- 2017 | 
+| 4 | Dr Awari Mahesh Babu | Urban Blockage Lessening by Application of Principal Component | Analysis International Journal of Civil, Mechanical and Energy Science (IJCMES) | ISSN: 2455-5304 | Jan-Feb, 2017 | 
+| 5 | Dr Awari Mahesh Babu | Study of Road Surface Inimitability and Safety | International Journal of Engineering Research & Technology (IJERT) | ISSN No. 2278-0181 | December-2016 | 
+| 6 | Dr Awari Mahesh Babu | A Case Study of Road Accident Investigations on NH-163 | International Journal & Magazine of Engineering, Technology, Management and Research | e-ISSN No 2348-4845 | October 2016 | 
+| 7 | Mrs M.Sindhuja | A theoritical description on effluent treatment process -with case study of urea plant effluent Treatment | IJSEAS | 2395-3470 | 1st Jan, 2016 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | MrV Nageswar Rao | Design of four lane road in Urban areas | 2nd National conference on on Water, Environment & Society (NCWES- 2016) | 978-98-5230-124-9 | 2016 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mrs V Srilaxmi | Engineering Mechanics | NallaNarasimha Reddy Group Of Institutions. Chowdariguda (V), Ghatkesar (M), MMDist, Hyderabad | 6th - 11th Mar 2017 | 
+| 2 | Mr V.Nageswar Rao | Engineering Mechanics | NallaNarasimha Reddy Group Of Institutions. Chowdariguda (V), Ghatkesar (M), MMDist, Hyderabad | 6th - 11th Mar 2017 | 
+| 3 | Mrs P.Kameswari | Engineering Mechanics | NallaNarasimha Reddy Group Of Institutions. Chowdariguda (V), Ghatkesar (M), MMDist, Hyderabad | 6th - 11th Mar 2017 | 
+| 4 | Mr Chetan.M.B | Engineering Mechanics | NallaNarasimha Reddy Group Of Institutions. Chowdariguda (V), Ghatkesar (M), MMDist, Hyderabad | 6th - 11th Mar 2017 | 
+| 5 | Mr V.Nageswar Rao | Recent Innovation In Civil Engineering | Vardhaman College Of Engineering | 5th to 11th Dec, 2016 | 
+| 6 | Dr G Subbarao | "Best Practices in Facilitation Skills" | Infosys Campus Connect @ NNRG | 27 th- 29th Sep ,2016 | 
+| 7 | Dr G Subbarao | "Ground Water Quality issues and Management through Participatory Approach in Fluoride affected areas of Krishna Dist, A P" | Central Ground Water Board, (Govt of India) | 28th & 29th Mar 2016 | 
+| 8 | Dr G Subbarao | Judicious use of Water Resources | NNRG | 16th Feb, 2016 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr G Subbarao | Ground Water Quality and its effect on Environment | International Journal of Core Engineering & Management (Ijcem)Volume-I, Issue: Dec 2015, pp: 110-113 | ISSN 2348 - 9510 | Dec-15 | 
+| 2 | Dr G Subbarao | A Non-Linear Dynamic Analysis of RCC Shear Wall for Symmetric Regular Multi storey Building using Newmark's linear acceleration method | International Journal of Core Engineering & Management (Ijcem) Volume-I, Issue: Dec 2015, pp: 158-165 | ISSN 2348 - 9510 | Dec-15 | 
+| 3 | Dr Awari Mahesh Babu | Study of corruption in and steam line of government liberated schemes/subsidies | Indian streams Research Journal | ISSN: 2230-7850 | Dec-15 | 
+| 4 | Dr Awari Mahesh Babu | Study of Causal Techniques and Evaluation Methods for Engineering Research Models | Global journal for research analysis | ISSN No 2277 - 8160 | March - 2016 | 
+| 5 | Dr Awari Mahesh Babu | Construction of Tremor Resilient Buildings in Earthquake Zones By Employing Shear Wall Technique | International Journal & Magazine of Engineering, Technology, Management and Research | e-ISSN No 2348-4845 | Oct-16 | 
+| 6 | Dr Awari Mahesh Babu | Urban traffic problems and solutions | International Journal of Research in Engineering and Technology | e-ISSN: 2319-1163 and p-ISSN: 2321-7308 | March-2016 | 
+| 7 | Dr Awari Mahesh Babu | Recent trends in civil engineering | Indian Streams Research Journal | ISSN: 2230-7850 | March - 2016 | 
+| 8 | Dr Awari Mahesh Babu | Regression analysis and evaluation methods for engineering research models | International Journal of Modern Trends in Engineering and Research | ISSN (Online) 2349-9745 and ISSN (Print): 2393-8161 | February - 2016 | 
+| 9 | Dr Awari Mahesh Babu | Engineering Research Models Evaluation Methods | International Journal on Recent and Innovation Trends in Computing and Communication | ISSN: 2321-8169 | February 2016 | 
+| 10 | Dr Awari Mahesh Babu | Environmental pollution caused by the traffic in urban cities | Indian streams Research Journal | ISSN: 2230-7850 | Jan- 2016 | 
+| 11 | Dr Awari Mahesh Babu | Effective Replacement of Cement with Silica Fume and Powdered Marble in Self-Compacting Concrete (SCC) | International Journal & Magazine of Engineering, Technology, Management and Research | ISSN No: 2348-4845 | Jan-2016 | 
+| 12 | Dr Awari Mahesh Babu | A study of road saftey: case study of hyderabad to yadagiri gutta section of NH-202 telangana state india | International journal of modern trends in engineering and research | ISSN (print):2393-8161 | June- 2016 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr G Subbarao | Rainwater Harvesting & its scenario | 2nd two day National Conference on Water, Environment & Society (NCWES-2015) PP:570-573 | 978-93-83635-87-0 | 2015 | 
+| 2 | Dr Awari Mahesh Babu | A Study on the Construction and Maintenance -Assessment of Pervious Concrete | advanced civil and architectural engineering Hyderabad ISSN No 2348-4845 (2015) | ISSN No 2348-4845 | 2015 | 
+| 3 | Mrs V Srilaxmi | Study And Characteristics Of Concrete With Recycled Aggregate And Coconut Coir Fibre | 2nd National conference on on Water, Environment & Society (NCWES- 2015) | 2319-1163 | 2015 | 
+| 4 | Mrs V Srilaxmi | Study on strength of compacted mud walls are compared with fly ash concrete blocks | International Conference on Challenges and Emerging Trends in Management & Technology | 2348-9510 | 2015 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr G Subbarao | "Water Management" | Central Ground Water Board, (Govt of India) | 29th Sep,2015 | 
+| 2 | Dr G Subbarao | Outcome Based education and accreditation | JNTUH | 14th Sep,2015 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr Awari Mahesh Babu | Analysis of accident contributors for corridors rajendranagar municipality urban traffic mobility, Hyderabad telangana state, india. | VSRD International Journal of Mechanical, Civil, Automobile and Production Engineering | p-ISSN: 2319-2208 and e-ISSN: 2249-8303 | Nov-15 | 
+| 2 | Mr V.Nageswar Rao | Solar Power Energy Prospects & Development In India | International Journal of Core Engineering & Management (IJCEM | ISSN:2348-9510 | 2015 | 
+| 3 | Dr Awari Mahesh Babu | Study of congestion contributors of Traffic Mobility in Urban Areas: A Case Study of Gaddiannaram Municipality Area Hyderabad. | International journal of scientific research | ISSN No 2277 - 8179 | 1st June,2014 | 
+| 4 | Dr Awari Mahesh Babu | Analysis of risk Contributors for Major Corridors of Urban traffic mobility Journal | International Journals of Recent and Innovative Trends in Computing & Communication | ISSN: 2321-8169 | 1st May, 2014 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr G Subbarao | "Participatory Irrigation Management" | VNR Vignan Jyothi Ins of Tech, Hyderabad | 25th-30th May 2015 | 
+| 2 | Dr G Subbarao | Planning & drawing of building components by using AutoCAD Software | NNRG | 24th Mar,2015 | 
+| 3 | Dr G Subbarao | Innovative Technologies | JNUH | 07th Oct, 2014 | 
+| 4 | Dr G Subbarao | "e-Learning Solutions and Two-Way HD Delivery Mechanism for Teachers & Students (eLSDM)" | SNIST, Hyderabad | 26th July, 2014 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr Awari Mahesh Babu | Visualization of MAV Technology in Traffic impact and Planning Aspects in Reference to Accident Alert Analysis and Congestion Pricing | ICRAMAVNOV -2013 JNTUH Hyderabad | 9789351071693 | 2013 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr Awari Mahesh Babu | Analysis of Congestion Contributors for Major Corridors by Using PCA application to Urban traffic mobility of Rajendranagar municipality area Hyderabad AP INDIA | International Journal of Civil Engineering Research | Volume 4, Number 1 (2013), pp. 69-76 | 2013 | 
+| 2 | Dr Awari Mahesh Babu | Effects of a Magnetic Field on the Mixed Convective Flow of a Second Grade Fluid in a Vertical Channel with Permeability. | International Journal of Fluids Engineering | ISSN 0974-3138 | 2012 | 
+| 3 | Meti Karthik Kumar Reddy | Green Building | 9th National Level Technical Conference | 2012 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr G Subbarao | “Water Quality Aspects” | Swan Environmental Engg Ltd, Hyderabadtd>07th May,2013 |

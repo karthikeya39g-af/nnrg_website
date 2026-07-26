@@ -1,0 +1,58 @@
+{
+    "id": 35,
+    "url": "https://nnrg.edu.in/placementbroc.php",
+    "title": "Placement Brochure of Engineering College | NNRG",
+    "headings": [
+        {
+            "level": "H3",
+            "text": "PLACEMENT BROCHURE"
+        }
+    ],
+    "content": "COURSES OFFERED\nADMISSION PROCESS\nELIGIBILITY CRITERIA\nFEE STRUCTURE\nGUIDELINES FOR B-CATEGORY ADMISSIONS\nCOLLEGE PROSPECTUS\nPLACEMENT BROCHURE",
+    "links": [
+        {
+            "text": "COURSES OFFERED",
+            "url": "https://nnrg.edu.in/coursesoffered.php"
+        },
+        {
+            "text": "ADMISSION PROCESS",
+            "url": "https://nnrg.edu.in/admissionprocess.php"
+        },
+        {
+            "text": "ELIGIBILITY CRITERIA",
+            "url": "https://nnrg.edu.in/eligibilitycriteria.php"
+        },
+        {
+            "text": "FEE STRUCTURE",
+            "url": "https://nnrg.edu.in/admissionfeestructure.php"
+        },
+        {
+            "text": "GUIDELINES FOR B-CATEGORY ADMISSIONS",
+            "url": "https://nnrg.edu.in/bcategory/PDF/Category-B Admissions Guidelines 2024.pdf"
+        },
+        {
+            "text": "COLLEGE PROSPECTUS",
+            "url": "https://nnrg.edu.in/collegepros.php"
+        },
+        {
+            "text": "PLACEMENT BROCHURE",
+            "url": "https://nnrg.edu.in/placementbroc.php"
+        }
+    ],
+    "metadata": {
+        "url": "https://nnrg.edu.in/placementbroc.php",
+        "domain": "nnrg.edu.in",
+        "title": "Placement Brochure of Engineering College | NNRG",
+        "word_count": 16,
+        "character_count": 143,
+        "reading_time_minutes": 1,
+        "heading_count": 1,
+        "link_count": 7,
+        "department": null,
+        "category": "Admissions",
+        "language": "en",
+        "crawled_at": "2026-07-18T19:36:30.514758"
+    },
+    "checksum": "9ea379ec0caa072ceef121b647b229417268f3fd0011bf3419f68069173baacb",
+    "saved_at": "2026-07-18T19:36:30.514813"
+}

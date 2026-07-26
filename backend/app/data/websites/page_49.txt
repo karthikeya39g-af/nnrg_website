@@ -1,0 +1,1529 @@
+CONFERENCES
+| S.No | Roll Number | Name of the Student | Title | Name of the Conference | ISBN/ISSN | Date | 
+| 1 | 227Z1A05F9 237Z5A0512 237Z5A0513 | S.Akshaya L.Someshwar K.Vaishnavi | EAO: An Intelligent and Scalable ML Driven Task Scheduling in Fog Computing Environment | IEEE 2025 6th International Conference on Smart Electronics and Communication (ICOSEC) | 979-8-3315-9859-4 | 07-Apr-2026 | 
+| 2 | 227Z1A0505 227Z1A0507 | A. Srujana A.Persis | SGA: Intelligent Metaheuristic Algorithm for Task Scheduling in Cloud Environment | IEEE 2025 International Conference on NexGen Networks and Cybernetics (IC2NC) | 979-8-3315-9484-8 | 18-Feb-26 | 
+| 3 | 227Z1A1215 227Z1A1201 227Z1A1230 | Ch.Bhagya Sree A. Raghavendra K. Srinath | EPCA: A Bio-Inspired Approach for Sustainable Task Scheduling in Edge Computing Environments | IEEE 2025 International Conference on NexGen Networks and Cybernetics (IC2NC) | 979-8-3315-9484-8 | 18-Feb-26 | 
+| 4 | 227Z1A0598 227Z1A05C1 227Z1A05H0 | A. Manasvi N. Abhinav T. Sujith Reddy | GTOA: Energy-Efficient and Reliable Task Scheduling in Cloud Computing Environments | IEEE 2025 International Conference on NexGen Networks and Cybernetics (IC2NC) | 979-8-3315-9484-8 | 18-Feb-26 | 
+| 5 | 227Z1A0561 227Z1A0523 227Z1A0533 | G. Venkata Anusha B. Chandu Ch.Shilpa | FDA: Enhancing Edge Computing Performance through Multi-Objective Task Scheduling | IEEE 2025 International Conference on NexGen Networks and Cybernetics (IC2NC) | 979-8-3315-9484-8 | 18-Feb-26 | 
+| 6 | 227Z1A05E9 227Z1A05G1 227Z1A05E8 | R. Sindhu S Sree Prawan Kumar Reddy CH.Raj | SRPO: An Intelligent and Scalable Task Scheduling in Fog Computing Environment | IEEE 2025 9th International Conference on Electronics, Communication and Aerospace Technology (ICECA) | 979-8-3315-9929-4 | 13-Feb-26 | 
+| 7 | 227Z1A05E1 227Z1A05I1 227Z1A05E5 | P. Bhaskar V. Divya P. Akshaya | Early Prediction and Diagnosis of Tomato Leaf Diseases using Meerkat Clan Algorithm | IEEE 2025 9th International Conference on Electronics, Communication and Aerospace Technology (ICECA) | 979-8-3315-9929-4 | 13-Feb-26 | 
+| 8 | 227Z1A0529 227Z1A0558 227Z1A0530 | Ch. Uday Kumar G. Praveen Ch. Laxman | CCO: Minimizing Energy and Carbon Emission in Edge Computing | IEEE 2025 9th International Conference on Electronics, Communication and Aerospace Technology (ICECA) | 979-8-3315-9929-4 | 13-Feb-26 | 
+| 9 | 22751A05E3 237Z5A0508 22751A0512 | S. Pranishma, D Venkatesh, V. Divya Kranthi | FOA: A Bio-Inspired Approach for Deadline-Aware and Fault-Tolerant Scheduling in Cloud Computing | IEEE 2025 4th International Conference on Applied Artificial Intelligence and Computing (ICAAIC) | 979-8-3315-6587-9 | 20-Jan-26 | 
+| 10 | 22751A05E0 22751A05F5 227Z1A05G0 | P.Umasri, S.Akshaya, S.Charan teja | OOA: Osprey Optimization Algorithm for Efficient Task Scheduling in Edge Computing Environments | IEEE 2025 4th International Conference on Applied Artificial Intelligence and Computing (ICAAIC) | 979-8-3315-6587-9 | 20-Jan-26 | 
+| 11 | 227Z1A05F1 227Z1A05H4 227Z1A05G3 | R.Brahmini, T. Remanth Gokul, Shaik Aziz Baji | Deep Reinforcement Learning for Intelligent Task Scheduling in Heterogeneous Cloud Environments | 2025 6th International Conference on Electronics and Sustainable Communication Systems (ICESC) | 979-8-3315-5503-0 | 30 October 2025 | 
+| 12 | 227Z1A1243 227Z1A1258 237Z5A1203 | P. Greeshma, T. Jyoshika, L. Shubham | Multi-Objective Quantum Task Scheduling using the Preschool Education Optimization Algorithm | 2025 4th International Conference on Innovative Mechanisms for Industry Applications (ICIMIA) | 979-8-3315-5386-9 | 20 October 2025 | 
+| 13 | 227Z1A0586 227Z1A05A3 227Z1A5A2 | K.Siri Chandana, M. Prashanth Reddy, M. Vivek Vardhan Reddy | WSO: An Intelligent Metaheuristic Driven High Performance Task Scheduling in Cloud Computing | 2025 8th International Conference on Computing Methodologies and Communication (ICCMC) | 979-8-3315-1211-8 | 04 September 2025 | 
+| 14 | 227Z1A0508 227Z1A0559 227Z1A05I8 | A. Jaideep, G.Sai Teja B. Bhanu Prasad | FGO: Cost and Energy-Aware Scheduling in Cloud Environment Using Meta-Heuristic Algorithm | 2025 6th International Conference on Data Intelligence and Cognitive Informatics (ICDICI) | 979-8-3315-0313-0 | 02 September 2025 | 
+| 15 | 227Z1A05F1 227Z1A05H4 227Z1A05G3 | R.Brahmini, T. Remanth Gokul, Shaik Aziz Baji | PTBO: Energy and Makespan-Aware Scheduling in Cloud Computing Using Meta-Heuristic Algorithm | 2025 6th International Conference on Data Intelligence and Cognitive Informatics (ICDICI) | 979-8-3315-0313-0 | 02 September 2025 | 
+| 16 | 227Z1A05E1 227Z1A05H0 227Z1A05I8 | P. Bhaskar, T. Sujith Reddy, D. Akash | ASSA: Optimizing SLA Violation and VM Failure Rate for Task Scheduling in Cloud Environment | 2025 3rd International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS) | 979-8-3315-3884-2 | 21 July 2025 | 
+| 17 | 227Z1A1240 227Z1A1237 227Z1A1252 | N. Anusha, M.Sravanthi, S.Abhinand | TIEO: Metaheuristic Driven Cost and Energy Aware Scheduling in Cloud Computing | 2025 3rd International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS) | 979-8-3315-3884-2 | 21 July 2025 | 
+NPTEL CERTIFICATIONS ( ELITE + GOLD, ELITE + SILVER, & ELITE)
+| S.No | Roll Number | Name of the Student | Year | Name Of The NPTEL Course | Date | 
+| ELITE + GOLD | |||||
+| 1 | 247Z1A0513 | Rajini Ale | II | Programming in Java | Jan-Apr 2026 | 
+| 2 | 247Z1A0514 | Rajitha Ale | II | Programming in Java | Jan-Apr 2026 | 
+| 3 | 247Z1A0538 | Bellamkonda Jahnavi | II | Programming in Java | Jan-Apr 2026 | 
+| 4 | 247Z1A0563 | Harshitha Cheerla | II | Programming in Java | Jan-Apr 2026 | 
+| 5 | 247Z1A0570 | Dabbugottu Poojitha | II | Programming in Java | Jan-Apr 2026 | 
+| 6 | 247Z1A05O1 | Putta Sri Tejaswi | II | Programming in Java | Jan-Apr 2026 | 
+| 7 | 257Z5A0515 | Lakkam Akshaya | II | Programming in Java | Jan-Apr 2026 | 
+| 8 | 237Z1A1262 | Vadlakonda Rashmitha | II | Programming in Java | Jan-Apr 2026 | 
+| 9 | 227Z1A0525 | Bonkuru Madhurya | IV | Programming In Java | Jul-Oct 2025 | 
+| 10 | 227Z1A0557 | Govindu Pravalika | IV | Programming In Java | Jul-Oct 2025 | 
+| 11 | 227Z1A1248 | Laxmidhar Penta | IV | Programming In Java | Jul-Oct 2025 | 
+| 12 | 237Z1A05A4 | Marati Pranitha | III | Programming In Java | Jul-Oct 2025 | 
+| ELITE + SILVER | |||||
+| 13 | 237Z1A0543 | Dondeti Vasishta | III | Cloud Computing | Jan-Apr 2026 | 
+| 14 | 247Z1A0503 | Sai Charan | II | Programming in Java | Jan-Apr 2026 | 
+| 15 | 247Z1A0524 | Arun Kumar | II | Internet Crimes and Cyber Security | Jan-Apr 2026 | 
+| 16 | 247Z1A0537 | Bellala Ashruth | II | The Joy of Computing using Python | Jan-Apr 2026 | 
+| 17 | 247Z1A0585 | Dumpala Kruthika Reddy | II | Programming in Java | Jan-Apr 2026 | 
+| 18 | 247Z1A0591 | Fahmida | II | Programming in Java | Jan-Apr 2026 | 
+| 19 | 257Z5A0514 | Kunaram Srinidhi | II | Programming in Java | Jan-Apr 2026 | 
+| 20 | 237Z1A1209 | Battula Amani | III | Programming in Java | Jan-Apr 2026 | 
+| 21 | 237Z1A1221 | Saidurga | III | Programming in Java | Jan-Apr 2026 | 
+| 22 | 237Z1A1233 | Kola Sravani | III | Programming in Java | Jan-Apr 2026 | 
+| 23 | 237Z1A1249 | Poshala Srihitha | III | Programming in Java | Jan-Apr 2026 | 
+| 24 | 237Z1A05B0 | Md Rounaq ali | III | Python for Data Science | Jan-Mar 2026 | 
+| 25 | 247Z1A0502 | Adabala Bhanu Satya Teja | II | Data Base Management System | Jan-Mar 2026 | 
+| 26 | 247Z1A0560 | Taushik Chandana | II | User Interface Design | Jan-Mar 2026 | 
+| 27 | 227Z1A0505 | Aggu Srujana | IV | Programming In Java | Jul-Oct 2025 | 
+| 28 | 227Z1A0526 | Bonthapally Anusha Nageshwar | IV | Programming In Java | Jul-Oct 2025 | 
+| 29 | 227Z1A0533 | Chennamaneni Shilpa | IV | Cloud Computing | Jul-Oct 2025 | 
+| 30 | 227Z1A0534 | Bhavani Ch | IV | Programming In Java | Jul-Oct 2025 | 
+| 31 | 227Z1A0550 | Gandikota Venkata Vinuthna | IV | Programming In Java | Jul-Oct 2025 | 
+| 32 | 227Z1A0562 | I Divya | IV | Programming In Java | Jul-Oct 2025 | 
+| 33 | 227Z1A0595 | Maddi Sathwick Reddy | IV | Big Data Computing | Jul-Oct 2025 | 
+| 34 | 227Z1A05A4 | Medishetty Shruthi | IV | Python for Data Science | Jul-Sep 2025 | 
+| 35 | 227Z1A05C4 | Kiranmayee Neeruganti | IV | Programming In Java | Jul-Oct 2025 | 
+| 36 | 227Z1A05H6 | Thippala Manusha | IV | Programming In Java | Jul-Oct 2025 | 
+| 37 | 237Z5A0516 | Patluri Laxman | III | Programming In Java | Jul-Oct 2025 | 
+| 38 | 237Z1A0543 | Dondeti Vasishta | III | Python for Data Science | Jul-Sep 2025 | 
+| 39 | 237Z1A0590 | Kumkuma Pravalika | III | Programming In Java | Jul-Oct 2025 | 
+| 40 | 237Z1A05A1 | M Sravanthi | III | Programming In Java | Jul-Oct 2025 | 
+| 41 | 237Z1A05B0 | Md Rounaq Ali | III | Data Base Management System | Jul-Sep 2025 | 
+| 42 | 237Z1A05F6 | Seelam Pardhu Keshwar | III | Introduction to Internet of Things | Jul-Oct 2025 | 
+| 43 | 247Z1A0502 | Adabala Bhanu Satya Teja | II | Introduction to Programming in C | Jul-Sep 2025 | 
+| 44 | 247Z1A0503 | Sai Charan | II | Introduction to Programming in C | Jul-Sep 2025 | 
+| 45 | 247Z1A05W0 | Y Mukesh Reddy | II | Programming In Java | Jul-Oct 2025 | 
+| 46 | 227Z1A1257 | Arthireddy | IV | Python for Data Science | Jul-Sep 2025 | 
+| 47 | 237Z5A1205 | Nagavamshi | IV | Programming In Java | Jul-Oct 2025 | 
+| 48 | 237Z1A1203 | Ajay Kamble | III | Programming In Java | Jul-Oct 2025 | 
+| 49 | 237Z1A1224 | Gundeti Shiva Kumar | III | Programming In Java | Jul-Oct 2025 | 
+| 50 | 237Z1A1225 | Jala Shiva | III | Programming In Java | Jul-Oct 2025 | 
+| 51 | 237Z1A1247 | Peddireddy Rishwanth Reddy | III | Programming In Java | Jul-Oct 2025 | 
+| ELITE | |||||
+| 52 | 237Z1A0522 | Birru Usha | III | Cloud Computing | Jan-Apr 2026 | 
+| 53 | 247Z1A0533 | Banoth Sindhuja | II | Programming in Java | Jan-Apr 2026 | 
+| 54 | 247Z1A0543 | Bhukya Vishnu | II | Programming in Java | Jan-Apr 2026 | 
+| 55 | 247Z1A0547 | Bommarathi Usha | II | Programming in Java | Jan-Apr 2026 | 
+| 56 | 247Z1A05I1 | Meghana Reddy | II | Programming in Java | Jan-Apr 2026 | 
+| 57 | 237Z1A1215 | Chigilipalli Deepika | III | Programming in Java | Jan-Apr 2026 | 
+| 58 | 237Z1A1217 | Eega Devika | III | Programming in Java | Jan-Apr 2026 | 
+| 59 | 237Z1A05F4 | Sankepally indu | III | Python for Data Science | Jan-Mar 2026 | 
+| 60 | 237Z1A0561 | Hemasri Durishetti | III | Python for Data Science | Jan-Mar 2026 | 
+| 61 | 237Z1A0522 | Birru usha | III | Python for Data Science | Jan-Mar 2026 | 
+| 62 | 237Z1A1232 | Pooja Kesava Reddy | III | Python for Data Science | Jan-Mar 2026 | 
+| 63 | 237Z1A1212 | B Ajay Kumar | III | Python for Data Science | Jan-Mar 2026 | 
+| 64 | 217Z1A0570 | Gandhari Likitha | IV | Cloud Computing | Jul-Oct 2025 | 
+| 65 | 227Z1A0501 | Addanki Avinash | IV | Cloud Computing | Jul-Oct 2025 | 
+| 66 | 227Z1A0502 | A Dhikshith | IV | Cloud Computing | Jul-Oct 2025 | 
+| 67 | 227Z1A0504 | A Geetha Madhuri | IV | Cloud Computing | Jul-Oct 2025 | 
+| 68 | 227Z1A0506 | Alakuntla Charan | IV | Cloud Computing | Jul-Oct 2025 | 
+| 69 | 227Z1A0528 | Chada Sai Manish | IV | Cloud Computing | Jul-Oct 2025 | 
+| 70 | 227Z1A0545 | Eega Manissha | IV | Cloud Computing | Jul-Oct 2025 | 
+| 71 | 227Z1A0547 | Eerla Rakesh | IV | Cloud Computing | Jul-Oct 2025 | 
+| 72 | 227Z1A0556 | Goundla Sai Rakshith Goud | IV | Cloud Computing | Jul-Oct 2025 | 
+| 73 | 227Z1A0575 | Karingula Anil | IV | Python for Data Science | Jul-Sep 2025 | 
+| 74 | 227Z1A0576 | Kata Nithin | IV | Python for Data Science | Jul-Sep 2025 | 
+| 75 | 227Z1A0580 | Kemidi Sri Charan | IV | Python for Data Science | Jul-Sep 2025 | 
+| 76 | 227Z1A0587 | Kothapally Vaishnavi | IV | Introduction to Machine Learning | Jul-Oct 2025 | 
+| 77 | 227Z1A0593 | Lingampallyswathi | IV | Python for Data Science | Jul-Sep 2025 | 
+| 78 | 227Z1A05A8 | Pranay Mitta | IV | Python for Data Science | Jul-Sep 2025 | 
+| 79 | 227Z1A05A9 | Modala Madhavi | IV | Python for Data Science | Jul-Sep 2025 | 
+| 80 | 227Z1A05B8 | Naini Anusha | IV | Python for Data Science | Jul-Sep 2025 | 
+| 81 | 227Z1A05C8 | Padala Harshit | IV | Python for Data Science | Jul-Sep 2025 | 
+| 82 | 227Z1A05D8 | Peddi Vaishnavi | IV | Programming, Data Structures and Algorithms using Python | Jul-Sep 2025 | 
+| 83 | 237Z1A0505 | Alakanti Bhavish | III | Cloud Computing | Jul-Oct 2025 | 
+| 84 | 237Z1A0511 | Badugu Pavan | III | Cloud Computing | Jul-Oct 2025 | 
+| 85 | 237Z1A0539 | Dasari Kavyasree | III | Python for Data Science | Jul-Sep 2025 | 
+| 86 | 237Z1A0543 | Dondeti Vasishta | III | Data Structures and Algorithms Design | Jul-Oct 2025 | 
+| 87 | 237Z1A0571 | Kalakuntla Manish Kumar | III | Data Structures and Algorithms Design | Jul-Oct 2025 | 
+| 88 | 237Z1A0575 | Kasabu Nikhil Goud | III | Data Base Management System | Jul-Sep 2025 | 
+| 89 | 237Z1A05A3 | Maradugu Venkata Sai | III | Data Structures and Algorithms Design | Jul-Oct 2025 | 
+| 90 | 237Z1A05A7 | Mattepu Renuka Lakshmi | III | Data Base Management System | Jul-Sep 2025 | 
+| 91 | 237Z1A05B2 | Msasaankanirudh | III | Artificial Intelligence: Concepts and Techniques | Jul-Oct 2025 | 
+| 92 | 237Z1A05C2 | Nomula Karnakar | III | Programming In Java | Jul-Oct 2025 | 
+| 93 | 237Z1A05C7 | Padala Sai Shashank | III | Data Structures and Algorithms Design | Jul-Oct 2025 | 
+| 94 | 237Z1A05F4 | Sankepally Indu | III | Data Structures and Algorithms Design | Jul-Oct 2025 | 
+| 95 | 237Z1A05H6 | Yelapati Varshitha | III | Python for Data Science | Jul-Sep 2025 | 
+| 96 | 247Z5A0508 | G Bhavana Siri | III | Introduction to Machine Learning | Jul-Oct 2025 | 
+| 97 | 247Z1A05I4 | Menni Mohana Rama Krishna | II | Introduction to Programming in C | Jul-Sep 2025 | 
+| 98 | 257Z5A0527 | Somu Shiva Kumar | II | Python for Data Science | Jul-Sep 2025 | 
+| 99 | 227Z1A1209 | Ganesh Bijapurkar | IV | Programming In Java | Jul-Oct 2025 | 
+| 100 | 227Z1A1214 | Chilakala Rajeshwari | IV | Introduction to Internet of Things | Jul-Oct 2025 | 
+| 101 | 227Z1A1219 | Gagan Vaibhav Gaur | IV | Introduction to Internet of Things | Jul-Oct 2025 | 
+| 102 | 227Z1A1224 | Jakkali Vamshi | IV | Data Structure and Algorithms using Java | Jul-Oct 2025 | 
+| 103 | 227Z1A1247 | Peddi Sambashiva Kumar | IV | Python for Data Science | Jul-Sep 2025 | 
+| 104 | 227Z1A1255 | Shaik Muhammad Abubakr | IV | Introduction to Internet of Things | Jul-Oct 2025 | 
+| 105 | 237Z1A1204 | Ale Anusha | III | Introduction to Machine Learning | Jul-Oct 2025 | 
+| 106 | 237Z1A1212 | B Ajay Kumar | III | Programming In Java | Jul-Oct 2025 | 
+| 107 | 237Z1A1226 | Jampani Bhavitha | III | Introduction to Machine Learning | Jul-Oct 2025 | 
+| 108 | 237Z1A1239 | Satya Narayana | III | Programming In Java | Jul-Oct 2025 | 
+INTERNSHIPS
+| SNo | NAME OF THE STUDENT | Roll No. | YEAR | TITLE OF INTERNSHIP | NAME OF THE ORGANIZATION | Timeline | 
+| 1 | 227Z1A0501 | A.Avinash | IV | Tech-Lead Intern | Vishwam,AI(Swecha) | May-jul 2025 | 
+| 2 | 227Z1A0595 | M. Sathwick Reddy | IV | Full stack Developer | Seanergy India Pvt Ltd. | Mar-June 2026 | 
+| 3 | 227Z1A05D9 | P.Kruthika | IV | Data Analytics | SkillFied Mentor | Mar-Apr 2026 | 
+| 4 | 227Z1A05D3 | P.Sharath Kumar | IV | Full stack Developer Intern | GRITY-TECH | Feb-Apr 2026 | 
+| 5 | 227Z1A0550 | G.V.Vinuthna | IV | Full stack Developer | Ardentix | Jan-Mar 2026 | 
+| 6 | 227Z1A0508 | A.Jaideep | IV | Python Developer Intern | IFSO/NCFL | Jan-Mar 2026 | 
+| 7 | 227Z1A0559 | G.SaiTeja | IV | Python Developer Intern | IFSO/NCFL | Jan-Mar 2026 | 
+| 8 | 227Z1A0526 | B.Anusha | IV | Full stack Developer | Ardentix | Jan-Mar 2026 | 
+| 9 | 227Z1A0573 | K.Raviteja Goud | IV | Data Analyst Intern | DEVVERSE | jan-mar 2026 | 
+| 10 | 227Z1A0511 | A.Anvesh | IV | Full stack Developer | ApexPlanet Software Pvt. Ltd. | jan-mar 2026 | 
+| 11 | 227Z1A0518 | B.Sai Kumar | IV | Full stack Developer | cognifyz | jan-mar 2026 | 
+| 12 | 227Z1A0520 | B.Deepthi | IV | Microsoft Azure | Microsoft Elevate(AICTE) | Jan-Feb 2026 | 
+| 13 | 227Z1A05D4 | P.Raghavendra Reddy | IV | Quantitative Portfolio Analyst | ZeTheta Algorithms Private Limited | Dec -Mar 2026 | 
+| 14 | 227Z1A0598 | Manasvi Agrawal | IV | Fraud Detection Engineer | ZeTheta Algorithms Private Limited | Dec -Mar 2026 | 
+| 15 | K SHANMUKH SAI | 237Z1A0585 | III | Python Fullstack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 16 | VEDHASRI KOVURI | 237Z1A0589 | III | Python Fullstack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 17 | HARSHITHA CHEERLA | 247Z1A0563 | II | Java Full Stack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 18 | KRUTHIKA PENUGONDA | 227Z1A05D9 | IV | Siemens Data Science Master | EDUSKILLS | Jan-Mar 2026 | 
+| 19 | DONDETI VASISHTA | 237Z1A0543 | III | Python Fullstack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 20 | BIRRU USHA | 237Z1A0522 | III | Python Fullstack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 21 | ALUVALA PERSIS | 227Z1A0507 | IV | Data Analytics with Python & Power BI | EDUSKILLS | Jan-Mar 2026 | 
+| 22 | KALAKUNTLA MANISH KUMAR | 237Z1A0571 | III | Python Full Stack Development + Project | EDUSKILLS | Jan-Mar 2026 | 
+| 23 | KONATHAM GNANESHWAR REDDY | 237Z1A0584 | III | Python Fullstack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 24 | KANDIKONDA MANIDEEP | 247Z1A05C9 | II | Python Full Stack Development + Project | EDUSKILLS | Jan-Mar 2026 | 
+| 25 | SHETTI ANJANA SOWMYA | 237Z1A05G0 | III | Ethical Hacking (english Language) | EDUSKILLS | Jan-Mar 2026 | 
+| 26 | BAIRI . PRAVALIKA | 227Z1A1206 | IV | Python Full Stack Development + Project | EDUSKILLS | Jan-Mar 2026 | 
+| 27 | RAMGIRI RACHARAYUDU | 227Z1A1250 | IV | Python Fullstack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 28 | EERLA RAKESH | 227Z1A0547 | IV | Java Full Stack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 29 | AKHILA PATLA | 227Z1A05D6 | IV | Zscaler Networking | EDUSKILLS | Jan-Mar 2026 | 
+| 30 | DAMULURI KARTHIK | 237Z1A0535 | III | Java Full Stack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 31 | THATI SHIVA KUMAR | 227Z1A05H5 | IV | Python Fullstack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 32 | VIVEK CHANDRA DARA | 237Z1A0537 | III | Zscaler Zero Trust Cloud Security | EDUSKILLS | Jan-Mar 2026 | 
+| 33 | MOHAMMAD ABDUL OWAIS | 227Z1A05B1 | IV | Java Full Stack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 34 | CHILUVERI VIKASINI | 237Z1A0533 | III | Python Fullstack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 35 | ELIPEDDI TEENA REDDY | 227Z1A1218 | IV | Python Full Stack Development + Project | EDUSKILLS | Jan-Mar 2026 | 
+| 36 | DERANGULA ANIL KUMAR | 227Z1A1217 | IV | Python Fullstack Developer | EDUSKILLS | Jan-Mar 2026 | 
+| 37 | P.Raghavendra Reddy | 227Z1A05D4 | IV | Quantitative Portfolio Analyst | ZeTheta Algorithms Private Limited | Dec -Mar 2026 | 
+| 38 | P.Sharath Kumar | 227Z1A05D3 | IV | Full stack Developer Intern | GRITY-TECH | Feb-Apr 2026 | 
+| 39 | Manasvi Agrawal | 227Z1A0598 | IV | Fraud Detection Engineer | ZeTheta Algorithms Private Limited | Dec -Mar 2026 | 
+| 40 | G.V.Vinuthna | 227Z1A0550 | IV | Full stack Developer | Ardentix | Jan-Mar 2026 | 
+| 41 | P.Kruthika | 227Z1A05D9 | IV | Data Analytics | SkillFied Mentor | Mar-Apr 2026 | 
+| 42 | A.Jaideep | 227Z1A0508 | IV | Python Developer Intern | IFSO/NCFL | Jan-Mar 2026 | 
+| 43 | G.SaiTeja | 227Z1A0559 | IV | Python Developer Intern | IFSO/NCFL | Jan-Mar 2026 | 
+| 44 | B.Anusha | 227Z1A0526 | IV | Full stack Developer | Ardentix | Jan-Mar 2026 | 
+| 45 | M. Sathwick Reddy | 227Z1A0595 | IV | Full stack Developer | Seanergy India Pvt Ltd. | Mar-June 2026 | 
+| 46 | B.Deepthi | 227Z1A0520 | IV | Microsoft Azure | Microsoft Elevate(AICTE) | Jan-Feb 2026 | 
+| 47 | K.Raviteja Goud | 227Z1A0573 | IV | Data Analyst Intern | DEVVERSE | jan-mar 2026 | 
+| 48 | A.Avinash | 227Z1A0501 | IV | Tech-Lead Intern | Vishwam,AI(Swecha) | May-jul 2025 | 
+| 49 | A.Anvesh | 227Z1A0511 | IV | Full stack Developer | ApexPlanet Software Pvt. Ltd. | jan-mar 2026 | 
+| 50 | B.Sai Kumar | 227Z1A0518 | IV | Full stack Developer | cognifyz | jan-mar 2026 | 
+| 51 | BAIRU GAYATHRI | 247Z1A0529 | II | Java Full Stack Developer | EDUSKILLS | Oct-Dec 2025 | 
+| 52 | P. Nikhil | 227Z1A05D5 | IV | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 53 | Shaik Afsana | 227Z1A05G2 | IV | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 54 | T. Manusha | 227Z1A05H6 | IV | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 55 | P. Malavika | 227Z1A1245 | IV | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 56 | P.Laxmidhar | 227Z1A1248 | IV | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 57 | R. Racharayudu | 227Z1A1250 | IV | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 58 | K.Siri Chandana | 227Z1A0586 | IV | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 59 | K.Vaishnavi | 227Z1A0587 | IV | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 60 | M.Prashanth Reddy | 227Z1A05A3 | IV | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 61 | B.Pujitha | 227Z1A1208 | IV | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 62 | K.Spurthi | 237Z1A1234 | III | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 63 | J. Druthi | 227Z1A0565 | IV | ANDROID DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 64 | K.Nithin | 227Z1A0576 | IV | ANDROID DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 65 | M.Madhavi | 227Z1A05A9 | IV | DATA SCIENCE VIRTUAL MASTER INTERSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 66 | B. Madhurya | 227Z1A0525 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 67 | Ch. Uday Kumar | 227Z1A0529 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 68 | D.Manasa | 227Z1A0541 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 69 | G. Hampi | 227Z1A0553 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 70 | I. Divya | 227Z1A0562 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 71 | K.Anugraha | 227Z1A0585 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 72 | T.Malavika | 227Z1A05H2 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 73 | M.Pranay | 227Z1A1236 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 74 | E. Teena Reddy | 227Z1A1218 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 75 | Ch.Bhagya Sree | 227Z1A1215 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 76 | J. Vaishnavi | 227Z1A1225 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 77 | K. Manjusha | 227Z1A1228 | IV | PYTHON FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 78 | B.Anusha Nageshwar | 227Z1A0526 | IV | PYTHON FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 79 | K. Lavnya | 227Z1A0579 | IV | PYTHON FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 80 | Umasri | 227Z1A05E0 | IV | PYTHON FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 81 | S. Sree Prawan Kumar Reddy | 227Z1A05G1 | IV | PYTHON FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 82 | B.Gnana Keerthana | 237Z1A0513 | III | PYTHON FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 83 | J.Vaishnavi | 237Z1A0568 | III | PYTHON FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 84 | D.Kavya Sree | 237Z1A0539 | III | PYTHON FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 85 | A.Anvesh | 227Z1A0511 | IV | ANDROID DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 86 | D.Manasa | 227Z1A0541 | IV | PYTHON FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 87 | G.Keerthana | 237Z1A0550 | III | PYTHON FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 88 | B.Pravalika | 237Z1A0520 | III | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2025 | 
+| 89 | GANDIPALLY SHRAVAN KUMAR | 247Z5A0507 | II | AI INTERNSHIP | VISWAM.AI | May-July 2025 | 
+| 90 | GANDIPALLY SHRAVAN KUMAR | 247Z5A0507 | II | AI INTERNSHIP AS LEAD | VISWAM.AI | May-July 2025 | 
+Course on Artificial Intelligence - IBM Skills Build in Advanced IT Skills Program
+| S.No | Name of the Student | Hall Ticket No. | Certificate No. | Grade Secured | 
+| 1 | Siddeshwar Chennuri | 237Z5A0505 | G-2026-G4854-0016 | A+ | 
+| 2 | Balu Jadi | 237Z5A0509 | G-2026-G4854-0017 | A+ | 
+| 3 | Venkatesh Deervath | 237Z5A0508 | G-2026-G4854-0018 | A+ | 
+| 4 | Divya kranthi Vara | 227Z1A05I2 | G-2026-G4854-0020 | A+ | 
+| 5 | Sai Vardhan Mokide | 227Z1A05F8 | G-2026-G4854-0025 | A+ | 
+| 6 | Lokkuntla Someshwar | 237Z5A0513 | G-2026-G4854-0026 | A+ | 
+| 7 | Goundla Sai Rakshith Goud | 227Z1A0556 | G-2026-G4854-0029 | A+ | 
+| 8 | Pranav Ankem | 227Z1A0509 | G-2026-G4854-0030 | A+ | 
+| 9 | Ganesh Kethavath | 237Z5A0510 | G-2026-G4854-0001 | A+ | 
+| 10 | Pranathi Jambula | 237Z1A0564 | G-2026-G4854-0002 | A+ | 
+| 11 | Deviprasanna Pandi | 237Z1A0540 | G-2026-G4854-0003 | A+ | 
+| 12 | Muddam Jeevan | 227Z1A05B5 | G-2026-G4854-0004 | A+ | 
+| 13 | Alakuntla Charan | 227Z1A0506 | G-2026-G4854-0005 | A+ | 
+| 14 | Chittimallla Sai Vamshi | 227Z1A0536 | G-2026-G4854-0007 | A+ | 
+| 15 | Dudekula Chinna Kasim | 227Z1A0542 | G-2026-G4854-0008 | A+ | 
+| 16 | Kota Siri Chandana | 227Z1A0580 | G-2026-G4854-0009 | A+ | 
+| 17 | Christina Kothapally | 227Z1A0567 | G-2026-G4854-0011 | A+ | 
+| 18 | Kiranmayee Neeruganti | 227Z1A05C4 | G-2026-G4854-0012 | A+ | 
+| 19 | Yashwanth Pandla | 227Z1A05D1 | G-2026-G4854-0013 | A+ | 
+| 20 | Venkata Anusha Gurram | 227Z1A0561 | G-2026-G4854-0014 | A+ | 
+| 21 | Patla Akhila | 227Z1A05D6 | G-2026-G4854-0022 | A+ | 
+| 22 | Kruthika Penugonda | 227Z1A05D9 | G-2026-G4854-0023 | A+ | 
+| 23 | Munukuntla Varshitha | 227Z1A05B7 | G-2026-G4854-0024 | A+ | 
+| 24 | Laxman Patluri | 237Z5A0516 | G-2026-G4854-0031 | A+ | 
+| 25 | Sindhu Ramadasu | 227Z1A05E9 | G-2026-G4854-0032 | A+ | 
+| 26 | Shivakumar Thati | 227Z1A05H5 | G-2026-G4854-0019 | A | 
+| 27 | Sumanjali Parimala | 237Z5A0519 | G-2026-G4854-0028 | A | 
+| 28 | Vaishnavi Komarelli | 237Z5A0512 | G-2026-G4854-0010 | A | 
+| 29 | Sri Charan Kemidi | 227Z1A0580 | G-2026-G4854-0015 | A | 
+| 30 | Remanth Thanneeru | 227Z1A05H4 | G-2026-G4854-0021 | A | 
+| 31 | Kalyankar Vijaya Laxmi | 227Z1A1227 | G-2026-G4854-0033 | A+ | 
+| 32 | Rajeshwari Chilakala | 227Z1A1214 | G-2026-G4854-0034 | A+ | 
+| 33 | P Prabhas | 227Z1A1242 | G-2026-G4854-0027 | A+ | 
+| 34 | Anil Kumar Derangula | 227Z1A1217 | G-2026-G4854-0006 | A+ | 
+Course on Cyber Security - IBM Skills Build in Advanced IT Skills Program
+| S.No | Name of the Student | Hall Ticket No. | Certificate Number | Grade Secured | 
+| 1 | Afsana Shaik | 227Z1A05G2 | G-2026-G4855-0001 | A+ | 
+| 2 | Sura Sreeduth | 227Z1A05G8 | G-2026-G4855-0002 | A+ | 
+| 3 | Chanakya Nampelly | 227Z1A05B9 | G-2026-G4855-0006 | A+ | 
+| 4 | Rampally Vaishnavi | 227Z1A05F2 | G-2026-G4855-0008 | A+ | 
+| 5 | Shashank Reddy Suram | 227Z1A05G9 | G-2026-G4855-0014 | A+ | 
+| 6 | Ajay Mandava | 227Z1A0599 | G-2026-G4855-0016 | A+ | 
+| 7 | Komuravelly Pradeep Reddy | 227Z1A0583 | G-2026-G4855-0018 | A+ | 
+| 8 | Pranishma Sandanagiri | 227Z1A05E3 | G-2026-G4855-0003 | A | 
+| 9 | Akshaya Sadula | 227Z1A05F7 | G-2026-G4855-0007 | A | 
+| 10 | Rohith Mandula | 227Z1A05A0 | G-2026-G4855-0015 | A | 
+| 11 | Pujitha Belli | 227Z1A1208 | G-2026-G4855-0004 | A | 
+| 12 | Greeshma Padidala | 227Z1A1243 | G-2026-G4855-0009 | A | 
+| 13 | Shubham Ijalkar | 237Z5A1203 | G-2026-G4855-0010 | A | 
+| 14 | Maheswari Battu | 227Z1A1207 | G-2026-G4855-0011 | A | 
+| 15 | Shaganti Datta Sai | 227Z1A1253 | G-2026-G4855-0012 | A | 
+| 16 | Sai Vignesh Vemula | 227Z5A01204 | G-2026-G4855-0017 | A | 
+Hackathon
+| S.No | Roll Number | Name of the Student | Year | Name of the Event | Name of Host Institution | Organized By | Prize details | 
+| 1 | 227Z1A0598 | Manasvi Agrawal | III | Hackathon (Hack- Arena) | Guru Nanak Institutions, Hyderabad | IEEE Student Branch | 2nd prize | 
+| 2 | 227Z1A0552 | G.Shiva Pranav Sai | III | Hackathon (next in tech) | BVRIT, Narsapur | GradRight in association with Lehigh University, USA | 3rd prize | 
+| 3 | 227Z1A0508 | A.Jaideep | III | Hackathon (next in tech) | BVRIT, Narsapur | GradRight in association with Lehigh University, USA | 3rd prize | 
+| 4 | 227Z1A0501 | A.Avinash | III | Hackathon (next in tech) | BVRIT, Narsapur | GradRight in association with Lehigh University, USA | 3rd prize | 
+| 5 | 227Z1A0517 | B.Ganesh Goud | III | Hackathon (next in tech) | BVRIT, Narsapur | GradRight in association with Lehigh University, USA | 3rd prize | 
+| 6 | 227Z1A0514 | B.Bhanu Prasad | III | Hackathon (next in tech) | BVRIT, Narsapur | GradRight in association with Lehigh University, USA | 3rd prize | 
+CONFERENCES
+| S.No | Roll Number | Name of the Student | Title | Name of the Conference | ISBN/ISSN | Date | 
+|---|---|---|---|---|---|---|
+| 1 | 207Z1A0521 207Z1A0560 207Z1A0505 | B.Sai Nithin E.Raghurama Chary A.Bharath | Dark Surfer-A Dark Pattern Analyzer & Classifier | International Conference on Contemporary Pervasive Computational Intelligence (ICCPCI-2024) | 20257401018 | 12/20/2024 | 
+| 2 | 217Z1A05I1 227Z5A0508 217Z1A05J1 | T.Tanu Sree G.Sai Chaitanya Ruth Elizabeth | Intelligent Transportation System Using Multi Stream Feature | International Conference on Contemporary Pervasive Computational Intelligence (ICCPCI-2024) | 20257403004 | 12/20/2024 | 
+| 3 | 217Z1A0518 217Z1A0553 | B.Sibmah Hadassah D.Lokesh | An NLP-Based, AI-Powered Intelligent Chatbot for Streamlining | International Conference on Contemporary Pervasive Computational Intelligence (ICCPCI-2024) | 20257401017 | 12/20/2024 | 
+NPTEL CERTIFICATIONS ( ELITE + GOLD, ELITE + SILVER, & ELITE)
+| S.No | Roll Number | Name of the Student | Year | Name Of The NPTEL Course | Date | 
+| 1 | 217Z1A0510 | Anisetty Akash | IV | Foundation of Cloud IoT Edge ML | Jan-Apr 2025 | 
+| 2 | 207Z1A05F1 | Shaik Ayra Sahaf | IV | Foundation of Cloud IoT Edge ML | Jan-Apr 2025 | 
+| 3 | 217Z1A0501 | Abbunapuram Ajay | IV | Cloud Computing | Jan-Apr 2025 | 
+| 4 | 217Z1A0561 | Esarapu Bhuvan Goud | IV | Foundation of Cloud IoT Edge ML | Jan-Apr 2025 | 
+| 5 | 217Z1A05E5 | Pathlavath Ganesh | IV | Foundation of Cloud IoT Edge ML | Jan-Apr 2025 | 
+| 6 | 217Z1A05I9 | vutukurusaihanuman | IV | Foundation of Cloud IoT Edge ML | Jan-Apr 2025 | 
+| 7 | 217Z1A05F4 | Pulleddula Dhanush Kumar | IV | Foundation of Cloud IoT Edge ML | Jan-Apr 2025 | 
+| 8 | 227Z5A0518 | Sunchu Likitha | IV | Foundation of Cloud IoT Edge ML | Jan-Apr 2025 | 
+| 9 | 227Z5A0506 | Guguloth Kowshik | IV | Human Computer Interaction (In English) | Jan-Apr 2025 | 
+| 10 | 217Z1A0533 | bonakurthi kavya | IV | Programming In Java | Jan-Apr 2025 | 
+| 11 | 217Z1A0506 | sahithya akurathi | IV | Programming In Java | Jan-Apr 2025 | 
+| 12 | 217Z1A0566 | Gajbinkar Srinivas | IV | Cloud Computing | Jul -Oct 2024 | 
+| 13 | 217Z1A0584 | sindhuja jalapally | IV | Data Mining | Jan-Mar 2025 | 
+| 14 | 217Z1A0512 | Vijay Kumar Arukkali | IV | Data Mining | Jan-Mar 2025 | 
+| 15 | 217Z1A05B0 | Mallikarjun Makutum | IV | Data Mining | Jan-Mar 2025 | 
+| 16 | 217Z1A0591 | Karthik Kannekanti | IV | Programming, Data Structures And Algorithms Using Python | Jan-Mar 2025 | 
+| 17 | 217Z1A05I0 | Thummoji Shiva Prasad | IV | Python for Data Science | Jan-Feb 2025 | 
+| 18 | 217Z1A0518 | Sibmah Hadassah Bandela | IV | Data Science for Engineers | Jan-Mar 2025 | 
+| 19 | 217Z1A05H9 | Thudumu Mythri | IV | Python for Data Science | Jan-Feb 2025 | 
+| 20 | 217Z1A05B3 | Sahithi Marella | IV | Python for Data Science | Jan-Feb 2025 | 
+| 21 | 217Z1A05I1 | Tulasi Thanusree | IV | Python for Data Science | Jan-Feb 2025 | 
+| 22 | 217Z1A05I2 | Vaddepalli Vijay Kumar Reddy | IV | Python for Data Science | Jan-Feb 2025 | 
+| 23 | 217Z1A05G5 | Sherla Abhinav | IV | Python for Data Science | Jan-Feb 2025 | 
+| 24 | 217Z1A05E8 | Sravan Kumar | IV | Python for Data Science | Jan-Feb 2025 | 
+| 25 | 217Z1A05A7 | Lalitha Saarasa Ginakunta | IV | Python for Data Science | Jan-Feb 2025 | 
+| 26 | 217Z1A05F7 | Ragula Shashank | IV | Python for Data Science | Jan-Feb 2025 | 
+| 27 | 217Z1A05F6 | Pusapati Sri Lakshmi | IV | Systems and Usable Security | Jan-Mar 2025 | 
+| 28 | 217Z1A05E9 | Penugonda Vishnu Priya | IV | Systems and Usable Security | Jan-Mar 2025 | 
+| 29 | 227Z5A0504 | Gokinapell Durga Vamshi | IV | Python for Data Science | Jan-Feb 2025 | 
+| 30 | 227Z1A0559 | Guguloth saiteja | III | Cloud Computing | Jan-Apr 2025 | 
+| 31 | 227Z1A0508 | Jaideep Amrabad | III | Cloud Computing | Jan-Apr 2025 | 
+| 32 | 227Z1A0593 | LingampallySwathi | III | Data Analytics with Python | Jan-Apr 2025 | 
+| 33 | 227Z1A05F5 | Reddy Dhikshitha | III | Programming In Java | Jan-Apr 2025 | 
+| 34 | 227Z1A0520 | Bandlapally Deepthi | III | Python for Data Science | Jan-Feb 2025 | 
+| 35 | 227Z1A0533 | Chennamaneni Shilpa | III | Python for Data Science | Jan-Feb 2025 | 
+| 36 | 227Z1A0522 | Pranavi Bathi | III | Python for Data Science | Jan-Feb 2025 | 
+| 37 | 227Z1A1213 | Cherapelli Arunchand | III | Python for Data Science | Jan-Feb 2025 | 
+| 38 | 237Z1A0571 | Kalakuntla Manish Kumar | II | Fundamentals of Object Oriented Programming | Jan-Apr 2025 | 
+| 39 | 237Z1A0584 | Konatham Gnaneshwar Reddy | II | Fundamentals of Object Oriented Programming | Jan-Apr 2025 | 
+| 40 | 237Z1A05C7 | Padala Sai Shashank | II | Introduction To Internet Of Things | Jan-Apr 2025 | 
+| 41 | 237Z1A05A7 | Mattepu Renuka Lakshmi | II | Problem Solving Through Programming In C | Jan-Apr 2025 | 
+| 42 | 237Z1A0575 | Kasabu Nikhil Goud | II | Problem Solving Through Programming In C | Jan-Apr 2025 | 
+| 43 | 237Z1A0575 | Kasabu Nikhil Goud | II | Programming In Java | Jan-Apr 2025 | 
+| 44 | 237Z1A0539 | Dasari Kavyasree | II | Programming In Java | Jan-Apr 2025 | 
+| 45 | 237Z1A0522 | Birru usha | II | Programming In Java | Jan-Apr 2025 | 
+| 46 | 237Z1A0543 | Dondeti Vasishta | II | Programming In Java | Jan-Apr 2025 | 
+| 47 | 237Z1A0509 | Arasani Namratha | II | Programming In Java | Jan-Apr 2025 | 
+| 48 | 237Z1A0509 | Arasani Namratha | II | Programming in Modern C++ | Jan-Apr 2025 | 
+| 49 | 237Z1A0584 | Konatham Gnaneshwar Reddy | II | Data Base Management System | Jan-Mar 2025 | 
+| 50 | 237Z1A0509 | Arasani Namratha | II | Data Base Management System | Jan-Mar 2025 | 
+| 51 | 237Z1A05F6 | Seelam Pardhu Keshwar | II | Python for Data Science | Jan-Feb 2025 | 
+| 52 | 237Z1A0546 | Duggepogu Rohini | II | Python for Data Science | Jan-Feb 2025 | 
+| 53 | 237Z1A05E1 | Ramavath Manoj | II | Python for Data Science | Jan-Feb 2025 | 
+| 54 | 217Z1A1233 | Mikkilineni Lahari | IV | Programming In Java | Jan-Apr 2025 | 
+| 55 | 217Z1A1222 | Kanaparthi Ruchitha | IV | Programming In Java | Jan-Apr 2025 | 
+| 56 | 217Z1A1253 | sangireddyarpana | IV | Programming In Java | Jan-Apr 2025 | 
+| 57 | 227Z5A1202 | Chandragiri srinivas | IV | Programming In Java | Jan-Apr 2025 | 
+| 58 | 227Z5A1206 | Seetha Navaneetha | IV | Programming In Java | Jan-Apr 2025 | 
+| 59 | 217Z1A1245 | Raavi Sadvik | IV | Programming In Java | Jan-Apr 2025 | 
+| 60 | 227Z1A1215 | Chinkoti Bhagyasree | III | Introduction To Internet Of Things | Jan-Apr 2025 | 
+| 61 | 217Z1A6601 | Abhishek Mohan Kolakaluri | IV | Cryptography and Network Security | Jan-Apr 2025 | 
+| 62 | 217Z1A6640 | Lingala Kapil Goud | IV | The Joy of Computing using Python | Jul -Oct 2024 | 
+| 63 | 217Z1A6648 | Nandikonda Akshitha | IV | The Joy of Computing using Python | Jul -Oct 2024 | 
+| 64 | 227Z1A6672 | Kuruventi Santosh | III | Programming, Data Structures And Algorithms Using Python | Jan-Mar 2025 | 
+| 65 | 227Z1A6638 | Guda Varun Sri Harsha | III | Programming, Data Structures And Algorithms Using Python | Jan-Mar 2025 | 
+| 66 | 227Z1A6654 | Kaluva Srawanthi | III | Foundation of Cloud IoT Edge ML | Jan-Apr 2025 | 
+| 67 | 227Z1A66B5 | Shaik Irfan Baba | III | Machine Learning Using Python Programming | Jan-Apr 2025 | 
+| 68 | 227Z1A66A3 | Peddapatlolla Sruthi | III | Programming In Java | Jan-Apr 2025 | 
+| 69 | 227Z1A6689 | Nandikanti Karthik Kumar | III | Programming In Java | Jan-Apr 2025 | 
+| 70 | 227Z1A6670 | Sushma kummari | III | The Joy of Computing using Python | Jan-Apr 2025 | 
+| 71 | 227Z1A6649 | J vaishnavi | III | Data Analytics with Python | Jan-Apr 2025 | 
+| 72 | 227Z1A6677 | Vijayreddy Maram | III | Data Analytics with Python | Jan-Apr 2025 | 
+| 73 | 227Z1A6627 | Firdous | III | Data Analytics with Python | Jan-Apr 2025 | 
+| 74 | 227Z1A6646 | Jeela Raju | III | Foundation of Cloud IoT Edge ML | Jan-Apr 2025 | 
+| 75 | 227Z1A6615 | Cheguri Adhvaith Goud | III | Introduction To Internet Of Things | Jan-Apr 2025 | 
+| 76 | 237Z1A6691 | Musku Meghana Reddy | II | Programming In Java | Jan-Apr 2025 | 
+| 77 | 237Z1A6640 | Guda Visnhu Vardhan Reddy | II | Foundation of Cloud IoT Edge ML | Jan-Apr 2025 | 
+| 78 | 247Z5A6601 | B Charan | II | Programming In Java | Jan-Apr 2025 | 
+| 79 | 237Z1A66B7 | Thallapureddy Sindhu | II | Programming In Java | Jan-Apr 2025 | 
+| 80 | 237Z1A6689 | Mkolu Pranathi | II | Programming In Java | Jan-Apr 2025 | 
+| 81 | 237Z1A6679 | Mamindla Poojitha | II | Programming In Java | Jan-Apr 2025 | 
+| 82 | 237Z1A6652 | Kandukuri Rakshitha | II | Programming In Java | Jan-Apr 2025 | 
+| 83 | 237Z1A6671 | Machaboina Ashritha | II | Programming In Java | Jan-Apr 2025 | 
+| 84 | 217Z1A6752 | Rakshitha Sanda | IV | Cloud Computing | Jan-Apr 2025 | 
+| 85 | 217Z1A6741 | Mohammed Sammad | IV | Cloud Computing | Jan-Apr 2025 | 
+| 86 | 217Z1A6741 | MOHAMMED SAMMAD | IV | Cloud Computing | Jan-Apr 2025 | 
+| 87 | 217Z1A6759 | UPPU UDAY KIRAN | IV | Cloud Computing | Jan-Apr 2025 | 
+| 88 | 217Z1A6763 | Geeth Sai | IV | Programming, Data Structures and Algorithms using Python | Jul -Sep 2024 | 
+| 89 | 217Z1A6714 | Praveen Chigurla | IV | Practical Cyber Security for Cyber Security Practitioners | Jul -Oct 2024 | 
+| 90 | 217Z1A6763 | Geeth Sai | IV | Cloud Computing and Distributed Systems | Jan-Mar 2025 | 
+| 91 | 217Z1A6748 | Repakula Harish | IV | Cloud Computing and Distributed Systems | Jan-Mar 2025 | 
+| 92 | 227Z5A6703 | Kandlapally Shiva Teja | IV | Cloud Computing and Distributed Systems | Jan-Mar 2025 | 
+| 93 | 227Z5A6701 | Vishal | IV | Cloud Computing and Distributed Systems | Jan-Mar 2025 | 
+| 94 | 227Z1A6761 | Veeragoni Harshitha | III | Data Base Management System | Jan-Mar 2025 | 
+| 95 | 237Z1A6701 | Abhishek Kumar | II | Programming In Java | Jan-Apr 2025 | 
+| 96 | 237Z1A6767 | Maram Rohith Reddy | II | Programming In Java | Jan-Apr 2025 | 
+| 97 | 237Z1A6772 | Mohammed Siraj | II | Programming In Java | Jan-Apr 2025 | 
+| 98 | 237Z1A6774 | Kavitha | II | Programming In Java | Jan-Apr 2025 | 
+| 99 | 237Z1A6769 | Miriyanam kruthika | II | Programming In Java | Jan-Apr 2025 | 
+| 100 | 237Z1A6771 | Mohammad azhar | II | Programming In Java | Jan-Apr 2025 | 
+| 101 | 237Z1A67C1 | Vuduthala Vyshnavi Goud | II | Programming In Java | Jan-Apr 2025 | 
+| 102 | 237Z1A6763 | Langari Satwika | II | Programming In Java | Jan-Apr 2025 | 
+| 103 | 237Z1A6758 | Kalvala Preethi Reddy | II | Programming In Java | Jan-Apr 2025 | 
+| 104 | 237Z1A6787 | Pendyala Sindhuja | II | Programming In Java | Jan-Apr 2025 | 
+| 105 | 237Z1A6793 | Ragannagari deepika reddy | II | Programming In Java | Jan-Apr 2025 | 
+| 106 | 237Z1A6747 | Tharuni Gunde | II | Python for Data Science | Jan-Feb 2025 | 
+AWS Certified Cloud Practitioner (CLF-C01)
+| S.No | Name of the Student | Hall Ticket No | Certificate No | Grade Secured | 
+|---|---|---|---|---|
+| 1 | Shashank Ragula | 217Z1A05F7 | G-2024-G3798-0044 | A+ | 
+| 2 | Abhiram Reddy Enukonda | 217Z1A0559 | G-2024-G3798-0002 | A+ | 
+| 3 | Uday Kiran Uppu | 217Z1A6759 | G-2024-G3798-0059 | A+ | 
+| 4 | Manisha Ediga | 217Z1A6619 | G-2024-G3798-0020 | A+ | 
+| 5 | Pallavi Chiluveri | 217Z1A6613 | G-2024-G3798-0026 | A+ | 
+| 6 | Kapil Goud Lingala | 217Z1A6640 | G-2024-G3798-0015 | A+ | 
+| 7 | Ankith CH | 217Z1A1205 | G-2024-G3798-0007 | A+ | 
+| 8 | Dinesh Reddy K | 217Z1A1223 | G-2024-G3798-0010 | A+ | 
+| 9 | Siraj | 217Z1A1254 | G-2024-G3798-0048 | A+ | 
+| 10 | Omkara Krishna D | 217Z1A6615 | G-2024-G3798-0025 | A+ | 
+| 11 | Shajith Revanth Madharaju | 217Z1A05A9 | G-2024-G3798-0043 | A | 
+| 12 | Thanvanth Sai P | 217Z1A05E3 | G-2024-G3798-0057 | A | 
+| 13 | Mallikarjun | 217Z1A05B0 | G-2024-G3798-0070 | A | 
+| 14 | Shiva Kumar K | 227Z5A1204 | G-2024-G3798-0046 | A | 
+| 15 | S Raavi | 217Z1A1245 | G-2024-G3798-0035 | A | 
+| 16 | Sai Chandra P | 217Z1A1244 | G-2024-G3798-0040 | A | 
+| 17 | Anish R | 217Z1A1247 | G-2024-G3798-0007 | A | 
+| 18 | Yashwanth Reddy V | 217Z1A1262 | G-2024-G3798-0064 | A | 
+| 19 | Sujith Goud P | 217Z1A1239 | G-2024-G3798-0055 | A | 
+| 20 | Sravan Kumar T | 217Z1A1260 | G-2024-G3798-0049 | A | 
+| 21 | Akash Anisetty | 217Z1A0510 | G-2024-G3798-0005 | A | 
+| 22 | Sai Nithin Bangari | 217Z1A0521 | G-2024-G3798-0037 | A | 
+| 23 | Basheer Mohammad | 217Z1A05A8 | : G-2024-G3798-0009 | A | 
+| 24 | Satish Deagavath | 217Z1A0551 | G-2024-G3798-0042 | A | 
+| 25 | Nagendra Doma | 217Z1A0554 | G-2024-G3798-0022 | A | 
+| 26 | Manikanth Banka | 217Z1A0522 | G-2024-G3798-0019 | A | 
+| 27 | Revanth Bolla | 217Z1A0532 | G-2024-G3798-0030 | A | 
+| 28 | Vijay Kumar Arukali | 217Z1A0512 | G-2024-G3798-0061 | A | 
+| 29 | Manohar Bale | 217Z1A0516 | G-2024-G3798-0021 | A | 
+| 30 | Sravankumar Pentamshetty | 217Z1A05E8 | G-2024-G3798-0051 | A | 
+| 31 | Shivaprasad Thummoji | 217Z1A05I0 | G-2024-G3798-0047 | A | 
+| 32 | Sai Hanuman Vutukuru | 217Z1A05I9 | G-2024-G3798-0036 | A | 
+| 33 | Ramakrishna Kummari | 227Z5A6604 | G-2024-G3798-0029 | A | 
+| 34 | Nikhil Dadige | 207Z1A6716 | G-2024-G3798-0023 | A | 
+| 35 | Shiva Kumar Goud Palusa | 227Z5A6606 | G-2024-G3798-0045 | A | 
+| 36 | Venkata Naga Teja Thota | 217Z1A6757 | G-2024-G3798-0060 | A | 
+| 37 | Praveen Chigurla | 217Z1A6714 | : G-2024-G3798-002 | A | 
+| 38 | Geeth Sai Vulise | 217Z1A6763 | G-2024-G3798-0012 | A | 
+| 39 | Rohith Thumma | 217Z1A6758 | G-2024-G3798-0034 | A | 
+| 40 | Adithya Singh | 217Z1A6702 | G-2024-G3798-0003 | A | 
+| 41 | Sreshta Soma | 217Z1A6754 | G-2024-G3798-0052 | A | 
+| 42 | Sai Varun Somi Setty | 217Z1A6755 | G-2024-G3798-0039 | A | 
+| 43 | Vishnuvardhan Andhe | 217Z1A6706 | G-2024-G3798-0063 | A | 
+| 44 | Sravani Amma | 217Z1A6705 | G-2024-G3798-0050 | A | 
+| 45 | Keerthi Kotha | 217Z1A6734 | G-2024-G3798-0016 | A | 
+| 46 | Yeshwanth Goti | 217Z1A6721 | G-2024-G3798-0065 | A | 
+| 47 | Abhishek Mohan Kolakaluri | 217Z1A6601 | G-2024-G3798-0001 | A | 
+| 48 | Rishi Kiran Karnatakam | 217Z1A6632 | G-2024-G3798-0031 | A | 
+| 49 | Sai Tarun S V | 217Z1A6658 | G-2024-G3798-0038 | A | 
+| 50 | Rohith Kumar Atukuri | 217Z1A6606 | G-2024-G3798-0033 | A | 
+| 51 | Nitin Prudhvi K M S | 217Z1A6644 | G-2024-G3798-0024 | A | 
+| 52 | Syed Zaheeruddin | 217Z1A6660 | G-2024-G3798-0056 | A | 
+| 53 | Vinay Kura | 217Z1A6638 | G-2024-G3798-0062 | A | 
+| 54 | Srikar Chintala | 217Z1A6614 | G-2024-G3798-0053 | A | 
+| 55 | Kalyan Konga | 217Z1A6637 | G-2024-G3798-0014 | A | 
+| 56 | Akshith Gundu | 217Z1A6626 | G-2024-G3798-0006 | A | 
+| 57 | Rishikesh Dayawar | 217Z1A6616 | G-2024-G3798-0032 | A | 
+Course on Artificial Intelligence IBM SkillsBuild in Advanced IT Skills Program
+| S.No | Name of the Student | Hall Ticket No | Certificate No | Grade Secured | 
+|---|---|---|---|---|
+| 1 | Sai Rithika Gilkapally | 217Z1A1215 | G-2025-G4501-0001 | A+ | 
+| 2 | Tharun Rajireddy | 217Z1A6653 | G-2025-G4501-0003 | A+ | 
+| 3 | Nikitha Kommula | 217Z1A6629 | G-2025-G4501-0004 | A+ | 
+| 4 | Swetha Solipuram | 217Z1A6659 | G-2025-G4501-0005 | A+ | 
+| 5 | Sriram Siddartha Karra | 217Z1A6729 | G-2025-G4501-0006 | A+ | 
+| 6 | Niteesh Kumar Mamilla | 227Z5A0512 | G-2025-G4501-0007 | A+ | 
+| 7 | Karthik Kannekanti | 217Z1A0591 | G-2025-G4501-0008 | A+ | 
+| 8 | Minish P | 217Z1A05D9 | G-2025-G4501-0009 | A+ | 
+| 9 | Sayamolla Pavan Kumar | 217Z1A05G2 | G-2025-G4501-0010 | A+ | 
+| 10 | Saisheshu Revanwar | 217Z1A6749 | G-2025-G4501-0012 | A+ | 
+| 11 | Sai Poojitha Jerripothula | 217Z1A0585 | G-2025-G4501-0014 | A+ | 
+| 12 | Shaik Nazma | 217Z1A05G4 | G-2025-G4501-0015 | A+ | 
+| 13 | Akshith Reddy Chintalpally | 217Z1A1209 | G-2025-G4501-0016 | A+ | 
+| 14 | Ram Harshith Mummadi | 217Z1A05C6 | G-2025-G4501-0017 | A+ | 
+| 15 | Pavan Kumar Radandi | 227Z5A6607 | G-2025-G4501-0018 | A+ | 
+| 16 | Thanusree Tulasi | 217Z1A05I1 | G-2025-G4501-0023 | A+ | 
+| 17 | S P Chakravarthi Bhimanadham | 217Z1A6610 | G-2025-G4501-0026 | A+ | 
+| 18 | Narasimha Raju Golanukonda | 217Z1A0574 | G-2025-G4501-0027 | A+ | 
+| 19 | Vishnuteja Mekala | 217Z1A05B9 | G-2025-G4501-0032 | A+ | 
+| 20 | Likitha Sunchu | 227Z5A0518 | G-2025-G4501-0033 | A+ | 
+| 21 | Gandham Roshini Gandham | 217Z1A0569 | G-2025-G4501-0034 | A+ | 
+| 22 | Navaneetha Seetha | 227Z5A1206 | G-2025-G4501-0035 | A+ | 
+| 23 | Ahmed Mohammed | 217Z1A05C3 | G-2025-G4501-0036 | A+ | 
+| 24 | Ruchitha Kanaparthi | 217Z1A1222 | G-2025-G4501-0037 | A+ | 
+| 25 | Vishnu Priya Penugonda | 217Z1A05E9 | G-2025-G4501-0038 | A+ | 
+| 26 | Pravalika Sama | 217Z1A6657 | G-2025-G4501-0039 | A+ | 
+| 27 | Aishwariya Choudhary | 217Z1A0503 | G-2025-G4501-0040 | A+ | 
+| 28 | Swathi Gunnala | 217Z1A0580 | G-2025-G4501-0042 | A+ | 
+| 29 | Sindhuja Jalapally | 217Z1A0584 | G-2025-G4501-0043 | A+ | 
+| 30 | Kshuthija Haibate | 217Z1A0581 | G-2025-G4501-0044 | A+ | 
+| 31 | Ramprasad Mukkera | 217Z1A6742 | G-2025-G4501-0045 | A+ | 
+| 32 | Tharun Mamidala | 217Z1A1231 | G-2025-G4501-0047 | A+ | 
+| 33 | Rishika Kondle | 217Z1A6636 | G-2025-G4501-0049 | A+ | 
+| 34 | Hemanth Sai Motupalli | 217Z1A1234 | G-2025-G4501-0052 | A+ | 
+| 35 | Pathlavath Ganesh | 217Z1A05E1 | G-2025-G4501-0053 | A+ | 
+| 36 | Pramod Herald Katti | 217Z1A0595 | G-2025-G4501-0054 | A+ | 
+| 37 | Navneeth Geeturi | 217Z1A6622 | G-2025-G4501-0057 | A+ | 
+| 38 | Shiva Prasad Ganga | 217Z1A0571 | G-2025-G4501-0058 | A+ | 
+Course on Cyber Security- IBM SkillsBuild in Advanced IT Skills Program
+| S.No | Name of the Student | Hall Ticket No | Certificate No | Grade Secured | 
+|---|---|---|---|---|
+| 1 | Latha Bethelli | 217Z1A0528 | G-2025-G4506-0001 | A+ | 
+| 2 | Sriveena Pakala | 217Z1A05D6 | G-2025-G4506-0002 | A+ | 
+| 3 | Suryateja Chirala | 217Z1A0542 | G-2025-G4506-0003 | A+ | 
+| 4 | Nikhitha Surasani | 217Z1A1256 | G-2025-G4506-0006 | A+ | 
+| 5 | Papagari Deepika | 217Z1A05E1 | G-2025-G4506-0008 | A+ | 
+| 6 | Darshana Vijay | 217Z1A0545 | G-2025-G4506-0010 | A+ | 
+| 7 | Nandini Devarakonda | 217Z1A0552 | G-2025-G4506-0011 | A+ | 
+| 8 | Akhilesh Elukapelli | 217Z1A0558 | G-2025-G4506-0019 | A+ | 
+| 9 | Jahnavi Gadamsetty | 217Z1A0563 | G-2025-G4506-0020 | A+ | 
+| 10 | Shanthi Sree Pendyala | 217Z1A1241 | G-2025-G4506-0022 | A+ | 
+| 11 | Sathvika Karamsetty | 217Z1A0593 | G-2025-G4506-0026 | A+ | 
+| 12 | Vijay Kumar Reddy Vaddepalli | 217Z1A05I2 | G-2025-G4506-0034 | A+ | 
+| 13 | Swethagoud Akkala | 217Z1A0504 | G-2025-G4506-0057 | A+ | 
+INTERNSHIPS
+| SNo | NAME OF THE STUDENT | Roll No. | YEAR | TITLE OF INTERNSHIP | NAME OF THE ORGANIZATION | Timeline | 
+| 1 | Addanki Avinash | 227Z1A0501 | III | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jan-Mar 2025 | 
+| 2 | Marella Sahithi | 217Z1A05B3 | IV | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 3 | Bellari Venkatesh | 227Z1A0516 | III | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 4 | Guguloth Sai Teja | 227Z1A0559 | III | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 5 | Padidala Greeshma | 227Z1A1243 | III | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 6 | Bolla Revanth | 217Z1A0532 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 7 | Shaik Nazma | 217Z1A05G4 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 8 | Pajjuri Charan Teja Reddy | 217Z1A05D5 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 9 | Thanda Priya Bhandavi | 217Z1A05H5 | IV | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 10 | Pateri Nikhil | 227Z1A05D5 | III | PYTHON FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 11 | Laxmidhar Penta | 227Z1A1248 | III | PYTHON FULLSTACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 12 | Ginakunta Lalitha Saarasa | 217Z1A05A7 | IV | PYTHON FULLSTACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 13 | Seetha Navaneetha | 227Z5A1206 | III | PYTHON FULLSTACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 14 | Surasani Nikhitha | 217Z1A1256 | IV | WEB FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 15 | Ramgiri Racharayudu | 227Z1A1250 | III | WEB FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 16 | Somaram Arthi | 227Z1A1257 | II | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2024 | 
+| 17 | POKALA UMASRI | 227Z1A05E0 | II | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2024 | 
+| 18 | Enukonda Abhiram Reddy | 217Z1A0559 | III | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2024 | 
+| 19 | Jakkali Vamshi | 227Z1A1224 | II | ANDROID DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2024 | 
+| 20 | Bijapurkar Ganesh | 227Z1A1209 | II | CYBER SECURITY VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2024 | 
+| 21 | Somaram Athi Reddy | 227Z1A1257 | III | ANDROID DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2024 | 
+| 22 | Pranav Ankem Goud | 227Z1A0509 | III | ANDROID DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2024 | 
+| 23 | BANDLAPALLY DEEPTHI | 227Z1A0520 | III | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2024 | 
+| 24 | Bairu Ganesh | 227Z1A0517 | III | ANDROID DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Jul-Sep 2024 | 
+| 25 | Dasari Kavya Sree | 237Z1A0539 | II | DATA ANALYSTICS VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 26 | Amrabad Jaideep | 227Z1A0508 | III | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 27 | Banavath Sai Kumar | 227Z1A0518 | III | WEB FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 28 | Bandari Bhanu Prasad | 227Z1A0514 | III | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 29 | Vivek Chandra | 237Z1A0537 | II | ETHICAL HACKING | EDUSKILLS | Apr-Jun 2025 | 
+| 30 | Bandlapally Deepthi | 227Z1A0520 | III | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 31 | GAJJALA KEERTANA | 237Z1A0550 | II | JAVA FULL STACK DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 32 | Chada Sai Manish | 227Z1A0528 | II | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 33 | Bairu Ganesh | 227Z1A0517 | III | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | Apr-Jun 2025 | 
+| 34 | DANDUGULA AKSHAYA | 237Z1A0536 | II | ETHICAL HACKING | EDUSKILLS | Apr-Jun 2025 | 
+Certification on Data Analytics(MS-DA002)-Tech4All
+| S.No | Name of the Student | Hall Ticket No | Certificate No | Grade Secured | Photo | 
+|---|---|---|---|---|---|
+| 1 | Sonia Mitta | 207Z1A05A6 | G-2023-G3388-0045 | A | |
+| 2 | M. Tejashwini | 207Z1A05B1 | G-2023-G3388-0050 | A | |
+| 3 | A. Arshitha | 207Z1A0504 | G-2023-G3388-0005 | A | |
+| 4 | G.Nishitha Krishna | 207Z1A0550 | G-2023-G3388-0024 | A | |
+| 5 | K.Siri | 207Z1A0582 | G-2023-G3388-0041 | A | |
+| 6 | A.Revathi | 207Z1A0507 | G-2023-G3388-0032 | A | |
+| 7 | K.Sadana | 207Z1A0577 | G-2023-G3388-0033 | A | |
+| 8 | N.Varshitha | 207Z1A05C0 | G-2023-G3388-0052 | A | |
+| 9 | R.Niharika | 207Z1A05D7 | G-2023-G3388-0022 | A | |
+| 10 | K.Yashaswini | 207Z1A0568 | G-2023-G3388-0055 | A | |
+| 11 | A.Chaithanya | 207Z1A0506 | G-2023-G3388-0009 | A | |
+| 12 | G.Reethika Reddy | 207Z1A0553 | G-2023-G3388-0031 | A | |
+| 13 | K.Devi Sankruthya | 207Z1A0571 | G-2023-G3388-0012 | A | |
+| 14 | M.Rakshitha | 207Z1A05A8 | G-2023-G3388-0028 | A | |
+| 15 | B.Shruthi | 207Z1A1203 | G-2023-G3389-0045 | A | |
+| 16 | S.Jyothir mani | 207Z1A05G1 | G-2023-G3389-0017 | A | |
+| 17 | T.Shiva Keerthi | 207Z1A05G6 | G-2023-G3389-0043 | A | |
+| 18 | U.Peerthi | 207Z1A05H2 | G-2023-G3389-0034 | A | |
+| 19 | G.Venkata Sai Sarayu | 207Z1A1253 | G-2023-G3389-0052 | A | 
+Publications-Journals
+| S.No | Roll Number | Name of the Student | Title | Name of the Journal | ISSN | Date | 
+| 1 | 207Z1A0528 207Z1A0559 207Z1A0513 | Ch.Lavanya Hari Rai B.Sandilya | Real-Time Ambulance Detection: Lightweight TensorFlow Model for Traffic Management Systems | JTSEIT | 1009-6744 | Volume12, Issue 5, 2024 | 
+| 2 | 207Z1A01208 207Z1A01237 207Z1A01249 | Manikanta R.sidharth Reddy Mohan Krishna | Missing Person Detection System Using IOT | JTSEIT | 1009-6744 | Volume12, Issue 5, 2024 | 
+| 3 | 207Z1A05F3 217Z5A0501 217Z5A0507 | S.Anusha A.Ramya ch.Joshnaa | BLOCKCHAIN BASED VERIFICATION OF EDUCATIONAL AND PROFESSIONAL CERTIFICATES | JTSEIT | 1009-6744 | Volume12, Issue 5, 2024 | 
+| 4 | 207Z1A05D5 207Z1A05E1 | P.Shivani R.Veekshika | PREDICTING CYBERBULLYING ON SOCIAL MEDIA USING MACHINE LEARNING | JTSEIT | 1009-6744 | Volume12, Issue 5, 2024 | 
+| 5 | 207Z1A0543 207Z1A0553 207Z1A0520 | G.Chandana Sudha G.Reethika B.Harika | An IoT Based Smart Monitoring and Watering System | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 6 | 207Z1A0527 207Z1A0515 207Z1A0561 | C. Shravan Kumar B. Shashivardhan J. Sai Teja | Ai Yoga Trainer | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 7 | 207Z1A05G9 207Z1A05H5 207Z1A05E3 | T.Kavitha Y.V.S.Teajaswini S.Madhu | Levaraging Phising Attacks to Tackle Online Threats | ODJ | 0889-6402 | Volume 12, Issue 5, 2024 | 
+| 8 | 207Z1A0517 207Z1A0530 207Z1A0512 | B.Nitya Kalyani D.Amulya B.Sai Kiran | Breast Cancer Prediction And Analysis Using Machine Learning | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 9 | 207Z1A0550 207Z1A0504 207Z1A0538 | G.Nishitha Krishna A.Arshitha S.Divya | Smart Helmet And Intelligent Bike System For Accident Prevention And Response | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 10 | 207Z1A05D8 207Z1A05D4 207Z1A05E6 | R. Harika P. Sai Siddhartha S. Rohit | Mobile based deep Inventory Management System | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 11 | 207Z1A0520 207Z1A0534 207Z1A0560 | A.Vinod Kumar Sandeep Singh Jaikishan Gehlot | Securing data using Cryptography and Steganography techniques | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 12 | 207Z1A0503 207Z1A0536 207Z1A0506 | A. Bhavika D. Sreeja A. Chaithanya | Real-Time Epicenter Estimation for Earthquake Early Warning Systems | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 13 | 207Z1A0551 207Z1A0562 207Z1A0518 | G.Nikitha J.Shushumna B. Sampreeth | Predicting the Rice Leaf Diseases using CNN | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 14 | 207Z1A0502 207Z1A0526 207Z1A0564 | A.Praneetha Ch.Sneha J.Manichand | Predicting Renewable Curtailment In Distribution-Grids | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 15 | 207Z1A0510 | BDSV Prakash A.Hemkesh | Robust Facial Attendance System with Built-in Spoofing and Anomaly Detection | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 16 | 207Z1A05C8 07Z1A05C5 207Z1A05C3 | P. Sudheer P. Shiva Raju P. Goutham | Detecting Dangerous Objects in Public Places using Deep Learning | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 17 | 207Z1A0502 207Z1A0526 207Z1A0564 | A.Noel CH.Jagatjeet Reddy D.Pavan | ANALYSIS & DETECTION OF CYBERBULLING IN SOCIAL NETWORK | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 18 | 207Z1A0508 07Z1A0555 207Z1A0563 | A.Spunitha Reddy G. Jayanth Kumar J. Prashanth | Music Recommendation Based On Emotions | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 19 | 207Z1A0508 207Z1A05E2 | T.Sai Varun Bharadwaj Sukosi Naveen Yerrabati Sukanya Reddy | Analyzing Customer Sentiment In Near Real Time Using AWS Service | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 20 | 217Z5A0510 217Z5A0503 207Z1A05H8 | G.Jayanth B.Prashanth Y.Preethi | MCQ Generation with Auto-Encoding and Regressive Models | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 21 | 207Z1A0573 207Z1A0571 207Z1A05B4 | Kanchanapally Jackson Kampelli Devi Sankruthya Nagulapati Goutham | Pet Health Guardian An IOT Based approach | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 22 | 217Z5A0504 217Z5A0512 207Z1A05G4 | B. Komal Kumar K. Laxman S. Karthik | Machine Learning Techniques To Identify Software Bugs | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 23 | 207Z1A05A6 207Z1A05A1 207Z1A05D0 | Mitta Sonia Matoori Deepika Phakkiru Amulya | Recipe Recommendation System | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 24 | 207Z1A05D3 207Z1A05D2 207Z1A05C9 | P. Tirumala Surya Teja P. Naga Sai Bharath P. Madhusudhan Reddy | Deepfake Detection through Video Classification Using a CNN-LSTM Hybrid Approach | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 25 | 207Z1A05A9 207Z1A05C0 207Z1A0583 | Mothe Nithin Reddy Nomula Varshitha Kondavena SriHarsha | AUTOMATED PUBLIC LIGHTING | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 26 | 207Z1A05B9 207Z1A0584 207Z1A0569 | Neelakantam Sai kiran Kondreddy Srinivas Kalne Ravi chandra | SOLAR ALIGN An IOT Based approach | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 27 | 207Z1A0582 207Z1A05B7 207Z1A05B2 | Kondakindhi Siri Reddy Narra Kamalakar Munja Prashanth | SMART DRIVER ALERT SYSTEM USING ARDUINO | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 28 | 217Z5A0511 207Z1A05E7 207Z1A05D9 | J. Vinay Kumar S. Vinay Reddy R. Shritej Yadav | Predicting Smart Grid Stability Using Deep Learning On-4 Node Star System Analysis | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 29 | 207Z1A05B8 207Z1A05A3 207Z1A05D1 | Naragoni Abhinay Abdul Razaq Pittala Suresh | Facial Expression, Age and Gender Detection | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 30 | 207Z1A05A4 207Z1A0597 207Z1A05A5 | M.Arun M.Sree ram sai M.Saketh | Web-Cam Eye Tracker for Controlling Mouse Events | CMJ | 2269-7196 | Volume 9, Issue 5, 2024 | 
+| 31 | 207Z1A0581 207Z1A0574 | K.Ankitha K.Vigneshwari | Increasing productivity of plants Based on IOT | CMJ | 2269-7197 | Volume 9, Issue 5, 2024 | 
+| 32 | 207Z1A05F5 207Z1A05E8 207Z1A05F4 | Sai Charan Sheshadri Akshay Kumar Shaga Manoj Kumar Shanigaram | IOT Based Solar Tracking System | CMJ | 2269-7198 | Volume 9, Issue 5, 2024 | 
+| 33 | 207Z1A1227 207Z1A1215 207Z1A1212 | M. Siddhartha J. Pranitha G. Chandana | Brain Tumor Identification Using CNN Based Model | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 34 | 207Z1A1253 207Z1A1206 207Z1A1221 | Gudipati Venkata Sai Sarayu Devineni Deeksha KolipakaSathvik | Classification of Object in CrimeSpot UsingSigma HistogramApproach | CMJ | 2269-7200 | Volume 9, Issue 5, 2024 | 
+| 35 | 207Z1A1222 207Z1A1211 207Z1A1224 | Komirelli Sanvika Gujjari Shivani Koppula Hema | Soil Type Prediction Using Machine Learning | CMJ | 2269-7202 | Volume 9, Issue 5, 2024 | 
+| 36 | 207Z1A1220 207Z1A1214 207Z1A1239 | Kolichelime Rajesh Inkolu Dundi Rohith Babu Sama Sai Prasanna | Detection of Fraud Online Recruitment Using Machine Learning Algorithms | CMJ | 2269-7202 | Volume 9, Issue 5, 2024 | 
+| 37 | 217Z5A0509 217Z5A0513 217Z5A0517 | Ajay Reddy Gangasani Tharun Medudhula Pandu Talari | Trust worthiness Assesment of users in Social Reviwing Systems | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 38 | 207Z1A1202 207Z1A1223 217Z5A1201 | A.Purna Chandrika K.Neha Sree D.Nilesh | SMART SECURITY : Fight detection using deep learning | CMJ | 2269-7203 | Volume 9, Issue 5, 2024 | 
+| 39 | 207Z1A1204 207Z1A1205 207Z1A1243 | Bathini Anusha Eadunoori Chinmayee Tikkla Nishanth | Sensing approach for Analysis of Land Use and Land Cover using High Resolution Satellite Data | CMJ | 2269-7204 | Volume 9, Issue 5, 2024 | 
+| 40 | 207Z1A05H6 207Z1A05G9 207Z1A05H5 | Yarram Vasudev Reddy Thumbeti Kavitha Yanamadala Tejaswini | Managing PowerPoint Presentations in Real-Time with Hand Gestures | CMJ | 2269-7206 | Volume 9, Issue 5, 2024 | 
+| 41 | 207Z1A0547 207Z1A0507 207Z1A0501 | G.Sridhar A.Revathi Abdul Zeeshan | Chatbot System Using NLP Techniques | ODJ | 0889-6402 | Volume11, Issue 11, November 2023 | 
+| 42 | 207Z1A0580 207Z1A0567 207Z1A0599 | K.Siddharth Reddy K.Preethi M.Pragnith | Prediction of Earthquake-A Machine Learning Approach | CMJ | 2269-7195 | Volume 8, Issue 11, November 2023 | 
+| 43 | 207Z1A05A7 207Z1A0575 | Mohammed Abdul Matheen K.Shreya | Hand Gesture Recognition | ODJ | 0889-6402 | Volume11, Issue 10, November 2023 | 
+| 44 | 207Z1A1229 207Z1A1203 207Z1A1250 | N.Yogesh B.Shruthi Y.Bhavana | Vehicle Speed Detection Using Image Processing | ODJ | 0889-6402 | Volume11, Issue 10, November 2023 | 
+| 45 | 207Z1A1225 207Z1A1241 207Z1A1248 | K.V.Hemanth Sheldon Shaji V.Nikil | Face Recognition Using Image Processing | ODJ | 0889-6402 | Volume11, Issue 11, November 2023 | 
+Workshop
+| S. NO | ROLL NO | Name Of the Student | Name of Workshop | Name of Organization | 
+|---|---|---|---|---|
+| 1 | 227Z1A0504 | A. GEETHA MADHURI | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 2 | 227Z1A0522 | BATHI PRANAVI | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 3 | 227Z1A0527 | C KEERTHI | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 4 | 227Z1A0529 | CHAGANTI UDAY KUMAR | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 5 | 227Z1A0544 | DURGAM KOUSHIK | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 6 | 227Z1A0545 | EEGA MANISSHA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 7 | 227Z1A0553 | GEEREDDY HAMPI | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 8 | 227Z1A0557 | GOVINDU PRAVALIKA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 9 | 227Z1A0561 | G. VENKATA ANUSHA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 10 | 227Z1A0573 | KANAKATI RAI TEJA GOUD | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 11 | 227Z1A05B9 | NAMPELLY CHANAKYA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 12 | 227Z1A05C5 | ORSU SHIVARAMARAJU | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 13 | 227Z1A05C7 | PADAKANTI VARUN | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 14 | 227Z1A05C8 | PADALA HARSHIT | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 15 | 227Z1A05D8 | PEDDI VAISHNAVI | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 16 | 227Z1A66B9 | T.SATHWIKA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 17 | 227Z1A66B2 | REGONDA UDAYA SRI | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 18 | 227Z1A66A5 | P. VEDAVARSHINI | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 19 | 227Z1A6693 | NEELI VARSHINI | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 20 | 227Z1A66B3 | ROYYALA ANUSHA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 21 | 227Z1A6698 | PALLEPATI MALLIKA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 22 | 227Z1A66B6 | SOWMYA POTTIGARI | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 23 | 227Z1A6696 | PALAMOORI SRUJANA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 24 | 227Z1A66C7 | VUSHAKOLA PHANINDRA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 25 | 227Z1A66B7 | TANNERU AJAY KUMAR | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 26 | 227Z1A6674 | M NITHIN | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 27 | 227Z1A6678 | MARRI MAHESH | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 28 | 227Z1A6685 | M.PRADYUMNA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 29 | 227Z1A6687 | MYTHARI NIKHIL TEJA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 30 | 227Z1A66A6 | PERISETLA TEJA VARDHAN | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 31 | 227Z1A66B0 | RAVI SHOLAPUR | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 32 | 227Z1A66B1 | R.G. VENKATA NAGA SRI SAI | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 33 | 227Z1A66B4 | SARVA DARSHAN | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 34 | 227Z1A66C1 | THATIKONDA SAKETH | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 35 | 227Z1A6732 | KUNCHALA POOJITHA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 36 | 227Z1A6719 | GAJULA NAVASRI | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 37 | 227Z1A6720 | GARJE SOWMYA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 38 | 227Z1A6723 | GUNREDDY SPANDANA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 39 | 227Z1A6713 | CH. SHIVA KUMAR | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 40 | 227Z1A6758 | TUDUGANI SHREYA | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 41 | 237Z5A6704 | GURRAM HANISH | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 42 | 237Z5A6706 | NAAROJU SAI KUMAR | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 43 | 227Z1A1247 | P. SHIVA KUMAR | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 44 | 227Z1A1234 | M. MANOJ KUMAR REDDY | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 45 | 227Z1A1241 | N. NITHIN ARUN KUMAR | AIDAYS 2024 | JNTU, HYDERABAD | 
+| 46 | 227Z1A1219 | GAGAN VAIBHAV GAUR | AIDAYS 2024 | JNTU, HYDERABAD | 
+Internships
+| S.NO | ROLL NUMBER | NAME OF THE STUDENT | YEAR | TITLE OF INTERNSHIP | NAME OF THE ORGANIZATION | 
+| 1 | 207Z1A05A6 | SONIA MITTA | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 2 | 207Z1A0573 | KANCHANAPALLY JACKSON | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 3 | 207Z1A05H7 | YASA KEERTHI | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 4 | 207Z1A0553 | GOGIREDDY REETHIKA REDDY | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 5 | 207Z1A1236 | PEDDITI ANNAPURNA REDDY | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 6 | 207Z1A0523 | BONTHALA SPANDANA | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 7 | 207Z1A05D9 | RASALA SHRITEJ | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 8 | 207Z1A0551 | GATHPA NIKITHA | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 9 | 207Z1A0507 | ANAGANDULA REVATHI | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 10 | 207Z1A05C0 | NOMULA VARSHITHA | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 11 | 207Z1A05F5 | SHESHADRI SAI CHARAN | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 12 | 207Z1A05D7 | RACHA NIHARIKA | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 13 | 207Z1A05B9 | N.SAI KIRAN | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 14 | 207Z1A05G2 | SUKANYA YERRABATI | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 15 | 207Z1A05C2 | PALABINDELA ABHILASH | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 16 | 217Z5A0509 | GANGASANI AJAY REDDY | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 17 | 207Z1A0571 | KAMPELLI DEVI SANKRUTHYA | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 18 | 207Z1A0564 | JATOTHU MANI CHAND NAYAK | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 19 | 207Z1A0513 | BALAGANI SANDILYA | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 20 | 207Z1A0582 | KONDAKINDHI SIRI | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 21 | 207Z1A1248 | VISWANADULA NIKIL | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 22 | 207Z1A1225 | KOTHA VENKATA HEMANTH | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 23 | 207Z1A0585 | KOTHA VENKATA SUMANTH | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 24 | 207Z1A0559 | HARI RAI | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 25 | 207Z1A0560 | JAI KISHAN GEHLOT | IV | SAP-BTP | SAT InfoTech Pvt. Ltd. | 
+| 26 | 207Z1A0580 | K.SIDDHARTH REDDY | IV | DEVOPS/AI | RRS Solutions | 
+| 27 | 207Z1A0595 | M.NAMRATHA | IV | DEVOPS/AI | RRS Solutions | 
+| 28 | 207Z1A0577 | K.SADANA | IV | TESTING | RRS Solutions | 
+| 29 | 207Z1A05B0 | M.SHRAVANI | IV | TESTING | RRS Solutions | 
+| 30 | 207Z1A1205 | E.CHINMAYEE | IV | FULL STACK DEVELOPER | RRS Solutions | 
+| 31 | 227Z1A1257 | ARTHI REDDY | II | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | 
+| 32 | 227Z1A05E0 | POKALA UMASRI | II | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | 
+| 33 | 217Z1A0559 | ABHIRAM REDDY ENUKONDA | III | AI-ML VIRTUAL INTERNSHIP | EDUSKILLS | 
+| 34 | 227Z1A1224 | VAMSHI JAKKALI | II | ANDROID DEVELOPER VIRTUAL INTERNSHIP | EDUSKILLS | 
+| 35 | 227Z1A1209 | GANESH SHASTRI | II | CYBER SECURITY VIRTUAL INTERNSHIP | EDUSKILLS | 
+NPTEL CERTIFICATIONS ( ELITE + GOLD, ELITE + SILVER, & ELITE)
+| S.No | Roll Number | Name of the Student | Year | Name Of The NPTEL Course | Date | 
+| 1 | 207Z1A0585 | Venkata Sumanth Kotha | IV | Cloud Computing | Jul-Oct 2023 | 
+| 2 | 207Z1A0585 | Venkata Sumanth Kotha | IV | The Joy Of Computing Using Python | Jul-Oct 2023 | 
+| 3 | 207Z1A05G7 | Thatikonda Geethanjali | IV | Data Base Management System | Jul-Dec 2023 | 
+| 4 | 217Z1A05A3 | Kothakapu Harini | III | Programming In Java | Jul-Oct 2023 | 
+| 5 | 217Z1A05C8 | Nakka Udayasree | III | Programming In Java | Jan-Apr 2024 | 
+| 6 | 217Z1A0566 | Gajbinkar Srinivas | III | Privacy and Security in Online Social Media | Jan-Apr 2024 | 
+| 7 | 227Z1A05I4 | Velagandula Abhiram | II | Introduction to Psychology | Jan-Mar 2024 | 
+| 8 | 217Z1A1243 | Pisati Prathyusha | III | Programming In Java | Jul-Oct 2023 | 
+| 9 | 217Z1A1254 | SHAIK SIRAJ | III | Programming In Java | Jul-Oct 2023 | 
+| 10 | 217Z1A6608 | Banala Manikeerthan Reddy | III | The Joy of Computing using Python | Jan-Apr 2024 | 
+| 11 | 217Z1A6604 | Allampally Vishwani | III | The Joy of Computing using Python | Jan-Apr 2024 | 
+| 12 | 217Z1A6602 | Aithagani Naveen Kumar | III | The Joy of Computing using Python | Jan-Apr 2024 | 
+| 13 | 217Z1A6626 | Gundu Akshith | III | The Joy of Computing using Python | Jan-Apr 2024 | 
+| 14 | 217Z1A6635 | Katti Pranaya | III | Programming In Java | Jan-Apr 2024 | 
+| 15 | 217Z1A6648 | Nandikonda Akshitha | III | Programming In Java | Jan-Apr 2024 | 
+| 16 | 217Z1A6714 | Praveen Chigurla | III | Computer Networks And Internet Protocol | Jan-Apr 2024 | 
+| 17 | 217Z1A6741 | Mohammed Sammad | III | Python for Data Science | Jan-Mar 2024 | 
+| 18 | 217Z1A6706 | Andhe Vishnu vardhan | III | Python for Data Science | Jan-Mar 2024 | 
+| 19 | 217Z1A6758 | Thumma Rohith | III | Python for Data Science | Jan-Mar 2024 | 
+| 20 | 217Z1A6714 | Praveen Chigurla | III | Python for Data Science | Jan-Mar 2024 | 
+| 21 | 217Z1A6756 | Thirumani srikanth | III | Python for Data Science | Jan-Mar 2024 | 
+GATE – 2023 RANKERS
+| S.No | Hall Ticket Number | Name of the student | GATE Rank | Photo | 
+| 1 | CS23S11401675 | Kartheek Padda | 590 | 
+AWS Certified Cloud Practitioner (CLF-C01)
+| S.No | Name of the Student | Hall Ticket No | AWS Hall Ticket No. | Marks Secured | Photo | 
+| 1 | Supriya Gujjari | 197Z1A0556 | AWS03481429 | 810/1000 | |
+| 2 | Racherla Divya Varma | 197Z1A05B3 | AWS03479972 | 780/1000 | |
+| 3 | Alam K. Sathya Chowdary | 197Z1A0508 | AWS03479923 | 754/1000 | |
+| 4 | Anusha Manne | 197Z1A0584 | AWS03482007 | 754/1000 | |
+| 5 | Davuluri Ankitha | 197Z1A0540 | AWS03480545 | 718/1000 | |
+| 6 | M. Krithika | 197Z1A0575 | AWS03480146 | 711/1000 | 
+Publications-Journals
+| S.No | Roll NUmber | Name of the Student | Title | Name of the Journal | ISSN | Date | 
+| 1 | 197Z1A0506 197Z1A0533 197Z1A0515 | A. Manideep Ch. Nandu Vardhan Reddy B. Srujana | Smart Self Defense System for Women Safety Using IoT | IJRESM | 2581-5792 | Volume 6, Issue 6, June 2023 | 
+| 2 | 197Z1A0594 197Z1A0585 197Z1A0551 | K. Malini Manshika Chakravarthy Nalla G. Shivani | Network Traffic Analysis Using KNN | IJSRET | 2395-5661 | Volume 9, Issue 2, Mar-Apr-2023 | 
+| 3 | 197Z1A05E1 197Z1A05B4 197Z1A05C1 | Farha Parveen Rahil Shaik Shaik Raheem | Traffic Accident Severity Rate Detection | IJRESM | 2581-5792 | Volume 6, Issue 5, May 2023 | 
+| 4 | 197Z1A0594 197Z1A0585 197Z1A0551 | K. Malini Manshika Chakravarthy Nalla G. Shivani | Object Detection Using Yolo V3 | IJNRD | 2456-4184 | Volume 8, Issue 2, February 2023 | 
+| 5 | 197Z1A05E1 197Z1A05B4 197Z1A05C1 | Farha Parveen Rahil Shaik Shaik Raheem | Analysis of Women Safety in Public Places Using Machine Learning on Tweets | IJRESM | 2581-5792 | Volume 6, Issue 2, February 2023 | 
+| 6 | 197Z1A0506 197Z1A0533 197Z1A0515 | A. Manideep Ch. Nandu Vardhan Reddy B. Srujana | Information Hiding Secretly Using Image Steganography | IJRESM | 2581-5792 | Volume 6, Issue 1, January 2023 | 
+NPTEL CERTIFICATIONS
+| S.No | Roll Number | Name of the Student | Year | Name Of The NPTEL Course | Date | 
+| 1 | 207Z1A05C9 | Peesari Madhusudhan Reddy | III | Programming In Java | Jul-Oct 2022 | 
+| 2 | 207Z1A0599 | Marati Pragnith | III | Introduction to programming in C | Jan-Mar 2023 | 
+| 3 | 207Z1A0543 | Dunaboina Chandana Sudha | III | Problem Solving Through Programming In C | Jan-Apr 2023 | 
+| 4 | 207Z1A0543 | Dunaboina Chandana Sudha | III | Programming In Java | Jan-Apr 2023 | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Year | Name of the Event | Name of Host Institution | Prize details | Date(s) | 
+| 1 | 207Z1A05G2 | Sukanya. Y | III | UG Summit Fest JNTUH | JNTUH | Participated | 12/24/2022 | 
+| 2 | 207Z1A05G1 | S. Jyothirmani | III | Technical Test | BVRIT Hyderabad | Participated | 10/12/2022 | 
+| 3 | 207Z1A05F9 | S. Akanksha | III | Technical Test | BVRIT Hyderabad | Participated | 10/12/2022 | 
+| 4 | 207Z1A05H5 | Venkata Sai Tejaswini | III | Technical Test | BVRIT Hyderabad | Participated | 10/12/2022 | 
+| 5 | 207Z1A05G2 | Sukanya. Y | III | Dance Competition | JNTUH | Participated | 9/24/2022 | 
+GATE – 2022 RANKERS
+| S.No | Hall Ticket Number | Name of the student | GATE Rank | Photo | 
+| 1 | CS22S11407510 | M Samuel Jayakumar | 121 | |
+| 2 | CS22S11405132 | E Pravalika Reddy | 6121 | 
+Publications
+| S.No | Roll NUmber | Name of the Student | Title | Name of the Journal | ISSN | Date | 
+| 1 | 197Z5A0508 187Z1A0575 197Z5A0505 | M. Jagdeesh Kumar P. Nikhil G. Sandeepraj | Framework For Task Scheduling In Cloud Using Machine Learning Techniques | JES | 0377-9254 | Vol 13 issue-6 (2022) | 
+| 2 | 187Z1A0522 187Z1A0524 167Z1A0515 187Z1A0509 | Ch Jhansi C Naveen B Mahesh Kumar A Sreenivasa Priyatham | Arthimetic Face Emotion Recognition | IJIEMR | 2456-5083 | Vol 11 issue-4 (2022) | 
+NPTEL CERTIFICATIONS
+| SNO | ROLL NUMBER | NAME OF THE STUDENT | YEAR | NAME OF THE NPTEL COURSE | Date | 
+| 1 | 197Z5A0556 | G.SUPRIYA | III | The Joy of Computing Using Python | Jul-Oct 2021 | 
+| 2 | 197Z5A0556 | G.SUPRIYA | III | Programming in Java | Jul-Oct 2021 | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Year | Name of the Event | Name of Host Institution | Prize details | Date(s) | 
+| 1 | 217Z5A0508 | E.BHAVYA | II | Spark AR Creator Day,Track Spark AR | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 2 | 207Z1A05G5 | S.AISHWARYA | II | Spark AR Creator Day,Track Spark AR | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 3 | 207Z1A05G6 | T.SHIVA KEERTHI | II | Spark AR Creator Day,Track Spark AR | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 4 | 207Z1A0553 | G REETHIKA | II | Spark AR Creator Day,Track Spark AR | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 5 | 207Z1A05G9 | T.KAVITHA | II | Spark AR Creator Day,Track Spark AR | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 6 | 207Z1A05G4 | S.KARTHIK | II | Spark AR Creator Day,Track Spark AR | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 7 | 207Z1A05H9 | Y. SANTOSH KUMAR | II | Spark AR Creator Day,Track Spark AR | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 8 | 207Z1A0550 | G.NISHITHA KRISHNA | II | Spark AR Creator Day,Track React JS | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 9 | 207Z1A05H1 | T.JYOTHIRMAI | II | Spark AR Creator Day,Track React JS | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 10 | 207Z1A0504 | A.ARSHITA | II | Two face | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 11 | 207Z1A0513 | B.SANDIYLA | II | Two face | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 12 | 207Z1A0502 | A.PRANEETHA | II | Two face | BVRIT Hyderabad | Participated | 25-11-2021 to 26-11-2021 | 
+| 13 | 197Z5A05A5 | P REETHIKA | III | GDG DevFest India | Devfest-2021 | Participated | 22-10-2021 to 24-10-2021 | 
+Internships
+| S.NO | ROLL NUMBER | NAME OF THE STUDENT | YEAR | TITLE OF INTERNSHIP | NAME OF THE ORGANIZATION | DATE | 
+| 1 | 167Z1A0534 | GS JISHNU | IV | Internship on Spam Detection on Mobile Phone Using Python | NSICL | 26-10-2021 to 09-12-2021 | 
+| 2 | 187Z1A0576 | SRINAIMISHA REDDY | IV | Virtual Internship Program in Web Development | Lets Grow More | 01-09-2021 to 01-10-2021 | 
+| 3 | 187Z1A05A6 | V.SOWBHAGYA LAKSHMI | IV | Internship on Machine learning with Python | Verzeo | 01-09-2021 to 31-10-2021 | 
+| 4 | 187Z1A0561 | K.MANISHA | IV | Internship on Machine learning with Python | Verzeo | 01-09-2021 to 31-10-2021 | 
+| 5 | 187Z1A05A1 | V.PRAHAVALLIKA | IV | Graduate Rotational Internship Program | The Sparks foundation | Jul 2021-Aug 2021 | 
+| 6 | 187Z1A0576 | SRINAIMISHA REDDY | IV | Graduate Rotational Internship Program | The Sparks foundation | Jul 2021-Aug 2021 | 
+GATE – 2021 RANKERS
+| S.No | Hall Ticket Number | Name of the student | GATE Rank | Photo | 
+| 1 | CS21S61405401 | M Samuel Jayakumar | 546 | |
+| 2 | CS21S61405183 | V Rohit Kumar | 1518 | |
+| 3 | CS21S61405599 | Prateek Tiwari | 6148 | 
+NPTEL CERTIFICATIONS
+| SNO | ROLL NUMBER | NAME OF THE STUDENT | YEAR | NAME OF THE NPTEL COURSE | Date | 
+| 1 | 187Z1A0534 | E.PRAVALIKA REDDY | III | The Joy of Computing using Python | Aug-Oct 2020 | 
+| 2 | 187Z1A0581 | E.PRAVALIKA REDDY | III | Programming in Java | Sep-Dec 2020 | 
+Internships
+| S.NO | ROLL NUMBER | NAME OF THE STUDENT | YEAR | NAME OF THE ORGANIZATION | 
+| 1 | 187Z1A0521 | CGPSS KUSHALA BALA | III | NSIC-Technical Service Center | 
+| 2 | 177Z1A0569 | N MANI PRADYUN | IV | CYBER ALLEGIANCE Pvt. Ltd, Hyderabad | 
+| 3 | 187Z1A0523 | CH SUCHIT KUMAR | III | NSIC-Technical Service Center | 
+| 4 | 187Z1A0541 | G SAI PAVAN KUMAR | III | NSIC-Technical Service Center | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Year | Name of the Event | Prize details | Date(s) | 
+| 1 | 187Z1A05A4 | VAIDEHI VELURI RAMACHANDRA | III | PCAP: Programming Essentials in Python | Course Completed | 14-07-2021 to 14-08-2021 | 
+| 2 | 187Z1A0529 | D.ARCHANA | III | TECHWIZZ-2021 | Participated | 10-07-2021 | 
+| 3 | 187Z1A0543 | G.AKHILA | III | TECHWIZZ-2021 | Participated | 10-07-2021 | 
+| 4 | 187Z1A0549 | J.SHISHIRA | III | TECHWIZZ-2021 | Participated | 10-07-2021 | 
+| 5 | 187Z1A0524 | CH. NAVEEN | III | SQL(Basic) | Successfully Cleared | 09-07-2021 | 
+| 6 | 187Z1A0524 | CH. NAVEEN | III | Python(Basic) | Successfully Cleared | 30-06-2021 | 
+| 7 | 187Z1A0521 | CGPSS KUSHALA BALA | III | Python | Course Completed | 01-05-2021 to 30-06-2021 | 
+| 8 | 187Z1A0524 | CH. NAVEEN | III | Java(Basic) | Successfully Cleared | 24-06-2021 | 
+| 9 | 177Z1A0517 | U BHAVESH KUMAR | IV | Google Analytics Individual Qualification | Completed | 29-05-2021 | 
+| 10 | 177Z1A0516 | U BHAVESH KUMAR | IV | Google Cloud Community Days India | Participated | 22-01-2021 to 23-01-2021 | 
+| 11 | 177Z1A0515 | BHAVESH UTTARKAR | IV | GDG devfest India | Participated | 16-10-2020 to 18-10-2020 | 
+| 12 | 177Z1A05A0 | VUJJINI AKIL KUMAR | IV | GALACTIC PROBLEM-SOLVER SPACE APPS CHALLENGE KUALA LUMPUR 2020 | Participated | 02-10-2020 to 04-10-2020 | 
+| 13 | 177Z1A0525 | D.HEMALATHA | IV | Machine Learning with Python | Participated | 01-08-2020 to 01-10-2020 | 
+| 14 | 187Z1A0521 | CGPSS KUSHALA BALA | III | English Grammar Quiz | Participated | 07-09-2020 | 
+| 15 | 177Z1A0581 | T PAWAN KUMR SADANADAM | IV | Python Programming Workshop | Participated | 08-08-2020 to 09-08-2020 | 
+| 16 | 187Z1A0580 | P NIKHIL | III | Web Development | Participated | 01-06-2020 to 01-07-2020 | 
+Publications-Journals
+| S.No | Roll NUmber | Name of the Student | Title | Name of the Journal | ISSN | Date | 
+| 1 | 167Z1A0527 167Z1A0535 167Z1A05A4 167Z1A0551 | Ms Shubhanka Reddy Ms. Kavya Sri Mr. Revanth Bharadwaj Ms. Harichandana | Cloud Computing Based Efficient Information Retrieval | IJAST (Scopus) | 2005-4238 | Vol 29 No 3 (2020) | 
+| 2 | 167Z1A0527 | Ms Shubhanka Reddy | Face Emotion Recognition From Features Extraction on NN Classifier | IJAEMA | 0886-9367 | Vol-12 - issue-6 JUNE- 2020 | 
+| 3 | 167Z1A0502 167Z1A0545 167Z1A0556 | Ms.A. Reshma Mr.Hirak Ms.K.Nikhila | Credit Card Fraud Detection System Using Machine Learning Algorithms | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 4 | 167Z1A0505 167Z1A0512 167Z1A0539 | Ms.Annu Neha Ms.B. Akanksha Ms.G. Nikhil | Analysis of malware detection in android application | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 5 | 167Z1A0557 167Z1A0517 167Z1A0555 | Ms.K Sai Nandini Ms.B Sandhya Rani Ms.K Anusha | Distance Measuring Method Using Visual Image Processing | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 6 | 167Z1A0516 167Z1A0523 167Z1A0544 | Ms.Basani Ashwitha Ms.CH Nirosha Ms.G Pooja Sree | AI: Ethical Aspects and Uncertain Future | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 7 | 167Z1A0574 167Z1A0589 167Z1A0566 | Ms.M. Ridhima Ms.P. Sindhuja Mr L. Vikram Chandra | Security in Iaas | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 8 | 167Z1A05A5 167Z1A05B3 167Z1A0561 | Ms.T.Pravallika Ms.V.Spandana Reddy Ms.K.Rishika | Detection of Phishing Sites Using Machine Learning | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 9 | 177Z1A05A6 177Z1A0560 | Mr.Yash Gupta Ms.M.Bhavya | Online time table generator | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 10 | 177Z1A05A5 177Z1A0563 | Mr.Yash Das Mr.Mohammed Haneef Khan | Critical Analysis of Cryptographic Algorithm based on Block and Stream Cipher | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 11 | 177Z1A0552 177Z1A0501 | Mr.M.Samuel Jayakumar Mr.Abhirav Kulkarni | Mobile Recommendation System | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 12 | 177Z1A05A1 177Z1A0588 177Z1A0594 | Mr.V. Rohit Kumar Mr.R. Shiva Kumar Mr.S.Ajay Kumar | Student Performance Predictor using C5.0 and Classical Regression Algorithm | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+NPTEL CERTIFICATIONS
+| SNO | ROLL NUMBER | NAME OF THE STUDENT | YEAR | NAME OF THE NPTEL COURSE | Date | 
+| 1 | 187Z1A0594 | S. RAJKAMAL | II | DATA STRUCTURES | Jul-Oct 2019 | 
+| 2 | 187Z1A0581 | P SAI SHRENIK | II | DATA STRUCTURES | Jul-Oct 2019 | 
+| 3 | 187Z1A0563 | K VAMSHI KRISHNA | II | DATA STRUCTURES | Jul-Oct 2019 | 
+| 4 | 187Z1A05B0 | Y ABHINAV | II | DATA STRUCTURES | Jul-Oct 2019 | 
+| 5 | 187Z1A0599 | T ASHOK REDDY | II | DATA STRUCTURES | Jul-Oct 2019 | 
+| 6 | 187Z1A0580 | P NIKHIL | II | DATA STRUCTURES | Jul-Oct 2019 | 
+| 7 | 187Z1A0560 | K.DEEPIKA | II | DATA STRUCTURES | Jul-Oct 2019 | 
+| 8 | 187Z1A0579 | P. MARRY SHARANYA | II | DATA STRUCTURES | Jul-Oct 2019 | 
+| 9 | 187Z1A0572 | N RAJU REDDY | II | DATA STRUCTURES | Jul-Oct 2019 | 
+| 10 | 187Z1A0571 | N RUDRA TEJA | II | DATA STRUCTURES | Jul-Oct 2019 | 
+| 11 | 187Z1A0559 | K. SWETHA | II | DATA STRUCTURES | Jul-Oct 2019 | 
+Internships
+| S.NO | ROLL NUMBER | NAME OF THE STUDENT | NAME OF THE ORGANIZATION | 
+| 1 | 167Z1A0548 | JAKKALI MAHENDAR | NSIC-TECHNICAL SERVICE CENTER | 
+| 2 | 167Z1A0530 | DASARI SHIVA KUMAR | NSIC-TECHNICAL SERVICE CENTER | 
+| 3 | 167Z1A0538 | G LEELA NARESH | NSIC-TECHNICAL SERVICE CENTER | 
+| 4 | 167Z1A0525 | CHAMALA PRANEETH REDDY | NSIC-TECHNICAL SERVICE CENTER | 
+| 5 | 167Z1A0528 | CHITLA LOKESH REDDY | NSIC-TECHNICAL SERVICE CENTER | 
+| 6 | 167Z1A0536 | GAVVALA NIKHIL | NSIC-TECHNICAL SERVICE CENTER | 
+| 7 | 167Z1A0509 | ATLA SUPRIYA | NSIC-TECHNICAL SERVICE CENTER | 
+| 8 | 167Z1A0533 | ENTENUKA NAVAJEEVAN | NSIC-TECHNICAL SERVICE CENTER | 
+| 9 | 167Z1A0545 | HIRAK CHANDRESH PARIKH | NSIC-TECHNICAL SERVICE CENTER | 
+| 10 | 167Z1A0502 | ANDRA RESHMA | NSIC-TECHNICAL SERVICE CENTER | 
+| 11 | 167Z1A0556 | KATHE NIKHILA | NSIC-TECHNICAL SERVICE CENTER | 
+| 12 | 167Z1A0505 | ANNU NEHA | NSIC-TECHNICAL SERVICE CENTER | 
+| 13 | 167Z1A0512 | B AKANKSHA GOUD | NSIC-TECHNICAL SERVICE CENTER | 
+| 14 | 167Z1A0517 | BASANOLA SANDHYA RANI | NSIC-TECHNICAL SERVICE CENTER | 
+| 15 | 167Z1A0554 | KARAKA RAHUL REDDY | NSIC-TECHNICAL SERVICE CENTER | 
+| 16 | 167Z1A0521 | BOLLAYPALLY SAHITHI | NSIC-TECHNICAL SERVICE CENTER | 
+| 17 | 167Z1A0540 | GOWDLA ARCHANA | NSIC-TECHNICAL SERVICE CENTER | 
+| 18 | 167Z1A0541 | GUDUGUNTLA SAI KUMAR | NSIC-TECHNICAL SERVICE CENTER | 
+| 19 | 167Z1A0516 | BASANI ASHWITHA | NSIC-TECHNICAL SERVICE CENTER | 
+| 20 | 167Z1A0544 | GURRALA POOJA SREE | NSIC-TECHNICAL SERVICE CENTER | 
+| 21 | 167Z1A0555 | KATAM ANUSHA | NSIC-TECHNICAL SERVICE CENTER | 
+| 22 | 167Z1A0523 | CH NIROSHA | NSIC-TECHNICAL SERVICE CENTER | 
+| 23 | 167Z1A0526 | CHEPYALA ARAVIND REDDY | NSIC-TECHNICAL SERVICE CENTER | 
+| 24 | 167Z1A0520 | BHUMANDLA BHASKER | NSIC-TECHNICAL SERVICE CENTER | 
+| 25 | 167Z1A0549 | JAKKULA HARIKA | NSIC-TECHNICAL SERVICE CENTER | 
+| 26 | 167Z1A05B6 | YELLENI ABHISHEK | NSIC-TECHNICAL SERVICE CENTER | 
+| 27 | 167Z1A05B1 | UPPERLA SINDHU | NSIC-TECHNICAL SERVICE CENTER | 
+| 28 | 167Z1A0587 | PASHAM SHIVANI | NSIC-TECHNICAL SERVICE CENTER | 
+| 29 | 167Z1A05A8 | T EMMANUEL SAMUEL | WIE LABS | 
+| 30 | 167Z1A0595 | ROHAN PANDAY | WIE LABS | 
+Internal Hackathon for SMART INDIA HACKATHON 2020
+| TEAM No | TEAM MEMBERS | YEAR | PROBLEM STATEMENT/DOMAIN | 
+| 1 | J. ANUSHA | III B.TECH | HEALTH CARE AND BIO MEDICAL | 
+| B .SUMANA | III B.TECH | ||
+| D. HEMALATHA | III B.TECH | ||
+| C. SWARNA | III B.TECH | ||
+| K. SINDHU | III B.TECH | ||
+| G. SPANADANA | III B.TECH | ||
+| 2 | V. ARUNA PRAVALLIKA | II B.TECH | SMART VEHICLES | 
+| Y.M .MADHUMITHA | II B.TECH | ||
+| S. RAJKAMAL | II B.TECH | ||
+| SYED ASLAM | II B.TECH | ||
+| V. AKHIL KUMAR | III B.TECH | ||
+| K. SWETHA REDDY | II B.TECH | ||
+| 3 | CH. VISHWAJEET REDDY | III B.TECH | AGRICULTURE &RURAL DEVELOPMENT | 
+| SAI VAMSHI | III B.TECH | ||
+| BHAVESH KUMAR | III B.TECH | ||
+| NIKITA | III B.TECH | ||
+| MEGHANA | III B.TECH | ||
+| J.GEETHIKA | III B.TECH | ||
+| 4 | R. SHIVA KUMAR | III B.TECH | SMART VEHICLES | 
+| V. ROHIT KUMAR | III B.TECH | ||
+| S. AJAY KUMAR | III B.TECH | ||
+| V. PRIYANKA | III B.TECH | ||
+| R. SHRUTI | III B.TECH | ||
+| P. VEDA SRI | III B.TECH | ||
+| 5 | C. KUSHLA.BALA | II B.TECH | SMART TEXTILES | 
+| B. LAVANYA | II B.TECH | ||
+| E. SRILEKHA | II B.TECH | ||
+| E. PRAVALIKA | II B.TECH | ||
+| GS. DEEKSHA | II B.TECH | ||
+| J. KEERTHANA | II B.TECH | ||
+| 6 | Y. AKHILA | II B.TECH | WASTE MANAGEMENT | 
+| J. SHISHIRA | II B.TECH | ||
+| D. ARCHANA | II B.TECH | ||
+| A. KEERTHI | II B.TECH | ||
+| C. HARIPRIYA | II B.TECH | ||
+| D.SHEETAL | II B.TECH | ||
+| 7 | R. VENNELA | II B.TECH | SMART VEHICLES | 
+| V. KEERTHI SHIVANI | II B.TECH | ||
+| B. MANVITHA | II B.TECH | ||
+| G. SUPRIYA | II B.TECH | ||
+| CH. JHANSI | II B.TECH | ||
+| P. SRI LAKSHMI | II B.TECH | ||
+| 8 | SAI PAVAN | II B.TECH | HEALTH CARE AND BIO MEDICAL | 
+| CH. SAI CHARAN | II B.TECH | ||
+| B. SRINIKETH | II B.TECH | ||
+| D. KARTHIK | II B.TECH | ||
+| RAHUL | II B.TECH | ||
+| SUCHITH KUMAR | II B.TECH | ||
+| 9 | RAHUL REDDY | IVB.TECH | WASTE MANAGEMENT | 
+| SAHITHI | IVB.TECH | ||
+| ARCHANA | IVB.TECH | ||
+| ANUSHA | IVB.TECH | ||
+| SUKEERTHI | III B.TECH | ||
+| SHIVANAND | III B.TECH | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Year | Name of the Event | Name of Host Institution | Prize details | Date(s) | 
+| 1 | 177Z1A0507 | A MEGHANA | III | Xcel@thon'20 | JNTUH | Participated | 14-02-2020 15-02-2020 | 
+| 2 | 177Z1A0509 | B SUMANA | III | Xcel@thon'20 | JNTUH | Participated | 14-02-2020 15-02-2020 | 
+| 3 | 177Z1A0515 | BHAVESH UTTARKAR | III | Xcel@thon'20 | JNTUH | Participated | 14-02-2020 15-02-2020 | 
+| 4 | 177Z1A0523 | CHOUTI SWARNA | III | Xcel@thon'20 | JNTUH | Participated | 14-02-2020 15-02-2020 | 
+| 5 | 177Z1A0525 | DASARI HEMALATHA | III | Xcel@thon'20 | JNTUH | Participated | 14-02-2020 15-02-2020 | 
+| 6 | 177Z1A0533 | JAKKULA ANUSHA | III | Xcel@thon'20 | JNTUH | Participated | 14-02-2020 15-02-2020 | 
+| 7 | 177Z1A0546 | KONDAPALLI NIKITA | III | Xcel@thon'20 | JNTUH | Participated | 14-02-2020 15-02-2020 | 
+| 8 | 177Z1A0509 | B SUMANA | III | Karate | Ken-Ei-Mabuni Shito-Ryu Hyderabad | Participated | 02-11-2019 | 
+| 9 | 177Z1A0535 | J. GEETHIKA | III | Machine Learning Workshop | IIT Hyderabad | Participated | 17-08-2019 18-08-2019 | 
+| 10 | 177Z1A0553 | M SUKRUTHA | III | Machine Learning Workshop | IIT Hyderabad | Participated | 17-08-2019 18-08-2019 | 
+| 11 | 177Z1A0545 | K.SANJANA | III | Machine Learning Workshop | IIT Hyderabad | Participated | 17-08-2019 18-08-2019 | 
+| 12 | 177Z1A0569 | N MANI PRADYUN | III | Ethical Hacking Workshop | IIT Hyderabad | Participated | 17-08-2019 18-08-2019 | 
+| 13 | 177Z1A05A6 | YASH GUPTA | III | Ethical Hacking Workshop | IIT Hyderabad | Participated | 17-08-2019 18-08-2019 | 
+| 14 | 177Z1A05A0 | VUJJINI AKIL KUMAR | III | Artificial Intelligence Workshop | IIT Hyderabad | Participated | 17-08-2019 18-08-2019 | 
+| 15 | 177Z1A0509 | B SUMANA | III | Paper Presentation | Tech Samprathi-2020 | First Prize | 28-02-2020 29-02-2020 | 
+| 16 | 177Z1A0533 | JAKKULA ANUSHA | III | Paper Presentation | Tech Samprathi-2020 | First Prize | 28-02-2020 29-02-2020 | 
+| 17 | 177Z1A0588 | R.SHIVA KUMAR | III | App-Expo | Tech Samprathi-2020 | First Prize | 28-02-2020 29-02-2020 | 
+| 18 | 177Z1A05A1 | V.ROHITH KUMAR | III | App-Expo | Tech Samprathi-2020 | First Prize | 28-02-2020 29-02-2020 | 
+| 19 | 177Z1A05A1 | S.AJAY KUMAR | III | Pro-Champs | Tech Samprathi-2020 | First Prize | 28-02-2020 29-02-2020 | 
+| 20 | 177Z1A0541 | K.SINDHU | III | App-Expo | Tech Samprathi-2020 | Second Prize | 28-02-2020 29-02-2020 | 
+| 21 | 177Z1A0523 | C.SWARNA | III | App-Expo | Tech Samprathi-2020 | Second Prize | 28-02-2020 29-02-2020 | 
+| 22 | 177Z1A05A1 | V.ROHITH KUMAR | III | Pro-Champs | Tech Samprathi-2020 | Second Prize | 28-02-2020 29-02-2020 | 
+| 23 | 167Z1A0525 | CH.PRANEETH REDDY | IV | Pro-Champs | Tech Samprathi-2020 | Third Prize | 28-02-2020 29-02-2020 | 
+| 24 | 177Z1A0548 | KONDOLA MAHESHWARI | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 25 | 177Z1A0566 | M.DEEKSHITHA REDDY | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 26 | 177Z1A0535 | JANASWAMY GEETHIKA | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 27 | 177Z1A0545 | KONDABATHINI SANJANA | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 28 | 177Z1A0585 | POOLA RISHITHA | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 29 | 177Z1A05B1 | JENNEPOGU HEMANTH KUMAR | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 30 | 177Z1A0550 | KOUDAGANI PRAVEEN | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 31 | 177Z1A0537 | JILLELLA SRIVALYA REDDY | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 32 | 177Z1A0551 | M MEGHANA | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 33 | 177Z1A0547 | KONDAPI NAGA SREE HARSHA | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 34 | 177Z1A0544 | KATLA ANUSHA | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 35 | 167Z1A0546 | INTURI HIMA BINDU | III | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 36 | 187Z1A0598 | THALLAPALLY AKSHAY | II | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 37 | 197Z5A0508 | MAKULA JAGDEESH KUMAR | II | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 38 | 177Z1A0550 | K PRAVEEN | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 39 | 177Z1A0527 | G KIRAN | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 40 | 177Z1A0518 | CH.VISHWAJEET REDDY | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 41 | 177Z1A0543 | K.SHIVA | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 42 | 177Z1A0503 | A. SAI VAMSHI | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 43 | 177Z1A0547 | K.HARSHA | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 44 | 177Z1A0534 | J.MOUNIKA | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 45 | 177Z1A0525 | D.HEMALATHA | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 46 | 177Z1A0533 | J.ANUSHA | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 47 | 177Z1A0509 | B..SUMANA | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 48 | 187Z1A0545 | G.SUPRIYA | II | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 49 | 187Z1A0573 | P.SRI LAXMI | II | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 50 | 187Z1A0574 | P.VYSHNAVI | II | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 51 | 187Z1A05A0 | T.KEERTHANA | II | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 52 | 187Z1A0593 | APEKSHA | II | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 53 | 187Z1A05A4 | VAIDEHI | II | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 54 | 187Z1A0541 | SAI PAWAN | II | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 55 | 187Z1A05A5 | VAISHNAVI | II | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 56 | 177Z1A0522 | AKHIL REDDY | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 57 | 167Z1A0537 | G.SANDESH REDDY | IV | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 58 | 167Z1A0507 | SAI SRI VANDHANA | IV | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 59 | 167Z1A0555 | K.ANUSHA | IV | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 60 | 177Z1A0520 | MANASWINI | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 61 | 177Z1A0504 | A.MAHESHWARI | III | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 62 | 187Z1A0594 | RAJ KAMAL | II | App-Expo | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 63 | 167Z1A0553 | K LALITHA SOWJANYA | IV | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+| 64 | 167Z1A0516 | BASANI ASHWITHA | IV | Paper Presentation | Tech Samprathi-2020 | Participated | 28-02-2020 29-02-2020 | 
+Publications-Journals
+| S.No | Roll NUmber | Name of the Student | Title | Name of the Journal | ISSN | Date | 
+| 1 | 167Z1A0502 167Z1A0523 167Z1A0556 | A. RESHMA CH. NIROSHA K. NIKHILA | INTERNET OF THINGS AND SECURITY ISSUES | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 2 | 167Z1A0571 | M. SUSHMITA | IMPORTANCE OF BLOCKCHAIN TECHNOLOGY FOR THE SMART DEVICES | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 3 | 187Z1D5801 | P Raju | Security Based Distributed Data Storage By Using Cloud Computing | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 4 | 187Z1D5802 | S. Sridhar Reddy | Cloud Computing:A Review Paper | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 5 | 187Z1D5804 | Babina Elangbam | The Analysis of Application in Education System Using Data Warehousing and Data Mining | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+NPTEL CERTIFICATIONS
+| SNO | ROLL NUMBER | NAME OF THE STUDENT | YEAR | NAME OF THE NPTEL COURSE | Date | 
+| 1 | 187Z1A05B2 | KOMAL PRIYA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 2 | 187Z1A05A4 | VAIDEHI | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 3 | 187Z1A0580 | P NIKHIL | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 4 | 187Z1A0566 | MEDAPALLI NIKITHA REDDY | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 5 | 187Z1A0564 | MARAPAKULA MANASA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 6 | 187Z1A0560 | KOMATIREDDY DEEPIKA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 7 | 187Z1A0518 | BILLAPATI LAVANYA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 8 | 187Z1A0559 | SWETHA REDDY | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 9 | 187Z1A0521 | C G P S S KUSHALA BALA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 10 | 187Z1A05A1 | VADLAMANI ARUNA PRAHAVALLIKA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 11 | 187Z1A0527 | Y.M.MADHUMITHA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 12 | 187Z1A05A5 | VAISHNAVI VR | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 13 | 187Z1A0581 | PUNNA SHRENIK | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 14 | 187Z1A0561 | KOPPULA MANISHA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 15 | 187Z1A05A6 | VODAL SOWBHAGYA LAKSHMI | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 16 | 187Z1A0525 | SAI CHARAN | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 17 | 187Z1A0532 | EMMA SRILEKHA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 18 | 187Z1A0593 | SHENDGE APEKSHA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 19 | 187Z1A0545 | GUTHULA SUPRIYA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 20 | 187Z1A0534 | ERLAPALLI PRAVALIKA REDDY | I | Problem solving Through Programming in C | Jan-April 2019 | 
+| 21 | 187Z1A0563 | K VAMSHI KRISHNA | I | Problem solving Through Programming in C | Jan-April 2019 | 
+Internships
+| S.NO | ROLL NUMBER | NAME OF THE STUDENT | NAME OF THE ORGANIZATION | 
+| 1 | 157Z1A05B1 | T. RAVALIKA | DRDL | 
+| 2 | 157Z1A05A3 | S. CHIDAMBAR RAO | DRDL | 
+| 3 | 157Z1A05A9 | S. NIKITHA | DRDL | 
+| 4 | 157Z1A05B0 | D. SURYA CHANDAR RAO | DRDL | 
+| 5 | 157Z1A0588 | N. SAIKIRAN | NSIC-Technical Service Center | 
+| 6 | 157Z1A05A8 | S. DIVYA | NSIC-Technical Service Center | 
+| 7 | 157Z1A05A7 | S. BHASKAR | NSIC-Technical Service Center | 
+| 8 | 157Z1A05A0 | R. ROSHAN KUMAR GOUD | NSIC-Technical Service Center | 
+| 9 | 157Z1A05B2 | T. SATISH GOUD | NSIC-Technical Service Center | 
+| 10 | 157Z1A0580 | M. PRANATHI | NSIC-Technical Service Center | 
+| 11 | 157Z1A05A4 | S. NISHITHGOUD | NSIC-Technical Service Center | 
+| 12 | 157Z1A0518 | B. RAMESH REDDY | NSIC-Technical Service Center | 
+| 13 | 167Z5A0501 | MD AZHARUDDIN | NSIC-Technical Service Center | 
+| 14 | 157Z1A0581 | MD NOMAN | NSIC-Technical Service Center | 
+| 15 | 15QN1AO507 | CH. ANIL REDDY | NSIC-Technical Service Center | 
+| 16 | 157Z1A0563 | K. RAJESHWARI | NSIC-Technical Service Center | 
+| 17 | 157Z1A0586 | N. THIRUMAL REDDY | NSIC-Technical Service Center | 
+| 18 | 157Z1A0595 | P. SANDEEP | NSIC-Technical Service Center | 
+| 19 | 157Z1A0583 | M. MOUNIKA | ECIL | 
+| 20 | 157Z1A0584 | M. SHRUTHI | ECIL | 
+| 21 | 157Z1A0585 | N. SATVIKA | ECIL | 
+| 22 | 157Z1A05B6 | V. UMAKANTH | ECIL | 
+| 23 | 157Z1A0596 | P. MAHESH | ECIL | 
+| 24 | 157Z1A0578 | M. ARAVIND KUMAR | ECIL | 
+| 25 | 157Z1A0598 | P. SAIRAM | ECIL | 
+| 26 | 157Z1A0564 | K. PRAKASH | ECIL | 
+| 27 | 157Z1A05B3 | T. SAI KIRAN | ECIL | 
+| 28 | 157Z1A0565 | K. RAMA RAO | ECIL | 
+| 29 | 157Z1A0572 | M. VIGNESHWAR REDDY | ECIL | 
+| 30 | 157Z1A0571 | M. SAI KIRAN | ECIL | 
+| 31 | 157Z1A0569 | L . ANKITHA | ECIL | 
+| 32 | 157Z1A0570 | MB. SWATHI | ECIL | 
+| 33 | 157Z1A0582 | M. NEEHARIKA | ECIL | 
+| 34 | 157Z1A0587 | N. ANUSHA | ECIL | 
+| 35 | 157Z1A05B9 | V. BHARGAVI | ECIL | 
+| 36 | 157Z1A0579 | M. NAVYA | ECIL | 
+| 37 | 157Z1A0525 | CH. SOWMYA | ECIL | 
+| 38 | 157Z1A0544 | G. PRAVALIKA REDDY | ECIL | 
+| 39 | 157Z1A0538 | G. RAJA RAJESHWARI | ECIL | 
+| 40 | 157Z1A0502 | A. ANUSHA | ECIL | 
+| 41 | 157Z1A0508 | B. ROJA | ECIL | 
+| 42 | 157Z1A0552 | K. RAMYA | ECIL | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Year | Name of the Event | Name of Host Institution | Prize details | Date(s) | 
+| 1 | 177Z1A0535 | JANASWAMY GEETHIKA | II | SPORTS | KPRIT | PARTICIPATED | 15-07-2018 | 
+| 2 | 177Z1A0553 | M SUKRUTHA | II | SPORTS | KPRIT | PARTICIPATED | 15-07-2018 | 
+| 3 | 177Z1A0557 | P. PAVITHRA | II | PAPER PRESENTATION | NNRG | SECOND PRIZE | 10-01-2019 11-01-2019 | 
+| 4 | 177Z1A0576 | M.DEVIKA | II | PAPER PRESENTATION | NNRG | SECOND PRIZE | 10-01-2019 11-01-2019 | 
+| 5 | 167Z5A0595 | ROHAN PANDAY | III | PAPER PRESENTATION | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 6 | 167Z1A0596 | S SPANDANA | III | PAPER PRESENTATION | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 7 | 167Z1A05B1 | U SINDHU | III | PAPER PRESENTATION | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 8 | 177Z1A0518 | VISHWAJEET REDDY | II | NCC | ST JOSEPH PUBLIC SCHOOL | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 9 | 167Z1A0534 | JISHNU | II | HACKTHON | NIT WARANGAL | PARTICIPATED | 20-10-2018 21-10-2018 | 
+| 10 | 177Z1A0585 | P.RISHITHA | II | PAPER PRESENTATION | NNRG | THIRD PRIZE | 10-01-2019 11-01-2019 | 
+| 11 | 177Z1A0590 | SHIVA SHRUTI | II | PAPER PRESENTATION | NNRG | THIRD PRIZE | 10-01-2019 11-01-2019 | 
+| 12 | 167Z1A0539 | GOPU NIKHIL | III | C-TERROR | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 13 | 157Z1A0569 | L.ANKITHA | IV | C-TERROR | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 14 | 157Z1A0530 | DEEPAK KUMAR | IV | C-TERROR | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 15 | 177Z1A0541 | KARNATI SINDHU | II | C-TERROR | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 16 | 167Z1A0540 | GOWDLA ARCHANA | III | C-TERROR | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 17 | 167Z1A0556 | KATHE NIKHILA | III | HACKTHON | TITA | PARTICIPATED | 20-10-2018 21-10-2018 | 
+| 18 | 167Z1A0557 | K SAI NANDINI | III | HACKTHON | TITA | PARTICIPATED | 20-10-2018 21-10-2018 | 
+| 19 | 177Z1A0594 | S.AJAY KUMAR | II | C-TERROR | NNRG | FIRST | 10-01-2019 11-01-2019 | 
+| 20 | 177Z1A05A5 | YASH DAS | II | C-TERROR | NNRG | SECOND | 10-01-2019 11-01-2019 | 
+| 21 | 157Z1A0506 | AREPALLI SOWJANYA | IV | APP-EXPO | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 22 | 157Z1A05B6 | V UMAKANTH | IV | APP-EXPO | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 23 | 157Z1A05B8 | VANITHA UPADHYAY | IV | APP-EXPO | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 24 | 157Z1A05B9 | VEMULA BHARGAVI | IV | APP-EXPO | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 25 | 15QN1A0507 | CHEPYALA ANIL REDDY | IV | APP-EXPO | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 26 | 167Z1A0534 | G S JISHNU | II | APP-EXPO | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 27 | 167Z1A0595 | ROHAN PANDAY | III | APP-EXPO | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 28 | 167Z1A05A8 | THAMMADI EMMANUEL SAMUEL | III | APP-EXPO | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 29 | 157Z1A0576 | MANNE SAI TEJA | IV | APP-EXPO | NNRG | SECOND | 10-01-2019 11-01-2019 | 
+| 30 | 157Z1A0566 | M.KRISHNA REDDY | IV | APP-EXPO | NNRG | SECOND | 10-01-2019 11-01-2019 | 
+| 31 | 157Z1A0519 | CHAKILAM SANTHOSH | IV | CRICKET | CVR | PARTICIPATED | 10-01-2019 11-01-2020 | 
+| 32 | 157Z1A0570 | M B SWATHI | IV | NCC | HYDERABAD | PARTICIPATED | 10-01-2019 11-01-2020 | 
+| 33 | 157Z1A0587 | NARIGA ANUSHA | IV | NCC | HYDERABAD | PARTICIPATED | 10-01-2019 11-01-2021 | 
+| 34 | 157Z1A05A4 | SAGADI NISHITHGOUD | IV | C-TERROR | NNRG | PARTICIPATED | 10-01-2019 11-01-2020 | 
+| 35 | 157Z1A05A5 | SANJANUJJA USHASREE | IV | C-TERROR | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 36 | 157Z1A05A6 | SAYYAPARAJU HARIKA | IV | C-TERROR | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 37 | 157Z1A05A7 | SHANIGARAM BHASKAR | IV | C-TERROR | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 38 | 157Z1A05A8 | SIRI VADLAKONDA DIVYA | IV | C-TERROR | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 39 | 157Z1A05B4 | THARRE ANUSHA | IV | C-TERROR | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 40 | 157Z1A05A4 | SAGADI NISHITHGOUD | IV | PAPER PRESENTATION | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 41 | 157Z1A05A5 | SANJANUJJA USHASREE | IV | PAPER PRESENTATION | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 42 | 157Z1A05A6 | SAYYAPARAJU HARIKA | IV | PAPER PRESENTATION | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 43 | 157Z1A05A7 | SHANIGARAM BHASKAR | IV | PAPER PRESENTATION | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 44 | 157Z1A05A8 | SIRI VADLAKONDA DIVYA | IV | PAPER PRESENTATION | NNRG | PARTICIPATED | 10-01-2019 11-01-2019 | 
+| 45 | 167Z1A0571 | M. SUSHMITHA | III | Workshop | Bits Pilani ,Hyderabad | Participated | 08-10-2019 to 09-10-2019 | 
+| 46 | 167Z1A0566 | L.VIKRAM CHANDRA | III | Workshop | Bits Pilani ,Hyderabad | Participated | 08-10-2019 to 09-10-2019 | 
+| 47 | 167Z1A0569 | M HARSHA VINAY | III | Workshop | Bits Pilani ,Hyderabad | Participated | 08-10-2019 to 09-10-2019 | 
+| 48 | 167Z1A0583 | N AJAY KUMAR | III | Workshop | Bits Pilani ,Hyderabad | Participated | 08-10-2019 to 09-10-2019 | 
+| 49 | 167Z1A0561 | K RISHIKA | III | Workshop | Bits Pilani ,Hyderabad | Participated | 02-01-2019 to 03-01-2019 | 
+| 50 | 167Z1A0565 | L RAVI CHANDRA | III | Football | SIS&T | Participated | 07-11-2018 | 
+| 51 | 167Z1A0566 | L VIKRAM CHANDRA | III | Football | SIS&T | Participated | 07-11-2018 | 
+| 52 | 167Z1A0571 | M SUSHMITHA | III | Internship | Codemania Hyderabad | Participated | 01-02-2019 to 06-02-2019 | 
+| 53 | 167Z1A05A4 | T R REVANTH BHARADWAJ | III | Election Duty | Hyderabad | Participated | 11-04-2019 | 
+| 54 | 167Z1A0589 | P SINDHU | III | Election Duty | Hyderabad | Participated | 11-04-2019 | 
+| 55 | 167Z1A0575 | M.SURYAKIRANREDDY | III | Election Duty | Hyderabad | Participated | 11-04-2019 | 
+| 56 | 167Z1A05B0 | M SRIVANI | III | Election Duty | Hyderabad | Participated | 11-04-2019 | 
+| 57 | 167Z1A0527 | C. SHUBHANKA REDDY | III | Election Duty | Hyderabad | Participated | 11-04-2019 | 
+| 58 | 167Z1A0535 | G KAVYA SRI | III | Election Duty | Hyderabad | Participated | 11-04-2019 | 
+| 59 | 167Z1A0578 | M MAHESH | III | Volleyball | CVSR | Participated | 09-02-2019 to 10-02-2019 | 
+| 60 | 167Z1A0581 | N RAJKUMAR | III | Volleyball | CVSR | Participated | 09-02-2019 to 10-02-2019 | 
+| 61 | 167Z1A0531 | D SWAPNA | III | Kabaddi | CVSR | Participated | 09-02-2019 to 10-02-2019 | 
+| 62 | 167Z1A0529 | JEEVAN | III | Running race | Gachibowli stadium | Participated | 27-05-2018 | 
+| 63 | 177Z1A0518 | CH VISHWAJEET REDDY | II | Quiz competition | Mallareddy college | Participated | 01-03-2019 to 02-03-2019 | 
+| 64 | 177Z1A0543 | K SHIVARAMAKRISHNA | II | Quiz competition | Mallareddy college | Participated | 01-03-2019 to 02-03-2019 | 
+| 65 | 177Z1A0553 | M SUKRUTHA | II | Through ball | CVSR | Participated | 09-02-2019 to 10-02-2019 | 
+| 66 | 177Z1A0535 | J GEETHIKA | II | Through ball | CVSR | Participated | 09-02-2019 to 10-02-2019 | 
+| 67 | 177Z1A0523 | CH SWARNA | II | Electionduty | Hyderabad | Participated | 11-04-2019 | 
+| 68 | 177Z1A05A2 | Y RUCHITHA | II | Hackathon | TITA | Participated | 20-10-2018 to 21-10-2018 | 
+| 69 | 177Z1A0562 | ARBAAZ ALAM | II | Workshop | Bits Pilani ,Hyderabad | Participated | 02-01-2019 to 03-01-2019 | 
+| 70 | 177Z1A0567 | M VARSHITHA | II | Workshop | Bits Pilani ,Hyderabad | Participated | 02-01-2019 to 03-01-2019 | 
+| 71 | 177Z1A0533 | J ANUSHA | II | Election duty | Hyderabad | Participated | 11-04-2019 | 
+| 72 | 177Z1A0544 | K ANUSHA | II | Election duty | Hyderabad | Participated | 11-04-2019 | 
+| 73 | 177Z1A0541 | K.SINDHU | II | Election duty | Hyderabad | Participated | 11-04-2019 | 
+| 74 | 177Z1A0522 | CH AKHIL REDDY | II | Election duty | Hyderabad | Participated | 11-04-2019 | 
+| 75 | 157Z1A0511 | B KALYAN | IV | Election duty | Hyderabad | Participated | 11-04-2019 | 
+| 76 | 157Z1A0535 | G MADHURIMA | IV | Election duty | Hyderabad | Participated | 11-04-2019 | 
+| 77 | 157Z1A0563 | K RAJESHWARI | IV | Election duty | Hyderabad | Participated | 11-04-2019 | 
+Publications-Journals
+| S.No | Roll NUmber | Name of the Student | Title | Name of the Journal | ISSN | Date | 
+| 1 | 167Z1D5801 | A. Ramakanth. | Detecting Stress Based on Social Interactions in Social Networks | IJRTER | 2455-1457 | Dec-2K17 | 
+| 2 | 167Z1D5802 | C.Swath | A Distributed Publisher-Driven Secure Data Sharing Scheme for Information-Centric IoT | IJRTER | 2455-1457 | Dec-2K17 | 
+| 3 | 167Z1D5803 | Naveen. | Energy-Efficient Query Processing in Web Search Engines | IJRTER | 2455-1457 | Dec-2K17 | 
+| 4 | 167Z1D5804 | G. Shiva Prasad | SecRBAC: Secure data in the Clouds | IJRTER | 2455-1457 | Dec-2K17 | 
+| 5 | 167Z1D5805 | G.Suma | Continuous Top-k Monitoring on Document Streams | IJRTER | 2455-1457 | Dec-2K17 | 
+| 6 | 167Z1D5806 | K.S.Aditya. | Analyzing Sentiments in One Go-A Supervised Joint Topic Modeling Approach | IJRTER | 2455-1457 | Dec-2K17 | 
+| 7 | 167Z1D5807 | L.Kalyani. | DARE: A Deduplication-Aware Resemblance Detection and Elimination Scheme for Data Reduction with Low Overheads | IJRTER | 2455-1457 | Dec-2K17 | 
+| 8 | 167Z1D5808 | M. Swapna | Enabling Cloud Storage Auditing With Verifiable Outsourcing of Key Updates | IJRTER | 2455-1457 | Dec-2K17 | 
+| 9 | 167Z1D5809 | N.Sindhu | Provably Secure Key-Aggregate Cryptosystems with Broadcast Aggregate Keys for Online Data Sharing on the Cloud | IJRTER | 2455-1457 | Dec-2K17 | 
+| 10 | 167Z1D5811 | V. Divya vani. | Connecting Social Media to E-Commerce: Cold-Start Product Recommendation using Micro blogging Information | IJRTER | 2455-1457 | Dec-2K17 | 
+| 11 | 167Z1D5812 | Y. Chaitanya. | Malware Detection in Cloud Computing Infrastructures | IJRTER | 2455-1457 | Dec-2K17 | 
+Internships
+| S.NO | ROLL NUMBER | NAME OF THE STUDENT | NAME OF THE ORGANIZATION | 
+| 1 | 137Z1A0532 | Mamidala Nikhil | Digital Lync | 
+| 2 | 137Z1A0569 | Endla Vamshi Krishna | Digital Lync | 
+| 3 | 147Z1A0501 | Akunuru Sahithi | Digital Lync | 
+| 4 | 147Z1A0503 | Asireddy Praveen Reddy | Digital Lync | 
+| 5 | 147Z1A0504 | Atte Sravya | Digital Lync | 
+| 6 | 147Z1A0507 | Kuchan Pally Navya Reddy | Digital Lync | 
+| 7 | 147Z1A0508 | Manchiryala Vinay Kumar | Digital Lync | 
+| 8 | 147Z1A0509 | Mummadi Venkatesh | Digital Lync | 
+| 9 | 147Z1A0510 | Nalla Vikas Reddy | Digital Lync | 
+| 10 | 147Z1A0511 | Pittala Prathyusha | Digital Lync | 
+| 11 | 147Z1A0512 | Thallapally Sravani | Digital Lync | 
+| 12 | 147Z1A0513 | Yasa Sowjanya | Digital Lync | 
+| 13 | 157Z5A0501 | Chindam Shankar | Digital Lync | 
+| 14 | 157Z5A0503 | Kommu Sravani | Digital Lync | 
+| 15 | 157Z5A0504 | Kurri Prashanth | Digital Lync | 
+| 16 | 157Z5A0505 | Pasupula Shiva Prasad | Digital Lync | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Name of the Event | Name of Host Institution | Prize details | Date(s) | 
+| 1 | 157Z1A0569 | Loka Ankitha | Paper Presentation | CVR College of Engineering | Participated | 15-03-2018 to 16-03-2018 | 
+| 2 | 167Z1A0566 | Lanka Vikram Chandra | Paper Presentation | CVR College of Engineering | Participated | 15-03-2018 to 16-03-2018 | 
+| 3 | 157Z1A0554 | Kamareddy Santhoshi | Poster Presentation | CVR College of Engineering | Participated | 15-03-2018 to 16-03-2018 | 
+| 4 | 157Z1A0584 | Muthyala Shruthi | Poster Presentation | CVR College of Engineering | Participated | 15-03-2018 to 16-03-2018 | 
+| 5 | 147Z1A0510 | Nalla Vikas Reddy | Poster Presentation | CVR College of Engineering | Participated | 15-03-2018 to 16-03-2018 | 
+| 6 | 167Z1A0566 | Lanka Vikram Chandra | Poster Presentation | CVR College of Engineering | Participated | 15-03-2018 to 16-03-2018 | 
+| 7 | 157Z1A0544 | Gujjula Pravalika Reddy | Poster Presentation | CVR College of Engineering | Participated | 15-03-2018 to 16-03-2018 | 
+| 8 | 157Z1A0565 | Koudagani Rama Rao | Paper Presentation | CVR College of Engineering | Merit | 15-03-2018 to 16-03-2018 | 
+| 9 | 157Z1A0527 | D Vikas Reddy | Paper Presentation | CVR College of Engineering | Participated | 15-03-2018 to 16-03-2018 | 
+| 10 | 147Z1A0510 | Nalla Vikas Reddy | Paper Presentation | CVR College of Engineering | Participated | 15-03-2018 to 16-03-2018 | 
+| 11 | 157Z1A05B8 | Vanitha Upadhyay | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 12 | 177Z1A0585 | P.Rishitha | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 13 | 177Z1A0551 | M.Meghana | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 14 | 157Z1A0551 | K.Vennala | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 15 | 177Z1A0538 | J.Architha | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 16 | 177Z1A0575 | P.Ranjitha | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 17 | 177Z1A0556 | M.Uma Maheswari | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 18 | 167Z1A05A4 | Florence Nightingle | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 19 | 167Z1A05B1 | U.Sindhu | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 20 | 167Z1A0516 | B.Ashwitha | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 21 | 167Z1A0544 | G.Pooja Sree | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 22 | 167Z1A0555 | K.Anusha | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 23 | 167Z1A0502 | Andra Reshma | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 24 | 167Z1A0523 | Ch Nirosha | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 25 | 167Z1A0553 | K.Lalitha Sowjanya | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 26 | 167Z1A0557 | Kavuturi Sai Nandini | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 27 | 167Z1A0514 | Bairi Ashushma | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 28 | 167Z1A0521 | Bollaypally Sahithi | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 29 | 157Z1A0589 | Nikhila Pinnapureddy | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 30 | 157Z1A0586 | Nalleda Thirumal Reddy | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 31 | 177Z1A0567 | M.Varshitha | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 32 | 157Z1A05A5 | Sanjanujja Ushasree | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 33 | 157Z1A05A8 | Siri Vadlakonda Divya | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 34 | 167Z1A0566 | Lanka Vikram Chandra | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 35 | 177Z1A05A6 | Yash Gupta | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 36 | 177Z1A05A5 | Yash Das | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 37 | 177Z1A05A0 | Vujjini Akil Kumar | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 38 | 177Z1A05B1 | Jennepogu Hemanth Kumar | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 39 | 177Z1A0569 | N Mani Pradyun | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 40 | 177Z1A05B0 | Shaik Nayab | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 41 | 177Z1A05A1 | Vutla Rohit Kumar | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 42 | 177Z1A0588 | Ranga Shiva Kumar | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 43 | 177Z1A0580 | Patlolla Narender Reddy | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 44 | 157Z1A0568 | Langaru Raviteja | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 45 | 177Z1A0550 | Koudagani Praveen | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 46 | 157Z1A05A1 | Rajaputra Saikiran Singh | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 47 | 157Z1A0577 | Maroju Mounica | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 48 | 157Z1A0591 | P Vamshi Krishna | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 49 | 177Z1A0562 | Mohammed Arbaaz Alam | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 50 | 167Z1A0583 | Narahari Ajay Kumar | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 51 | 177Z1A0563 | Mohammed Haneef Khan | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 52 | 157Z1A0597 | Preetham Ch Navneeth | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 53 | 157Z1A05A6 | Sayyaparaju Harika | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 54 | 167Z1A0554 | K.Rahul Reddy | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 55 | 177Z1A0521 | Chinthapally Akanksha | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 56 | 177Z1A0528 | Gaddam Spandana | CODEBEAT | BITS Pilani Hyderabad | Participated | 25-02-2018 to 26-02-2018 | 
+| 57 | 157Z1A0546 | Gunturu Meghana | Paper presentation | VNR Vignana Jyothi Institute of Engineering | Second | 05-02-2018 to 07-02-2018 | 
+| 58 | 157Z1A0545 | Gundla Navaneeth Kumar | Paper presentation | VNR Vignana Jyothi Institute of Engineering | Participated | 05-02-2018 to 07-02-2018 | 
+| 59 | 157Z1A05A3 | S Chidambar Rao | Paper presentation | VNR Vignana Jyothi Institute of Engineering | Participated | 05-02-2018 to 07-02-2018 | 
+| 60 | 157Z1A0596 | Pothukani Mahesh | Paper presentation | VNR Vignana Jyothi Institute of Engineering | Participated | 05-02-2018 to 07-02-2018 | 
+| 61 | 167Z1A0571 | Madishetty Sushmitha | Paper presentation | VNR Vignana Jyothi Institute of Engineering | Participated | 05-02-2018 to 07-02-2018 | 
+| 62 | 157Z1A0597 | Preetham Ch Navneeth | Paper presentation | NRI Institute Of Technolgy,Vijayawada | Second | 24-02-2018 | 
+| 63 | 157Z1A05A1 | Rajaputra Saikiran Singh | Paper presentation | NRI Institute Of Technolgy,Vijayawada | Participated | 24-02-2018 | 
+| 64 | 147Z1A0510 | Nalla Vikas Reddy | Paper presentation | NRI Institute Of Technolgy,Vijayawada | Participated | 24-02-2018 | 
+| 65 | 157Z5A0501 | Chindam Shankar | Paper presentation | NRI Institute Of Technolgy,Vijayawada | Participated | 24-02-2018 | 
+| 66 | 157Z1A05A1 | Rajaputra Saikiran Singh | Technical Quiz | NRI Institute Of Technolgy,Vijayawada | Participated | 24-02-2018 | 
+| 67 | 157Z1A0597 | Preetham Ch Navneeth | Technical Quiz | NRI Institute Of Technolgy,Vijayawada | Participated | 24-02-2018 | 
+| 68 | 147Z1A0510 | Nalla Vikas Reddy | Technical Quiz | NRI Institute Of Technolgy,Vijayawada | Participated | 24-02-2018 | 
+| 69 | 157Z5A0501 | Chindam Shankar | Technical Quiz | NRI Institute Of Technolgy,Vijayawada | Participated | 24-02-2018 | 
+| 70 | 157Z1A05A6 | Sayyaparaju Harika | Paper Presentation | Malla Reddy Institute of Engineering & Technology | Second | 25-01-2018 to 27-01-2018 | 
+| 71 | 157Z1A0568 | Langaru Raviteja | Technical Quiz | Malla Reddy Institute of Engineering & Technology | First | 25-01-2018 to 27-01-2018 | 
+| 72 | 147Z1A0513 | Yasa Sowjanya | Project Expo | Malla Reddy Institute of Engineering & Technology | Participated | 25-01-2018 to 27-01-2018 | 
+| 73 | 147Z1A0512 | Thallapally Sravani | Project Expo | Malla Reddy Institute of Engineering & Technology | Participated | 25-01-2018 to 27-01-2018 | 
+| 74 | 157Z5A0503 | Kommu Sravani | Project Expo | Malla Reddy Institute of Engineering & Technology | Participated | 25-01-2018 to 27-01-2018 | 
+| 75 | 157Z1A0597 | Preetham Ch Navneeth | Project Expo | Malla Reddy Institute of Engineering & Technology | Participated | 25-01-2018 to 27-01-2018 | 
+| 76 | 157Z1A0541 | G.Venkata Sree Vaishnavi | Paper Presentation | Malla Reddy Institute of Engineering & Technology | Participated | 25-01-2018 to 27-01-2018 | 
+| 77 | 167Z1A0569 | M Harsha Vinay | Paper Presentation | Malla Reddy Institute of Engineering & Technology | Participated | 25-01-2018 to 27-01-2018 | 
+| 78 | 157Z1A0584 | Muthyala Shruthi | Paper Presentation | Malla Reddy Institute of Engineering & Technology | Participated | 25-01-2018 to 27-01-2018 | 
+| 79 | 147Z1A0512 | Thallapally Sravani | Paper Presentation | Malla Reddy Institute of Engineering & Technology | Participated | 25-01-2018 to 27-01-2018 | 
+| 80 | 157Z1A05A6 | Sayyaparaju Harika | Technical Quiz | Malla Reddy Institute of Engineering & Technology | Participated | 25-01-2018 to 27-01-2018 | 
+| 81 | 157Z1A0541 | G.Venkata Sree Vaishnavi | Technical Quiz | Malla Reddy Institute of Engineering & Technology | Participated | 25-01-2018 to 27-01-2018 | 
+| 82 | 157Z1A0597 | Preetham Ch Navneeth | Technical Quiz | Malla Reddy Institute of Engineering & Technology | Participated | 25-01-2018 to 27-01-2018 | 
+| 83 | 157Z1A05B8 | Vanitha Upadhyay | Data & Machine Learning | ACE Engineering College | Participated | 27-01-2018 to 28-01-2018 | 
+| 84 | 157Z1A0506 | Arepalli Sowjanya | Data & Machine Learning | ACE Engineering College | Participated | 27-01-2018 to 28-01-2018 | 
+| 85 | 167Z1A0577 | More Srivani | Data & Machine Learning | ACE Engineering College | Participated | 27-01-2018 to 28-01-2018 | 
+| 86 | 167Z1A0585 | Pallerla Sindhuja | Data & Machine Learning | ACE Engineering College | Participated | 27-01-2018 to 28-01-2018 | 
+| 87 | 167Z1A0513 | Baddam Poojitha | Data & Machine Learning | ACE Engineering College | Participated | 27-01-2018 to 28-01-2018 | 
+| 88 | 147Z1A0504 | Atte Sravya | Data & Machine Learning | ACE Engineering College | Participated | 27-01-2018 to 28-01-2018 | 
+| 89 | 147Z1A0507 | Kuchan Pally Navya Reddy | Data & Machine Learning | ACE Engineering College | Participated | 27-01-2018 to 28-01-2018 | 
+| 90 | 157Z1A05B1 | T Ravalika | Data & Machine Learning | ACE Engineering College | Participated | 27-01-2018 to 28-01-2018 | 
+| 91 | 157Z1A0527 | D Vikas Reddy | Poster Presentation | CVR College of Engineering | First | 15-03-2018 to 16-03-2018 | 
+| 92 | 157Z1A0587 | Nariga Anusha | 2(T)AIR SQN(TECH) NCC | NCC | Participated | 27-08-2017 to 05-08-2017 | 
+NPTEL CERTIFICATIONS
+| S.No | Roll Number | Name of the Student | Year | Name of the NPTEL course | Date(s) | 
+| 1 | 177Z1A0501 | Abhirav Kulkarni | I | Problem solving Through Programming in C | Jan-April 2018 | 
+| 2 | 177Z1A0518 | Ch Vishwajeet Reddy | I | Problem solving Through Programming in C | Jan-April 2018 | 
+| 3 | 177Z1A0539 | Kandakatla Tejasri | I | Problem solving Through Programming in C | Jan-April 2018 | 
+| 4 | 177Z1A0552 | M Samuel Jayakumar | I | Problem solving Through Programming in C | Jan-April 2018 | 
+| 5 | 177Z1A0509 | B Sumana | I | Problem solving Through Programming in C | Jan-April 2018 | 
+| 6 | 157Z1A0568 | Langaru Raviteja | III | Problem solving Through Programming in C | Jan-April 2018 | 
+| 7 | 157Z1A05A6 | Sayyaparaju Harika | III | Cloud computing | Aug-Oct 2017 | 
+| 8 | 157Z1A0568 | L.Ravi Teja | III | Introduction to Internet of Things | July-Oct 2017 | 
+Internships
+| S.NO | ROLL NUMBER | NAME OF THE STUDENT | NAME OF THE ORGANIZATION | 
+| 1 | 137Z1A0517 | Ch. Jhansi Rani | DRDL, Hyderabad | 
+| 2 | 137Z1A0511 | B. Bhargavi | DRDL, Hyderabad | 
+| 3 | 137Z1A0507 | B. Harish | VEDIC SYSTEMS, Hyderabad | 
+| 4 | 137Z1A0526 | D.Venkata Suresh | VEDIC SYSTEMS, Hyderabad | 
+| 5 | 137Z1A0544 | I. Koushik Sai | VEDIC SYSTEMS, Hyderabad | 
+| 6 | 137Z1A0556 | K. Srisharan | VEDIC SYSTEMS, Hyderabad | 
+| 7 | 137Z1A0558 | K. Laxman Kumar | VEDIC SYSTEMS, Hyderabad | 
+| 8 | 137Z1A0582 | P. Sai Sharath | VEDIC SYSTEMS, Hyderabad | 
+| 9 | 137Z1A05A8 | T. Kranthi Kumar | VEDIC SYSTEMS, Hyderabad | 
+| 10 | 137Z1A0575 | Md. Kashif Asher | VEDIC SYSTEMS, Hyderabad | 
+| 11 | 137Z1A0550 | K. Radha Krishna | VEDIC SYSTEMS, Hyderabad | 
+| 12 | 137Z1A05A3 | T. Srihari Reddy | VEDIC SYSTEMS, Hyderabad | 
+| 13 | 137Z1A0522 | D. Naveen Kumar | VEDIC SYSTEMS, Hyderabad | 
+| 14 | 137Z1A0582 | P. Sai Sharath | PURPLE TALK, Hyderabad | 
+| 15 | 137Z1A0507 | B. Harish | PURPLE TALK, Hyderabad | 
+| 16 | 137Z1A0578 | N.Usha Bai | DIGITAL LYNC, Hyderabad | 
+| 17 | 137Z1A0559 | K. Spandana | DIGITAL LYNC, Hyderabad | 
+| 18 | 137Z1A0575 | Md. Kashif Asher | DIGITAL LYNC, Hyderabad | 
+| 19 | 137Z1A0539 | G. Reshma | DIGITAL LYNC, Hyderabad | 
+| 20 | 137Z1A0550 | K. Radha Krishna | DIGITAL LYNC, Hyderabad | 
+| 21 | 137Z1A0544 | I. Koushik | DIGITAL LYNC, Hyderabad | 
+| 22 | 137Z1A0523 | D. Saritha | EAIESB Software Solutions, Hyderabad | 
+| 23 | 137Z1A0549 | K. Kiran | EAIESB Software Solutions, Hyderabad | 
+| 24 | 137Z1A0578 | N. Usha Bai | EAIESB Software Solutions, Hyderabad | 
+| 25 | 137Z1A0582 | P. Sai Sharath | EAIESB Software Solutions, Hyderabad | 
+| 26 | 137Z1A05A8 | T. Kranthi Kumar | EAIESB Software Solutions, Hyderabad | 
+| 27 | 137Z1A05B0 | Umme Ayman | EAIESB Software Solutions, Hyderabad | 
+| 28 | 137Z1A0556 | K. Srisharan | EAIESB Software Solutions, Hyderabad | 
+| 29 | 137Z1A0510 | B. Anirudh | BHEL, Hyderabad | 
+| 30 | 137Z1A0530 | D. Preethika | BHEL, Hyderabad | 
+| 31 | 137Z1A0546 | J. Anvesh Reddy | BHEL, Hyderabad | 
+| 32 | 137Z1A0551 | K. Sanketh Raj | BHEL, Hyderabad | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Year | Name of the Event | Name of Host Institution | Prize details | Date(s) | 
+| 1 | 137Z1A0543 | Hamsika Venkatraman | IV | Paper presentation | MLRIT | First | 24-03-2017 to 25-03-2017 | 
+| 2 | 137Z1A0552 | K.Supriya | IV | Paper presentation | MLRIT | Participated | 24-03-2017 to 25-03-2017 | 
+| 3 | 137Z1A0507 | B.Harish | IV | Paper presentation | MLRIT | Participated | 24-03-2017 to 25-03-2017 | 
+| 4 | 157Z1A0585 | N.Satvika | II | Paper presentation | MLRIT | Participated | 24-03-2017 to 25-03-2017 | 
+| 5 | 157Z5A0503 | K.Sravani | II | Paper presentation | MLRIT | Participated | 24-03-2017 to 25-03-2017 | 
+| 6 | 157Z5A0504 | K.Prashanth | II | Paper presentation | MLRIT | Participated | 24-03-2017 to 25-03-2017 | 
+| 7 | 137Z1A0546 | J.Anvesh reddy | IV | Paper Presentation | KITS Nagpur | Second | 21-03-2017 to 22-03-2017 | 
+| 8 | 137Z1A0544 | I.Koushik Sai | IV | Technical Quiz | KITS Nagpur | Merit | 21-03-2017 to 22-03-2017 | 
+| 9 | 137Z1A0598 | S.Prudhvi reddy | IV | Paper Presentation | KITS Nagpur | Participated | 21-03-2017 to 22-03-2017 | 
+| 10 | 137Z1A0568 | M.Rohan | IV | Paper Presentation | KITS Nagpur | Participated | 21-03-2017 to 22-03-2017 | 
+| 11 | 137Z1A0544 | I.Koushik Sai | IV | Paper Presentation | KITS Nagpur | Participated | 21-03-2017 to 22-03-2017 | 
+| 12 | 137Z1A0598 | S.Prudhvi reddy | IV | Technical Quiz | KITS Nagpur | Participated | 21-03-2017 to 22-03-2017 | 
+| 13 | 137Z1A0546 | J.Anvesh reddy | IV | Technical Quiz | KITS Nagpur | Participated | 21-03-2017 to 22-03-2017 | 
+| 14 | 137Z1A0568 | M.Rohan | IV | Technical Quiz | KITS Nagpur | Participated | 21-03-2017 to 22-03-2017 | 
+| 15 | 137Z1A0544 | I.Koushik Sai | IV | Paper Presentation | Anurag Group of Institutions | Merit | 17-03-2017 To 18-03-2017 | 
+| 16 | 137Z1A05A5 | T.Roja | IV | Paper Presentation | Sreyas Engineering College | First | 17-03-2017 to 18-03-2017 | 
+| 17 | 137Z1A0509 | B.Vamshi | IV | Paper Presentation | Sreyas Engineering College | Participated | 17-03-2017 to 18-03-2017 | 
+| 18 | 137Z1A0566 | M.Vekatesh Babu | IV | Paper Presentation | Sreyas Engineering College | Participated | 17-03-2017 to 18-03-2017 | 
+| 19 | 137Z1A0579 | N.Bhavana | IV | Paper Presentation | Sreyas Engineering College | Participated | 17-03-2017 to 18-03-2017 | 
+| 20 | 157Z1A0527 | D.Vikas Reddy | II | Paper Presentation | Sreyas Engineering College | Participated | 17-03-2017 to 18-03-2017 | 
+| 21 | 157Z1A0538 | G.Raja Rajeshwari | II | Paper Presentation | Sreyas Engineering College | Participated | 17-03-2017 to 18-03-2017 | 
+| 22 | 157Z5A0503 | K.Sravani | II | Paper Presentation | Sreyas Engineering College | Participated | 17-03-2017 to 18-03-2017 | 
+| 23 | 147Z1A0507 | K.Navya Reddy | III | Paper Presentation | Sreyas Engineering College | Participated | 17-03-2017 to 18-03-2017 | 
+| 24 | 137Z1A0548 | K.Divya | IV | Paper Presentation | Anurag Group of Institutions | Participated | 17-03-2017 To 18-03-2017 | 
+| 25 | 137Z1A0558 | K.Laxman Kumar | IV | Paper Presentation | Anurag Group of Institutions | Participated | 17-03-2017 To 18-03-2017 | 
+| 26 | 147Z1A0510 | N.Vikas reddy | III | Paper Presentation | Anurag Group of Institutions | Participated | 17-03-2017 To 18-03-2017 | 
+| 27 | 147Z1A0504 | A.Sravya | III | Paper Presentation | Anurag Group of Institutions | Participated | 17-03-2017 To 18-03-2017 | 
+| 28 | 137Z1A0538 | G.Prashanth | IV | Machine Learning | BITS Pilani Hyderabad | Participated | 03-03-2017 | 
+| 29 | 137Z1A0523 | D.Saritha | IV | Machine Learning | BITS Pilani Hyderabad | Participated | 02-03-2017 | 
+| 30 | 157Z5A0501 | Ch. Shankar | II | Machine Learning | BITS Pilani Hyderabad | Participated | 01-03-2017 | 
+| 31 | 157Z1A05A3 | S.Chindambar Rao | II | Machine Learning | BITS Pilani Hyderabad | Participated | 28-02-2017 | 
+| 32 | 157Z1A05B1 | T.ravalika | II | Machine Learning | BITS Pilani Hyderabad | Participated | 27-02-2017 | 
+| 33 | 157Z1A05B8 | Vanitha Upadhyay | II | Machine Learning | BITS Pilani Hyderabad | Participated | 26-02-2017 | 
+| 34 | 157Z1A05A5 | S.Ushasree | II | Data & Machine Learning | ACE Engineering college | Participated | 27-01-2017 to 28-01-2017 | 
+| 35 | 157Z1A0548 | J Sai Soukya | II | Data & Machine Learning | ACE Engineering college | Participated | 27-01-2017 to 28-01-2017 | 
+| 36 | 137Z1A0511 | B.Bhargavi | IV | Data & Machine Learning | ACE Engineering college | Participated | 27-01-2017 to 28-01-2017 | 
+| 37 | 137Z1A0526 | D.Venkata Suresh | IV | Data & Machine Learning | ACE Engineering college | Participated | 27-01-2017 to 28-01-2017 | 
+| 38 | 137Z1A0557 | K.Rakesh | IV | Data & Machine Learning | ACE Engineering college | Participated | 27-01-2017 to 28-01-2017 | 
+| 39 | 157Z1A0567 | K.Shravani | III | Digithon | TITA | Participated | 09-10-2016 | 
+| 40 | 147Z1A0503 | A.Praveen reddy | II | Digithon | TITA | Participated | 08-10-2016 | 
+| 41 | 147Z1A0501 | A.Sahithi | II | Digithon | TITA | Participated | 07-10-2016 | 
+| 42 | 137Z1A05A3 | T.Srihari reddy | IV | Digithon | TITA | Participated | 06-10-2016 | 
+| 43 | 137Z1A0545 | S.Indra Kala | IV | Digithon | TITA | Participated | 05-10-2016 | 
+| 44 | 137Z1A0556 | K.Sri Sharan | IV | Digithon | TITA | Participated | 04-10-2016 | 
+| 45 | 137Z1A0550 | K.Radha Krishna | IV | Digithon | TITA | Participated | 03-10-2016 | 
+| 46 | 137Z1A0549 | K.Kiran | IV | Digithon | TITA | Participated | 02-10-2016 | 
+| 47 | 137Z1A0591 | R.Sharanya | IV | Career guidance & Opportunities for Women | Matrusri Engineering College | Participated | 15-08-2016 | 
+| 48 | 137Z1A0590 | Reshma parveen | IV | Career guidance & Opportunities for Women | Matrusri Engineering College | Participated | 14-08-2016 | 
+| 49 | 137Z1A0561 | L.Shalini | IV | Career guidance & Opportunities for Women | Matrusri Engineering College | Participated | 13-08-2016 | 
+| 50 | 137Z1A0574 | Mishika singh | IV | Career guidance & Opportunities for Women | Matrusri Engineering College | Participated | 12-08-2016 | 
+| 51 | 137Z1A0583 | R.Pooja Pandey | IV | Career guidance & Opportunities for Women | Matrusri Engineering College | Participated | 11-08-2016 | 
+| 52 | 137Z1A05A6 | T.Sai Aishwarya | IV | Career guidance & Opportunities for Women | Matrusri Engineering College | Participated | 10-08-2016 | 
+| 53 | 137Z1A05B1 | V.Alekya | IV | Career guidance & Opportunities for Women | Matrusri Engineering College | Participated | 09-08-2016 | 
+| 54 | 137Z1A05B4 | Y.Sandhya Rani | IV | Career guidance & Opportunities for Women | Matrusri Engineering College | Participated | 08-08-2016 | 
+| 55 | 137Z1A05B0 | Umme Ayman | IV | Career guidance & Opportunities for Women | Matrusri Engineering College | Participated | 07-08-2016 | 
+| 56 | 137Z1A0589 | R.Eekshitha | IV | Career guidance & Opportunities for Women | Matrusri Engineering College | Participated | 06-08-2016 | 
+| 57 | 137Z1A0596 | S.Sirisha | IV | NPTEL online Certification | Ministry of HRD | Participated | Jul-Sep 2016 | 
+| 58 | 147Z1A0513 | Y.Sowjanya | III | Android App Development | Vignan Institute of Technology & Science | Participated | 22-07-2016 | 
+| 59 | 157Z1A0552 | K.Ramya | II | Android App Development | Vignan Institute of Technology & Science | Participated | 21-07-2016 | 
+| 60 | 147Z1A0504 | A.Sravya | III | Android App Development | Vignan Institute of Technology & Science | Participated | 20-07-2016 | 
+| 61 | 137Z1A0591 | R.Sharanya | IV | Android App Development | Vignan Institute of Technology & Science | Participated | 19-07-2016 | 
+| 62 | 137Z1A0578 | N.Usha bai | IV | Android App Development | Vignan Institute of Technology & Science | Participated | 18-07-2016 | 
+| 63 | 137Z1A0564 | M.Sushmita | IV | Android App Development | Vignan Institute of Technology & Science | Participated | 17-07-2016 | 
+| 64 | 137Z1A0573 | M.Sri Lakshmi | IV | Android App Development | Vignan Institute of Technology & Science | Participated | 16-07-2016 | 
+| 65 | 157Z1A0587 | N.Anusha | II | Air sqn NCC | NCC Secunderabad | Participated | 21-06-2017 | 
+NPTEL CERTIFICATIONS
+| S.No | Roll Number | Name of the Student | Year | Name of the NPTEL course | Date(s) | 
+| 1 | 137Z1A0596 | S.S. Sirisha | IV | Introduction to Operating Systems | 1/7/2016 to 30/9/ 2016 | 
+| 2 | 157Z1A0535 | G. Madhurima | II | Introduction to Modern Application Development | 01/09/2016 to 31/10/2016 | 
+| 3 | 157Z1A0546 | G. Meghana | II | Introduction to Modern Application Development | 01/09/2016 to 31/10/2016 | 
+| 4 | 157Z1A05A6 | S. Harika | II | Introduction to Operating Systems | 1/7/2016 to 30/9/ 2016 | 
+| 5 | 137Z1A05A8 | T. Kranthi Kumar | IV | Introduction to Modern Application Development | 01/09/2016 to 31/10/2016 | 
+| 6 | 137Z1A05A8 | T. Kranthi Kumar | IV | Privacy and Security in Online Social Media | 1/7/2016 to 30/9/ 2016 | 
+| 7 | 157Z1A0548 | J. Sai Soukya Reddy | II | Introduction to Modern Application Development | 01/01/2017 to 31/03/2017 | 
+| 8 | 147Z1A0503 | A. Praveen Reddy | III | Introduction to Modern Application Development | 01/01/2017 to 31/03/2017 | 
+| 9 | 157Z1A0522 | Ch. Madhumitha | II | Introduction to Modern Application | 01/01/2017 to 31/03/2017 | 
+| 10 | 157Z1A0541 | G.V. Sree Vaishnavi | II | Design and Analysis of Algorithms | 01/01/2017 to 31/03/2017 | 
+| 11 | 157Z1A0507 | A. Triveni | II | Design and Analysis of Algorithms | 01/01/2017 to 31/03/2017 | 
+| 12 | 157Z1A0568 | L. Raviteja | II | Design and Analysis of Algorithms | 01/01/2017 to 31/03/2017 | 
+| 13 | 157Z1A0546 | G. Meghana | II | Design and Analysis of Algorithms | 01/01/2017 to 31/03/2017 | 
+| 14 | 157Z1A05A6 | S. Harika | II | Design and Analysis of Algorithms | 01/01/2017 to 31/03/2017 | 
+| 15 | 157Z1A0568 | L. Raviteja | II | Privacy and Security in Online Social Media | 1/7/2016 to 30/9/ 2016 | 
+| 16 | 137Z1A0579 | N. Bhavana | IV | Introduction to Operating Systems | 1/7/2016 to 30/9/ 2016 | 
+| 17 | 137Z1A05A3 | T. Srihari Reddy | IV | Introduction to Operating Systems | 1/7/2016 to 30/9/ 2016 | 
+| 18 | 137Z1A0550 | K. Radha Krishna | IV | Introduction to Operating Systems | 1/7/2016 to 30/9/ 2016 | 
+| 19 | 147Z1A0503 | A. Praveen Reddy | III | Introduction to Operating Systems | 1/7/2016 to 30/9/ 2016 | 
+| 20 | 157Z5A0504 | K. Prashanth | II | Introduction to Operating Systems | 1/7/2016 to 30/9/ 2016 | 
+| 21 | 137Z1A0511 | B. Bhargavi | IV | Introduction to Operating Systems | 1/7/2016 to 30/9/ 2016 | 
+| 22 | 157Z1A0568 | L. Raviteja | II | Introduction to Modern Application Development | 01/09/2016 to 31/10/2016 | 
+| 23 | 137Z1A0582 | P. Sai Sharath | IV | Introduction to Modern Application Development | 01/09/2016 to 31/10/2016 | 
+| 24 | 137Z1A0544 | I. Koushik Sai | IV | Introduction to Modern Application Development | 01/09/2016 to 31/10/2016 | 
+| 25 | 137Z1A05A3 | T. Srihari Reddy | IV | Introduction to Modern Application Development | 01/09/2016 to 31/10/2016 | 
+| 26 | 137Z1A0575 | Md. Kashif Asher | IV | Introduction to Modern Application Development | 01/09/2016 to 31/10/2016 | 
+| 27 | 157Z1A0597 | Ch. Preetham Navneeth | II | Introduction to Modern Application Development | 01/09/2016 to 31/10/2016 | 
+TSPGECET-2016
+Hearty Congratulations to P. Sai Reethika – 127Z1A0562 STATE 7th Rank in TSPGECET-2016 (PGECET Hall Ticket No. 22070393) Department of Computer Science and Engineering
+Internships
+| S.NO | ROLL NUMBER | NAME OF THE STUDENT | NAME OF THE ORGANIZATION | 
+| 1 | 127Z1A0567 | RANGINENI HARIKA | Tech Mahindra, Hi-Tech City, Hyderabad | 
+| 2 | 127Z1A0549 | M. PRATHYUSHA | Tech Mahindra, Hi-Tech City, Hyderabad | 
+| 3 | 127Z1A0585 | V. RAGHAVENDER GOUD | Tech Mahindra, Hi-Tech City, Hyderabad | 
+| 4 | 127Z1A0561 | P. AKHIL RAJ GOUD | Tech Mahindra, Hi-Tech City, Hyderabad | 
+| 5 | 127Z1A0547 | MANDADI SAI PRIYANKA | EAIESB Software Solutions, Hyderabad | 
+| 6 | 127Z1A0517 | DEEKSHA GUPTA | EAIESB Software Solutions, Hyderabad | 
+| 7 | 127Z1A0511 | CH SAI KIRAN | EAIESB Software Solutions, Hyderabad | 
+| 8 | 127Z1A0512 | CHANTIGARI HIMASRI | EAIESB Software Solutions, Hyderabad | 
+| 9 | 127Z1A0541 | KOTHA SANDEEP GOUD | EAIESB Software Solutions, Hyderabad | 
+| 10 | 127Z1A0562 | PERUMALLA SAI REETIKA | Anika Solutions, Hyderabad | 
+| 11 | 127Z1A0574 | SRIRAMOJU MOUNICA | Anika Solutions, Hyderabad | 
+| 12 | 127Z1A0555 | NEDUNURI SANDEEP | Anika Solutions, Hyderabad | 
+| 13 | 127Z1A0563 | P MANASA | MANAC Infotech (P) Limited, Hyderabad | 
+| 14 | 127Z1A0577 | T MANASA | MANAC Infotech (P) Limited, Hyderabad | 
+| 15 | 127Z1A0547 | M SAI PRIYANKA | MANAC Infotech (P) Limited, Hyderabad | 
+| 16 | 127Z1A0541 | K SANDEEP GOUD | ECIL, Hyderabad | 
+| 17 | 127Z1A0537 | A ROJA REDDY | ECIL, Hyderabad | 
+| 18 | 127Z1A0529 | J DEVENDER | ECIL, Hyderabad | 
+| 19 | 137Z1A0510 | B ANIRUDH | BHEL, Hyderabad | 
+| 20 | 137Z1A0530 | D PREETHIKA | BHEL, Hyderabad | 
+| 21 | 137Z1A0546 | J ANVESH REDDY | BHEL, Hyderabad | 
+| 22 | 137Z1A0551 | K SANKETH RAJ | BHEL, Hyderabad | 
+Co-curricular and Extra Curricular Activities
+| S.No | Roll Number | Name of the Student | Name of the Event | Name of Host Institution | Prize details | Date(s) | 
+|---|---|---|---|---|---|---|
+| 1 | 127Z1A0517 | Deeksha Gupta | Paper presentatiopn | MLRIT | Second | 21-03-2016 to 22-03-2016 | 
+| 2 | 127Z1A0583 | V.Vinay Kumar Reddy | Project Expo | MLRIT | Merit | 21-03-2016 to 22-03-2016 | 
+| 3 | 127Z1A0523 | E.Snndoora | Paper presentatiopn | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 4 | 127Z1A0583 | V.Vinay Kumar Reddy | Paper presentatiopn | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 5 | 127Z1A0579 | T.Naresh | Paper presentatiopn | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 6 | 137Z1A0567 | M.Priyanka | Paper presentatiopn | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 7 | 137Z1A0517 | CH.Jhansi Rani | Paper presentatiopn | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 8 | 137Z1A0536 | G U.Santhosh Kumar | Paper presentatiopn | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 9 | 147Z1A0503 | A.Praveen reddy | Paper presentatiopn | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 10 | 137Z1A0578 | N.Usha Bai | CSI Annual Student Convention | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 11 | 137Z1A0588 | R.Sowmya Rani | CSI Annual Student Convention | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 12 | 137Z1A0554 | K.Ramya Sri | CSI Annual Student Convention | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 13 | 157Z5A0504 | K.Prashanth | CSI Annual Student Convention | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 14 | 157Z5A0501 | CH.Shankar | CSI Annual Student Convention | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 15 | 147Z1A0510 | N.Vikas Reddy | CSI Annual Student Convention | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 16 | 127Z1A0579 | T.Naresh | Project Expo | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 17 | 137Z1A0517 | CH.Jhansi Rani | Project Expo | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 18 | 137Z1A0536 | G U.Santhosh Kumar | Project Expo | MLRIT | Participated | 21-03-2016 to 22-03-2016 | 
+| 19 | 127Z1A0562 | P.Sai Reetika | C-Contest | Mahaveer Institute | First | 03-03-16 | 
+| 20 | 127Z1A0572 | Shaik Alla Bakash | Paper presentatiopn | Mahaveer Institute | Second | 03-03-16 | 
+| 21 | 127Z1A0560 | P.Chaitanya | Paper presentatiopn | Mahaveer Institute | Participated | 03-03-16 | 
+| 22 | 137Z1A0507 | B.Harish | Paper presentatiopn | Mahaveer Institute | Participated | 03-03-16 | 
+| 23 | 137Z1A0518 | CH.Medha Reddy | Paper presentatiopn | Mahaveer Institute | Participated | 03-03-16 | 
+| 24 | 137Z1A0530 | D.Preethika | Paper presentatiopn | Mahaveer Institute | Participated | 03-03-16 | 
+| 25 | 127Z1A0564 | P.Kavya Reddy | C-Contest | Mahaveer Institute | Participated | 03-03-16 | 
+| 26 | 137Z1A0507 | B.Harish | C-Contest | Mahaveer Institute | Participated | 03-03-16 | 
+| 27 | 127Z1A0572 | Shaik Alla Bakash | C-Contest | Mahaveer Institute | Participated | 03-03-16 | 
+| 28 | 127Z1A0555 | N.Sandeep | Googling | AITS Kadapa | Second | 20/2/2016 | 
+| 29 | 137Z1A0542 | G.Rakesh Reddy | Paper presentatiopn | AITS Kadapa | Participated | 20/2/2016 | 
+| 30 | 137Z1A0538 | G.Prashanth | Paper presentatiopn | AITS Kadapa | Participated | 20/2/2016 | 
+| 31 | 127Z1A0555 | N.Sandeep | Paper presentatiopn | AITS Kadapa | Participated | 20/2/2016 | 
+| 32 | 127Z1A0561 | P.Akhil Raj Goud | Paper presentatiopn | AITS Kadapa | Participated | 20/2/2016 | 
+| 33 | 137Z1A0542 | G.Rakesh Reddy | Googling | AITS Kadapa | Participated | 20/2/2016 | 
+| 34 | 137Z1A0538 | G.Prashanth | Googling | AITS Kadapa | Participated | 20/2/2016 | 
+| 35 | 127Z1A0561 | P.Akhil Raj Goud | Googling | AITS Kadapa | Participated | 20/2/2016 | 
+| 36 | 137Z1A0571 | M.Tejaswini | NCC | NCC Hyderabad | Participated | 12-03-15 | 
+| 37 | 137Z1A0571 | M.Tejaswini | NCC | NCC Jodhpur | Participated | 08-10-2015 to 19-10-2015 | 
+| 38 | 137Z1A0578 | N.Usha Bai | Digithon | TITA | Participated | 26-09-2015 | 
+| 39 | 137Z1A0567 | M.Priyanka | Digithon | TITA | Participated | 26-09-2015 | 
+| 40 | 147Z1A0507 | K.Navya reddy | Digithon | TITA | Participated | 26-09-2015 | 
+| 41 | 147Z1A0510 | P.Prathyusha | Digithon | TITA | Participated | 26-09-2015 | 
+| 42 | 137Z1A0515 | C.Shalini | Digithon | TITA | Participated | 26-09-2015 | 
+| 43 | 147Z1A0501 | A.Sahithi | Digithon | TITA | Participated | 26-09-2015 | 
+| 44 | 137Z1A0550 | K.radha Krishna | Digithon | TITA | Participated | 26-09-2015 | 
+| 45 | 137Z1A0561 | L.Shalini | Digithon | TITA | Participated | 26-09-2015 | 
+| 46 | 137Z1A0583 | Pooja pandey | Digithon | TITA | Participated | 26-09-2015 | 
+| 47 | 137Z1A0595 | S.heena Fatima | Digithon | TITA | Participated | 26-09-2015 | 
+| 48 | 137Z1A0596 | S.Sai Sirisha | Digithon | TITA | Participated | 26-09-2015 | 
+| 49 | 137Z1A05A3 | T.Sri Hari Reddy | Digithon | TITA | Participated | 26-09-2015 | 
+| 50 | 137Z1A05B1 | V.Alekhya Reddy | Digithon | TITA | Participated | 26-09-2015 | 
+| 51 | 137Z1A05B2 | V.Sarika | Digithon | TITA | Participated | 26-09-2015 | 
+| 52 | 137Z1A05A5 | T.Roja | Digithon | TITA | Participated | 26-09-2015 | 
+| 53 | 137Z1A0549 | K.Kiran | Digithon | TITA | Participated | 26-09-2015 | 
+| 54 | 137Z1A0547 | J.Srivatsa | Digithon | TITA | Participated | 26-09-2015 | 
+| 55 | 137Z1A0548 | K.Divya | Digithon | TITA | Participated | 26-09-2015 | 
+| 56 | 137Z1A0539 | G.Reshma | Digithon | TITA | Participated | 26-09-2015 | 
+| 57 | 137Z1A0571 | M.Tejaswini | NCC | NCC Hyderabad | Participated | 17-09-2015 to 26-09-2015 | 
+| 58 | 137Z1A0527 | D.Meghana | Tutorial on Big data analytics | Guru nanak Institutions | Participated | 31-07-2015 | 
+| 59 | 137Z1A0547 | J.Srivatsa | Tutorial on Big data analytics | Guru nanak Institutions | Participated | 31-07-2015 | 
+| 60 | 137Z1A0525 | D.Lalitha | Tutorial on Big data analytics | Guru nanak Institutions | Participated | 31-07-2015 | 
+| 61 | 127Z1A0565 | R.Adhitya | Tutorial on Big data analytics | Guru nanak Institutions | Participated | 31-07-2015 | 
+| 62 | 127Z1A0572 | Shaik Alla Bakash | Tutorial on Big data analytics | Guru nanak Institutions | Participated | 31-07-2015 | 
+| 63 | 127Z1A0575 | S.Manasa | Tutorial on Big data analytics | Guru nanak Institutions | Participated | 31-07-2015 | 
+| 64 | 127Z1A0571 | Saini Pavan | Tutorial on Big data analytics | Guru nanak Institutions | Participated | 31-07-2015 | 
+| 65 | 127Z1A0563 | P.Manasa | Tutorial on Big data analytics | Guru nanak Institutions | Participated | 31-07-2015 | 
+| 66 | 137Z1A05A8 | T. Kranthi Kumar | CBIT FEST | CBIT | Participated | 22-09-2015 | 
+| 67 | 137Z1A05A3 | T. Srihari Reddy | CBIT FEST | CBIT | Participated | 22-09-2015 | 
+| 68 | 137Z1A0571 | M.Tejaswini | AIR SQUADRON NCC | NCC Group Head Quarters Hyderabad | Certified | 12/5/2016 | 
+| 69 | N. Tejaswini | AIVSC | NCC CAMP AT RAJASTHAN | Participated | 8/10/2015 | |
+| 70 | 137Z1A0571 | M.Tejaswini | NCC | NCC Hyderabad | Participated | 31-07-2015 |

@@ -1,0 +1,16 @@
+BOARD OF STUDIES
+| S.No. | Name | Designation | Position | 
+| 1 | Dr. K. Rameswaraiah | Professor & HOD - CSE | Chairman | 
+| 2 | Dr. S Viswanadha Raju | Senior Professor & Principal, University College Of Engineering, Jagtial | University Nominee Member | 
+| 3 | Dr. Salman Abdul Moiz | Professor, School of Computer and Information Sciences UoH, Hyderabad | Academic Council Nominee Member | 
+| 4 | Dr. Sanjaya Kumar Panda | Associate Professor, Dept. of Computer Science and Engineering NIT, Warangal. | Academic Council Nominee Member | 
+| 5 | Mr. A. Hari Prasad | Sr. Data Analyst, Capgemini, Hyderabad | Industry Nominee Member | 
+| 6 | Mr. K. Phani Kumar | Sr Consultant, HCL, Hyderabad | Industry Nominee Member | 
+| 7 | Dr. G. Sravan Kumar | Associate Professor & HOD - CSE(AI & ML) | Faculty Member | 
+| 8 | Mrs. V. Indrani | Associate Professor & HOD - CSE(DS) | Faculty Member | 
+| 9 | Dr. K. Srinivasa Babu | Professor, NNRG | Faculty Member | 
+| 10 | Dr. S. Sree Hari Raju | Professor, NNRG | Faculty Member | 
+| 11 | Dr. A. Prasanthi | Associate Professor, NNRG | Faculty Member | 
+| 12 | Dr. P Santhi Priya | Associate Professor, NNRG | Faculty Member | 
+| 13 | Mr. A.Naveen | Associate Professor, NNRG | Faculty Member | 
+| 14 | Mr. B. Nagesh Kumar | Project Manager, TCS, Hyderabad | Postgraduate meritorious alumnus Member |

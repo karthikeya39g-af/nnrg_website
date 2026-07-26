@@ -1,0 +1,5 @@
+PLACEMENTS
+| S.No | Roll Number | Student Name | Branch | Company/ Firm Name | Package (Rs) | 
+| 1 | 217Z1A6702 | ADITHYA SINGH | DS | CommScope, Hyderabad | 6 LPA | 
+| 2 | 217Z1A6634 | K. RISHMITHA RAO | AIML | CommScope, Hyderabad | 6 LPA | 
+| 3 | 217Z1A05A9 | M. SHAJITH REVANTH | CSE | CommScope, Hyderabad | 6 LPA |

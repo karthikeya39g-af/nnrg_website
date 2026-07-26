@@ -1,0 +1,7 @@
+FEE STRUCTURE
+| Category | B.Tech | B.Pharmacy | MBA | M.Tech | M.Pharmacy | 
+| Tuition Fee | ₨ 95,000 | ₨ 75,000 | ₨ 45,000 | ₨ 57,000 | ₨ 110000 | 
+| Special Fee | ₨ 5,500 | ₨ 5,500 | ₨ 5,500 | ₨ 5,500 | ₨ 5,500 | 
+| NBA Fee | ₨ 3,000 for NBA Accredited Course only/- | ||||
+| Transport Fee | ₨ 25,000 - 40,000 (Depending on Boarding Stage) | ||||
+| Any Other Fee | As decided by the Management | ||||

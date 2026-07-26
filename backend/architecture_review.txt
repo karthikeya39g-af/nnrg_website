@@ -1,0 +1,904 @@
+]633;E;echo "===== PROJECT STRUCTURE =====";15caba44-6540-4096-ae71-8db597479218]633;C===== PROJECT STRUCTURE =====
+app/api/chat.py
+app/api/__pycache__/chat.cpython-313.pyc
+app/config/crawler_config.json
+app/core/config.py
+app/core/__pycache__/config.cpython-313.pyc
+app/crawler/cleaner.py
+app/crawler/crawler.py
+app/crawler/fetcher.py
+app/crawler/filter.py
+app/crawler/filters.py
+app/crawler/__init__.py
+app/crawler/link_extractor.py
+app/crawler/parser.py
+app/crawler/__pycache__/crawler.cpython-313.pyc
+app/crawler/__pycache__/fetcher.cpython-313.pyc
+app/crawler/__pycache__/filters.cpython-313.pyc
+app/crawler/__pycache__/__init__.cpython-313.pyc
+app/crawler/__pycache__/link_extractor.cpython-313.pyc
+app/crawler/__pycache__/parser.cpython-313.pyc
+app/crawler/__pycache__/saver.cpython-313.pyc
+app/crawler/saver.py
+app/data/chroma_db/chroma.sqlite3
+app/data/knowledge/page_0001.json
+app/data/knowledge/page_0002.json
+app/data/knowledge/page_0003.json
+app/data/knowledge/page_0004.json
+app/data/knowledge/page_0005.json
+app/data/knowledge/page_0006.json
+app/data/knowledge/page_0007.json
+app/data/knowledge/page_0008.json
+app/data/knowledge/page_0009.json
+app/data/knowledge/page_0010.json
+app/data/knowledge/page_0011.json
+app/data/knowledge/page_0012.json
+app/data/knowledge/page_0013.json
+app/data/knowledge/page_0014.json
+app/data/knowledge/page_0015.json
+app/data/knowledge/page_0016.json
+app/data/knowledge/page_0017.json
+app/data/knowledge/page_0018.json
+app/data/knowledge/page_0019.json
+app/data/knowledge/page_0020.json
+app/data/knowledge/page_0021.json
+app/data/knowledge/page_0022.json
+app/data/knowledge/page_0023.json
+app/data/knowledge/page_0024.json
+app/data/knowledge/page_0025.json
+app/data/knowledge/page_0026.json
+app/data/knowledge/page_0027.json
+app/data/knowledge/page_0028.json
+app/data/knowledge/page_0029.json
+app/data/knowledge/page_0030.json
+app/data/knowledge/page_0031.json
+app/data/knowledge/page_0032.json
+app/data/knowledge/page_0033.json
+app/data/knowledge/page_0034.json
+app/data/knowledge/page_0035.json
+app/data/knowledge/page_0036.json
+app/data/knowledge/page_0037.json
+app/data/knowledge/page_0038.json
+app/data/knowledge/page_0039.json
+app/data/knowledge/page_0040.json
+app/data/knowledge/page_0041.json
+app/data/knowledge/page_0042.json
+app/data/knowledge/page_0043.json
+app/data/knowledge/page_0044.json
+app/data/knowledge/page_0045.json
+app/data/knowledge/page_0046.json
+app/data/knowledge/page_0047.json
+app/data/knowledge/page_0048.json
+app/data/knowledge/page_0049.json
+app/data/knowledge/page_0050.json
+app/data/knowledge/page_0051.json
+app/data/knowledge/page_0052.json
+app/data/knowledge/page_0053.json
+app/data/knowledge/page_0054.json
+app/data/knowledge/page_0055.json
+app/data/knowledge/page_0056.json
+app/data/knowledge/page_0057.json
+app/data/knowledge/page_0058.json
+app/data/knowledge/page_0059.json
+app/data/knowledge/page_0060.json
+app/data/knowledge/page_0061.json
+app/data/knowledge/page_0062.json
+app/data/knowledge/page_0063.json
+app/data/knowledge/page_0064.json
+app/data/websites/page_100.txt
+app/data/websites/page_101.txt
+app/data/websites/page_102.txt
+app/data/websites/page_103.txt
+app/data/websites/page_104.txt
+app/data/websites/page_105.txt
+app/data/websites/page_106.txt
+app/data/websites/page_107.txt
+app/data/websites/page_108.txt
+app/data/websites/page_109.txt
+app/data/websites/page_10.txt
+app/data/websites/page_110.txt
+app/data/websites/page_111.txt
+app/data/websites/page_112.txt
+app/data/websites/page_113.txt
+app/data/websites/page_114.txt
+app/data/websites/page_115.txt
+app/data/websites/page_116.txt
+app/data/websites/page_117.txt
+app/data/websites/page_118.txt
+app/data/websites/page_119.txt
+app/data/websites/page_11.txt
+app/data/websites/page_120.txt
+app/data/websites/page_121.txt
+app/data/websites/page_122.txt
+app/data/websites/page_123.txt
+app/data/websites/page_124.txt
+app/data/websites/page_125.txt
+app/data/websites/page_126.txt
+app/data/websites/page_127.txt
+app/data/websites/page_128.txt
+app/data/websites/page_129.txt
+app/data/websites/page_12.txt
+app/data/websites/page_130.txt
+app/data/websites/page_131.txt
+app/data/websites/page_132.txt
+app/data/websites/page_133.txt
+app/data/websites/page_134.txt
+app/data/websites/page_135.txt
+app/data/websites/page_136.txt
+app/data/websites/page_137.txt
+app/data/websites/page_138.txt
+app/data/websites/page_139.txt
+app/data/websites/page_13.txt
+app/data/websites/page_140.txt
+app/data/websites/page_141.txt
+app/data/websites/page_142.txt
+app/data/websites/page_143.txt
+app/data/websites/page_144.txt
+app/data/websites/page_145.txt
+app/data/websites/page_146.txt
+app/data/websites/page_147.txt
+app/data/websites/page_148.txt
+app/data/websites/page_149.txt
+app/data/websites/page_14.txt
+app/data/websites/page_150.txt
+app/data/websites/page_151.txt
+app/data/websites/page_152.txt
+app/data/websites/page_153.txt
+app/data/websites/page_154.txt
+app/data/websites/page_155.txt
+app/data/websites/page_156.txt
+app/data/websites/page_157.txt
+app/data/websites/page_158.txt
+app/data/websites/page_159.txt
+app/data/websites/page_15.txt
+app/data/websites/page_160.txt
+app/data/websites/page_161.txt
+app/data/websites/page_162.txt
+app/data/websites/page_163.txt
+app/data/websites/page_164.txt
+app/data/websites/page_165.txt
+app/data/websites/page_166.txt
+app/data/websites/page_167.txt
+app/data/websites/page_168.txt
+app/data/websites/page_169.txt
+app/data/websites/page_16.txt
+app/data/websites/page_170.txt
+app/data/websites/page_171.txt
+app/data/websites/page_172.txt
+app/data/websites/page_173.txt
+app/data/websites/page_174.txt
+app/data/websites/page_175.txt
+app/data/websites/page_176.txt
+app/data/websites/page_177.txt
+app/data/websites/page_178.txt
+app/data/websites/page_179.txt
+app/data/websites/page_17.txt
+app/data/websites/page_180.txt
+app/data/websites/page_181.txt
+app/data/websites/page_182.txt
+app/data/websites/page_183.txt
+app/data/websites/page_184.txt
+app/data/websites/page_185.txt
+app/data/websites/page_186.txt
+app/data/websites/page_187.txt
+app/data/websites/page_188.txt
+app/data/websites/page_189.txt
+app/data/websites/page_18.txt
+app/data/websites/page_190.txt
+app/data/websites/page_191.txt
+app/data/websites/page_192.txt
+app/data/websites/page_193.txt
+app/data/websites/page_194.txt
+app/data/websites/page_195.txt
+app/data/websites/page_196.txt
+app/data/websites/page_197.txt
+app/data/websites/page_198.txt
+app/data/websites/page_199.txt
+app/data/websites/page_19.txt
+app/data/websites/page_1.txt
+app/data/websites/page_200.txt
+app/data/websites/page_201.txt
+app/data/websites/page_202.txt
+app/data/websites/page_203.txt
+app/data/websites/page_204.txt
+app/data/websites/page_205.txt
+app/data/websites/page_206.txt
+app/data/websites/page_207.txt
+app/data/websites/page_208.txt
+app/data/websites/page_209.txt
+app/data/websites/page_20.txt
+app/data/websites/page_210.txt
+app/data/websites/page_211.txt
+app/data/websites/page_212.txt
+app/data/websites/page_213.txt
+app/data/websites/page_214.txt
+app/data/websites/page_215.txt
+app/data/websites/page_216.txt
+app/data/websites/page_217.txt
+app/data/websites/page_218.txt
+app/data/websites/page_219.txt
+app/data/websites/page_21.txt
+app/data/websites/page_220.txt
+app/data/websites/page_221.txt
+app/data/websites/page_222.txt
+app/data/websites/page_223.txt
+app/data/websites/page_224.txt
+app/data/websites/page_225.txt
+app/data/websites/page_226.txt
+app/data/websites/page_227.txt
+app/data/websites/page_228.txt
+app/data/websites/page_229.txt
+app/data/websites/page_22.txt
+app/data/websites/page_230.txt
+app/data/websites/page_231.txt
+app/data/websites/page_232.txt
+app/data/websites/page_233.txt
+app/data/websites/page_234.txt
+app/data/websites/page_235.txt
+app/data/websites/page_236.txt
+app/data/websites/page_237.txt
+app/data/websites/page_238.txt
+app/data/websites/page_239.txt
+app/data/websites/page_23.txt
+app/data/websites/page_240.txt
+app/data/websites/page_241.txt
+app/data/websites/page_242.txt
+app/data/websites/page_243.txt
+app/data/websites/page_244.txt
+app/data/websites/page_245.txt
+app/data/websites/page_246.txt
+app/data/websites/page_247.txt
+app/data/websites/page_248.txt
+app/data/websites/page_249.txt
+app/data/websites/page_24.txt
+app/data/websites/page_250.txt
+app/data/websites/page_25.txt
+app/data/websites/page_26.txt
+app/data/websites/page_27.txt
+app/data/websites/page_28.txt
+app/data/websites/page_29.txt
+app/data/websites/page_2.txt
+app/data/websites/page_30.txt
+app/data/websites/page_31.txt
+app/data/websites/page_32.txt
+app/data/websites/page_33.txt
+app/data/websites/page_34.txt
+app/data/websites/page_35.txt
+app/data/websites/page_36.txt
+app/data/websites/page_37.txt
+app/data/websites/page_38.txt
+app/data/websites/page_39.txt
+app/data/websites/page_3.txt
+app/data/websites/page_40.txt
+app/data/websites/page_41.txt
+app/data/websites/page_42.txt
+app/data/websites/page_43.txt
+app/data/websites/page_44.txt
+app/data/websites/page_45.txt
+app/data/websites/page_46.txt
+app/data/websites/page_47.txt
+app/data/websites/page_48.txt
+app/data/websites/page_49.txt
+app/data/websites/page_4.txt
+app/data/websites/page_50.txt
+app/data/websites/page_51.txt
+app/data/websites/page_52.txt
+app/data/websites/page_53.txt
+app/data/websites/page_54.txt
+app/data/websites/page_55.txt
+app/data/websites/page_56.txt
+app/data/websites/page_57.txt
+app/data/websites/page_58.txt
+app/data/websites/page_59.txt
+app/data/websites/page_5.txt
+app/data/websites/page_60.txt
+app/data/websites/page_61.txt
+app/data/websites/page_62.txt
+app/data/websites/page_63.txt
+app/data/websites/page_64.txt
+app/data/websites/page_65.txt
+app/data/websites/page_66.txt
+app/data/websites/page_67.txt
+app/data/websites/page_68.txt
+app/data/websites/page_69.txt
+app/data/websites/page_6.txt
+app/data/websites/page_70.txt
+app/data/websites/page_71.txt
+app/data/websites/page_72.txt
+app/data/websites/page_73.txt
+app/data/websites/page_74.txt
+app/data/websites/page_75.txt
+app/data/websites/page_76.txt
+app/data/websites/page_77.txt
+app/data/websites/page_78.txt
+app/data/websites/page_79.txt
+app/data/websites/page_7.txt
+app/data/websites/page_80.txt
+app/data/websites/page_81.txt
+app/data/websites/page_82.txt
+app/data/websites/page_83.txt
+app/data/websites/page_84.txt
+app/data/websites/page_85.txt
+app/data/websites/page_86.txt
+app/data/websites/page_87.txt
+app/data/websites/page_88.txt
+app/data/websites/page_89.txt
+app/data/websites/page_8.txt
+app/data/websites/page_90.txt
+app/data/websites/page_91.txt
+app/data/websites/page_92.txt
+app/data/websites/page_93.txt
+app/data/websites/page_94.txt
+app/data/websites/page_95.txt
+app/data/websites/page_96.txt
+app/data/websites/page_97.txt
+app/data/websites/page_98.txt
+app/data/websites/page_99.txt
+app/data/websites/page_9.txt
+app/extractor/cleaner.py
+app/extractor/content.py
+app/extractor/metadata.py
+app/extractor/__pycache__/cleaner.cpython-313.pyc
+app/extractor/__pycache__/content.cpython-313.pyc
+app/extractor/__pycache__/metadata.cpython-313.pyc
+app/__init__.py
+app/main.py
+app/__pycache__/__init__.cpython-313.pyc
+app/__pycache__/main.cpython-313.pyc
+app/rag/chunker.py
+app/rag/chunk_utils.py
+app/rag/chunk_writer.py
+app/rag/crawler.py
+app/rag/downloader.py
+app/rag/embedder.py
+app/rag/extractor.py
+app/rag/indexer.py
+app/rag/__init__.py
+app/rag/loader.py
+app/rag/pipeline.py
+app/rag/__pycache__/chunker.cpython-313.pyc
+app/rag/__pycache__/crawler.cpython-313.pyc
+app/rag/__pycache__/downloader.cpython-313.pyc
+app/rag/__pycache__/embedder.cpython-313.pyc
+app/rag/__pycache__/extractor.cpython-313.pyc
+app/rag/__pycache__/indexer.cpython-313.pyc
+app/rag/__pycache__/__init__.cpython-313.pyc
+app/rag/__pycache__/loader.cpython-313.pyc
+app/rag/__pycache__/pipeline.cpython-313.pyc
+app/rag/__pycache__/retriever.cpython-313.pyc
+app/rag/__pycache__/utils.cpython-313.pyc
+app/rag/__pycache__/vector_store.cpython-313.pyc
+app/rag/retriever.py
+app/rag/utils.py
+app/rag/vector_store.py
+app/schemas/chat.py
+app/schemas/__pycache__/chat.cpython-313.pyc
+app/services/chat_service.py
+app/services/__pycache__/chat_service.cpython-313.pyc
+app/storage/dataset/.gitkeep
+app/storage/json_writer.py
+app/storage/__pycache__/json_writer.cpython-313.pyc
+
+===== CONFIG =====
+import os
+from pathlib import Path
+
+from dotenv import load_dotenv
+from pydantic import BaseModel
+
+BASE_DIR = Path(__file__).resolve().parent.parent.parent
+
+load_dotenv(BASE_DIR / ".env")
+
+
+class Settings(BaseModel):
+    PROJECT_NAME: str = "NNRG AI Assistant"
+
+    API_HOST: str = os.getenv("API_HOST", "0.0.0.0")
+    API_PORT: int = int(os.getenv("API_PORT", "8008"))
+
+    OLLAMA_BASE_URL: str = os.getenv(
+        "OLLAMA_BASE_URL",
+        "http://127.0.0.1:11434",
+    )
+
+    OLLAMA_MODEL: str = os.getenv(
+        "OLLAMA_MODEL",
+        "qwen2.5:3b",
+    )
+
+    EMBEDDING_MODEL: str = os.getenv(
+        "EMBEDDING_MODEL",
+        "BAAI/bge-small-en-v1.5",
+    )
+
+    COLLECTION_NAME: str = os.getenv(
+        "COLLECTION_NAME",
+        "nnrg_knowledge_base",
+    )
+
+    DATA_DIRECTORY: Path = BASE_DIR / "app" / "data" / "knowledge"
+
+    CHROMA_DIRECTORY: Path = BASE_DIR / "app" / "data" / "chroma_db"
+
+    MAX_HISTORY: int = int(
+        os.getenv("MAX_HISTORY", "10")
+    )
+
+    TOP_K_DOCUMENTS: int = int(
+        os.getenv("TOP_K_DOCUMENTS", "5")
+    )
+
+    WEBSITE_URL: str = os.getenv(
+        "WEBSITE_URL",
+        "https://nnrg.edu.in",
+    )
+
+
+settings = Settings()
+===== LOADER =====
+"""
+app/rag/loader.py
+
+Load structured knowledge documents for the RAG pipeline.
+"""
+
+from pathlib import Path
+import json
+from typing import Iterator
+
+
+from app.core.config import settings
+
+class KnowledgeLoader:
+    """
+    Loads JSON knowledge documents.
+    """
+
+    REQUIRED_FIELDS = {
+        "id",
+        "url",
+        "title",
+        "content",
+        "metadata",
+    }
+
+    def __init__(self, data_dir: Path | None = None):
+        self.data_dir = data_dir or settings.DATA_DIRECTORY
+
+    def load(self) -> Iterator[dict]:
+        """
+        Yield one validated document at a time.
+        """
+
+        if not self.data_dir.exists():
+            raise FileNotFoundError(
+                f"{self.data_dir} does not exist."
+            )
+
+        files = sorted(self.data_dir.glob("page_*.json"))
+
+        print(f"Found {len(files)} knowledge files.")
+
+        for file in files:
+
+            try:
+
+                with open(file, "r", encoding="utf-8") as f:
+                    document = json.load(f)
+
+                missing = self.REQUIRED_FIELDS - document.keys()
+
+                if missing:
+                    print(
+                        f"Skipping {file.name}: Missing {missing}"
+                    )
+                    continue
+
+                yield document
+
+            except Exception as e:
+
+                print(
+                    f"Failed to load {file.name}: {e}"
+                )
+
+    def count(self) -> int:
+        """
+        Count available JSON files.
+        """
+        return len(
+            list(self.data_dir.glob("page_*.json"))
+        )
+===== CHUNKER =====
+"""
+app/rag/chunker.py
+
+Paragraph-aware chunker with overlap.
+"""
+
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass
+from typing import Dict, List
+
+@dataclass
+class TextChunk:
+    id: str
+    document_id: str
+    url: str
+    title: str
+    content: str
+    metadata: dict
+    chunk_index: int
+
+
+class TextChunker:
+    def __init__(
+        self,
+        chunk_size: int = 1200,
+        overlap: int = 200,
+        min_chunk_size: int = 300,
+    ):
+        self.chunk_size = chunk_size
+        self.overlap = overlap
+        self.min_chunk_size = min_chunk_size
+
+    def _normalize(self, text: str) -> str:
+        text = re.sub(r"\r\n?", "\n", text)
+        text = re.sub(r"\n{3,}", "\n\n", text)
+        return text.strip()
+
+    def chunk_document(self, document: dict) -> list[TextChunk]:
+
+        text = self._normalize(document["content"])
+
+        # Split by blank lines first
+        paragraphs = [p.strip() for p in text.split("\n\n") if p.strip()]
+
+        chunks = []
+
+        current = ""
+        chunk_index = 1
+
+        for paragraph in paragraphs:
+
+            if len(current) + len(paragraph) <= self.chunk_size:
+                current += paragraph + "\n\n"
+                continue
+
+            if len(current) >= self.min_chunk_size:
+
+                chunks.append(
+                    TextChunk(
+                        id=f"{document['id']}_{chunk_index}",
+                        document_id=document["id"],
+                        url=document["url"],
+                        title=document["title"],
+                        content=current.strip(),
+                        metadata=document["metadata"],
+                        chunk_index=chunk_index,
+                    )
+                )
+
+                chunk_index += 1
+
+                overlap_text = current[-self.overlap :]
+                current = overlap_text + "\n\n" + paragraph + "\n\n"
+
+            else:
+                current += paragraph + "\n\n"
+
+        if current.strip():
+
+            chunks.append(
+                TextChunk(
+                    id=f"{document['id']}_{chunk_index}",
+                    document_id=document["id"],
+                    url=document["url"],
+                    title=document["title"],
+                    content=current.strip(),
+                    metadata=document["metadata"],
+                    chunk_index=chunk_index,
+                )
+            )
+
+        return chunks
+===== EMBEDDER =====
+from sentence_transformers import SentenceTransformer
+
+from app.core.config import settings
+from app.rag.chunker import TextChunk
+
+
+class EmbeddingService:
+    def __init__(self) -> None:
+        self.model = SentenceTransformer(
+            settings.EMBEDDING_MODEL
+        )
+
+    def embed(self, text: str) -> list[float]:
+        embedding = self.model.encode(
+            text,
+            normalize_embeddings=True,
+        )
+
+        return embedding.tolist()
+
+    def embed_chunks(
+        self,
+        chunks: list[TextChunk],
+    ) -> list[dict]:
+
+        documents: list[dict] = []
+
+        for chunk in chunks:
+            raw_metadata = {
+                "document_id": chunk.document_id,
+                "url": chunk.url,
+                "title": chunk.title,
+                **chunk.metadata
+            }
+            clean_metadata = {}
+            for k, v in raw_metadata.items():
+                if v is None:
+                    continue
+                if isinstance(v, (str, int, float, bool)):
+                    clean_metadata[k] = v
+                else:
+                    clean_metadata[k] = str(v)
+
+            documents.append(
+                {
+                    "id": str(chunk.id),
+                    "text": chunk.content,
+                    "embedding": self.embed(
+                        chunk.content
+                    ),
+                    "metadata": clean_metadata
+                }
+            )
+
+        return documents
+===== VECTOR STORE =====
+from chromadb import PersistentClient
+
+from app.core.config import settings
+
+
+class VectorStore:
+    def __init__(self) -> None:
+        self.client = PersistentClient(
+            path=str(settings.CHROMA_DIRECTORY)
+        )
+
+        self.collection = self.client.get_or_create_collection(
+            name=settings.COLLECTION_NAME,
+            metadata={
+                "description": "NNRG AI Knowledge Base",
+            },
+        )
+
+    def add_documents(
+        self,
+        documents: list[dict],
+    ) -> None:
+        if not documents:
+            return
+
+        self.collection.add(
+            ids=[document["id"] for document in documents],
+            documents=[document["text"] for document in documents],
+            embeddings=[document["embedding"] for document in documents],
+            metadatas=[document.get("metadata", {}) for document in documents],
+        )
+
+    def search(
+        self,
+        embedding: list[float],
+        top_k: int | None = None,
+    ) -> list[dict]:
+        results = self.collection.query(
+            query_embeddings=[embedding],
+            n_results=top_k or settings.TOP_K_DOCUMENTS,
+        )
+
+        ids = results.get("ids", [[]])[0]
+        documents = results.get("documents", [[]])[0]
+        distances = results.get("distances", [[]])[0]
+        metadatas = results.get("metadatas", [[]])[0] or [{}] * len(ids)
+
+        matches: list[dict] = []
+
+        for document_id, text, distance, metadata in zip(
+            ids,
+            documents,
+            distances,
+            metadatas,
+        ):
+            matches.append(
+                {
+                    "id": document_id,
+                    "text": text,
+                    "score": distance,
+                    "metadata": metadata,
+                }
+            )
+
+        return matches
+
+    def clear(self) -> None:
+        try:
+            self.client.delete_collection(
+                settings.COLLECTION_NAME,
+            )
+        except Exception:
+            pass
+
+        self.collection = self.client.get_or_create_collection(
+            name=settings.COLLECTION_NAME,
+            metadata={
+                "description": "NNRG AI Knowledge Base",
+            },
+        )
+
+    def count(self) -> int:
+        return self.collection.count()
+===== RETRIEVER =====
+from app.rag.embedder import EmbeddingService
+from app.rag.vector_store import VectorStore
+
+
+class Retriever:
+    def __init__(self) -> None:
+        self.embedder = EmbeddingService()
+        self.vector_store = VectorStore()
+
+    def retrieve(
+        self,
+        query: str,
+        top_k: int | None = None,
+    ) -> list[dict]:
+        """
+        Retrieve the most relevant document chunks for a query.
+        """
+
+        query_embedding = self.embedder.embed(query)
+
+        results = self.vector_store.search(
+            embedding=query_embedding,
+            top_k=top_k,
+        )
+
+        return results
+===== INDEXER =====
+from pathlib import Path
+
+from app.core.config import settings
+from app.rag.chunker import TextChunker
+from app.rag.embedder import EmbeddingService
+from app.rag.loader import KnowledgeLoader
+from app.rag.vector_store import VectorStore
+
+
+class KnowledgeIndexer:
+    def __init__(self) -> None:
+        self.loader = KnowledgeLoader()
+        self.chunker = TextChunker()
+        self.embedder = EmbeddingService()
+        self.vector_store = VectorStore()
+
+    def index_directory(self) -> int:
+        print("Starting indexing process...")
+        indexed_chunks = 0
+
+        self.vector_store.clear()
+
+        try:
+            for document in self.loader.load():
+                try:
+                    chunks = self.chunker.chunk_document(document)
+                    documents = self.embedder.embed_chunks(chunks)
+
+                    self.vector_store.add_documents(documents)
+                    indexed_chunks += len(documents)
+
+                    print(f"Indexed {document.get('title', 'Unknown')} ({len(documents)} chunks)")
+                except Exception as chunk_error:
+                    print(f"Failed to process document {document.get('id', 'Unknown')}: {chunk_error}")
+        except FileNotFoundError as e:
+            print(f"Error: {e}")
+        except Exception as error:
+            print(f"Failed during indexing: {error}")
+
+        return indexed_chunks
+
+
+if __name__ == "__main__":
+    indexer = KnowledgeIndexer()
+
+    total = indexer.index_directory()
+
+    print(f"\nIndexed {total} chunks successfully.")
+===== PIPELINE =====
+from ollama import AsyncClient
+
+from app.core.config import settings
+from app.rag.retriever import Retriever
+
+
+class RAGPipeline:
+    def __init__(self) -> None:
+        self.retriever = Retriever()
+        self.client = AsyncClient(
+            host=settings.OLLAMA_BASE_URL,
+        )
+
+    async def generate(
+        self,
+        question: str,
+        history: list[dict] | None = None,
+    ) -> str:
+        """
+        Complete Retrieval-Augmented Generation pipeline.
+
+        Steps:
+        1. Retrieve relevant documents.
+        2. Build context.
+        3. Send context + conversation to Ollama.
+        4. Return AI response.
+        """
+
+        history = history or []
+
+        documents = self.retriever.retrieve(question)
+
+        context = "\n\n".join(
+            document["text"]
+            for document in documents
+        )
+
+        system_prompt = f"""
+You are the official NNRG AI Assistant.
+
+Answer questions ONLY using the provided context.
+
+If the answer is not available in the context,
+reply:
+
+"I couldn't find this information in the NNRG knowledge base."
+
+Do not invent information.
+
+=====================
+NNRG Knowledge Base
+=====================
+
+{context}
+
+=====================
+"""
+
+        messages = [
+            {
+                "role": "system",
+                "content": system_prompt,
+            }
+        ]
+
+        messages.extend(history)
+
+        messages.append(
+            {
+                "role": "user",
+                "content": question,
+            }
+        )
+
+        response = await self.client.chat(
+            model=settings.OLLAMA_MODEL,
+            messages=messages,
+        )
+
+        return response["message"]["content"]

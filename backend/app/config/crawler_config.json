@@ -1,0 +1,71 @@
+{
+    "start_url": "https://nnrg.edu.in",
+
+    "allowed_domains": [
+        "nnrg.edu.in"
+    ],
+
+    "include_keywords": [
+        "about",
+        "department",
+        "data-science",
+        "computer-science",
+        "cse",
+        "ai-ml",
+        "artificial-intelligence",
+        "placement",
+        "training",
+        "faculty",
+        "library",
+        "hostel",
+        "transport",
+        "contact",
+        "admission",
+        "exam",
+        "academic",
+        "research",
+        "innovation",
+        "student",
+        "campus",
+        "facilities",
+        "events",
+        "news"
+    ],
+
+    "exclude_keywords": [
+        "mba",
+        "pharmacy",
+        "bpharmacy",
+        "mpharmacy",
+        "pharm-d",
+        "nirf",
+        "nba",
+        "feedback",
+        "recruitment",
+        "tender",
+        "download",
+        "gallery",
+        "alumni",
+        "payment"
+    ],
+
+    "ignore_extensions": [
+        ".pdf",
+        ".jpg",
+        ".jpeg",
+        ".png",
+        ".gif",
+        ".svg",
+        ".webp",
+        ".zip",
+        ".rar",
+        ".doc",
+        ".docx",
+        ".xls",
+        ".xlsx",
+        ".ppt",
+        ".pptx",
+        ".mp4",
+        ".mp3"
+    ]
+}

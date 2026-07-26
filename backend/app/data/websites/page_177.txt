@@ -1,0 +1,53 @@
+- ABOUT DEPARTMENT
+- VISION & MISSION
+- PEOs, POs & PSOs
+- BOARD OF STUDIES
+- COURSE STRUCTURE
+- COURSE CONTENT
+- E-CONTENT
+- INNOVATIONS BY FACULTY IN TEACHING AND LEARNING
+- FEEDBACK
+- ACADEMIC PLAN
+- COURSE OUTCOMES
+- POs & PSOs ATTAINMENT
+- DEPARTMENT HEAD PROFILE
+- DEPARTMENT FACULTY
+- DEPARTMENT LABS
+- DEPARTMENT ACTIVITIES
+- FACULTY ACHIEVEMENTS
+- STUDENTS ACHIEVEMENTS
+- FAQ'S
+- STUDENTS ROLL LIST
+Role Play
+| S.No | Course Code | Course Name | Photo | Report | 
+|---|---|---|---|---|
+| 1 | 22EC504PC | Antenna and Wave Propagation | View | |
+| 2 | 22EC402PC | Analog and Digital Communications | View | 
+Flipped Learning
+| S.No | Course Code | Course Name | Photo | Report | 
+|---|---|---|---|---|
+| 1 | 22EC305PC | Probability Theory and Stochastic Process | View | |
+| 2 | 22EC401PC | Electromagnetic Fields and Transmission Lines | View | |
+| 3 | 22EC301PC | Analog Circuits | View | |
+| 4 | 22EC601PC | Digital Signal Processing | View | 
+Think Pair Share
+| S.No | Course Code | Course Name | Photo | Report | 
+|---|---|---|---|---|
+| 1 | 22AM611OE | Fundamentals of AI | View | |
+| 2 | 22EC404PC | Electronic Circuit Analysis | View | 
+Quiz Activity
+| S.No | Course Code | Course Name | Photo | Report | 
+|---|---|---|---|---|
+| 1 | 22EC303PC | Digital Logic Design | View | |
+| 2 | 22EC613PE | Embedded System Design | View | 
+Peer Tutoring
+| S.No | Course Code | Course Name | Photo | Report | 
+|---|---|---|---|---|
+| 1 | 22EC304PC | Signals and Systems | View | |
+| 2 | 22EC601PC | Digital Signal Processing | View | 
+Realtime Polls
+| S.No | Course Code | Course Name | Photo | Report | 
+|---|---|---|---|---|
+| 1 | 22EC402PC | Analog and Digital Communications | View | |
+| 2 | 22EC304PC | Signals and Systems | View | |
+| 3 | 22EC711PE | Radar Systems | View |

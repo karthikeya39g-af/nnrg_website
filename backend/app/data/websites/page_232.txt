@@ -1,0 +1,86 @@
+- ABOUT DEPARTMENT
+- VISION & MISSION
+- PEOs, POs & PSOs
+- COURSE STRUCTURE
+- COURSE CONTENT
+- INNOVATIONS BY FACULTY IN TEACHING AND LEARNING
+- FEEDBACK
+- COURSE OUTCOMES
+- POs & PSOs ATTAINMENT
+- DEPARTMENT HEAD PROFILE
+- DEPARTMENT FACULTY
+- DEPARTMENT LABS
+- DEPARTMENT ACTIVITIES
+- FACULTY ACHIEVEMENTS
+- STUDENTS ACHIEVEMENTS
+- STUDENTS ROLL LIST
+- Patents SOP
+- SIF
+COURSE CONTENT
+(Syllabus, Teaching plan, Teaching Diary, Lecture Notes, etc)
+I year I sem
+| S.No | Course Code | Subject | Link | 
+|---|---|---|---|
+| 1 | 22PS101 | Human Anatomy and Physiology-I | View | 
+| 2 | 22PS102 | Pharmaceutical Analysis I | View | 
+| 3 | 22PS103 | Pharmaceutics | View | 
+| 4 | 22PS104 | Pharmaceutical Inorganic Chemistry | View | 
+| 5 | 22PS105 | Communication Skills | View | 
+| 6 | 22BS107 | Remedial Mathematics | View | 
+I year II sem
+| S.No | Course Code | Subject | Link | 
+|---|---|---|---|
+| 1 | 22PS201 | Human Anatomy and Physiology - II | View | 
+| 2 | 22PS202 | Pharmaceutical Organic Chemistry - I | View | 
+| 3 | 22PS203 | Biochemistry | View | 
+| 4 | 22PS204 | Pathophysiology | View | 
+| 5 | 22PS205 | Computer Applications in Pharmacy | View | 
+II year I sem
+| S.No | Course Code | Subject | Link | 
+|---|---|---|---|
+| 1 | 22PS301 | Pharmaceutical Organic Chemistry - II | View | 
+| 2 | 22PS302 | Physical Pharmaceutics - I | View | 
+| 3 | 22PS303 | Pharmaceutical Microbiology | View | 
+| 4 | 22PS304 | Pharmaceutical Engineering | View | 
+II year II sem
+| S.No | Course Code | Subject | Link | 
+|---|---|---|---|
+| 1 | 22PS401 | Pharmaceutical Organic Chemistry-III | View | 
+| 2 | 22PS402 | Physical Pharmaceutics-II | View | 
+| 3 | 22PS403 | Pharmacology-I | View | 
+| 4 | 22PS404 | Pharmacognosy and Phytochemistry-I | View | 
+| 5 | 22PS405 | Pharmaceutical Jurisprudence | View | 
+III year I sem
+| S.No | Course Code | Subject | Link | 
+|---|---|---|---|
+| 1 | 22PS501 | Medicinal Chemistry I | View | 
+| 2 | 22PS502 | Industrial Pharmacy - I | View | 
+| 3 | 22PS503 | Pharmacology II | View | 
+| 4 | 22PS504 | Pharmacognosy and Phytochemistry – II | View | 
+| 5 | 22PS505 | Generic Product Development (OE-I) | View | 
+| 6 | 22PS508 | Cosmetic Science (OE-II) | View | 
+III year II sem
+| S.No | Course Code | Subject | Link | 
+|---|---|---|---|
+| 1 | 22PS601 | Medicinal Chemistry - II | View | 
+| 2 | 22PS602 | Pharmacology - III | View | 
+| 3 | 22PS603 | Herbal Drug Technology | View | 
+| 4 | 22PS604 | Bio-pharmaceutics and Pharmacokinetics | View | 
+| 5 | 22PS605 | Pharmaceutical Quality Assurance (OE-I) | View | 
+| 6 | 22PS608 | Screening Methods in Pharmacology(OE-II) | View | 
+IV year I sem
+| S.No | Course Code | Subject | Link | 
+|---|---|---|---|
+| 1 | 21PS701 | Instrumental Methods of Analysis | View | 
+| 2 | 21PS702 | Industrial Pharmacy-II | View | 
+| 3 | 21PS703 | Pharmacy Practice | View | 
+| 4 | 21PS704 | Novel Drug Delivery Systems | View | 
+| 5 | 21PS707 | Pharmacovigilance | View | 
+| 6 | 21PS708 | Quality Control and Standardisation of Herbals (OE-II) | View | 
+IV year II sem
+| S.No | Course Code | Subject | Link | 
+|---|---|---|---|
+| 1 | 21PS801 | Biostatistics and Research Methodology | View | 
+| 2 | 21PS802 | Social and Preventive Pharmacy | View | 
+| 3 | 21PS803 | Pharmaceutical Jurisprudence | View | 
+| 4 | 21PS804 | Experimental Pharmacology (OE-I) | View |

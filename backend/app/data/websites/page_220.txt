@@ -1,0 +1,505 @@
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Volume & Issue/Year | 
+| 1 | Dr. T Pavan Kumar | Extraction of gypsum from plant and its role in agriculture industry | International Journal of creative research thoughts | 2320-2882 | Mar-24 | 
+| 2 | Dr. T Pavan Kumar | A review of wet flue gas desulfurization by the use of limestone spray dry scrubbing | International Journal of energy research and development | 2282278800x | Nov-Dec 2024 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place / Organization | Date | 
+| 1 | Dr.G.Janardhana Raju | Intellectual property Rights & Sustainable Development Goals | Nalla Narasimha Reddy Education Society's Group of Institutions | 24/04/2024 to 30/04/2024 | 
+| 2 | Dr. G Janardhana Raju | One week short term training program on Transforming Higher Education-National Education Policy-2020 | Indian Society for Technical Education(ISTE), New Delhi at Nalla Narasimha Reddy Education Society's Group of Institutions, Hyderabad | 20/05/2024 to 25/05/2024 | 
+| 3 | Mr.P.Srinivas | Refresher Course on ROBOTICS | Universitygrants Commission Malaviya Mission Teacher Training Centre (MMTTC) | 19/02/2024 to 02/03/2024 | 
+| 4 | Mr.P.Srinivas | "NEP 2020 Orientation & Sensitization Programme" | UGC Malaviya Mission Teacher Training Centre, Jawaharlal Nehru Technological University Hyderabad | 02/01/2024 to 15/01/2024 | 
+| 5 | Mr. P. Srinivas | Innovation and Idea Generation through Design Thinking approach | Sponsored under ESDP Scheme, ni-MSME-Nalla Narasimha Reddy Education Society's Group of Institutions | 27/02/2024 to 02/03/2024 | 
+| 6 | Mr. P. Srinivas | Intellectual property Rights & Sustainable Development Goals | Nalla Narasimha Reddy Education Society's Group of Institutions | 26/05/2024 to 30/05/2024 | 
+| 7 | Mr.G.Kiran Kumar | Intellectual property Rights & Sustainable Development Goals | Nalla Narasimha Reddy Education Society's Group of Institutions | 26/05/2024 to 30/05/2024 | 
+| 8 | Dr.T.Pavan Kumar | Skill Development Training Program on "IoT in Expert System" | Joint venture of ISTE & BNY Mellon. | 14/12/2023 to 14/03/2024 | 
+| 9 | Dr.T.Pavan Kumar | Ignite Entrepreneurship Course | Wadhwani Entrepreneur Network, Wadhwani Foundation in association with Directorate of Entrepreneurship ,Innovation and Startups, JNTUH,Hyderabad | 23/03/2024 to 27/04/2024 | 
+| 10 | Dr.T.Pavan Kumar | "NEP 2020 Orientation & Sensitization Programme" | UGC Malaviya Mission Teacher Training Centre, Jawaharlal Nehru Technological University Hyderabad | 07/05/2024 to 18/05/2024 | 
+| 11 | Dr.T.Pavan Kumar | Conference on Global Transformation Through Spiritual Education | Education Wing, Brahma Kumaris,Gyan Sarovar, Mount Abu, Rajasthan | 18/04/2024 to 22/04/2024 | 
+| 12 | Dr.T.Pavan Kumar | A one day Seminar on " Intellectual Property Rights" | IPR Cell JNTUH,Hyderabad in collaboration with DST,Government of India & TSCOST ,EFS & T Department, Government of Telangana. | 17-02-2024 | 
+| 13 | Mr P Srinivas | One week short term training program on Transforming Higher Education-National Education Policy-2020 | Indian Society for Technical Education(ISTE), New Delhi at Nalla Narasimha Reddy Education Society's Group of Institutions, Hyderabad | 20/05/2024 to 25/05/2024 | 
+| 14 | Mr.Telkar Mahesh | One week FDP - AI Enabled AR/VR in communications and signal processing Applications | Nalla Narasimha Reddy Education Society's Group of Institutions, Hyderabad | 03/10/2023-07/10/2023 | 
+| 15 | Mr.L.Sunil Kumar | One week FDP - AI Enabled AR/VR in communications and signal processing Applications | Nalla Narasimha Reddy Education Society's Group of Institutions, Hyderabad | 03/10/2023-07/10/2023 | 
+| 16 | Mr.Telkar Mahesh | Intellectual property Rights & Sustainable Development Goals | Nalla Narasimha Reddy Education Society's Group of Institutions | 24/04/2024 to 30/04/2024 | 
+| 17 | Mr.L.Sunil Kumar | Intellectual property Rights & Sustainable Development Goals | Nalla Narasimha Reddy Education Society's Group of Institutions | 24/04/2024 to 30/04/2024 | 
+| 18 | Mr.Telkar Mahesh | One week short term training program on Transforming Higher Education-National Education Policy-2020 | Indian Society for Technical Education(ISTE), New Delhi at Nalla Narasimha Reddy Education Society's Group of Institutions, Hyderabad | 20/05/2024 to 25/05/2024 | 
+| 19 | Mr.L.Sunil Kumar | One week short term training program on Transforming Higher Education-National Education Policy-2020 | Indian Society for Technical Education(ISTE), New Delhi at Nalla Narasimha Reddy Education Society's Group of Institutions, Hyderabad | 20/05/2024 to 25/05/2024 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the NPTEL course | Date(s) | ||
+| 1 | Mr.P.Srinivas | Foundation of Cloud IoT Edge ML | AICTE,NPTEL | Jan-April 2024 | 8 weeks | 
+| 2 | Mr.P.Srinivas | Introduction to Industry 4.0 and Industrial Internet of Things | IIT Khargpur | July-Oct 2023 | 12 weeks | 
+| 3 | Mr.G Kiran Kumar | Introduction to Industry 4.0 and Industrial Internet of Things | IIT Khargpur | July-Oct 2023 | 12 weeks | 
+WORKSHOP ORGNAIZED
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+|---|---|---|---|---|
+| 1 | Dr.T.Pavan Kumar | One week short term training program on Transforming Higher Education-National Education Policy-2020 | Indian Society for Technical Education(ISTE), New Delhi at Nalla Narasimha Reddy Education Society's Group of Institutions, Hyderabad | 20/05/2024 to 25/05/2024 | 
+| 2 | Dr.T.Pavan Kumar | One week short term training program on Intellectual Property Rights and the Sustainable Development Goals | Indian Society for Technical Education(ISTE), New Delhi at Nalla Narasimha Reddy Education Society's Group of Institutions, Hyderabad | 26/04/2024 to 30/04/2024 | 
+| 3 | Dr.G.Janardhana Raju | A Five Day Program on "Innovation And Idea Generation Through Design Thinking Approach" | Institution's Innovation Council (IIC) of Nalla Narasimha Reddy Group of Institutions in association with NI-MSME | 27/02/2024 to 02/03/2024 | 
+| 4 | Dr.G.Janardhana Raju | A Three Day Program on "Innovation And Idea Generation Through Design Thinking Approach For Youth" | Institution's Innovation Council (IIC) of Nalla Narasimha Reddy Group of Institutions in association with NI-MSME | 27/02/2024 to 29/02/2024 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place / Organization | Date | 
+| 1 | Mr.P.Srinivas | The Joy of Computing using Python | NPTEL-AICTE -12 weeks | JUL -OCT -2022 | 
+| 2 | Mr.P.Srinivas | Python for Data Science | NPTEL-AICTE -4-weeks | JUL -Aug -2022 | 
+| 3 | Mr.P.Srinivas | Wheeled Mobile Robot | NPTEL-AICTE -8-weeks | JAN-MAR-2023 | 
+| 4 | Mr.Telkar Mahesh | Machine Learning | Dept of IT,SIT,Lonavala, Pune | 07.12.2022 to 11.12.2022 | 
+| 5 | Mr.Telkar Mahesh | Data science using Machine Learning | Pravara Rural Engg,Collabration with ExcelR | 02.01.2023 to 06.01.2023 | 
+| 6 | Mr.Telkar Mahesh | Internet of Things - Industry 5.0 | Dept of IT,SIT,Lonavala, Pune | 20.02.2023 to 24.02.2023 | 
+| 7 | Mr.L.Sunill Kumar | Data science using Machine Learning | Pravara Rural Engg,Collabration with ExcelR | 02.01.2023 to 06.01.2023 | 
+| 8 | Mr.L.Sunill Kumar | Internet of Things - Industry 5.0 | Dept of IT,SIT,Lonavala, Pune | 20.02.2023 to 24.02.2023 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the NPTEL course | Date(s) | 
+| 1 | Mr.P.Srinivas | The Joy of Computing using Python | JUL -OCT -2022 | 
+| 2 | Mr.P.Srinivas | Python for Data Science | JUL -Aug -2022 | 
+| 3 | Mr.P.Srinivas | Wheeled Mobile Robot | JAN-MAR-2023 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place / Organization | Date | 
+| 1 | Telkar Mahesh | "3D Printing for Sustainable Development" | Organized by AICTE, New Delhi and Human Resource Development Centre,JNTUH | 25/10/2021 to 30/10/2021 | 
+| 2 | G Kiran Kumar | "3D Printing for Sustainable Development" | Organized by AICTE, New Delhi and Human Resource Development Centre,JNTUH | 25/10/2021 to 30/10/2021 | 
+| 3 | L SUNIL KUMAR | "3D Printing for Sustainable Development" | Organized by AICTE, New Delhi and Human Resource Development Centre,JNTUH | 25/10/2021 to 30/10/2021 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the NPTEL course | Date(s) | 
+| 1 | A.Venkata Vishnu | Advances in Welding & Joining Technologies | July-Sep 2021 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place / Organization | Date | 
+| 1 | G KIRAN KUMAR | OUTCOME BASED EDUCATION (OBE)& NBA SAR FILLING | Nalla Narasimha Reddy Education Society's Group of Institutions | 23rd - 28th November 2020 | 
+| 2 | TELKAR MAHESH | OUTCOME BASED EDUCATION (OBE)& NBA SAR FILLING | Nalla Narasimha Reddy Education Society's Group of Institutions | 23rd - 28th November 2020 | 
+| 3 | TELKAR MAHESH | ENTREPRENEURSHIP, INNOVATION AND INCUBATION | Nalla Narasimha Reddy Education Society's Group of Institutions | 05th- 10th October 2020. | 
+| 4 | TELKAR MAHESH | "MACHINE LEARNING: APPLICATIONS, RESEARCH CHALLENGES (MLARC2020)" | Nalla Narasimha Reddy Education Society's Group of Institutions | 02 nd - 07th November2020 | 
+| 5 | TELKAR MAHESH | "TEACHING & LEARNING STRATEGIES FOR ONLINE EDUCATION" | Nalla Narasimha Reddy Education Society's Group of Institutions | 28th September to 03rd October 2020 | 
+| 6 | J.KUMAR CHANDRA | OUTCOME BASED EDUCATION (OBE)& NBA SAR FILLING | Nalla Narasimha Reddy Education Society's Group of Institutions | 23rd - 28th November 2020 | 
+| 7 | J.KUMAR CHANDRA | "MACHINE LEARNING: APPLICATIONS, RESEARCH CHALLENGES (MLARC2020)" | Nalla Narasimha Reddy Education Society's Group of Institutions | 02 nd - 07th November2020 | 
+| 8 | J.KUMAR CHANDRA | Entrepreneurship, Innovation and Incubation | Nalla Narasimha Reddy Education Society's Group of Institutions | 05th- 10th October 2020. | 
+| 9 | M.POOJITHA | OUTCOME BASED EDUCATION (OBE)& NBA SAR FILLING | Nalla Narasimha Reddy Education Society's Group of Institutions | 23rd - 28th November 2020 | 
+| 10 | M.POOJITHA | "MACHINE LEARNING: APPLICATIONS, RESEARCH CHALLENGES (MLARC2020)" | Nalla Narasimha Reddy Education Society's Group of Institutions | 02 nd - 07th November2020 | 
+| 11 | L.SUNIL KUMAR | OUTCOME BASED EDUCATION (OBE)& NBA SAR FILLING | Nalla Narasimha Reddy Education Society's Group of Institutions | 23rd - 28th November 2021 | 
+| 12 | L.SUNIL KUMAR | "MACHINE LEARNING: APPLICATIONS, RESEARCH CHALLENGES (MLARC2020)" | Nalla Narasimha Reddy Education Society's Group of Institutions | 02 nd - 07th November2020 | 
+| 13 | L.SUNIL KUMAR | ENTREPRENEURSHIP, INNOVATION AND INCUBATION | Nalla Narasimha Reddy Education Society's Group of Institutions | 05th- 10th October 2020. | 
+| 14 | L.SUNIL KUMAR | "TEACHING & LEARNING STRATEGIES FOR ONLINE EDUCATION" | Nalla Narasimha Reddy Education Society's Group of Institutions | 28th September to 03rd October.2020. | 
+| 15 | Y.NARSA REDDY | OUTCOME BASED EDUCATION (OBE)& NBA SAR FILLING | Nalla Narasimha Reddy Education Society's Group of Institutions | 23rd - 28th November 2021 | 
+| 16 | N.CHANDRAKANTH | OUTCOME BASED EDUCATION (OBE)& NBA SAR FILLING | Nalla Narasimha Reddy Education Society's Group of Institutions | 23rd - 28th November 2021 | 
+| 17 | T.SWETHA | OUTCOME BASED EDUCATION (OBE)& NBA SAR FILLING | Nalla Narasimha Reddy Education Society's Group of Institutions | 23rd - 28th November 2021 | 
+| 18 | T SWETHA | "MACHINE LEARNING: APPLICATIONS, RESEARCH CHALLENGES (MLARC2020)" | Nalla Narasimha Reddy Education Society's Group of Institutions | 02 nd - 07th November2020 | 
+| 19 | G.GURUVAIAH NAIDU | OUTCOME BASED EDUCATION (OBE)& NBA SAR FILLING | Nalla Narasimha Reddy Education Society's Group of Institutions | 23rd - 28th November 2020 | 
+| 20 | K.SURESH KUMAR | OUTCOME BASED EDUCATION (OBE)& NBA SAR FILLING | Nalla Narasimha Reddy Education Society's Group of Institutions | 23rd - 28th November 2020 | 
+| 21 | GADELA GOPI | "TEACHING & LEARNING STRATEGIES FOR ONLINE EDUCATION" | Nalla Narasimha Reddy Education Society's Group of Institutions | 28th September to 03rd October 2020 | 
+| 22 | GADELA GOPI | INTERNET OF THINGS AND MACHINE LEARNING | NIT Warangal | 26th - 30th October 2020 | 
+| 23 | GADELA GOPI | OUTCOME BASED EDUCATION (OBE)& NBA SAR FILLING | Nalla Narasimha Reddy Education Society's Group of Institutions | 23rd - 28th November 2020 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Volume & Issue/Year | 
+| 1 | G.Janardhana Raju | Production Planning of Flexible Manufacturing Systems Using an Efficient Multi Objective Function Considering Failure of Different Machines in Production Unit | Lecture Notes in Mechanical Engineering" (Scopus) | 2195-4356 | Accepted for Publication | 
+| 2 | G.Janardhana Raju | Production Planning of Flexible Manufacturing Systems by considering the Multi Objective Function International Conference on Innovations in Mechanical Engineering | Lecture Notes in Mechanical Engineering" (Scopus) | 2195-4356 | Accepted for Publication | 
+| 3 | G.Janardhana Raju | Minimization of Machine Idle Time and Penalty Cost in Flexible Manufacturing System Scheduling | International Journal of Engineering and Advanced Technology (IJEAT) | 2249-8958 | 8 (6), 2019 | 
+| 4 | S.Surendarnath | Microstructure and Mechanical Properties of Al-5083 Mechanically Alloyed Powders Consolidated by ECAP | Defects and Diffusion Forum (Scopus) | 1662-9507 | 2019/td> | 
+| 5 | S.Surendarnath | Enhancing the Microstructure characterization and Mechanical Properties of Structural steel through Equal Channel Angular Pressing | Defects and Diffusion Forum (Scopus) | 1662-9507 | 2019 | 
+| 6 | A.Venkata Vishnu | Experimental Investigations in Turning of Steel Alloy under Different Lubrication Conditions | Lecture Notes on Multidisciplinary Industrial Engineering, © Springer Nature Singapore Pte Ltd. 2019 | 2522-5022 | 2019 | 
+| 7 | G. Guruvaiah Naidu | "Evaluation of residual stress in multipass dissimilar butt joints using X-ray diffraction" | Materials Today: Proceedings | 2214-7853 | 2019 | 
+| 8 | G. Guruvaiah Naidu | "Welding characteristics of butt-welded Inconel625 plate using CO2 laser beam" | Materials Today: Proceedings | 2214-7853 | 2019 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | S.Surendarnath | Microstructure and Mechanical Properties of Al-5083 Mechanically Alloyed Powders Consolidated by ECAP | ICASPCT 2019, OP Jindal University, Raigarh, Chattisgarh | 21 & 22nd November 2019 | |
+| 2 | S.Surendarnath | Enhancing the Microstructure characterization and Mechanical Properties of Structural steel through Equal Channel Angular Pressing | ICASPCT 2019, OP Jindal University, Raigarh, Chattisgarh | 21 & 22nd November 2019 | |
+| 3 | Dr. S. Surendarnath | Design and Analysis of Wind turbine blade using Finite Element Method | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 4 | Gadela Gopi | Thermal Properties of Phragmites Australis Fiber Reinforced Polyester Composites | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 5 | Mallikarjun B K | Design and Fabrication of A Prototype Industrial Robotic Arm | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 6 | Mallikarjun B K | ECAP of Titanium Alloy by Sever Plastic Deformation: A Review | 4th International Conference "Advanced Research in Mechanical, Materials and Manufacturing Engineering (ICAMMME-2020)", Organized by REVA University Bengaluru India | 10 - 11 July 2020 | |
+| 7 | Lakshmigalla sunil kumar | Experimental Study on Butt Welding of SS 321 UsingCO2 Laser Beam | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 8 | Lakshmigalla sunil kumar | Study and Analysis of Different Types of Welding's | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 9 | Lakshmigalla sunil kumar | Review on Design of Radiator in I.C. Engine Cooling System for Maximizing Efficiency | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 10 | Krishna Toli | Experimental studyon mechanical properties of fibre epoxy resin | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 24-25 July 2020 | |
+| 11 | A.Venkata Vishnu | Optimization of Process Paramaters In Machining of En353 Alloy Steel Under Different Lubrication Conditions | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 12 | A.Venkata Vishnu | Study of Welding Characteristics on Dissimilar Metals Using Tig Welding | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 13 | A.Venkata Vishnu | Experimental Investigation-In Turning of Steel Alloy Using Nano Based Fluids | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 14 | J KUMAR CHANDRA | STUDY OF WELDING CHARACTERISTICS ON DISSIMILAR METALS USING TIG WELDING | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 15 | Telkar Mahesh | Design and Fabrication of Belt Conveyor System For Weight | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 16 | Telkar Mahesh | Experimental study on deep Drawing of 5 mm & 3 mm thickness steel blank | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 17 | Telkar Mahesh | Consideration of Material Changes In Enhancement To Get Unique Solutions In Screw Jack-Screw | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 18 | Telkar Mahesh | Design and Fabrication of Lifting Mechanism | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 19 | Ashok | Comparison of Mechanical Properties of Epoxy- Filler Composite Materials | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 20 | P.Srinivas | DESIGN AND FABRICATION OFTRANSMISSION SYSTEM IN MONO BIKE | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 21 | P.Srinivas | DESIGN AND ANALYSIS OF EXPANDABLE | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 22 | G.GURUVAIAH NAIDU | Machinability of Alloy Steels- A Review | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 23 | G.GURUVAIAH NAIDU | Experimental Investigations on CO2 Laser Dissimilar Butt Welded Joints | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 24 | G.GURUVAIAH NAIDU | Fabrication of Light Weight Car | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 25 | M.Poojitha | DESIGN AND ANALYSIS OF EXPANDABLE WHEEL | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 26 | Ashok | Soft Tooling By Additive Manufacturing Technology | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 27 | G KIRAN KUMAR | Experimental Investigation and Analysis of Process Parameters in EDM Drilling with Nickel Alloy | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 28 | Y NARSA REDDY | Experimental Investigation-In Turning of Steel Alloy Using Nano Based Fluids | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 29 | K SURESH KUAR | Improvement of cooling effect on IC engine at ambience temperature | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | |
+| 30 | T.SWETHA | Design and fabrication of mono bike | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2020 | 
+| 31 | N CHANDRA KANTH | "Fabrication of Wood Cutting Powered Hack Saw using Renewable (Solar) Energy,Rechargeable Battery, D.C. Motor and Slider Crank Mechanism" | 4th National Conference on Recent Trends & Innovations in Mechanical Engineering | 978-93-5268-241-6 | 24-25 July 2021 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place / Organization | Date | 
+| 1 | Dr. G. Janardhana Raju | Online STC - Tools & Software for Remote Teaching –Learning | "HRDC, JNTU Hyderabad" | 16th - 18th May 2020 | 
+| 2 | Dr. G. Janardhana Raju | "Online Course Design Development and Delivery" | UGC-HRDC, University of Hyderabad | 26th - 28th May 2020 | 
+| 3 | Dr. G. Janardhana Raju | E-Content Development | "UGC – Human Resource Development Centre, GUJARAT UNIVERSITY Ahmedabad." | 28th May - 03rd June 2020 | 
+| 4 | Dr. G. Janardhana Raju | Research Methodology | Khalsa College for Women, Ludhiana | 04th - 10th June 2020 | 
+| 5 | Dr. G. Janardhana Raju | “Health GIS : Geoinformatics for COVID19” | "Indian Institute of Remote Sensing (IIRS),ISRO Dehradun" | 15th - 19th June 2020 | 
+| 6 | Dr. G. Janardhana Raju | Designing Teaching under Outcome Based Education | NITTTR, Kolkata | 06th - 10th June 2020 | 
+| 7 | Dr. G. Janardhana Raju | ICT Mode on Leadership and team Building | NITTTR Kolkata | 13th - 17th June 2020 | 
+| 8 | Dr. G. Janardhana Raju | Optimization Techniques & Tools for Mechanical Engineers | Sreenidhi Institute of Science & Technology, Hyderabad | 22nd - 27th June 2020 | 
+| 9 | Mr. Telkar Mahesh | Design Services in Advanced manufacturing | Mahaveer Institute of science and Technology, Hyderabad | "22nd - 27th June 2020" | 
+| 10 | Mr. Gadela Gopi | Computer Aided Design and Manufacturing (CAD/CAM) | NITTTR Chandigarh | 27th Apr - 01st May 2020 | 
+| 11 | Mr. Gadela Gopi | Waste Management | NITTTR,Chandigarh | 11th - 15th May 2020 | 
+| 12 | Mr. Gadela Gopi | Recent Advances in Material Characterization | NITTTR,Chandigarh | 23rd - 28th May 2020 | 
+| 13 | Mr. B.K. Mallikarjun | Research Challenges in Mechanical Engineering | SVCET, Chittoor | 22nd - 27th June, 2020 | 
+| 14 | Mr. B.K. Mallikarjun | Advances in Machining Process | PES institute of technology and management, Shivamogga | 17th - 19th June 2020 | 
+| 15 | Mr. B.K. Mallikarjun | Open FOAM | "Sinhgad institute of technology and science, Narhe, Pune" | 13th - 17th May 2020 | 
+| 16 | Mr. A.Venkata Vishnu | Additive Manufacturing & Process Optimization | NITTTR,Chandigarh | 09th - 13th April 2020 | 
+| 17 | Mr. A.Venkata Vishnu | Development of Technology for the Common Man Through Innovative Science &Technology | Megha Institute of Engineering and Technology for Women | 2nd - 3rd May 2020 | 
+| 18 | Mr. A.Venkata Vishnu | "(ATAL) Academy Online FDP on ""Robotics" | NITTTR,Chandigarh | 02nd - 06th May 2020 | 
+| 19 | Mr. A.Venkata Vishnu | The Need for Change in Pedagogy and a Simple Way to Teach Online with a Smartphone for Beginners | "Usha Rama College of Engineering and Technology, Telaprolu, Andhra Pradesh | 11th May 2020 | 
+| 20 | Mr. A.Venkata Vishnu | Health GIS: Geoinformatics for COVID19 | Indian Institute of Remote Sensing (IIRS),ISRO Dehradun | 15th - 19th June 2020 | 
+| 21 | Ms. M.Poojitha | One week international FDP on Potential areas in Mechanical Engineering | VITS,Hyderabad | 15th - 20th June 2020 | 
+| 22 | Mr. L. sunil kumar | Advances in Mechanical Engineering & Manufacturing Processes | CMR Institute of Technology,Hyderabad | 11th - 13th May 2020 | 
+| 23 | Mr. L. sunil kumar | Industry 4.0 | MTAB Technology Center (P) Ltd | 09th - 11th June 2020 | 
+| 24 | Mr. Krishna Toli | Refresher course on Thermodynamics | "Ramachandra College of Engineering, Eluru, Andhra pradesh." | 08th - 13th June 2020 | 
+| 25 | Mr. Krishna Toli | Emerging Research Areas in Engineering | "SRM Institute of Science and Technology, Chennai, Tamilnadu" | 05th - 09th June 2020 | 
+| 26 | Mr. Krishna Toli | Research Challenges in Mechanical Engineering | "Sri Venkateswara college of Engineering and Technology, Chittoor" | 22nd - 27th June 2020 | 
+| 27 | Mr. Krishna Toli | Metallic Materials structure Property Correlations | "Reva University, Bengaluru" | 29th June 2020 | 
+| 28 | Mr. Krishna Toli | Recent Trends in Mechanical Engineering | "Narasimha Reddy Engineering College, Medchal" | 22nd - 26th June 2020 | 
+| 29 | Mr. Krishna Toli | Fuel Cell Technology and its Applications | "SVR Engineering College, Andhra pradesh" | 05th June 2020 | 
+| 30 | Mr. Ashok | "Entrepreneurship Incubation and Innovation" | "Ramanujan College, University of Dehli" | 23rd - 29th June 2020 | 
+| 31 | Mr. Ashok | Recent Trends in Mechanical Engineering | "Narasimha Reddy Engineering College, Medchal" | 22nd - 26th June 2020 | 
+| 32 | Mr. Ashok | Satellite Photogrammetry & It's Applications | "Indian Institute of Remote Sensing (IIRS), ISRO Dehradun" | 29th June - 3rd July 2020 | 
+| 33 | Mr. G.GURUVAIAH NAIDU | "Advances in Mechanical Engineering & Manufacturing Processes" | "CMR Institute of Technology, Hyderabad" | 11th - 13th May 2020 | 
+| 34 | Mr. G.GURUVAIAH NAIDU | " Innovation and Research Trends in Mechanical Engineering (IRTME)" | "Kallam Haranadhareddy Institute of Technology, Guntur, Andhra Pradesh" | "18th - 22nd May, 2020." | 
+| 35 | Mr. J. KUMAR CHANDRA | ADVANCES IN MECHANICAL ENGINEERING & MANUFACTURING PROCESSES | "CMR Institute of Technology, Hyderabad" | 11th-13th May 2020 | 
+| 36 | Mr. J. KUMAR CHANDRA | Industry 4.0 | "Priyadharshini college of engineering, nagpur, maharastra" | 09th - 11th June 2020. | 
+| 37 | Mr. J. KUMAR CHANDRA | Fuel Cell Technology and its Applications | "SVR Engineering College, Andhra pradesh" | 05th June 2020 | 
+| 38 | Mr. P.Srinivas | Cyber Secrity, JNTUH | 24th Sep to Oct 09 | |
+| 39 | Mr. G. KIRAN KUMAR | Engineering Research Methodology | "Osmaniya University,Hyderabad." | 9th-13th Dec 2019 | 
+| 40 | Mr. G. KIRAN KUMAR | Advance In Mechanical Engineering & Manufacturing Process | "CMR Institute of Technology, Hyderabad" | 11th-13th May 2020 | 
+| 41 | Mr. G. KIRAN KUMAR | Emerging technologies in Robotics | "MREC (A), Hyderabad" | 26th-30th May 2020 | 
+| 42 | Mr. G. KIRAN KUMAR | Innovation and Research Trends in Mechanical Engineering (IRTME) | "Kallam Haranadhareddy Institute of Technology, Guntur, Andhra Pradesh" | "18th - 22nd May 2020." | 
+| 43 | Mr. Y. NARSA REDDY | Emerging technologies in Robotics | "MREC (A),Hyderabad" | 26th-30th May 2020 | 
+| 44 | Mr. Y. NARSA REDDY | IMMINENT TRENDS IN MECHANICAL ENGINEERING | "KPRIT, Hyderabad" | 29th-3rd July 2020 | 
+| 45 | Mr. Y. NARSA REDDY | Recent Advances in Renewable Energy & Energy Efficiency Technologies | "MGIT, Hyderabad" | 21st-25th July 2020 | 
+| 46 | Mr. Y. NARSA REDDY | Recent Advances in Mechanical Engineering: A Research Perspective | "MGIT, Hyderabad" | 6th-10th July 2020 | 
+| 47 | Mr. Y. NARSA REDDY | Potential areas in Mechanical Engineering | "VITS, Hyderabad" | 15th - 20th June 2020 | 
+| 48 | Mr. K. Suresh kumar | Engineering Research Methodology | "Osmaniya University, Hyderabad." | 9th-13th Dec 2019 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the NPTEL course | Date(s) | 
+| 1 | Dr.G.JANARDHANA RAJU | OPERATION RESEARCH | JUL-SEP-2019 | 
+| 2 | Mr.T.KRISHNA | OPERATION RESEARCH | JUL-SEP-2019 | 
+| 3 | Mr.MALLIKARJUN BK | FUNDAMENTALS OF MANUFACTURING PROCESSES | JULY-OCT-2019 | 
+| 4 | Mr.TELKAR MAHESH | MANUFACTURING OF COMPOSITES | AUG-OCT-2019 | 
+| 5 | Mr.L.SUNIL KUMAR | MANUFACTURING OF COMPOSITES | AUG-OCT-2019 | 
+| 6 | Mr.J.KUMAR CHANDRA | MANUFACTURING OF COMPOSITES | AUG-OCT-2019 | 
+| 7 | Mr. A. Venkata Vishnu | Inspection and Quality Control in Manufacturing | July - Oct 2019 | 
+| 8 | Mr. G. Kiran Kumar | Inspection and Quality Control in Manufacturing | July - Oct 2019 | 
+| 9 | Mr. T. Mahesh | Manufacturing of Composites | Sep - Nov 2019 | 
+| 10 | Mr. L. Sunil Kumar | Manufacturing of Composites | Sep - Nov 2019 | 
+| 11 | Mr. J. Kumar Chandra | Manufacturing of Composites | Sep - Nov 2019 | 
+| 12 | Mr. G. Gopi | Steam and Gas Power systems | July - Oct 2019 | 
+| 13 | Mr. Ashok | Operations Management | July - Oct 2019 | 
+| 14 | Dr. G. Janardhana Raju | OPERATION RESEARCH | JUL-SEP-2019 | 
+| 15 | Mr. Krishna Toli | OPERATION RESEARCH | JUL-SEP-2019 | 
+| 16 | Dr. G. Janardhana Raju | Pythan for Data Science | JAN-FEB-2020 | 
+| 17 | Dr. G. Janardhana Raju | Entrepreneurship | JAN-APRIL-2020 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Volume & Issue/Year | 
+| 1 | Harinadh Vemanaboina G. Guruvaiah Naidu D. Satya Abhinav N. Krishna D. Ramachandra Reddy | Evaluation of residual stress in multipass dissimilar butt joints using X-ray diffraction | Materials Today Proceedings | 2214-7853 | 2019 | 
+| 2 | B. Satish Kumar G. Janardhana Raju G. Ranga Janardhana, | Multi objective Scheduling Optimization in Flexible Manufacturing Systems by Jaya Algorithm | International Journal of Engineering and Advanced Technology (IJEAT) | 2249-8958 | 2019 | 
+| 3 | S. Surendarnath V.S. Balaji | High temperature wear behaviour of spark plasma sintered titanium / (TiB+TiC) in-situ composites | Transaction of the Indian Institute of Metals | 0972-2815 | 2019 | 
+| 4 | Harinadh Vemanaboina | Effect of residual stresses of GTA welding for dissimilar materials | Materials Research | 1516-1439 | 2019 | 
+| 5 | P.Srinivas | Design And Analysis Of A Heavy Vehicle Chassis by using E-Glass Epoxy & S-2 Glass Materials | International Journal of Recent Technology and Engineering (IJRTE) | 2277-3878 | 2019 | 
+| 6 | B. Satish Kumar G. Janardhana Raju G. Ranga Janardhana, | Performance analysis of Material Handling Devices in Flexible Manufacturing systems | International Journal of Mechanical and Production Engineering Research | 2249-8001 | 2018 | 
+| 7 | Harinadh Vemanaboina G. Janardhana Raju B. Sreenivas | Temperature field and residual stress of butt welding for in182 plate | International Journal of Engineering & Technology | 2227-524X | 2018 | 
+| 8 | Harinadh Vemanaboina | Simulation of hybrid laser-TIG welding process using FEA | Journal of Engineering Science and Technology | 1823-4690 | 2018 | 
+| 9 | S. Surendarnath S. Renold Elsen R. Bharanidaran | Bio-Degradable Composites from Leaf Wastes for Packing Applications | Lecture Notes in Mechanical Engineering | 2195-4356 | Nov-18 | 
+| 10 | K B G Tilak | Design and Flow Simulation of Centrifugal Blower by Using Solid Works | Interational Journal of Research | 2236-6124 | Vol-7 Issue 11, 2018 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | V. Harinadh, G. G. Naidu | Thermo elastic finite element analysis of butt joint for thermal and residual stresses | ETME-2019 | 978-93-5346-746-3 | Jan-19 | 
+| 2 | S. Surendranath | Machanabilty study of ECAP processed commercial pure Al using RSM | ICRDME-2019 | 2393-8447 | Mar-19 | 
+| 3 | V. Harinadh | Distorstion controle in laser beam welding using taguchi anova analysis | ICRDME-2019 | 2393-8447 | Mar-19 | 
+| 4 | Dr. G. Janardhana Raju, A. Vamsi Krishna | Structural and Modal Analysis of Two Wheeler Shock Absorber | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 5 | L Sunil Kumar | Flow Simulation Analysis of Horizontal Wind Turbine Rotor Blade | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 6 | M.Rakesh Babu, A.Venkata Vishnu, M.Narendhar Baba | Optimization of Process Parameters for Machining of 6061 Aluminum Alloy Under Different Lubrication Conditions | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 7 | T.Mahesh, L.Sunil Kumar and J.Kumar Chandra | Design and Ansylsis of A Multipurpose Jig in Machine Tool | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 8 | G.Gopi and Dr.B.Raghava Rao | Effect of Back Pressure on Nozzle Flow | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 9 | A.Venkata Vishnu | Optimization of Process Parameters in Machining of Alloy Steel Using Nano Fluids | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 10 | Dr.G. Janardhana Raju | Study and Review on Green Manufacturing Methods | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 11 | Mallikarjun B. K, Krishna Toli | Modeling, Analysys & Fabrication of Quadcopter (Uav) With Payload Drop Mechanism | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 12 | K.Suresh Kumar | Investigation on Performance of Diesel Engine With Tyre Pyrolysis Oil | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 13 | Harinadh Vemanaboina | Experimental Study for Dissimilar Joints Using CO2 Laser Welded Butt Joints | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 14 | Kuruva Veerakanth | Distortion Measurement for Laser Beam Butt Welded Joint | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 15 | G Gopi, Dr.B.Raghava Rao and M.Poojitha | CFD Analysis on Convergent Nozzle | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 16 | Harinadh Vemanaboina, K.B.G. Tilak | Effect of Heat Input on Tensile Strength of Multipass SS316l Using GTAW Process | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 17 | A.Venkata Vishnu | Optimization of Process Parameters In Machining of Alloy Steel Using Vegetable Oil | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 18 | K B G Tilak | Flow Simulation of Radiating Blower by Using Solid Works | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 19 | N. Chandra Kanth | Extraction of Producer Gas from Solid Fuel | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 20 | G. Janardhana Raju | Simultaneous Optimization of Surface Roughness and Material Removal Rate of AISI 202 Steel Using Particles Swam Optimization | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 21 | Jagadish.Manakur | Finite Element Analysis of Hydraulic Press Emphasis With Minimum Deformation and Thickness Optimization | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 22 | G.Guruvaiah Naidu | Experimental Investigation on Mig Welding For Mild Steel | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 23 | Krishna Toli | Design and Analysis of Plough for Agricultural Mechanized Robot | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 24 | Ashok | Comparison of Mechanical Properties of Epoxy-Filler Composite Materials | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 25 | P.Srinivas | Torsional Strength of Composite Drive Shaft | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 26 | Dr. G.Janardhana raju | Scheduling in Flexible Manufacturing System by Considering Two Objectives | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 27 | Dr. G.Janardhana raju | Production Planning in Flexible Manufacturing System by Considering The Multi-Objectives | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 28 | S.Surendarnath | Machinability Study of AA6082 Alloy by Turning Operation | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 29 | S.Surendarnath, T.Swetha | An Experimental Investigation on Dry Sliding Wear Behavior of AA6082 Alloy | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 30 | Dr. V. Chokkalingam | LPG as an Alternative Refrigerant for Refrigeration | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 31 | Lakshmigalla Sunil Kumar | Optimization of Process Parameters on Kerf Width & Taper Angle on EN-8 Carbon Steel by Abrasive Water Jet Machining | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 32 | Jagilam Kumar Chandra Krishna Toli, Telkar Mahesh | Design and Analysis of Chassis by Using FEA | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+| 33 | G.Kiran Kumara, Y.Narsa Reddy | Influence of Different Treatments on High Speed Steel | RTIME-2K19 | 978-93-5351-571-3 | Mar-19 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | T.PAVAN KUMAR | EXPERIMENTAL DATA ANALYSIS | OU, Hyderabad | 21st to 26th April 2019 | 
+| 2 | Mr. A Venkata Vishnu | Manufacturing Process | NPTEL | Jan to April 2019 | 
+| 3 | Mr.G Kiran Kumar | Machinary Fault Diagnositics & Signal Processing | NPTEL | Jan to April 2020 | 
+| 4 | Mr. G Gopi | I/C Engines and Gas Turbines | NPTEL | Jan to April 2021 | 
+| 5 | Dr. G Janardhana Raju | ICT in Advanced Manufacturing Engineering | NIT warangal | 27th May to 01 June 2019 | 
+| 6 | Dr. S. Surendarnath | ICT in Advanced Manufacturing Engineering | NIT warangal | 27th May to 01 June 2019 | 
+| 7 | Mr. P Srinivas | Statics and Data Analysis for Engineers and Researchers | NIT warangal | 27th May to 01 June 2019 | 
+| 8 | Mr. L Sunil Kumar | ICT in Advanced Manufacturing Engineering | NIT warangal | 27th May to 01 June 2019 | 
+| 9 | Mr. K Veerakantha | ICT in Advanced Manufacturing Engineering | NIT warangal | 27th May to 01 June 2019 | 
+| 10 | Mr. T Mahesh | ICT in Advanced Manufacturing Engineering | NIT warangal | 27th May to 01 June 2019 | 
+| 11 | Mr. BK Mallikarjun | ICT in Advanced Manufacturing Engineering | NIT warangal | 27th May to 01 June 2019 | 
+| 12 | Mr. Ashok | ICT in Advanced Manufacturing Engineering | NIT warangal | 27th May to 01 June 2019 | 
+| 13 | Mr. Krishna Toli | ICT in Advanced Manufacturing Engineering | NIT warangal | 27th May to 01 June 2019 | 
+| 14 | Mr. J Kumar Chandra | ICT in Advanced Manufacturing Engineering | NIT warangal | 27th May to 01 June 2019 | 
+| 15 | Mr.Y Narsa Reddy | Teaching with Technology | NNRG ,AICTE & ISTE approved | 27th May to 01 June 2019 | 
+| 16 | Mr. K Suresh Kumar | Modeling & Simulation using MATLAB | NITTTR, Chandigarh | 20th to 24th May2019 | 
+| 17 | Mr. A Venkata Vishnu | Modeling & Simulation using MATLAB | NITTTR, Chandigarh | 20th to 24th May2019 | 
+| 18 | Mr.N Chandra Kanth | Modeling & Simulation using MATLAB | NITTTR, Chandigarh | 20th to 24th May2019 | 
+| 19 | Mr.G Kiran Kumar | Modeling & Simulation using MATLAB | NITTTR, Chandigarh | 20th to 24th May2019 | 
+| 20 | Mr. Guruvaiah Naidu | Modeling & Simulation using MATLAB | NITTTR, Chandigarh | 20th to 24th May2019 | 
+| 21 | Dr. G Janardhana Raju | Advanced Engineering Optimization Through Intelligent Techniques | SVNIT, Surat | 13th to 17th May 2019 | 
+| 22 | Ms. T Swetha | Advances in Computational Fluid Dynamics: Methods and Application Using MAT Lab and ANSYS-Fluent | NIT warangal | 06th to 11th May 2019 | 
+| 23 | Ms. M Poojitha | Advances in Computational Fluid Dynamics: Methods and Application Using MAT Lab and ANSYS-Fluent | NIT warangal | 06th to 11th May 2019 | 
+| 24 | Mr. G Gopi | Advances in Computational Fluid Dynamics: Methods and Application Using MAT Lab and ANSYS-Fluent | NIT warangal | 06th to 11th May 2019 | 
+| 25 | Dr. G Janardhana Raju | FDP on Entreprneurship | 17th to 28th December 2018 | |
+| 26 | Mr. T Pavan Kumar | Intellctual Property Intellegence & Patent Drafting (IPIPD-2018) | N N R G | 17th-22nd December 2018 | 
+| 27 | Mr. A Venkata Vishnu | Intellctual Property Intellegence & Patent Drafting (IPIPD-2018) | N N R G | 17th-22nd December 2018 | 
+| 28 | Mr. KBG Tilak | Intellctual Property Intellegence & Patent Drafting (IPIPD-2018) | N N R G | 17th-22nd December 2018 | 
+| 29 | Mr. V Harinadh | Intellctual Property Intellegence & Patent Drafting (IPIPD-2018) | N N R G | 17th-22nd December 2018 | 
+| 30 | Mr. Guruvaiah Naidu | Intellctual Property Intellegence & Patent Drafting (IPIPD-2018) | N N R G | 17th-22nd December 2018 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the NPTEL course | Date(s) | 
+| 1 | Mr.G.KiranKumar | Machinery Fault Diagnosis and Signal Processing | Jan-April 2019 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Volume & Issue/Year | 
+| 1 | Raj Kumar, A., Janardhana Raju, G. & Hemachandra Reddy, K., | Experimental investigation of in-cylinder air flow to optimize number of helical guide vanes to enhance DI diesel engine performance using mamey sapote biodiesel. | IOP Conference Series: Materials Science and Engineering, | 1757-899X | 330, p.012109,2018 | 
+| 2 | Chellapilla Kameswara Rao, Lokavarapu Bhaskara RAO | Torsional post-buckling of thin-walled open section clamped beam supported on Winkler-Pasternak foundation | Thin-walled Structures | 0263-8231 | vol. 11, pp. 320-325,2018 | 
+| 3 | Avula Thulasi Rama, Bura Sreenivas, Sreenivas Jayantia | Flow Apportionment in a Manifold by using Genetic Algorithm and Least Squares Regression | INTERNATIONAL JOURNAL OF CIRCUITS, SYSTEMS AND SIGNAL PROCESSING | 1998-4464 | vol-11 pp 162-170, 2017 | 
+| 4 | K.B.G.Tilak, DegaNagaraju | Investigation on Aluminum Alloy 1100 Using Taguchi Robust | Materials today:proceedings | 2214-7853 | 5.2, 12719-12724,2017 | 
+| 5 | Venkata Vishnu, Dr. A. VenkataRamana, K.B.G.Tilak | Experimental Investigations of Process Parameters for Surface Roughness in Turning of EN-353 Alloy Steel under Different Machining Environments | Materials today:proceedings | 2214-7853 | vol. 4, Issue. 8, pp. 8328-8335, 2017 | 
+| 6 | Sutar, S., Madabhushi, R., Chellapilla, K. R., & Poosa, R. B. | Determination of Natural Frequencies of Fluid Conveying Pipes using Muller's Method | Journal of The Institution of Engineers | 2250-0545 | 1-jan,2018 | 
+| 7 | Rao, L. B., and C. K. Rao | Vibrations of Circular Plates Resting on Elastic Foundation with Elastically Restrained Edge Against Translation | The Journal of Engineering Research [TJER] | 1726-6742 | 15.1 : 14-25,2018 | 
+| 8 | Harinadh Vemanaboina, G. Edison, Suresh Akella, Ramesh Kumar Buddu | Effect of Residual Stresses of GTA Welding for Dissimilar Materials | Materials Research | 2017-1053 | Vol-21(4),2018 | 
+| 9 | Harinadh Vemanaboina, G. Edison, Suresh Akella, Ramesh kumar Buddu | Simulation of hybrid laser - TIG Welding process using FEA | Journal of engineering science and technology | 1823-4690 | vol 13, issue-6,2018 | 
+| 10 | A.Venkata Vishnu, P. Jamaleswara Kumar | Investigations on High Speed Machining of EN-353 Steel Alloy under Different Machining Environments | IOP Conference Series: Materials Science and Engineering, | 1757-899X | 330, p.012085,2018 | 
+| 11 | PavanKumar Thimmaraju | Non destructive analysis of FSW process and comparison simulation and microstructure analysis. | IJRASET | 2321-9653 | vol-20, PP187-194,2017 | 
+| 12 | A. Venkata Vishnu | Optimization Of Process Parameters For Cutting Temperature In Milling Of En-19 Alloy Steel | INTERNATIONAL JOURNAL OF CREATIVE RESEARCH THOUGHTS (IJCRT) | 2320-2882, | Volume.6, Issue 1, Page No pp.246-250, 2018 | 
+| 13 | A. Venkata Vishnu | An Investigation On Comparison Of Vegetable Oil And Nano Fluids Coolants In Turning Of En 19 Alloy Steel | INTERNATIONAL JOURNAL OF PURE AND APPLIED RESEARCH IN ENGINEERING AND TECHNOLOGY | 2321-9653 | Volume 6 (4): 1-15,2017 | 
+| 14 | Vishnu, A. Venkata, M. Venkata Ramana, and K. B. G. Tilak | Experimental Investigations of Process Parameters Influence on Surface Roughness in Turning of EN-353 Alloy Steel under Different Machining Environments | Materials Today: Proceedings | 4192-4200 | 5.2,2018 | 
+| 15 | A.Venkata Vishnu, G.Kiran Kumar | Analysis of surface roughness in turning using Nano fluids: Prediction model and cutting parameters optimization | IJRASET | 2321-9653 | Volume 5 ,2017 | 
+| 16 | Rao, Lokavarapu Bhaskara, and Chellapilla Kameswara Rao | Exact Closed-Form Solution of Vibrations of a Generally Restrained Circular Plate with Crack and Weakened Along an Internal Concentric Circle | International Journal of Acoustics and Vibration | 1027-5851 | 22.3, 334-347,2017 | 
+| 17 | RAO, Chellapilla Kameswara, and Lokavarapu Bhaskara RAO | Nonlocal critical velocities of fluid conveying clamped-pinned Single-Walled Carbon Nanotubes subjected to axial magnetic field | Engineering Transactions | 0867-888X | 65.2 : 319-333,2017 | 
+| 18 | T Pavan Kumar, Krishnaiah Arakanti, and G. Chandra Mohan Reddy | Influence of Tool Geometry on Material Flow Pattern in Friction Stir Welding Process | International Journal of Theoretical and Applied Mechanics | 0973-6085 | 12.3: 445-458,2017 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Harinadh Vemanaboina, G. Edison, Suresh Akella and Ramesh Kumar Buddu | Thermal Analysis Simulation for Laser Butt Welding of Inconel625 using FEA | World Summit on Advances in Science, Engineering and Technology (UK-SUMMIT-2018), Cambridge, London. | 2018 | |
+| 2 | Harinadh Vemanaboina, G. Janardhana Raju, B. Sreenivas | Temperature Field and Residual Stress of Butt Welding on IN182 Plate | World Summit on Advances in Science, Engineering and Technology (UK-SUMMIT-2018), Cambridge, London. | 2018 | |
+| 3 | Pavan Kumar Thimmaraju, Krishnaiah Arakanti and Chandra Mohan Reddy G | Finite Element Simulation to Study the Influence of Tool Geometry on material Flow Pattern In Friction stir Welding Process | World Summit on Advances in Science, Engineering and Technology (UK-SUMMIT-2018), Cambridge, London. | 2018 | |
+| 4 | A.Venkata Vishnu, P.Jamaleswara Kumar, M.Venkata Ramana | Comparison among Dry, Flooded and MQL Conditions in Machining of EN 353 Steel Alloys-An Experimental Investigation | International Conference on Advances in Materials and Manufacturing Applications, Amritha University, Bangalore. | 2017 | |
+| 6 | K.B.G.Tilak, DegaNagaraju | Enhasment of the maching parameters on surface finish during high speed maching of Al 3003 alloy Using Taguchi Design and ANOVA | internation conferences on manufacturing technology and simulation | ISBN: 978-93-80689-26-5 | 2017 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr. GangarajuJanardhana Raju | Matlab based Machine learning and optimization | NIT Allahabad | 28th May 2018 to 1st June 2018 | 
+| 2 | Dr. Surendranath | Matlab based Machine learning and optimization | NIT Allahabad | 29th May 2018 to 1st June 2018 | 
+| 3 | Mr.A.Venkat Vishnu | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 4 | Mr. G Guruvaiah Naidu | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 5 | Mr.G Kiran Kumar | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 6 | Mr.N.Chandrakanth | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 7 | Mr. B.Gangadhara tilak Kaneti | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 8 | Mr. Shiva Rama Krishna | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 9 | Mr. Kuruva Veerakantha | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 10 | Mr. Sathish | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 11 | Mr. T. Pavan Kumar | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 12 | Ms. T. Swetha | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 13 | Mr. Lakshmigalla Sunil Kumar | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 14 | Ms. Madupu Poojitha | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 15 | Mr.Telkar Mahesh | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 16 | CH. Meenakshi Devi | Intellectual Property Rights | NNRG ,AICTE & ISTE approved | 27th Oct 2017 to 2nd Nov, 2017 | 
+| 17 | Mr. K. Mallikajun | Design of machine Elements | CMR Institute of Technology, Hyderabad | 6th Feb 2018 to 14th Feb 2018 | 
+| 18 | Mr. Vnayaka Uppin | Design of machine Elements | CMR Institute of Technology, Hyderabad | 6th Feb 2018 to 14th Feb 2018 | 
+| 19 | Mr. P. Srinivas | Orientation Program on MATLAB Programming | Central Institute of Tool Design Hyderabad | 10th May 2018 to 12th May 2018 | 
+| 20 | Mr.K.Suresh Kumar | Awareness on Load Calculation Of Refrigeration and Air Conditioning | ATI Hyderabad | 14th May 2018 to 18th May 2018 | 
+| 21 | Mr.G Gopi | Awareness on Load Calculation Of Refrigeration and Air Conditioning | ATI Hyderabad | 15th May 2018 to 18th May 2018 | 
+| 22 | Mr.A.Venkat Vishnu | Metrology and Engineering Inspection | ATI Hyderabad | 14th May 2018 to 18th May 2018 | 
+| 23 | Mr. Lakshmigalla Sunil Kumar | Pipe Welding-6G | ATI Hyderabad | 21st May 2018 to 25th May 2018 | 
+| 24 | Mr. M Rakesh Babu | Pipe Welding-6G | ATI Hyderabad | 21st May 2018 to 25th May 2018 | 
+| 25 | Mr. Vemunaboina Harinadh | Models And Methods For Supply Chain Dicisions | NIT calicut, | 21st May 2018 to 26th May 2018 | 
+| 26 | Mr. B.Gangadhara tilak Kaneti | Models And Methods For Supply Chain Dicisions | NIT calicut, | 22nd May 2018 to 26th May 2018 | 
+| 27 | Mr Krishna Toli | Bearings and lubrications | ATI Hyderabad | 28th May 2018 to 1st June 2018 | 
+| 28 | Mr.Telkar Mahesh | Bearings and lubrications | ATI Hyderabad | 28th May 2018 to 1st June 2018 | 
+| 29 | Mr. Ashok | Bearings and lubrications | ATI Hyderabad | 28th May 2018 to 1st June 2018 | 
+| 30 | Mr.N.Chandrakanth | Programimg and operation on CNC Vertical Machining Center | ATI Hyderabad | 21st May 2018 to 1st June 2018 | 
+| 31 | Ms. Madupu Poojitha | Programimg and operation on CNC Vertical Machining Center | ATI Hyderabad | 21st May 2018 to 1st June 2018 | 
+| 32 | Mr.G Kiran Kumar | Programimg and operation on CNC Vertical Machining Center | ATI Hyderabad | 21st May 2018 to 1st June 2018 | 
+| 33 | Mr. P Srinivas | Programimg and operation on CNC Vertical Machining Center | ATI Hyderabad | 21st May 2018 to 1st June 2018 | 
+| 34 | Mr. Kuruva Veerakantha | Quality Control Circles | ATI Hyderabad | 4th June 2018 to 8th June 2018 | 
+| 35 | Dr. V Chokkalingam | Mechanistic Modelling of thermochemical conversion of Hydrocarbons and Sodil Waste | IIT Madras | 28th May 2018 to 1st June 2018 | 
+| 36 | Mr. Manjanagouda B | Recent Advances in Mechanical Engineering | GCET, Hyderabad | 11th June 2018 to 15th June 2018 | 
+| 37 | Mr. Arun S K | Recent Advances in Mechanical Engineering | GCET, Hyderabad | 11th June 2018 to 15th June 2018 | 
+| 38 | Mr. Krishna Toli | Recent Advances in Mechanical Engineering | GCET, Hyderabad | 11th June 2018 to 15th June 2018 | 
+| 39 | Mr. Vinayak Uppin | Recent Advances in Mechanical Engineering | GCET, Hyderabad | 11th June 2018 to 15th June 2018 | 
+| 40 | Mr. G Guruvaiah Naidu | Programming and Operation on CNC Turning Machine | ATI Hyderabad | 18th June 2018 to 22nd June 2018 | 
+| 41 | Mr. Jagadish.M | Quality Reliability an Maintainabilty Aspects In Industry | NIT Jalandar Punjab | 2nd July 2018 to 6th July 2018 | 
+| 42 | Mr. J kumar Chandra | Quality Reliability an Maintainabilty Aspects In Industry | NIT Jalandar Punjab | 2nd July 2018 to 6th July 2018 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the NPTEL course | Date(s) | 
+| 1 | TELKAR MAHESH | OUTCOME BASED PEDAGOGIC PRINCIPLES FOR EFFECTIVE TEACHING | JUL-AUG-2017 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | RAO, Chellapilla Kameswara, and Lokavarapu Bhaskara RAO. | Nonlocal Critical_x000D_ Velocities of Fluid Conveying Clamped-Pinned Single-Walled Carbon Nanotubes_x000D_ Subjected to Axial Magnetic Field. | Engineering Transactions | 2017 | |
+| 2 | Lokavarapu Bhaskara Rao, Chellapilla Kameswara Rao | "An exact frequency analysis of annular plates with small core having elastically restrained outer edge and sliding inner edge" | AppliedAcoustics | ISSN 0003-682X. | 2016 | 
+| 3 | Chellapilla, K. R., Sutar, S., &Madabhushi, R. | Effect of Weld Tension on Flexural Frequencies of Guided-Simply Supported Fluid-Conveying Pipes. | Int. J. Mech. Eng. Autom, | pp. 319-324 | August 25, 2016 | 
+| 4 | KBG Tilak | Invetigations on Al alloy 1100 using Taguchi Robust Design methodology on CNC-CMM(MET-02) milling", | IJARIIE | ISSN(O)-2395-4396 | 2017 | 
+| 5 | A. Venkata Vishnu, M. Venkata Ramana, K.B.G. Tilak | Experimental Investigations of Process Parameters Influence on Surface Roughness in Turning of EN-353 Alloy Steel under Different Machining Environments, | Materials Today: | ISSN 2214-7853. | 2018 | 
+| 6 | T Pavan kumar | "Finite Element simulation to study the influence of tool geometry on material flow pattern in friction stir welding process | IJMPERD | ISSN (E): 2249-8001 | July 2017. | 
+| 7 | Thimmaraju. P, &K.B.G.Tilak | Influence of Tool geometry on material flow pattern in friction stir welding process | international journal of theoretical and applied mechanics, | July 2017. | |
+| 8 | Thimmaraju.P | Nondestructive analysis of FSW Welds using ultrasonic signal analysis | ICMAEM | IOP-087. | 2017 | 
+| 9 | Thimmaraju, P & K.B.G.Tilak, | Comparison of Microstructure and mechanical properties of friction stir welding of al 6082 aluminum alloy with different tool profiles | Materials Today: | Nov 2016. | |
+| 10 | Thimmaraju.P, | "Characterization Of Friction Stir Welds Using Ultrasonic Signal Analysis | ISME18 | Feb 2017. | |
+| 11 | Thimmaraju. P, | Comparison of Microstructure and Mechanical Properties of Friction Stir Welding of Aluminum Alloy with Stainless Steel with Different Tool Profiles", | AIMTDR | ISBN: 978-93-86256-27-0, | Dec-2016. | 
+| 12 | Thimmaraju.P | "Comparative Study to Illustrate the Influence of Tool Geometry on Material Flow Pattern in Friction Stir Welding Process | AIMTDR | ISBN: 978-93-86256-27-0 | Dec 2016. | 
+| 13 | Thimmaraju.P | Parametric Analysis of Friction Stir Welding Process | ICAMM | ISBN: 978-93-86256-19-5, | Dec 2016. | 
+| 14 | Thimmaraju.P | "Comparative Analysis of Temperature Distribution during Friction Stir Welding using Different Tool Profiles | ICAMM | e-ISBN: 978-93-86256-19-5, | Dec-16 | 
+| 15 | Thimmaraju, P | Comparative Analysis of Material flow during Friction Stir Welding using Different Tool Profiles | ICAMM | e-ISBN: 978-93-86256-19-5, | Dec 2016. | 
+| 16 | Thimmaraju, P. K. | "Optimization of Process Parameters of Friction Stirs Welding of Aluminum Alloys (6061) Using Taguchi Method" | IJSR | 2319-7064 | Nov 10, 2016 | 
+| 17 | T.PavanKumar | A Review on Lifting Beams | Internation Journal of Advance Research and Innovative Ideas in Education | pp144-154 | 2017 | 
+| 18 | T.Pavan Kumar, | Experimental Study on Vertical Packed Clay Based Desiccant | Internation Journal of Advance Research and Innovative Ideas in Education | 2017 | |
+| 19 | Dr. G. Janardhana Raju | Experimental Investigation On Di Diesel Engine With Nickel-Chromium Coated Piston Using MameySapote Biodiesel | International Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 20 | Mr. A. Raj Kumar, Dr. G. Janardhana Raju, & Dr. K. Hemachandra Reddy. | Experimental Investigation of In-Cylinder Air Flow in A Diesel Engine with Close Coiled Air Intake Manifold | Internation Journal of Advance Research and Innovative Ideas in Education | ISSN(O)-2395-4396 | 2017 | 
+| 21 | A.Vamsi, Dr. G. Janardhana Raju, & Dr. Y. Hari Prasada Reddy. | Design of Simulation System for Structural Dynamic Optimization of Mechanical Structures. | Internation Journal of Advance Research and Innovative Ideas in Education, | ISSN(O)-2395-4396 | 2017 | 
+| 22 | Nadh, Hari & G. Janardhana Raju, Dr&Buddu, Ramesh. | Simulation of Residual Stresses and Distortion of SS316 Using FEM. | 2016 | ||
+| 23 | Hussain, M.S., Kumar, B.R., & Raju, D.G. | Deadlock Avoidance and Re-routing of Automated Guided Vehicles (AGVS) in Flexible Manufacturing Systems (FMS) | INTERNATIONAL JOURNAL OF ADVANCES IN PRODUCTION AND MECHANICAL ENGINEERING | ISSN(PRINT):2394-6202,(ONLINE):2394-6210 | 2015 | 
+| 24 | Raj Kumar, G. Janardhana Raju and K. Hemachandra Reddy, | Performance and Emission Analysis of MameySapote Biodiesel with SC 5D Polymer Additive | Elixir International Journal | 40565-40569 | 2016 | 
+| 25 | A.Raj Kumar, Dr. G.Janardhana Raju., Dr. K.Hema Chandra Reddy | Comparisonof Swirl, Turbulence Generating Devices in Compression Ignition Engines | AASR | ISSN 0975-508X | 2016 | 
+| 26 | A.Raj Kumar, Dr. G.Janardhana Raju., Dr. K.Hema Chandra Reddy | Experimental Investigation of in-Cylinder Air Flow to Optimize the Number of Guide Vanes to Improve Performance And Emissions of DI Diesel Engine | IOP Conf. Series: Materials Science and Engineering | 12109 | 2016 | 
+| 27 | Kumar, A. R., Raju, G. J., & Reddy, K. H. C | Comparisionof air swirl generating devices in a diesel engine performance and emissions. In Electrical, Electronics, and Optimization Techniques (ICEEOT) | International Conference on (). IEEE | pp. 3216-3221 | 2016 | 
+| 28 | Bura Sreenivas | Relationship between composition of mixture charged and that in circulation in an auto refrigerant cascade and a J-T refrigerator operating in liquid refrigerant supply mode | International Journal of Cryogenics, | 2017 | |
+| 29 | Bura Sreenivas | Effect of Temperature and Pressure Ratio on Second Law efficiency of an Irreversible Braysson Cycle | International Journal of Engineering Technology, Management and Applied Sciences | ISSN 2349-4476 | April 2017. | 
+| 30 | BuraSreenivas | Teaching Learning Methods in Engineering Education", Proceedings of International multidisciplinary conference on Education for Future: Issues and Challenges", | |||
+| 31 | BuraSreenivas | Integration of Nanotechnology Education and Research into Undergraduate Engineering Curriculum at Indian Educational Institutes | 8 July 2017. | ||
+| 32 | Suresh Konda | EFFECT OF HIGH ENGINE TEMPERATURE ON PERFORMANCE AND CHARACTERISTICS OF IC ENGINE | IJARIIE | ISSN(O)-2395-4396 | 2017 | 
+| 33 | A.VenkataVishnu, KBGTilak | Experimental Investigations of Process Parameters for Surface Roughness in Turning of EN-353 Alloy Steel under Different Machining Environments | |||
+| 34 | A.Venkata Vishnu, | Investigations on High Speed Machining of EN-353 Steel Alloy under Different Machining Environments", | Materials Science and Engineering | June, 2017. | |
+| 35 | Venkata Vishnu | Experimental Investigations on CNC-CMM(MET-02) Turning of EN-36 Material Using Taguchi Method | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(o)23484470 | |
+| 36 | Venkata Vishnu, | "Experimental Investigation on Effect of Machining Parameters of EN353 Alloy Steel Using Nano Fluids | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 37 | A.VenkataVishnu | Analysis on the Effect of Machining parameters on MRR Using Different Coolants | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 38 | A.VenkataVishnu | Optimization Of Process Parameters For Material Removal Rate Under Flooded And MQL Conditions", | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 39 | K. B. G Tilak | Experimental study on machining parameters of Al 1100 by using Taguchi Robust Design Methodology | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 40 | K.Siva Rama Kirshna | Power Generation From Waste Heat | Internation Journal Of Advance Research And Innovative Ideas In Education | ||
+| 41 | Kuruva Veerakantha & G.Kirankumar | "Fabrication, Testing And Calibration Of Two Directional Force Sensor | Internation Journal Of Advance Research And Innovative Ideas In Education | Apr-17 | |
+| 42 | Telkar Mahesh,Lakshmigalla Sunil Kumar | Consideration of Material changes in Enhancement to get Unique Solutions in Screw Jack-Screw | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 43 | L.Sunil Kumar | Design And Fabrication Of Sap Car | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 44 | L.Sunil Kumar | Experimental Investigation of Process Parameters By ANOVA of TIG Welding of 316 Stainless Steel | IJSRD | ISSN(online): pp2321-0613 | Apr-16 | 
+| 45 | Telkar Mahesh, L.SunilKumar | Temperature and Thermal Stress Analyses of aCeramic-Coated Aluminum Alloy Piston in a Diesel Engine | IJSRD | pp2321-0613 | Apr-16 | 
+| 46 | PoojithaMadupu, T.Swetha, &N.ChandraKanth. | Thermal analysis to estimate heat transfer from heat sink by natural convection through closed enclosure | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 47 | PoojithaMadupu, Arun SK, E.Morris Moses, &P.Sreedhar. | Non Destructive Testing For Multipass Gas Tungsten Arc Welding Process for Dissimilar Material | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | Apr-17 | 
+| 48 | HarinadhVemanaboina | Prediction of Residual Stresses and Distortion in GTAW Process -A Review | Internation Journal Of Advance Research And Innovative Ideas In Education | Jul-05 | |
+| 49 | Telkar Mahesh,Sunil Kumar | Consideration of Material changes in Enhancement to get Unique Solutions in Screw Jack-Screw | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | April 2017. | 
+| 50 | KuruvaVeerakantha, G.Kirankumar | Fabrication, Testing And Calibration Of Two Directional Force Sensor | Internation Journal Of Advance Research And Innovative Ideas In Education | April 2017. | |
+| 51 | N.Chandrakanth, RentuPhilipose, M.Poojitha, &Y.NarsaReddy | Flow and Strength Analysis of Sirocco Fan Using Contra Rotating Rotors | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 52 | PoojithaMadupu, T.Swetha, &N.ChandraKanth. | Thermal analysis to estimate heat transfer from heat sink by natural convection through closed enclosure | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 53 | Vinayak S Uppin, Raghavendra N. Savannanavar, &VishwanathPaschapur. | Velocity Effect Investigation on the Flow Parameters in Y-Duct | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 54 | Mallikarjun B K, Arun S K, Nagaraj, Ravindra A R, &Ashok | TestingOf Sisal Fiber Reinforced Epoxy Composites At Different Orientations For Tensile And Compression | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | April 2017. | 
+| 55 | Jagadish Manakur, Raghavendra N. Savannanavar,ManjanagoudaBhagavantagoudar, &Jaihind M. Chary | Experimental Study on Feasibility of Recycled E-Glass Fibre from Fibre Epoxy Composite | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 56 | Raghavendra N. Savannanavar, Krishna Toli, Jagadish Manakur, &Jagilam Kumar Chandra. | "Experimental Study On Mechanical Properties And Electrical Conductivity Of Natural Fibre Reinforced Composite | Internation Journal Of Advance Research And Innovative Ideas In Education | ISSN(O)-2395-4396 | 2017 | 
+| 57 | Arun S K | Noise And Vibration Analysis Of Car Floor Using FEA And expirmental method (Fft) | Internation Journal Of Advance Research And Innovative Ideas In Education | pp2278-7844 | 2016 | 
+| 58 | Arun S K | Analysis Of Pressure Vessel For Different Wall Thickness Using Fea | International Journal of Innovative Research in Science, Engineering and Technology | ISSN(Online) : 2319-8753 | April 2017 | 
+| 59 | Chavali meenakshi Devi | Design and analysis of a low passenger vehicle bumper in automobile | International Journal of Innovative Research in Science, Engineering and Technology | ISSN 2319-5991 | Feb-17 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | A.Venkata Vishnu, M.Venkata Ramana, K B G Tilak | Experimental Investigations of Process Parameters for Surface Roughness in Turning of EN-353 Alloy Steel under Different Machining Environments | International Conference on Materials Processing and Characterization, organized by the Gokaraju Rangaraju Institute of Engineering and Technology | 17th to 19th March 2017 | 
+| 2 | A.Venkata Vishnu, P. Jamaleswara Kumar, | Investigations on High Speed Machining of EN-353 Steel Alloy under Different Machining Environments | International Conference on Recent Advance in Materials, Mechanical and Civil Engineering ICRAMMCE-2017 | 1-2 June, 2017 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Rao, C. K | Finite Element Analysis of Free Flexural Vibrations of a Rotor-Bearing System with Permanent Magnetic Bearings. | International Journal of Mechanical Engineering and Automation | ISSN: 2159-5275 | 2016 | 
+| 2 | Chellapilla Kameswara Rao, Lokavarapu Bhaskara RAO | Frequency Analysis of Annular Plates Having a Small Core and Guided Edges at Both Inner and Outer Boundaries | JOURNAL OF SOLID MECHANICS | ISSN: 2008-7683 | 2016 | 
+| 3 | A.Raj Kumar, Dr. G.Janardhana Raju., Dr. K.Hema Chandra Reddy | Biodiesel production by alkaline transesterification of Mamey Sapote oil | International Journal for Research in Applied Science and Engineering Technology | ISSN: 2321-9653 | 2016 | 
+| 4 | Dr. G. Janardhana Raju, Nimeshvekaria, P. Srikanth and P.V.Nagendra Prasad | Structural Design and Analysis of Hybrid Helical Compression Springs | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 5 | T.Pavan Kumar, MadhuAnupoju, Ramanjaneya Reddy Munnangi and Dr.Prabhakar Reddy | Friction Stir Welding (FSW) Simulation using FEA Techniques-Parametric Study using Ansys APDL | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 6 | T.Pavan Kumar and Shaik Imran | Heat Load Calculation and Duct Design of Seminar Hall | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 7 | T.Pavan Kumar, Madhu Anupoju, Ramanjaneya Reddy Munnangi and Dr.Prabhakar Reddy | Friction Stir Welding (FSW) Simulation using FEA Techniques-Parametric Study using Ansys APDL | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 8 | T.Pavan Kumar, M.Praveen Kumar and S.Shravan Kumar | Application of Cad/Simulation Towards Industrial Valve | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 9 | G.Guruvaiah Naidu, A.Venkata Vishnu, M.Subhashini and B.Sunil Kumar | Fabrication of Light Weight Car | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 10 | K.Srinivas, G.Guruvaiah Naidu, K.Rama Krishna and K.B.G.Tilak | Multicriteria Modeling and Analysis of Manufacturing Activities in an Industry | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 11 | K. Suresh Kumar, 1M. Narendhar Baba, A. Saikiran, K.Sadanandam and K.KeerthiKireeti | Performance of a DI Diesel Engine by Using Bio Diesel (Palm Oil) | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 12 | A.Venkata Vishnu, G.Guruvaiah Naidu, S.Sai Reddy, Y.PurnaChander Rao and T.Kranthi Kiran | Experimental Investigation of Turning of Steel Alloy Under SAE40+BORIC Acid | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 13 | A.Venkata Vishnu, J.Ramakrishna, A.VishnuTeja, Madhusudhan.B and D.Saikiran | Optimization of Process Parameters in Turning of EN-353 for Material Removal Rate | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 14 | A.Venkata Vishnu, K.B.G.Tilak, CH.PranavSrivatsav | Optimization and Regression analysis for Surface Roughness in Milling of EN-31 Steel Allot Material | ICCEMT-2015 | ISSN: 2348-9510 | 2015 | 
+| 15 | A.Venkata Vishnu, G.Guruvaiah Naidu, Posani Srikanth, S.Venkat Chowdary and S.Sai Sharan | Experimental Study on The High Speed Machining of Steel Alloy | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 16 | A.Venkata Vishnu, G. Guruvaiah Naidu, K B G Tilak, J.Ramakrishna | Applicationof Taguchi Method in the Optimization of Turning Parameters for Material Removal Rate of En-36 Material | International Journal of Advance Engineering and Research Development | ISSN : 2348-4470 | 2016 | 
+| 17 | A.Venkata Vishnu, G.Guruvaiah.Naidu, Ch.PranavSrivatsav and A.Srikar | Optimization of Process Parameters for Hardness in Turning of En-36 using Taguchi Robust Design Methodology | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 18 | K.Nagendra Kumar, M.Narendhar Baba, A.Venkata Vishnu and G.Guruvaiah Naidu | Investigations of Laminated FRP Composites for Low Velocity Impacts | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 19 | Ravi Kumar, R &Narendhar Baba, M & Suresh Kumar, K & Vishnu, Addanki | CFD Simulation of Down Drought Biomass Gasifier | International Journal of Advance Engineering and Research Development. | ISSN: 2348-4470 | 2016 | 
+| 20 | K.B.G.Tilak, N. Harsha Vardhan Reddy, G.Koushik Reddy and K.Jayanthvarma | Evaluation of Supplier Selection by Using Topsis Methodology- A Case Study | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 21 | K.B.G.Tilak, S.A. Mujeeb-Ur-Rehman, Mohd Waseem Qureshi and MohdTalhaZaki | Selection of Vendor for MCDM Problem by using Topsis Method | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 22 | K.B.G.Tilak, A.Venkata Vishnu, S.A. Mujeeb-Ur-Rehman | Compared Evaluation of Vendor Selection Using Different Methods | International Journal for Research in Applied Science & Engineering Technology | ISSN:2319-6890 | 2016 | 
+| 23 | Telkar Mahesh, Sunil kumar, V.Vinay and P.SaiSrikanth Goud | Temperature and Thermal Stress Analyses of a Ceramic-Coated Aluminum Alloy Piston in A Diesel Engine | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 24 | Rama Krishna Vanukuru, HarinadhVemanaboina and Murthy K.L.N. | Optimization of TIG Welding parameters on SS Materials using Regression Analysis | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 25 | Rama Krishna Vanukuru, HarinadhVemanaboina and Murthy K.L.N. | Optimization of TIG Welding parameters on SS Materials using Regression Analysis | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 26 | T Krishna Chaitanya, Y Balram and HarinadhVemanaboina | Simulation of Welding for Dissimilar Metals using Abaqus | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 27 | HarinadhVemanaboina, Murthy KLN, V. Sainath, P.Mano Sri Saiesh and M.Akhil | Optimization of Process Parameter for Surface Roughness and Material Removal Rate on CNC Turning Machine for MS Material | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 28 | HarinadhVemanaboina, D.Anil Kumar, B.Dinesh Kumar, K.Sreekanth and L.SureshNayak | Residual Stress Measurement using X-Ray Diffraction for Weldments | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 29 | HarinadhVemanaboina, G.Edison and Suresh Akella | Simulation of Thermal stress of SS316 using ANSYS | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 30 | HarinadhVemanaboina, K.B.G.Tilak, S.Tarun, S.Sumanth Reddy and T.Mahesh | Heat Flow Condition of Electron Beam Welding using ANSYS | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 31 | Balram Yelamasetti, Harinadh Vemanaboina and Krishna Chaitanya Tangirala | Friction Stir welding on Dissimilar Metals Aluminium 6061 & Pure Copper | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 32 | E.Sanjana, A.Venkata Vishnu, G. Guruvaiah Naidu and K.Sharath Kumar | Machinability of Alloy Steels- A Review | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 33 | K Dilip Kumar Reddy, M.Shravan Kumar, M.Shiva Sai and V.Chandrakanth Reddy | Thermal Analysis of Natural Convection in A Pipe | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+| 34 | M. Narendhar Baba, K.Suresh Kumar, D. Venkatesh, I.Nikhil and A. Karthik | Emission Evaluation of Di Diesel Engine By Using Bio-Diesel | International Journal for Scientific Research and Development | ISSN: 2321-0613 | 2016 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | G. Janardhana Raju, Dr Buddu, Ramesh | Simulation of Residual Stresses and Distortion of SS316 using FEM | 2nd National Conference on design and manufacturing technologies for product life cycle, Bits pilani, HYD | ISSN(O)-2395-4396 | Mar-16 | 
+| 2 | A.Venkata Vishnu, K B G Tilak, Ch.Pranav Srivatsav | Optimization and Regression Analysis for Surface Roughness in Milling of EN-31 Steel Alloy Material | International Conference on Challenges and Emerging Trends in Management & Technology (ICCEMT), Nalla Narasimha Reddy Educational Society Group of Institutions, Hyderabad | ISSN(O)- 2320-2092 | Dec-15 | 
+| 3 | A.Venkata Vishnu, G.Guruvaiah Naidu, K.Manik Reddy | Optimization of Process Parameters For Surface Roughness in CNC Turning of EN-36 Material Using Taguchi Robust Design Methodology | International Conference on Challenges and Emerging Trends in Management & Technology (ICCEMT), Nalla Narasimha Reddy Educational Society Group of Institutions, Hyderabad | ISSN(O)-2395-4396 | Dec-15 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | K B G Tilak | Engineering Drawing | NMREC, Hyderabad | 01-07-2015 TO 03-07-2015 | 
+| 2 | R Shivaramkrishna | Engineering Drawing | NMREC, Hyderabad | 01-07-2015 TO 03-07-2015 | 
+| 3 | T Pavan Kumar | Engineering Drawing | NMREC, Hyderabad | 01-07-2015 TO 03-07-2015 | 
+| 4 | K B G Tilak | Solar photovoltaic training program | OU, Hyderabad | 02-03-2015 TO 04-03-2015 | 
+| 5 | K B G Tilak | Advance Automotive Technology | ATI, Hyderabad | 25-05-2015 TO 29-05-2015 | 
+| 6 | G Guruvaiah Naidu | Advance Automotive Technology | ATI, Hyderabad | 25-05-2015 TO 29-05-2015 | 
+| 7 | M NarendharaBaba | Advance Automotive Technology | ATI, Hyderabad | 25-05-2015 TO 29-05-2015 | 
+| 8 | A Venkata Vishnu | TQM & ISO 9001-2002 (IETM-01) | ATI, Hyderabad | 08-06-2015 TO 12-06-2015 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Mr. A. Raj Kumar, Mr. M. Chakrapani, Dr. G. Janardhana Raju, Dr. Hemachandra Reddy | Evaluation of C.I Enginer Performance and Emission Characteristics Fueled with Cng and Ethanol Blends as Alternative Fuel | IJRASET | ISSN: 2321-9653 | 2014 | 
+| 2 | A.Venkata Vishnu, K B G Tilak, G. Guruvaiah Naidu, Dr.G.JanardhanaRaju | Optimization of Process Parameters for Surface Roughness in Milling of EN-31 Steel Material Using Taguchi Robust Design Methodology | IJMPE | ISSN: 2320-2092 | 2014 | 
+| 3 | K. Suresh Kumar A. Nandith Reddy M. Narendhar Baba K. Lavanya | Performance and Emission Evaluation of DI Diesel Engine Using Cotton Seed Oil As Alternative Fuel | IJERT | ISSN: 2278-0181 | 2014 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Kameswara Rao Chellapilla and G Janardhana Raju | Free Torsional Vibrations of Clamped and Hinged Thin-walled Open Section Beams including Effects of Constant Thermal Gradient | International Conferance on Newest Drifts in Mechanical Enginerring | ICNDME-2014 | 2014 | 
+| 2 | Janardhana Raju. G, Sreenivasulu Reddy .K, Venkatachalapathi .N | Vibrations of Fluid Conveying Pipe on Winkler Foundation | International Conferance on Newest Drifts in Mechanical Enginerring | ICNDME-2014 | 2014 | 
+| 3 | B. Satish Kumar, G. Janardhana Raju, Dr. G. Ranga Janardhana | Evolution of Drive Booster Configuration for Terrain Vehicles | International Conferance on Newest Drifts in Mechanical Enginerring | ICNDME-2014 | 2014 | 
+| 4 | Srinivasulu Reddy K, Sreedhar D, Janardhana Raju G | Effect of CNTs on Hardness and Thermogravimetric Properties of LM6 Alloy | 4th International Conference on Advances in Materials and Manufacturing Technology | AMMT 2014 | 2014 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mr. Thimmaraju Pavan | FDP on Entreprenurship | Entrepreneurship devolopment cell JNTUH | 23-6-2014 to 5-7-2014 | 
+| 2 | Mr. Thimmaraju Pavan | latest developments in hydraulic,pneumatic and electronic control systems | MGIT HYDERABAD | 4-5-2015 to 16-5-2015 | 
+| 3 | Mr. Konda Suresh Kumar | Basics of Automotives | ATI Hyderabad | 22-12-2014 to 26-12-2014 | 
+| 4 | Mr. A. Venkata Vishnu | TQM & ISO 9001-2008 | ATI Hyderabad | 8-06-2015 to 12-06-2015 | 
+| 5 | Mr. A. Venkata Vishnu | Advance in computer simulation of solidification process( workshop) | NIT warangal | 18-12-2014 to 20-12-2014 | 
+| 6 | Mr. A. Venkata Vishnu | Advanced Welding techniques | Guru Nanak Institute of technology | 11-10-2014 to 12-10-2014 | 
+| 7 | Mr. B.Gangadharatilak Kaneti | Plastic Recycling and Waste Management | Central Institute of Plastic Engineering and technolgy | 08-12-2014 to 23-01-2015 | 
+| 8 | Mr. B.Gangadharatilak Kaneti | Advance automotive technology | ATI Hyderabad | 25-05-2015 to 29-05-2015 | 
+| 9 | Mr. B.Gangadharatilak Kaneti | Solar Photovoltaic training Program(workshop) | University college of Engineering Osmania University | 2-03-2015 to 4-03-2015 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | A. Raj Kumar, Dr. G. Janardhana Raju, Dr. K. Hemachandra Reddy | Effect of Exhaust Gas Recirculation on the performance of Diesel Engine with Iso  Butanol blends | International Journal of Application or Innovation In Engineering & Management | ISSN 2319 -4847 | 2014 | 
+| 2 | T. Pavan Kumar, A. Venkata Vishnu, Rakshit. S | The effect of Iso - butanol Diesel Blends on Duel Fuel Biogas and Diesel Blends Engine Performance | International Journal for Advance Research in Engineering and Technology, | ISSN 2320-6802 | 2014 | 
+| 3 | A.Venkata Vishnu, G.Guruvaiah Naidu, N.Pavani kumari | Optimization of Heavy Vehicle Suspension System Using Composites | IJERT | ISSN: 2278-0181 | 2013 | 
+| 4 | P. Anjani Vishnu Vardhini, T.V.V.S.N. Murti, Dr. G.Janardhana Raju | Structural Design of Automated Freight Loading System | IJTES | ISSN: 2320-8007 | 2013 | 
+| 5 | K. Suresh Kumar, G. Guruvaiah Naidu, A.Venkata Vishnu | Performance and Emission Evaluation of a DI Diesel Engine Using Nerium Oil as Alternative Fuel | IJERT | ISSN: 2278-0181 | 2013 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | N. Venkatachalapathi, P.C. Elumalai, G. Janardhana Raju, | Optimal Design of Landing Impact Isolator for Aero Plane | The International Conference on Advances in Design and Manufacturing | ICAD&M14 | 2014 | 
+| 2 | A. Raj Kumar, Dr. G. Janardhana Raju, Dr. K. Hemachandra Reddy | Optimization of FMS Simulation Model by Using ARENA OPT QUEST | The International Conference on Advances in Design and Manufacturing | ICAD&M14 | 2014 | 
+| 3 | A.Venkata Vishnu, E.Sanjana, G. Guruvaiah Naidu | Finite Element Analysis of Deep Drawing | National Conference on Advances In Mechanical Engineering | 2013 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date |

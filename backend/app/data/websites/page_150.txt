@@ -1,0 +1,838 @@
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Application/Patent No | Publication Date | Status | 
+| 1 | Dr.N Ravi Shankar | AI-BASED VISION SCREENING DEVICE TO DETECT OCULAR ABNORMALITIES | 464995-001 | 08-07-2025 | Published | 
+| 2 | Mrs. T Spoorthi reddy | AI BASED ROAD ACCIDENT PREDICTION DEVICE | 465918-001 | 16/07/2025 | Published | 
+| 3 | Mr.R Manoj Kumar | AI BASED ROAD ACCIDENT PREDICTION DEVICE | 465918-001 | 16/07/2025 | Published | 
+| 4 | Mrs. Rajani Bandaru | A System and method for Block Chain based Security for Health Care Application | 2.02441E+11 | 07-02-2025 | Published | 
+| 5 | Mrs. Ch.Srivalli Revathi | IOT Based pocket projector | 443890-001 | 11-01-2025 | Published | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN/ISSN | Date | 
+| 1 | Mrs.Macha Pooja | Minimizing Energy and Carbon Emission in Edge Computing | 9th International Conference on Electronics, Communication and Aerospace Technology (ICECA-2025) | 979-8-3315-9929-4 | February 13, 2026 | 
+| 2 | Mrs.Rajani Bandaru | BKA:A Nature -inspired approach for intelligent task scheduling in cloud environment | IEEE 2025 International Conference on Nexgen Networks and Cybernetics (IC2NC) | 979-8-3315-9484-8 | 01-03rd DEC 2025 | 
+| 3 | Mrs Srivalli revathi | Enhancing Cloud Information Security using Honey Badger Algorithm | IEEE 2025 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS) | 979-8-3315-1250-7 | 24-09-2025 | 
+| 4 | Mrs.Lakshmi Banavath | Enhancing Cloud Information Security using Honey Badger Algorithm | IEEE 2025 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS) | 979-8-3315-1250-7 | 24-09-2025 | 
+| 9 | Mr.R Manoj Kumar | Enhancing Cloud Information Security using Honey Badger Algorithm | IEEE 2025 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS) | 979-8-3315-1250-7 | 06-08th, AUGUST 2025 | 
+| 10 | Mrs. T Spoorthi reddy | ROA: Energy and Environment Aware Task Scheduling in Cloud Computing | IEEE 2025 3rd International Conference on Sustainable Computing and Data Communication Systems (ICSCDS) | 979-8-3315-1250-7 | 06-08th aug 2025 | 
+| 11 | Mrs. Gugulothu Jyothi | EFBOA: Optimizing Resource Utilization in Cloud Environment using Meta-Heuristic Scheduling Algorithm | 5th International Conference on Pervasive Computing and Social Networking (ICPCSN) | 979-8-3315-3519-3 | 19-06-2025 | 
+| 12 | Mrs. V.Indrani | Compositional and Structural Analysis for Non-Insulin Dependent Diabetes through Artifical Intelligence and Bioinformatics Tools | 7th International Conference on Signal Processing, Computing and Control (ISPCC) | 979-8-3315-3893-4 | 06-08th, March 2025 | 
+| 13 | Mrs.G.Sri Ramya | Compositional and Structural Analysis for Non-Insulin Dependent Diabetes through Artificial Intelligence and Bioinformatics Tools | 2025 7th International Conference on Signal Processing, Computing and Control (ISPCC) | 979-8-3315-3893-4 | 06-08th, March 2025 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mrs.R.Manoj Kumar | Generative and Agentic AI-TOOLS AND DEMO | ORGANISING SARDAR VALLABHAI NATIONAL INSTITUTE OF TECHNOLOGY | 16TH-21ST FEB 2026 | 
+| 2 | Mrs. GANDU SRI RAMYA | Artificial Intelligence (AI) leading to Academic Excellence Transforming Academic Writing & Research | ORIENTAL COLLEGE OF MANAGEMENT, BHOPAL | 12/01/2026 to 17/01/2026. | 
+| 3 | MRS. CH.SRIVALLI REVATHI | GENERATIVE AI | EICT ACADEMY-IIT KANPUR | 15TH DEC-26TH DEC 2025 | 
+| 4 | Mrs. GANDU SRI RAMYA | Emerging Trends and Challenges in cyber Security | GURU NANAK INSTITUTE OF TECHNOLOGY | 10TH-15TH NOV 2025 | 
+| 5 | MRS. CH.SRIVALLI REVATHI | ML FROM DATA TO DECISIONS | IIT ROORKEE | 17TH-21ST SEP 2025 | 
+| 6 | Mrs Priyanka Pandarinath | Artificial Intelligence (AI) leading to Academic Excellence: Transforming Academic Writing & Research | ORIENTAL COLLEGE OF MANAGEMENT,bhopal ATAL | 12-1-2026 to 17-1-2026 | 
+| 7 | Mrs B lakshmi | Artificial Intelligence (AI) leading to Academic Excellence: Transforming Academic Writing & Research | ORIENTAL COLLEGE OF MANAGEMENT,bhopal ATAL | 12-1-2026 to 17-1-2026 | 
+| 8 | Mrs G Sri Ramya | Artificial Intelligence (AI) leading to Academic Excellence: Transforming Academic Writing & Research | ORIENTAL COLLEGE OF MANAGEMENT,bhopal ATAL | 12-1-2026 to 17-1-2026 | 
+| 9 | Mr. Penta srinivas | AI-Driven IoT for Smart and Sustainable Systems | Motilal Nehru National Institute of Technology Allahabad | 01/12/2025 to 06/12/2025. | 
+| 10 | Mrs. M.Pooja | Cybersecurity Bootcamp: Safeguarding Systems | AICTE Training And Learning (ATAL)Academy | 10th - 15th Nov 2025 | 
+| 11 | Mrs.T Spoorthi reddy | Emerging Trends and Challaenges in Cyber Security | Gurunanak institute of technology ,Telangana | 10th - 15th Nov 2025 | 
+| 12 | Mrs.T Spoorthi reddy | Optimizing Next-Gen Computing for Smart System Development | AICTE Training And Learning (ATAL)Academy | 13th - 18th Oct 2025. | 
+| 13 | Mrs. M.Pooja | Optimizing Next-Gen Computing for Smart System Development | AICTE Training And Learning (ATAL)Academy | 13th - 18th Oct 2025 | 
+| 14 | Mr. Penta srinivas | Quantum Computing and Quantum Machine Learning for Sustainable Development | KCG COLLEGE OF TECHNOLOGY | 08/09/2025 to 13/09/2025 | 
+| 15 | Mr. Penta srinivas | NEXT-GEN MEDICAL DEVICES: A FUSION OF ARTIFICIAL INTELLIGENCE AND 3D PRINTING | Modern Institute of Pharmaceutical Sciences, Indore | 01/09/2025 to 06/09/2025. | 
+| 16 | Mrs.T Spoorthi reddy | Federated Leraning for user privacy and data Confidentiality | E&ICT Academy,IIT Roorkee | 01 to 05th sep 2025 | 
+| 17 | Mr. Penta srinivas | Joy of AI in Action: Applying Traditional and Agentic AI to Real-World Problems | Vallurupalli Nageswara Rao Vignana Jyothi Institute of Engineering and Technology | 18/08/2025 to 23/08/2025 | 
+| 18 | Mrs.G.Sri Ramya | Hands on Generative AI: Unlocking Creativity with LLMs | Professional Development Program | 17th to 23rd March 2025 | 
+| 19 | Mrs. T Spoorthi reddy | DBMS | NPTEL-AICTE FDP | 8 WEEKS | 
+| 20 | Mrs. T Spoorthi reddy | CLOUD COMPUTING | NPTEL-AICTE FDP | 12 WEEKS | 
+| 21 | Mrs.RAJANI BANDARU | Introduction to machine learning | NPTEL-AICTE FDP | 12weeks | 
+| 22 | Mr R Manoj Kumar | Emerging Trends and Challaenges in Cyber Security | Gurunanak institute of technology ,Telangana | 10-11-2025 to 15-11-2025 | 
+| 23 | Mrs Ch. Srivalli Revathi | Introduction to IoT | NPTEL-AICTE FDP | Jul-Oct 2025(12weeks) | 
+| 24 | Mrs Ch. Srivalli Revathi | Optimizing next Generation Computing for smart system development | NIT,Warangal | 13-10-2025 to 18-10-2025 | 
+| 25 | Dr. N. Ravi Shankar | Micorsoft Azure AI Engineer Associate | NNRG, ICT Academy | 04 -08 August 2025 | 
+| 26 | Ms. G. Jyothi | Micorsoft Azure AI Engineer Associate | NNRG, ICT Academy | 04 -08 August 2025 | 
+| 27 | Mrs.K. Nandhini | Integrated Approaches to Real-Time IOT Data Analytics and Decision-Making Using Lightweight Deep Learing Models | NIT Kurukshetra | 28th mar- 03 apr 2025 | 
+| 28 | Mrs.T. Spoorthi Reddy | Fundamental Concepts of Data Science Using Python | CVR College of Engineering | 21st -26th Apr 2025 | 
+| 29 | Mrs.Ch. Srivalli Revathi | Foundation of Cloud IoT Edge ML | IIT Patna | Feb - Apr 2025 | 
+| 30 | Mrs Ch Srivalli Revathi | BlockChain technology and Generative AI | ATAL Acadamy | 3-2-2025 to 8-2-2025 | 
+| 31 | Mrs. B. Rajani | Cloud Computing Technical and Business Perspectives | BVICAM-New Delhi | 04th -Jan 2025 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Mrs.T.Spoorthi Reddy | Cloud Computing | IIT Kanpur | Jan-Oct 2025 | 12weeks | 
+| 2 | Mr. Penta srinivas | Data Analytics with Python | IIT Roorkee | jan-apr 2025 | 12 weeks | 
+| 3 | Mr. Penta srinivas | Business Intelligence & Analytics | IIT Madras | JAN-APR 2025 | 12 WEEKS | 
+| 4 | Mrs.Sri Ramya | Research Methodology | IIT Madras | Jan-Mar 2025 | 8 week | 
+| 5 | Mrs.Ch.Srivalli Revathi | Mentor for NPTEL | IIT KHARAGPUR | July-Oct 2025 | 12weeks | 
+| 6 | Mrs.RAJANI BANDARU | Introduction to machine learning | IIT Madras | july-oct 2025 | 12weeks | 
+| 7 | Mrs.T.Spoorthi Reddy | Mentor for NPTEL | IIT Madras | July-Dec 2025 | 8 weeks | 
+| 8 | Mr. R Manoj Kumar | Mentor for NPTEL | IIT Madras | July-Dec 2025 | 8 weeks | 
+| 9 | Mr. Penta srinivas | NPTEL Believer | IIT Madras | July-Dec 2025 | |
+| 10 | Mr. Penta srinivas | Python for data science | IIT Madras | july-aug 2025 | 4weeks | 
+| 11 | Mr. Penta srinivas | Introduction to machine learning | IIT Kanpur | JUL-SEP 2025 | 8 WEEKS | 
+| 12 | Mr. Penta srinivas | Learning Analytics tools | IIT Bombay | jul-oct 2025 | 12 weeks | 
+| 13 | Mr. Penta srinivas | Introduction to Large Language Models | IIT Delhi | jul-oct 2025 | 12weeks | 
+| 14 | Mrs. Ch.Srivalli Revathi | Introcuction to IoT | IIT Kharagpur | jul-oct 2025 | 12 Weeks | 
+| 15 | Mrs.V.Indrani | Edge computing | IIT khanpur | Jan - Mar 2025 | 8 weeks | 
+| 16 | Mrs.T. Spoorthi Reddy | Data Base Management System | IIT Khanpur | Jan-Mar 2025 | 8weeks | 
+| 17 | Mrs.G. Sri Ramya | Research Methodology | IIT Madras | Jan-Mar 2025 | 8 Weeks | 
+| 18 | Mrs.G.Jyothi | Cloud Computing | IIT Kharagpur | Jan-Apr 2025 | 12 Weeks | 
+| 19 | Mrs.B.Rajani | Introduction to Machine Learning | IIT Madras | Jan-Apr 2025 | 12 Weeks | 
+| 20 | Mrs.Ch Sri Valli Revathi | Foundation of Cloud IoT Edge ML | IIT Kanpur | Jan-Apr 2025 | 8 Weeks | 
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Application/Patent No | Publication Date | Status | 
+| 1 | Mrs. Rajani Bandaru | A System and method for Block Chain based Security for Health Care Application | 2.02441E+11 | 07-02-2025 | Published | 
+| 2 | Mrs. V.Rani Sailaja, Mrs. Ch.Srivalli Revathi | IOT Based pocket projector | 443890-001 | 11-01-2025 | Published | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN/ISSN | Date | 
+| 1 | Mrs. V.Indrani | Sentiment analysis of web media using hybrid model with Ts and GPT-4 models | 2nd International Conference on Recent Trends in Microelectronics, Automation, Computing and Communications Systems (ICMACC) | 979-8-3503-6658-7 | 19-21st, December 2024 | 
+| 2 | Mrs. V.Indrani | Bidirectional Load Balancing Strategy In Kubernetes Clusters", | 4th International Conference on Computational Intelligence in Machine Learning (ICCIML-2024) | _ | 6-7th, December 2024 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mrs. M.Pooja | High Performance Computing and Data Science Applications | Vardhaman College of Engineering, Hyderabad | 20th to 24th Aug 2024 | 
+| 2 | Mrs.Sri Ramya | Perspectives of AI and ML IN IOT,EGPA and signal processing | Jerusalem College Of Engineering | 24th to 30th Dec 2024 | 
+| 3 | Mrs.G.Sri Ramya | Building Web Development Solutions with Cloud Computing | Next Gen Employability Program | 04th to 08th nov 2024 | 
+| 4 | Mrs.P.Haripriya | Smart IOT solutions:ML,QC,and th ecloud Eco system , A Hands on Approach | SR University,Warangal | 26th- 31St Dec 2024 | 
+| 5 | Mrs.K. Nandhini | Generative AI and Its Multidomain Use Cases | VIT Pune | 2nd - 6th Dec 2024 | 
+| 6 | Mrs.B. Lakshmi | Generative AI and Its Multidomain Use Cases | VIT Pune | 2nd - 6th Dec 2024 | 
+| 7 | Mrs.V.Indrani | Data Analysis of Cyber Attacks through ML and Deep Learning | NITTR Chandigarh | 25th -29th Nov 2024 | 
+| 8 | Mrs Ch Srivalli Revathi | Data Analysis of Cyber Attacks through ML and Deep Learning | NITTTR,Chandighard | 25-11-2024 to 29-11-2024 | 
+| 9 | Mrs.P. Haripriya | Software Engineering | NPTEL-AICTE FDP | Jul-Oct 2024 | 
+| 10 | Mrs Ch Srivalli Revathi | High Performance Computing and Data science Application | Vardhaman College of Engineering,Hyderabad | 20-8-2024 to 24-8-2024 | 
+| 11 | Mrs Ch Srivalli Revathi | AI Insights :Predictive Power of ML,DL and NLP | Spoorthy Engineering College(Online),Htderabad | 14-5-24 to 18-5-24 | 
+| 12 | Mrs.B. Lakshmi | Data Science and Its Application | Vellore Institute of Technology,Chennai | 07th - 11th May 2024. | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Mrs.V.Indrani | Introduction to operating system | IIT Madras | Jul-Sep 2024 | 8 weeks | 
+| 2 | Mrs.P.Haripriya | Software Engineering | IIT Kharagpur | Jul-Oct 2024 | 12 Weeks | 
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Application/Patent No | Publication Date | Status | 
+| 1 | Dr. K. Srinivasa Babu | A Method for Robot Control Using Cloud Computing | L-146459/2024 | 09/04/2024 | Published | 
+| 2 | Mrs. A. Prashanthi Mrs Rani Sailaja | An AI Based Method for Secure Deduplication in Cloud Computing | 202441019342 A | 05/04/2024 | Published | 
+| 3 | Mrs Rajani Bandaru | A System and Method for Block chain Based Security for Healthcare Application | 202441008344 | 08/03/2024 | Published | 
+| 4 | Mrs. P. Santhi Priya | Portable Oxygen Generator Machine | 404203-001 | 10/01/2024 | Published | 
+| 5 | Mrs. A. Prashanthi | A Method for Controlled Data Anonymization for Machine Learning in Cloud Computing | 202341080008 | 22/12/2023 | Published | 
+| 6 | Dr V.Goutham | A Block chain-Based Machine Learning System for Secure And Transparent Data Sharing | 202341069356 | 24/11/2023 | Published | 
+| 7 | Dr.H.M.NagaRaju | Novel Presymptomatic Brest Cancer Detection Device | 397737-001 | 17/10/2023 | Published | 
+Books
+| S.No | Name of the Faculty | Title of the Book | Publisher | ISBN | 
+| 1 | Mrs. A. Prashanthi | Cyber Security (Edition First Edition) | Techno Publishers | 978-81-955080-5-1 | 
+| 2 | Mrs. A. Prashanthi Mrs. K Jayasri Mrs. N Shravani | Network Security startegies for robust and resilient security | indo-continental academic publishers | 978-81-965203-3-5 | 
+| 3 | Mrs. A. Prashanthi Ms V Rani Sailaja | Cloud Computing Demystified | Well Tech International Publishers house | 978-81-965459-2-5 | 
+| 4 | Dr.H.M.NagaRaju | Smart Factories for industry 5.0 | Scrivener publishing associated with Wiley | 9781394-185818 | 
+JOURNAL PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr.K.Rameshwaraiah Dr.K.Srinivas Babu Dr. S. Sree Hari Raju Ch. Ramya S. Radhika | Strong Key Organization & Protected Statistics Shift System for VANET | IJISAE | 2147-67992 | Volume 12, Issue 22(s), 2024 | 
+| 2 | Dr.K.Srinivas Babu Dr. S. Sree Hari Raju Dr.K.Rameshwaraiah Priyanka Pandarinath Gangadevi Manasa | Artificial Intelligence-Based Cyber Security Threat Identification in Financial Institutions Using Machine Learning Approach | IJISAE | 2147-67992 | Volume 12, Issue 22(s), 2024 | 
+| 3 | Dr. S. Sree Hari Raju Dr.K.Rameshwaraiah Dr.K.Srinivas Babu Priyanka Pandarinath Mittapalli Sonia | Geometric Erudition Intended for Variance Recognition within Shade Server Organization: A Multi-Order Markov Series Structure | IJISAE | 2147-67992 | Volume 12, Issue 22(s), 2024 | 
+| 4 | Dr. S. Sree Hari Raju | Missing Person Detection System Using IOT | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 5 | A.Prashanthi | AI Based Interviewing and Proctoring System | ODJ | 0889-6402 | Volume 12, Issue 5, 2024 | 
+| 6 | A.Prashanthi | Brain Tumor Identification Using CNN Based Model | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 7 | Dr V.Goutham | Classification objects incrime spotusing Sigma Histogram Approach_ 2024 | CMJ | 2269-7195 | Volume 9 Issue 5,2024 | 
+| 8 | Dr V.Goutham | Identifying and Eliminating counterfeits of a product using Block Chain | CMJ | 2269-7195 | Volume 9 Issue 5,2024 | 
+| 9 | Dr.H.M.Nagaraju | Cartooning of Images Using Deep Learning | CMJ | 2269-7195 | Volume 9 Issue 5,2024 | 
+| 10 | G.Sravan Kumar | Chatbot with OpenAI & Summarization with LLM | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 11 | N.Sravani | AI Based Health Insurance Chatbot | JTSEIT | 1009-6744 | Volume 12 Issue 5,2024 | 
+| 12 | K.Jayasri | Efficient Ensemble Learning Approach for Identifying a Fake News Detection | CMJ | 2269-7206 | Volume 9, Issue 5, 2024 | 
+| 13 | Mr.B.Durga Prasad | SMART SECURITY: Fight detection using deep learning | CMJ | 2269-7195 | Volume9, Issue 5, May 2024 | 
+| 14 | Mr.T.Madhu | Predicting Smart Grid Stability Using Deep Learning On-4 Node Star System Analysis | JTSEIT | 7021-2008 | Volume12, Issue 5, May 2024 | 
+| 15 | A.Prashanthi | Predicting Knee Osteoarthritis Using Deep Learning And The Kellgren-Lawrence Scale | CMJ | 2269-7206 | Volume 9, Issue 5, 2024 | 
+| 16 | V.Indrani | Analysis & Detection of Cyberbulling in Social Network | CMJ | 2269-7206 | Volume 9, Issue 5, 2024 | 
+| 17 | Dr.K.Rameshwaraiah | LPG Leakage Detector Using Internet of Things for Safety | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 18 | Dr.K.Srinivas Babu | Artificial Intelligence for Cyber Threat Detection Using Event Profiles | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 19 | Dr.V.Goutham | Identifing and Eliminating Counterfeits of a product using Blockchain | CMJ | 2269-7201 | Volume 9, Issue 5, 2024 | 
+| 20 | Mr.G.Venugopal | REAL TIME VIDEO BASED VIOLENCE DETECTION SYSTEM IN PUBLIC AREA USING NEURAL NETWORK | JTSEIT | 1009-6744 | Volume 12, Issue 5, 2024 | 
+| 21 | Mrs.P.Santhi Priya | Smart Helmet for Underground Mining Personnel | CMJ | 2269-7205 | Volume 9, Issue 5, 2024 | 
+| 22 | B.Durga Prasad | Tune Teller: Unravelling Genre Using Deep Learning | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 23 | D. Sreedhar Goud | Fake Currency Detection Using Deep Learning | JTSEIT | 1009-6744 | Volume12, Issue 5, 2024 | 
+| 24 | Mrs.Ch.Ramya | Multilingual Speech Accent Detection Using Machine Learning | CMJ | 2269-7199 | Volume 9, Issue 5, 2024 | 
+| 25 | Mr.K.Ashok Kumar | Blockchain based secure Healthcare system | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 26 | Mrs.P.Anitha | Detecting Fake Images And Video Using Machine Learning | CMJ | 2269-7195 | Volume 9, Issue 5, 2024 | 
+| 27 | Mrs.S.Radhika | Volume Control Using Hand Gestures | JTSEIT | 1009-6744 | Volume12, Issue 5, 2024 | 
+| 28 | Mrs. M.Sonia Mr. P Shiva Shankar Mrs.M.Deepthi | Unveiling the Triple Impact: Cloud Computing’s Role in Sustainable Environmental, Economic, and Social Advancements | Tuijin Jishu / Journal of Propulsion Technology | 1001-4055 | Volume. 44 No. 5 (2023) | 
+| 29 | Mr.A.Naveen | Vehicle Speed Detection Using Image Processing | Organization Development Journal | 0889-6402 | Volume11, Issue 11, November 2023 | 
+| 30 | Mr.T.Madhu | Chatbot System Using NLP Techniques | Organization Development Journal | 0889-6402 | Volume11, Issue 11, November 2023 | 
+| 31 | Mr.T.Madhu | Face Recognition Using Image Processing | Organization Development Journal | 0889-6402 | Volume11, Issue 11, November 2023 | 
+| 32 | Dr.S.Sreehari Raju | Hand Gesture Recognition | Organization Development Journal | 0889-6402 | Volume11, Issue 10, November 2023 | 
+| 33 | Mr.B.Durga Prasad | QR Code-Based Permission Desk | International Journal Of Novel Research And Development | 2456-4184 | Volume 8, Issue 11, November 2023 | 
+| 34 | Mrs.Ch.Ramya | Prediction of Earthquake-A Machine Learning Approach | Communication Management Journal | 2269-7195 | Volume 8, Issue 11, November 2023 | 
+| 35 | Mrs. M. Uma Devi | Improving Phishing Website Detection with Machine Learning: Revealing Hidden Patterns for Better Accuracy | International Journal on Recent and Innovation Trends in Computing and Communication | 2321-8169 | Volume11, Issue 9, Sep 2023 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN/ISSN | Date | 
+| 1 | Dr. S. Sree Hari Raju | AIML: The Approach of Optimization to Support the Company Organizing the Automated Business Technique | ICCAMS (IEEE Xplore) | 979-8-3503-1706-0 | May-2024 | 
+| 2 | Dr.H.M.NagaRaju | A Novel Approach for Detecting Brest Cancer in Mammography Images Using RBF-ELM Model | ICHAT-2024 (IEEE EXPLORE) | 240803-120201 | 26th-28th April 2024 | 
+| 3 | Dr.K. Srinivasa Babu | Phishing Website Detection using Mechine Learning | CRATE-2024 | 978-81-970285-7-1 | Apr-2024 | 
+| 4 | Mr.A. Naveen | Enhancing Crop Productivity Using Machine Learning | CRATE-2024 | 978-81-970285-7-1 | Apr-2024 | 
+| 5 | Mr.T. Madhu | Generation Of SQL Queries Using NLP | CRATE-2024 | 978-81-970285-7-1 | Apr-2024 | 
+| 6 | Mr.B. Durga Prasad | QR Code-Based Permission Desk | CRATE-2024 | 978-81-970285-7-1 | Apr-2024 | 
+| 7 | K.Srinivas Babu | Predicting the Rice Leaf Diseases using Deep Learning Techniques | ICETAO-2024 | 978-81-956974-3-4 | March-2024 | 
+| 8 | Mrs.V.Indrani,Mr.K.Anil Kumar | Comparative Analysis of Skin Cancer Detection Models: A Study of Random Forest and Convolutional Neural Network Approaches | ICETAO-2024 | 978-81-956974-3-4 | March-2024 | 
+| 9 | Mrs.Ch.Ramya | An IoT Based Smart Monitoring and Watering System | ICETAO-2024 | 978-81-956974-3-4 | March-2024 | 
+| 10 | Dr. S. Sree Hari Raju | Security & Privacy Concern of Mobile Cloud Computing | ICASP-2024 | 978-0-7354-4869 | Feb-2024 | 
+| 11 | Mrs.M.Sonia | Android Malware Detection Using Genetic Algorithm Based Optimized Feature Selection and Machine Learning | ICCIML(Springer) | 978-981-99-7953-0 | Feb-2024 | 
+| 12 | Dr V.Goutham | Hybrid Grasshopper Whale Optimization Algorithm Based on Faster Recurrent Convolution Neural Network for Intrusion Detection System in Internet of Things | EASCT-2023 | 979-8-3503-1342-0 | Jan-2024 | 
+| 13 | Mrs. A. Prashanthi | Supervised Machine Learning: Discriminative Learning Methods for Pattern Classification using HELM | ICIRCA 2023 | 979-8-3503-2142-5 | Aug-2023 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mrs. A. Prashanthi | Mastering Linux For Engineering Applications | NITTTR, Chandigarh | 06th - 10th May 2024 | 
+| 2 | Mr. T Madhu | Network Science using Python | NITTTR Chandigarh | 13th - 17th May 2024 | 
+| 3 | Mr. B Durga Prasad | Network Science using Python | NITTTR Chandigarh | 13th - 17th May 2024 | 
+| 4 | Mr. K Ashok Kumar | Network Science using Python | NITTTR Chandigarh | 13th - 17th May 2024 | 
+| 5 | Mrs B Manasa | AI Insights: Predictive Power of ML,DL & NLP | Sphoorthy Engineering College | 14th - 18th May 2024 | 
+| 6 | Mrs. Ch Pranisha | AI for Educators | Institute of Public Enterprise (IPE), Hyderabad | 20th - 24th May 2024 | 
+| 7 | Mrs. V Indrani | Cloud Computing | IIT Madras | Jan-Apr 2024 | 
+| 8 | Mr M Nagaraju | Data Structures And Algorithms Using Python | AICTE-NPTEL/IIT MADRAS | Jan-Apr 2024 | 
+| 9 | Mrs. K. Likhitha | Python for Data Science | IIT MADRAS | Jan-Feb 2024 | 
+| 10 | Dr. V.Goutham | Innovation and Idea Generation Through Design Thinking Approach | National Institute for MSME(ni-msme) | feb 27th - 02nd Mar 2024 | 
+| 11 | Dr. H.M.Naga Raju | Innovation and Idea Generation Through Design Thinking Approach | National Institute for MSME(ni-msme) | feb 27th - 02nd Mar 2024 | 
+| 12 | Mrs. N Shravani | Innovation and Idea Generation Through Design Thinking Approach | National Institute for MSME(ni-msme) | feb 27th - 02nd Mar 2024 | 
+| 13 | Mrs. V Indrani | Industry 5.0:A Paradigm shift towards circular economy | ISTE | 19th - 24th Feb 2024 | 
+| 14 | Mr M Nagaraju | Cloud Computing: A Hands on Approach with AWS Cloud | NITTTR Chandigarh | 29th - 2nd Feb 2024 | 
+| 15 | Dr. K Srinivasa Babu | Cloud Computing: A Hands on Approach with AWS Cloud | NITTTR Chandigarh | 29th - 2nd Feb 2024 | 
+| 16 | Dr. S. Sree Hari Raju | Cloud Computing: A Hands on Approach with AWS Cloud | NITTTR Chandigarh | 29th - 2nd Feb 2024 | 
+| 17 | Mr. A Naveen | Cloud Computing: A Hands on Approach with AWS Cloud | NITTTR Chandigarh | 29th - 2nd Feb 2024 | 
+| 18 | Mr. Ch Shiva Kumar | Cloud Computing: A Hands on Approach with AWS Cloud | NITTTR Chandigarh | 29th - 2nd Feb 2024 | 
+| 19 | Mrs. M Deepthi | Cloud Computing: A Hands on Approach with AWS Cloud | NITTTR Chandigarh | 29th - 2nd Feb 2024 | 
+| 20 | Mrs. M Sonia | Cloud Computing: A Hands on Approach with AWS Cloud | NITTTR Chandigarh | 29th - 2nd Feb 2024 | 
+| 21 | Mrs. N Samatha | Cloud Computing: A Hands on Approach with AWS Cloud | NITTTR Chandigarh | 29th - 2nd Feb 2024 | 
+| 22 | Mrs B Manasa | Research Advancements in Natural Language Processing | CBIT, Hyd | 29th - 2nd Feb 2024 | 
+| 23 | Mrs B Rajani | Research Advancements in Natural Language Processing | CBIT, Hyd | 29th - 2nd Feb 2024 | 
+| 24 | Mrs M Uma Devi | Cloud Computing: A Hands on Approach with AWS Cloud | NITTTR Chandigarh | 29th- 2nd Feb 2024 | 
+| 25 | Mr. G.Newton | Cloud Computing: A Hands on Approach with AWS Cloud | NITTTR Chandigarh | 29th- 2nd Feb 2024 | 
+| 26 | Mrs Rani Sailaja | Internet of Things | ICT Academy | 29th- 2nd Feb 2024 | 
+| 27 | Mrs B Rajani | Essential Mathematics for Data Science and Machine Learning | Chaitanya Bharathi Institute of Technology | 5th - 09th Feb 2024 | 
+| 28 | Mrs. P Santhi Priya | Data Science Mastery | VNRVJIT | 5th - 10th Feb 2024 | 
+| 29 | Mr. A Naveen | Building Advanced Data Analytics Applications With Cloud | ATAL | 11th - 15th Dec 2023 | 
+| 30 | Mr. Ch Shiva Kumar | Building Advanced Data Analytics Applications With Cloud | ATAL | 11th - 15th Dec 2023 | 
+| 31 | Mr M Nagaraju | BLOCKCHAIN TECHNOLOGY | JNTUH University | 18th - 22nd Dec 2023 | 
+| 32 | Mr. K. Sairam | IoT and its Applications | NITTTR Chandigarh | 6th - 10th Nov 2023 | 
+| 33 | Mrs Rani Sailaja | IoT and its Applications | NITTTR Chandigarh | 6th - 10th Nov 2023 | 
+| 34 | Mrs. M Deepthi | IoT and its Applications | NITTTR Chandigarh | 6th - 10th Nov 2023 | 
+| 35 | Mr. G.Newton | IoT and its Applications | NITTTR Chandigarh | 6th - 10th Nov 2023 | 
+| 36 | Mrs. M Sonia | IoT and its Applications | NITTTR Chandigarh | 6th - 10th Nov 2023 | 
+| 37 | Mrs M Uma Devi | IoT and its Applications | NITTTR Chandigarh | 6th - 10th Nov 2023 | 
+| 38 | Mrs. N Shravani | IoT and its Applications | NITTTR Chandigarh | 6th - 10th Nov 2023 | 
+| 39 | Mrs. A. Prashanthi | Analytics & Cloud Computing Using Microsoft Azure | ATAL & AICTE | 16th - 20th Oct 2023 | 
+| 40 | Dr. K Srinivasa Babu | Emerging Trends in Data Analytics and Machine Learning | Karunya Deemed University | 18th - 22th Sep 2023 | 
+| 41 | Mr. T Madhu | Emerging Trends in Data Analytics and Machine Learning | Karunya Deemed University | 18th - 22th Sep 2023 | 
+| 42 | Mr. B Durga Prasad | Emerging Trends in Data Analytics and Machine Learning | Karunya Deemed University | 18th - 22th Sep 2023 | 
+| 43 | Mr. K Ashok Kumar | Emerging Trends in Data Analytics and Machine Learning | Karunya Deemed University | 18th - 22th Sep 2023 | 
+| 44 | Dr. S. Sree Hari Raju | Salesforce Platform Developer 1 | ICT Academy | 28th - 01st Sep 2023 | 
+| 45 | Mr. P Shiva Shankar | Microsoft Power BI Data Analyst Associate | ICT Academy | 01st - 5th Aug 2023 | 
+| 46 | Mrs. P Santhi Priya | Data Science with Python | ICT Academy | 07th - 11th Aug 2023 | 
+| 47 | Mrs. N Samatha | Data Science with Python | ICT Academy | 07th - 11th Aug 2023 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Mrs. A. Prashanthi | Computer Networks And Internet Protocol | IIT Kharagpur | Jan-Apr 2024 | 12 Weeks | 
+| 2 | Mrs. V Indrani | Clod Computing | IIT Madras | Jan-Apr 2024 | 12 Weeks | 
+| 3 | Mrs. A. Prashanthi | Foundation of Cloud IoT Edge ML | IIT Kanpur | Jan-Apr 2024 | 8 Weeks | 
+| 4 | Mrs Rajani Bandaru | Programming in Java | IIT Kharagpur | Jan-Apr 2024 | 12 Weeks | 
+| 5 | Dr. K Srinivasa Babu | Data Mining | IIT Kharagpur | Jan-Mar 2024 | 8 Weeks | 
+| 6 | Mr. A Naveen | Data Mining | IIT Kharagpur | Jan-Mar 2024 | 8 Weeks | 
+| 7 | Mr. T Madhu | Data Mining | IIT Kharagpur | Jan-Mar 2024 | 8 Weeks | 
+| 8 | Mr. K Ashok Kumar | Data Mining | IIT Kharagpur | Jan-Mar 2024 | 8 Weeks | 
+| 9 | Mr. M. Nagaraju | Data Structures And Algorithms Using Python | IIT MADRAS | Jan-Mar 2024 | 8 Weeks | 
+| 10 | Mrs. N Shravani | Data Base Management System | IIT Kharagpur | Jan-Mar 2024 | 8 Weeks | 
+| 11 | Mrs. K. Likhitha | Python for Data Science | IIT MADRAS | Jan-Feb 2024 | 4 Weeks | 
+| 12 | Dr. S. Sree Hari Raju | Introduction To Industry 4.0 And Industrial Internet Of Things | IIT Kharagpur | Jul-Oct 2023 | 12 Weeks | 
+| 13 | Mrs. N Samatha | Data Base Management System | IIT Madras | Jul-Sep 2023 | 8 Weeks | 
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Application/Patent No | Publication Date | Status | 
+| 1 | Dr. S. Sree Hari Raju | Block Chain Based Centralized Cloud Application in Smart Cities | 202341003902 | 02/032023 | Published | 
+| 2 | Mrs. S. Radhika | Feature Selection Using Multi-Objective Clustering Based Gray Wolf Optimization for Big Data Analytics | 202241062492 | 11/11/2022 | Published | 
+| 3 | Mr. P SHIVASHANKAR Mrs. M SONIA Mr. K SAIRAM | Secure the internet of vehicles communication using Block chain Technology | 202241052630 | 23/09/2022 | Published | 
+| 4 | Mrs. P Santhi Priya | Maintenance of Data integrity and security in cloud using IOT based audio watermarking approach | 202231032850 | 08/07/2022 | Published | 
+Books
+| S.No | Name of the Faculty | Title of the Book | Publisher | ISBN | 
+| 1 | Dr K Srinivasa Babu Dr. S. Sree Hari Raju Mr A Naveen | Introduction to Data Science | South Asian Academic | 978-93-92153-46-4 | 
+JOURNAL PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr K Srinivasa Babu | IoT and Machine Learning approaches for classification in smart farming | Journal of Survey in Fisheries Sciences(Scopus) | 2368-7487 | Vol. 10 No. 4S (2023) | 
+| 2 | Dr K Srinivasa Babu | Prediction of Toxins in Chemical Industry by implementing Machine Learning Algorithms | European Chemical Bulletin(Scopus) | 2063-5346 | Vol. 12(S Issue 4) (2022) | 
+| 3 | Dr K Srinivasa Babu | An Improved Energy Efficient Solution for Routing in IoT | Journal of Pharmaceutical Negative Results(Scopus) | 0976-9234 | vol.13(S Issue 6) 2022 | 
+| 4 | Mrs S Radhika | Big Data Frameworks for Effective Preformance based deep reinforcement learing in cloud environments | IARJSET | 2394-1588 | Vol.10 issue.1 Jan-2023 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN/ISSN | Date | 
+| 1 | Mr A Naveen | A Comprehensive survey on student engagement level detection using Deep Learning | International Conference on Artificial intelligence & Digital twin technology(IconAIDTT-2023) | April 2023 | |
+| 2 | Mr. K. Sairam Mrs. M. Pooja Mr. P. Shanmukha Kumar | A Novel Framework for Cyberattack Detection Model for Distribution Systems Based on Spatiotemporal Patterns and Machine Learning Techniques | 2nd International Conference on Computational intelligence and Data Engineering(ICCIDE-2023) | 2456-5083 | Jan 2023 | 
+| 3 | Mr Shiva shankar Mrs. N Samatha Mrs Babina Elangbam | Development of Forecasting classification model for predicting raod traffic analysis using data mining techniques | 2nd International Conference on Computational intelligence and Data Engineering(ICCIDE-2023) | 2456-5083 | Jan 2023 | 
+| 4 | Mrs Babina Elangbam Mrs Mukka Deepthi Mrs M Sonia | Forecasting of rainfall prediction using moderen machine learning techniques based on the time series data. | 2nd International Conference on Computational intelligence and Data Engineering(ICCIDE-2023) | 2456-5083 | Jan 2023 | 
+| 5 | Mrs. A. Prashanthi | Student Data Analysis Using Hadoop | 7th International Conference on Intelligent Computing and Control Systems (ICICCS) | 979-8-3503-9725-3 | 17th - 19th May 2023 | 
+| 6 | Dr. S. Sree Hari Raju | ANN Modelling Based on Machine Learning Approach to Accomplish Energy Source | International Conference on Electronics, Communication and Aerospace Technology (ICECA 2022) (IEEE Xplore) | 978-1-6654-8271-4 | Dec 2022 | 
+| 7 | Dr. K. Rameshwaraiah Dr. S. Sree Hari Raju Mr. K. Ashok Kumar | High-Performance Computing Framework for Virtual Memory Using CNN | Advanced Technologies and Societal Change – CHSN 2020 (Springer) | 978-981-19-4044-6 | Nov 2022 | 
+| 8 | Dr. K. Srinivasa Babu Ms. K. Jaya Sri Ms. Cholleti Jyoth | Sensor-Based Radio Frequency Identification Technique for the Effective Design Process of Diverse Applications Using WSN | Advanced Technologies and Societal Change – CHSN 2020 (Springer) | 978-981-19-4044-6 | Nov 2022 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mrs. A. Prashanthi | Data Science using R | NITTTR, Chandigarh | 17th - 21st July 2023 | 
+| 2 | Dr. S. Sree Hari Raju | Exploratory Data Analysis for Deep Learning using Python and Microsoft Power Bi | NIT Warangal | 29th May - 02nd June 2023 | 
+| 3 | Mrs. A. Prashanthi | Recent Trends In Data Science For Engineering | Chaitanya Bharathi Institute of Technology | 26th - 30th June 2023 | 
+| 4 | Mrs. A. Prashanthi | Digital Creativity Skills As A Part Of Adobe Academics Essentials Program | ATAL | 24th May 2023 | 
+| 5 | Mrs. A. Prashanthi | Applied Data Analytics: A Practical Approach-2023 | National Institute of Technology, Raipur | 22nd May - 21th June 2023 | 
+| 6 | Dr. S. Sree Hari Raju | Recent Research Trends And Applications of Artificial Intelligence And Internet of Things | NIT Warangal | 05th - 13th May 2023 | 
+| 7 | Mrs. A. Prashanthi | Machine Learning In Big Data Applications And Security Challenges | MLR Institute of Technology | 24th - 29th April 2023 | 
+| 8 | Mrs S Radhika | Artificial intelligence machine learnign and deep learing applications | NITW | 31 Mar - 09 Apr 2023 | 
+| 9 | Mr G Venu Gopal | Artificial intelligence machine learnign and deep learing applications | NITW | 31 Mar - 09 Apr 2023 | 
+| 10 | Mrs. A. Prashanthi | Machine Learning And Iot Applications | Osmania University, Hyderabad, Telangana in association with CCE, NIT | 31st March- 04th April 2023 | 
+| 11 | Mrs. A. Prashanthi | Exploratory Data Analysis For Deep Learning Using Python And Microsoft Power Bi | NIT Warangal | 31st March- 04th April 2023 | 
+| 12 | T.Swathi | Ethical Hacking | KITS Guntur | 27th - 3rd Mar2023 | 
+| 13 | Mrs. A. Prashanthi | Quantum Computing And Its Applications: Modern Approaches And Practices | National Institute of Technology, Raipur | 27th Feb - 03rd March 2023 | 
+| 14 | Dr. S. Sree Hari Raju | Natural Language Processing | VNRVJIET | 13th - 17th Feb 2023 | 
+| 15 | Mrs. K. Jayasri | Natural Language Processing | VNRVJIET | 13th - 17th Feb 2023 | 
+| 16 | Mr. K. Sairam | Natural Language Processing | VNRVJIET | 13th - 17th Feb 2023 | 
+| 17 | Mr. A Naveen | Natural Language Processing | VNRVJIET | 13th - 17th Feb 2023 | 
+| 18 | Mr. T Madhu | Natural Language Processing | VNRVJIET | 13th - 17th Feb 2023 | 
+| 19 | T.Swathi | Natural Language Processing | VNR VJIET | 13th - 17th Feb 2023 | 
+| 20 | Mrs. A. Prashanthi | Artificial Intelligence Machine Learning And Deep Learning Applications | Osmania University | 27th - 31st Dec 2023 | 
+| 21 | Mrs. Rani Sailaja V | Python Programming for Artificial Intelligence | NIT Warangal | 28th Nov - 2nd Dec 2022 | 
+| 22 | Mrs. Rani Sailaja V | Artificial Intelligence Machine Learning and Deep Learning | NIT Warangal | 28th Nov - 2nd Dec 2022 | 
+| 23 | Mrs. A. Prashanthi | Artificial Intelligence Machine Learning and Deep Learning | NIT Warangal | 28th Nov - 2nd Dec 2022 | 
+| 24 | Mrs. A. Prashanthi | Amazon Web Services | BRAINOVISION SOLUTION INDIA PVT.LTD & ALL INDIA COUNCIL FOR TECHNICAL EDUCATION | 22nd - 27th Aug 2022 | 
+| 25 | Dr K Srinivasa Babu | Foundations of Data Science | VNRVJIET | 2nd - 7th Aug 2022 | 
+| 26 | Mr T.Madhu | Foundations of Data Science | VNRVJIET | 2nd - 7th Aug 2022 | 
+| 27 | Mr A. Naveen | Foundations of Data Science | VNRVJIET | 2nd - 7th Aug 2022 | 
+| 28 | Mr K Sairam | Foundations of Data Science | VNRVJIET | 2nd - 7th Aug 2022 | 
+| 29 | Mrs. A. Prashanthi | Foundations of Data Science | VNRVJIET | 2nd - 7th Aug 2022 | 
+| 30 | Mr P. Shanmukha Kumar | Foundations of Data Science | VNRVJIET | 2nd - 7th Aug 2022 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Mrs. N Samatha | Data Base Management System | IIT Madras | Jul-Sep 2023 | 8 Weeks | 
+| 2 | Mrs. N Samatha | Introduction to Automata, Languages and Computation | IIT Kharagpur | Jan - Apr 2023 | 12 Weeks | 
+| 3 | Mrs. CH Jyothi | Computer Networks and Internet Protocol | IIT Madras | Jan - Apr 2023 | 12 Weeks | 
+| 4 | Mr. K. Ashok Kumar | Data Mining | IIT Madras | Jan - Mar 2023 | 8 Weeks | 
+| 5 | Dr. S. Sree Hari Raju | Data Mining | IIT Madras | Jan - Mar 2023 | 8 Weeks | 
+| 6 | Dr. S. Sree Hari Raju | Cloud Computing | IIT Kharagpur | Jul-Oct 2022 | 12 Weeks | 
+| 7 | Mrs N Shravani | Cloud Computing | IIT Kharagpur | Jul-Oct 2022 | 12 Weeks | 
+| 8 | Dr. S. Sree Hari Raju | Public Speaking | IIT Kharagpur | Jul-Oct 2022 | 12 Weeks | 
+| 9 | Mrs. P. Santhi Priya | Theory of Computation | IIT Kharagpur | Jul-Sep 2022 | 8 Weeks | 
+| 10 | Mr. P. Shiva Shankar | Theory of Computation | IIT Kharagpur | Jul-Sep 2022 | 8 Weeks | 
+| 11 | Mr. G. Venu Gopal | Introduction to Operating Systems | IIT Madras | Jul-Sep 2022 | 8 Weeks | 
+| 12 | Mr. M. Nagaraju | Data Base Management System | IIT Kharagpur | Aug-Oct 2022 | 8 Weeks | 
+| 13 | Mr. P. Shiva Shankar | Data Base Management System | IIT Kharagpur | Aug-Oct 2022 | 8 Weeks | 
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Application/Patent No | Publication Date | Status | 
+| 1 | Dr. S. Sree Hari Raju | Intelligent Charging Station Based on Internet of Things | 202241012144 | 25/03/2022 | Published | 
+| 2 | Mrs CH JYOTHI | An IOT Based System to Monitor the Wards Travelling Through School Buses | 202241004828 | 28/01/2022 | Published | 
+| 3 | Dr. S. Sree Hari Raju | The Application of Internet of Things(IoT) to Analyze Electrical Quantities in Real Time | 202141061894 | 07/01/2022 | Published | 
+| 4 | Dr K Srinivasa Babu | SCALABLE MULTI SENSOR NETWORKING PROTOCOL TO INTERFACE UPCOMING INTERNET OF EVERYTHING (IOE) DEVICES | 202141035033 | 13/08/2021 | Published | 
+JOURNAL PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr K Srinivasa Babu Dr K. Rameshwaraiah Mr. K. Ashok Kumar | Implementation of Machine Learning Techniques for Detecting the Covid-19 Severity | Design Engineering (Scopus) | 0011-9342 | issue-8 (2021) | 
+| 2 | Dr K. Rameshwaraiah Dr K Srinivasa Babu | HDM : An open framework for dealing with Big Data | Information Technology in Industry (Web of Science) | 2203-1731 | Vol 9 issue-3 (2021) | 
+| 3 | Dr K. Rameshwaraiah Dr K Srinivasa Babu Mr A Naveen | Fogbus Framework Based Covid Cases Prediction | GIS Science Journal (Scopus) | 1869-9391 | Vol 8 issue-7 (2021) | 
+| 4 | Dr. S. Sree Hari Raju | Framework For Task Scheduling In Cloud Using Machine Learning Techniques | JES | 0377-9254 | Vol 13 issue-6 (2022) | 
+| 5 | Mr A Naveen | Arthimetic Face Emotion Recognition | IJIEMR | 2456-5083 | Vol 11 issue-4 (2022) | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr. K. Srinivasa Babu Dr. K. Rameshwaraiah Mr T.Madhu Mr A. Naveen | Empirical Approach To Extract Features From Images Based On Random DNN | National Conference on Innovations in Artificial Intelligence & Machine Learning (NCIAIML) | 978-93-5526-079-6 | 4 & 5 March 2022 | 
+| 2 | Mr T.Madhu Mr. K Ashok Kumar | Image Captioning Using Neural Network Architecture | National Conference on Innovations in Artificial Intelligence & Machine Learning (NCIAIML) | 978-93-5526-079-6 | 4 & 5 March 2022 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Mrs. P Santhi Priya | AI and Data Science | NIT Warangal | 20th - 30th Jun 2022 | 
+| 2 | Mrs. P Santhi Priya | Emerging and Innovative Approach in Management, IT and Communication in Teaching and Research | IIMT, Greater Noida | 9th - 15th Jun 2022 | 
+| 3 | Mrs Babina Elangbam | Microsoft Power BI Data Analyst associate | NNRESGI | 28th - 30th Jun 2022 | 
+| 4 | Dr S Sreehari Raju | Nanomaterials and Their Green Application through ICT | NITTTR, Chandigarh. | 28th Mar- 01st Apr 2022 | 
+| 5 | T.Swathi | Communication system using Machine learning algorithms | AITS BataSingaram | 14th - 19th Mar 2022 | 
+| 6 | Mr.G Venu Gopal | Data Sciences | ATAL Academy at Central University of Kerala | 7th- 11th Feb 2022 | 
+| 7 | Mr V Shiva Kumar | Machine Learning Applications for Autonomous Driving | ATAL Academy at KLE Technological University | 24th- 28thJan 2022 | 
+| 8 | Dr K Srinivasa Babu | Machine Learning Applications on Image Processing | ATAL Academy at Nagarjuna College of Engineering and Technology | 17th- 21st Jan 2022 | 
+| 9 | Mr A Naveen | Machine Learning Applications on Image Processing | ATAL Academy at Nagarjuna College of Engineering and Technology | 17th- 21st Jan 2022 | 
+| 10 | Mr T Madhu | Machine Learning Applications on Image Processing | ATAL Academy at Nagarjuna College of Engineering and Technology | 17th - 21stJan 2022 | 
+| 11 | Mr V Shiva Kumar | Application of IoT in Aerospace Engineering | ATAL Academy at Visvesvaraya Technological University | 27th- 31stDec 2021 | 
+| 12 | Mr V Shiva Kumar | Robotics | ATAL Academy at Sri Venkateswara University College Of Engineering | 20th- 24th Dec 2021 | 
+| 13 | Dr S Sreehari Raju | Excellence in Higher Education:- Perspective of NEP | Bharatiya Vidya Bhavan's Sardar Patel College of Engineering and Federation of Education Leaders and Administrators (FELA) | 18th- 22nd Dec 2021 | 
+| 14 | Mr V.Raju | Artificial Intelligence Enabled Sensors and Networks for 5G Wireless Communications | ATAL Academy at Mahendra Engineering College | 06th - 10th Dec 2021 | 
+| 15 | Mrs A Prashanthi | Elevated Analytics: BlockChain deals with BigData | E&ICT Academy, NIT Warangal and Rajarambapu Institute of Technology | 22nd Nov- 1st Dec 2021 | 
+| 16 | Mr K. Ashok kumar | Data Science | ATAL Academy at Maulana Azad National Urdu University. | 22nd- 26th Nov 2021 | 
+| 17 | Mrs N Shravani | Artificial Intelligence and Machine Learning | ATAL Academy at Veer Surendra Sai University of Technology (VSSUT) Odisha | 22nd - 26th Nov 2021 | 
+| 18 | Mr V.Raju | Internet of Things and Human-Computer Interaction | ATAL Academy at National Institute of Technology Goa | 08th- 12th Nov 2021 | 
+| 19 | Mr V.Raju | 3D Printing for Sustainable Development | AICTE and Human Resource Development Centre, JNTUH | 25th- 30th Oct 2021 | 
+| 20 | Mrs A Prashanthi | Application Areas of Data Analytics | ATAL Academy at Indian Institute of Information Technology-Allahabad | 23rd- 27th Oct 2021 | 
+| 21 | Mr V.Raju | Blockchain and its Applications | AICTE and Human Resource Development Centre, JNTUH | 04th- 12th Oct 2021 | 
+| 22 | Dr S Sreehari Raju | Big Data Analytics | Anurag University | 04th- 08thOct 2021 | 
+| 23 | Dr S Sreehari Raju | DataScience & Machine Learning | SR University, Warangal | 27th Sep- 1stOct 2021 | 
+| 24 | Mrs A Prashanthi | IoT With Edge Computing | ATAL Academy at University College of Engineering , OU | 14th- 18th Sep 2021 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Dr S Sree Hari Raju | Introduction to Internet of Things | IIT Kharagpur | Jan-Apr 2022 | 12 Weeks | 
+| 2 | Mrs N Shravani | Introduction to Internet of Things | IIT Kharagpur | Jan-Apr 2022 | 12 Weeks | 
+| 3 | Ms. Ch. Jyothi | Compiler Design | IIT Kharagpur | Jan-Apr 2022 | 12 Weeks | 
+| 4 | Dr K Srinivasa Babu | Python for Data Science | IIT Madras | Jan-Feb 2022 | 4 Weeks | 
+| 5 | Mr A Naveen | Python for Data Science | IIT Madras | Jan-Feb 2022 | 4 Weeks | 
+| 6 | Mr T Madhu | Python for Data Science | IIT Madras | Jan-Feb 2022 | 4 Weeks | 
+| 7 | Mrs N Samatha | Python for Data Science | IIT Madras | Jan-Feb 2022 | 4 Weeks | 
+| 8 | Mrs N Samatha | Problem solving through programming in C | IIT Kharagpur | Jul-Oct 2021 | 12 Weeks | 
+| 9 | Dr S Sree Hari Raju | Body Language: Key to professional success | IIT Madras | Jul-Aug 2021 | 4 Weeks | 
+| 10 | Mr. Nagaraju | Python for Data Science | IIT Madras | Jul-Aug 2021 | 4 Weeks | 
+| 11 | Dr S Sree Hari Raju | Stress Management | IIT Madras | Jul-Aug 2021 | 4 Weeks | 
+PATENTS
+| S.No | Name of the Faculty | Title of the Invention | Application/Patent No | Publication Date | Status | 
+| 1 | Dr. K. Rameshwaraiah | HAND SIGN RECOGNITION USING LOCAL FEATURE DESCRIPTOR WITH ELM CLASSIFIER | 2021102802 | 24/05/2021 | Grant | 
+| 2 | Dr. T. Chalama Reddy Mr.N.Rajender | DESIGN OF CRYPTO-BASED PSEUDO RANDOM NUMBER GENERATOR | 202141010069 | 19/03/2021 | Published | 
+| 3 | Dr. T. Chalama Reddy | AN AUTOMATED FRAMEWORK FOR SOFTWARE REDESIGN OF COMPONENT BASED SERIAL CODE TO PARALLEL CODE FOR GPU PROCESSOR | 202141005860 | 19/02/2021 | Published | 
+| 4 | Dr. K. Rameshwaraiah | A SECURITY SCHEME WITH SYMMETRIC AND ASYMMETRIC METHODS FOR CLOUD DATA SECURITY AND DATA SHARING | 202041039052 A | 25/09/2020 | Published | 
+JOURNAL PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr. B Sasidhar | Segmentation of Lung Fields for the Detection of Lung Nodules | PENSEE International Journal (Scopus) | 0031-4773 | Vol 51 issue-1 (2021) | 
+| 2 | Dr. B Sasidhar | A framework and Survey on Identification of Lung Nodules in CT scan using Image Processing Techniques | GIS Science Journal (Scopus) | 1869-9391 | Vol 8 issue-1 (2021) | 
+| 3 | Dr. K Srinivasa Babu | Cloud and Fog Computing: Virtual Network Cross-Site | PENSEE International Journal (Scopus) | 0031-4773 | Vol 50 issue-12(2020) | 
+CONFERENCES
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN/ISSN | Dates | 
+| 1 | Dr. K. Rameshwaraiah Dr. K. Srinivasa Babu Mr T.Madhu | An Efficient Machine Learning Techniques Based on IoT for Effective Load Forecasting | International Conference on Computer Vision, High Performance Computing, Smart Devices and Networks(CHSN-2020) JNTUK, Kakinada | ISBN:978-93-87418-48-6 | 28th & 29th Dec 2020 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr. K. Srinivasa Babu | NBA Accreditation Process | ATAL Academy at JNTUA Ananthapuramue | 28th June - 02nd July 2021 | 
+| 2 | Mr A. Naveen | NBA Accreditation Process | ATAL Academy at JNTUA Ananthapuramue | 28th June - 02nd July 2021 | 
+| 3 | Mr R. Ramesh | Machine Learning and Computer Vision | ATAL Academy at Vignans Foundation for Science Technology and Research University | 21st - 25th June 2021 | 
+| 4 | Mrs CH Jyothi | IOT in 5G Technology | ATAL Academy at Silicon Institute of Technology. | 21st - 25th June 2021 | 
+| 5 | Mr M. Nagaraju | Data Science in IoT | ATAL Academy at at Kalinga Institute of Industrial Technology. | 21st - 25th June 2021 | 
+| 6 | Mrs N Shravani | IoT and Robotics | KIET Group of Institutions, Ghaziabad | 21st - 25th June 2021 | 
+| 7 | Dr. K. Srinivasa Babu | Deep Learning Applications in Cybersecurity for Engineering and Science | sponsored by AICTE organized by MIT Academy of Engineering,Pune | 14th - 19th June 2021 | 
+| 8 | Mr A. Naveen | Deep Learning Applications in Cybersecurity for Engineering and Science | sponsored by AICTE | 14th - 19th June 2021 | 
+| 9 | Mr T. Madhu | Deep Learning Applications in Cybersecurity for Engineering and Science | sponsored by AICTE | 14th - 19th June 2021 | 
+| 10 | Mr R. Ramesh | Deep Learning Applications in Cybersecurity for Engineering and Science | sponsored by AICTE | 14th - 19th June 2021 | 
+| 11 | Mr.G.Venu Gopal | "Cyber Security: A step towards awareness to Cyber Crime" | ATAL Academy at ENGINEERING COLLEGE AJMER | 14th - 18th June, 2021. | 
+| 12 | Mrs A. Prashanthi | Information and Cyber Security | ATAL Academy at IIIT Vadodara. | 14th - 18th June 2021 | 
+| 13 | Mr M. Nagaraju | Recent Trends in Software Testing | ATAL Academy at Vishwakarma Government Engineering College, Chandkheda. | 12th - 16th June 2021 | 
+| 14 | Mr M. Nagaraju | Industry Oriented FDP on Artificial Intelligence | ATAL Academy at MSME-Technology Development Centre (PPDC), Meerut. | 7th - 11th June 2021 | 
+| 15 | Mrs.S.Bhavana | Smart Sensors Based Industrial Automation and Healthcare Technology | ATAL, at P.S.R Engineering College. | 7th - 11th June 2021 | 
+| 16 | Mr.G.Venu Gopal | Quantum Computing and Quantum Cryptography | ATAL Academy, National Institute of Technology Karnataka. | 7th - 11th June, 2021. | 
+| 17 | Mrs N Shravani | Emerging Trends in Internet of Things | Acropolis InstituteOf Technology And Research | 7th - 11th June 2021 | 
+| 18 | Mr K. Ashok kumar | Internet of Things | ATAL Academy at Department of Computer Science & IT, University of Jammu. | 1st - 5th June 2021 | 
+| 19 | Mrs CH Jyothi | Internet of Things | ATAL Academy at University of Jammu. | 1st - 5th June 2021 | 
+| 20 | Mr M. Nagaraju | Internet of Things | ATAL Academy at Department of Computer Science & IT, University of Jammu. | 1st - 5th June 2021 | 
+| 21 | Mr T. Madhu | Recent Trends and opportunities for Research in Electronics and Computer Science Engineeringe | ATAL, Goa College of Engineering | 24th - 28th May 2021 | 
+| 22 | Mrs.S.Bhavana | Telemedicine and Digital Healthcare: Opportunities & Threats | ATAL, Rabindranath Tagore University | 17th - 21st May 2021 | 
+| 23 | Mrs A. Prashanthi | Applied Machine Learning and Data Science | ATAL, IIT DHARWAD. | 17th - 21st May 2021 | 
+| 24 | Mrs.S.Bhavana | ICT Tools for Teaching, Learning Process and Institute | IIT Kanpur, and IIT Roorkee | 15th - 26th March, 2021 | 
+| 25 | Mr V. Raju | Data Science | NIT Agartala | 1st - 5th Feb2021 | 
+| 26 | Mr.V.Raju | Cyber Security | IIT Bhilai | 07th - 12th Dec 2020 | 
+| 27 | Dr. K. Rameshwaraiah | Outcome Based Education & NBA sar Filling | NNRESGI | 23rd - 28th Nov 2020 | 
+| 28 | Dr. K. Srinivasa Babu | Outcome Based Education & NBA sar Filling | NNRESGI | 23rd - 28th Nov 2020 | 
+| 29 | Dr. Sasidhar B | Outcome Based Education & NBA sar Filling | NNRESGI | 23rd - 28th Nov 2020 | 
+| 30 | Mr.N.Rajender | Outcome Based Education & NBA sar Filling | NNRESGI | 23rd - 28th Nov 2020 | 
+| 31 | Mr V.Raju | Outcome Based Education & NBA sar Filling | NNRESGI | 23rd - 28th Nov 2020 | 
+| 32 | Mr A. Naveen | Augmented Reality (AR)/ Virtual Reality (VR) | ATAL Academy at GITAM, Bengaluru. | 23rd - 27th Nov, 2020. | 
+| 33 | Mr. G. Venu Gopal | Cyber Security | ATAL Academy, Sri Jayachamarajendra College of Engineering. | 23rd - 27th Nov, 2020. | 
+| 34 | Dr. K. Rameshwaraiah | Machine Learning : Applications, Research Challenges (MLARC2020) | NNRESGI | 2nd - 7th Novr, 2020. | 
+| 35 | Dr. K. Srinivasa Babu | Machine Learning : Applications, Research Challenges (MLARC2020) | NNRESGI | 2nd - 7th Novr, 2020. | 
+| 36 | Dr. Sasidhar B | Machine Learning : Applications, Research Challenges (MLARC2020) | NNRESGI | 2nd - 7th Novr, 2020. | 
+| 37 | Mr.N.Rajender | Machine Learning : Applications, Research Challenges (MLARC2020) | NNRESGI | 2nd - 7th Novr, 2020. | 
+| 38 | Mr V.Raju | Machine Learning : Applications, Research Challenges (MLARC2020) | NNRESGI | 2nd - 7th Novr, 2020. | 
+| 40 | Mr V.VEERABHADRAM | Opportunities in Artificial Intelligence and Enabling Technologies for Interenet of things | JNTU college of Engineering,Anatapur | 12th - 23rd Oct 20 | 
+| 41 | Mr.N.Rajender | Outcome Based Education and Accreditation | ISTE Telangana Section in association with JNTUH College of Engineering, Jagtial and MGIT, Hyderabd | 5th - 9th Oct 2020. | 
+| 42 | Mr.N.Rajender | Advanced Teaching Tools, Techniques and Methodologies for Outcome based Engineering Education | Jawaharlal Nehru Technological University Kakinada | 09th to 11th Sep 2020. | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the SWAYAM / NPTEL course | Organized | Date(s) | Duration | 
+| 1 | Dr. K. Rameshwaraiah | Accreditation for Undergraduate Engineering Programmes | NITTTR Bhopal | 14th Sep to 14th Dec 2020 | 8 Weeks | 
+| 2 | Ms. S. Bhavana | Introduction to Internet of Things | NPTEL-IIT Kharagpur | Sep-Dec 2020 | 12 Weeks | 
+PATENT
+| S.No | Name of the Faculty | Title of the Invention | Application No | Publication Date | 
+| 1 | Dr. K. Srinivasa Babu Mr. A. Naveen | DEEP LEARNING MODEL FOR IMAGE FRAUD DETECTION | 201941032618 A | 16/08/2019 | 
+JOURNAL PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Mr. A. Naveen | Cloud Computing Based Efficient Information Retrieval | IJAST (Scopus) | 2005-4238 | Vol 29 No 3 (2020) | 
+| 2 | Dr. K. Rameshwaraiah Dr. K. Srinivasa Babu | Data-Sharing and -Searching Scheme to Share and Search Data Securely by Iot Smart Devices | IJRTE (Scopus) | 2277-3878 | Vol-8 issue-4 NOV-2019 | 
+| 3 | Dr. Sasidhar B | An Approach for the Extraction of Lungs using Border Repair | Journal of Test Engineering and Management(Scopus) | 0193-4120 | Feb-20 | 
+| 4 | Dr. K.Rameshwaraiah Mr. N.Rajender | Clients Log Protection by Schema of AES in Cloud | JES | 0377-9254 | Vol 11 - issue -7 JULY- 2020 | 
+| 5 | Dr. K.Rameshwaraiah | Student Performance Predictor using C5.0 and Classical Regression Algorithm | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 6 | Dr.K.Srinivasa Babu | A stratagem on variety of software testing schemes | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 7 | Dr. T. Chalama Reddy | Security in Iaas | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 8 | Dr. K. Rameshwaraiah | AI: Ethical Aspects and Uncertain Future | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 9 | Dr. K. Srinivas Babu | Analysis of malware detection in android application | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 10 | Mr.V.Raju | The Multi Owners Model For Privacy Preserving Using Multi Keyword | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 11 | Mr.G.Venugopal | Smart Phone Tracking System and Restoration of Data Using Cloud | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 12 | Mrs.B.Sahithi | Automatic Path Maker for Emergency Vehicles Using RFID | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 13 | Mr.V.Veerabhadram | High Gain Fractal Antenna For Wireless Communications | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 14 | Mr.B.Durgaprasad | Online time table generator | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 15 | Mrs.N.Shravani | Survey on Fraud Detection System Implementation with Machine Learning echniques in Mobile Trends | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 16 | Mr.A. Naveen | Credit Card Fraud Detection System Using Machine Learning Algorithms | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 17 | Mrs.S. Radhika | Analysis to estimate accuracy of classifiers using weka toolfor breast cancer | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 18 | Mrs.CH. Ramya | Critical Analysis of Cryptographic Algorithm based on Block and Stream Cipher | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 19 | Mr.T.Mahesh | A Distance Measuring Method Using Visual Image Processing | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 20 | Mr R. Ramesh | Detection of Phishing Sites Using Machine Learning | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 21 | Mr T.Madhu | Mobile Recommendation System | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 22 | Mr A. Naveen | Face Emotion Recognition From Features Extraction on NN Classifier | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 23 | Mrs.CH. Ramya | Data Mining Techniques: A Survey on Road Traffic Fatal Accidents" | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 24 | Mr.N Rajender Mr. M. Nagaraju | Description on Health Check in the Cloud Environment | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 25 | Mr.G. Newton Mr.K.Rohit | Examination of Street Traffic Deadly Mishaps Utilizing Data Mining Strategies | IJAEMA | 0886-9367 | Vol 12 - issue -6 JUNE- 2020 | 
+| 26 | Dr. K. Rameshwaraiah N. Rajender | Efective Keyword Search Over Encoding Data In Cloud | Journal of Engineering Sciences | 0377-9254 | Vol-10 issue-9 Sep-2019 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Dr. K. Srinivasa Babu Dr. K. Rameshwaraiah Mr A. Naveen Mr T.Madhu | Image Denoising using NLM Filtering and Convolutional Neural Network | ISCI-2K19 at CMR Technical Campus, Intelligent System Design (Springer) | ISSN: 2194-5357 ISBN:978-981-15-5399-8 | 2 Nov 2019 Volume:1171 (2019) | 
+| 2 | Mr. G. Venu Gopal | Stock Market analysis using Supervised Machine Learning | National Conference on Emerging Technologies in Computer Science and Engineering (NCETCSE 2020) | 978-81-945588-1-1 | June-20 | 
+| 3 | Mr.N.Rajender | Cognitive Informatics Facets And Contemporary Cybernetics Of Computation Intelligence | Advances in Engineering, Management and Sciences - 2020 | ISBN: 978-81-945588-1-1 | June-20 | 
+| 4 | Mr.N.Rajender | Formation Of Sql From Natural Language Query Using NLP | Advances in Engineering, Management and Sciences - 2020 | ISBN: 978-81-945588-1-1 | June-20 | 
+| 5 | Dr.K.Rameshwaraiah Mrs.S.Bhavana | An Outline on Assessment of Software quality and Software metrics | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 6 | Dr.K.Srinivas Babu | Accomplishment Of IoT with ESP 8266 Wireless Attacks | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 7 | Mr.N.Rajender | A Literature Survey on the Network Security Attacks and Detection Mechanisms | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 8 | Mr.B.Durga Prasad | A Mechanism for Message Authentication and Integrity for Hybrid Crypto Algorithm | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 9 | Mrs.CH.Ramya | A Review on Integration of Prominent Technologies Cloud Computing and Internet of Things | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 10 | Mrs.S.Bhavana | A stratagem on variety of software testing schemes | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 11 | Mr.B.Durga Prasad | Proxy-Oriented Data Uploading and Data Integrity Verify by delegates with Recovery of data | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 12 | Mr.V.Veerabhadram | Key-Aggregate (Searchable) Encryption in Cloud Storage Based on Poset Representation | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 13 | Mr.T.Mahesh Mr.A.Naveen | A Survey on AMES-Cloud | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 14 | Mr.T.Madhu Mr.R.Ramesh | Analyzing Sentiments in One Go-A Supervised Joint Topic Modeling Approach | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 15 | Mr. K.Rohit Mr. G.Newton | Cloud based architecture implementing cloud computing services in real time world | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 16 | Mr.V.Raju Mr.T.Mahesh Kumar | A Survey on Content Aware Modeling | CETCSE - 2K20 | 978-93-5396-991-2 | Mar-20 | 
+| 17 | Dr. Sasidhar B | Automatic Extraction of Lung Regions with Juxta- Pleural Nodules in CT Scan Images | NTCOMIS, Pune | 978-81-920113-4-9 | Jan-2020 | 
+| 18 | Dr. Sasidhar B | Automatic Extraction of Lung Regions using Border Repair in CT Scan | ICASET | 978-93-89107-66-1 | Dec-2019 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr. Sasidhar B | Quantum Computing | Joined organized by MNIT Jaipur, IIITDM Jabalpur, NIT Patna. | 24th to 29th Aug 2020 | 
+| 2 | Mr.N.Rajender | Short Term Training Program Training Program on Data science for Social Good | Prasad V. Potluri Siddhartha Institute Of Technology,Vijayawada,Andhrapradesh | 24th - 29th Aug 2020. | 
+| 3 | V.Raju | Data Science for Social good | Siddhartha Institute of Technology,Vijayawada | 24-08-2020 to 29-08-2020 | 
+| 4 | Dr. K.Rameshwaraiah | Machine Learning & Computer Vision: Applications, Research Challenges (MLCV2020) | NIT Silchar,Assam & Gauhati University Institute of Science and Technology, Guwahati,Assam | 24th-28th August 2020 | 
+| 5 | Mr. G. Venu Gopal | Internet of Things (IoT) | ATAL Academy at NATIONAL POWER TRAINING INSTITUTE | 24th-28th August 2020 | 
+| 6 | Dr. Sasidhar B | Deep Learning for Computer Vision | IIITDM, Jabalpur. | 17th to 22nd Aug 2020 | 
+| 7 | Dr. Sasidhar B | Data Science for ALL | Joined organized by NIT Warangal, IIITDM Jabalpur, NIT Patna. | 27th July -8th Aug 2020 | 
+| 8 | Dr K Srinivasa Babu | Python Programming | MHRD, IIT Bombay | 15th - 18th July 2020 | 
+| 9 | Mr. A. Naveen | Python Programming | MHRD, IIT Bombay | 15th - 18th July 2020 | 
+| 10 | Mr. T Madhu | Python Programming | MHRD, IIT Bombay | 15th - 18th July 20200 | 
+| 11 | Mr. B Durga Prasad | Python Programming | MHRD, IIT Bombay | 15th - 18th July 2020 | 
+| 12 | Mr. R. Ramesh | Python Programming | MHRD, IIT Bombay | 15th - 18th July 2020 | 
+| 13 | Mr V. Veerabhadram | Cybersecurity and Forensics | JNTUH | 9th - 10th july 20 | 
+| 14 | Dr K Srinivasa Babu | Machine learning for Computer Vision | IIT Guwahati, IIT Roorkee | 29th June to 8th July 2020 | 
+| 15 | Mr. A. Naveen | Machine learning for Computer Vision | IIT Guwahati, IIT Roorkee | 29th June to 8th July 2020 | 
+| 16 | Mr. T Madhu | Machine learning for Computer Vision | IIT Guwahati, IIT Roorkee | 29th June to 8th July 2020 | 
+| 17 | Mr. B Durga Prasad | Machine learning for Computer Vision | IIT Guwahati, IIT Roorkee | 29th June to 8th July 2020 | 
+| 18 | Mr. R. Ramesh | Machine learning for Computer Vision | IIT Guwahati, IIT Roorkee | 29th June to 8th July 2020 | 
+| 19 | Mr. T. Mahesh | Deep Dive into Emerging Technologies like Cloud, AI, ML & Data Analysis | Vaageswari College of Engineering-Karimnagar | 22nd - 26th June 2020 | 
+| 20 | Dr. K.Rameshwaraiah | Block Chain Technology-Distributed Trust of Cyber Security and IOT security | NIT Warangal | 15th - 19th June 2020 | 
+| 21 | Dr.Chalama Reddy | Block Chain Technology-Distributed Trust of Cyber Security and IOT security | NIT Warangal | 15th - 19th June 2020 | 
+| 22 | Dr.B.Sasidhar | Block Chain Technology-Distributed Trust of Cyber Security and IOT security | NIT Warangal | 15th - 19th June 2020 | 
+| 23 | Mrs.A.Prashanthi | Block Chain Technology-Distributed Trust of Cyber Security and IOT security | NIT Warangal | 15th - 19th June 2020 | 
+| 24 | Mr.V.Veerabhadram | Block Chain Technology-Distributed Trust of Cyber Security and IOT security | NIT Warangal | 15th - 19th June 2020 | 
+| 25 | Mr.M.Nagaraju | Block Chain Technology-Distributed Trust of Cyber Security and IOT security | NIT Warangal | 15th - 19th June 2020 | 
+| 26 | Mr.G.Venugopal | Block Chain Technology-Distributed Trust of Cyber Security and IOT security | NIT Warangal | 15th - 19th June 2020 | 
+| 27 | Mr.G.Newton | Block Chain Technology-Distributed Trust of Cyber Security and IOT security | NIT Warangal | 15th - 19th June 2020 | 
+| 28 | Mr.K.Rohith | Block Chain Technology-Distributed Trust of Cyber Security and IOT security | NIT Warangal | 15th - 19th June 2020 | 
+| 29 | Mrs.B.Radhika | Block Chain Technology-Distributed Trust of Cyber Security and IOT security | NIT Warangal | 15th - 19th June 2020 | 
+| 30 | Dr K Srinivasa Babu | MERN Stack Developer | MERN Stack Developer | 15th - 19th June 2020 | 
+| 31 | Mr.N.Rajender | Python 3.4.3 & Python Django | CMR Engineering College | 8th - 13th June 2020 | 
+| 32 | Mr.V.Veerabhadram | Advanced Python Programming | NIT Nagaland | 8th - 14th June 2020 | 
+| 33 | Mr.V.Raju | Recent Trends in Computing | Nalla Malla Reddy Engineering College | 5th - 10th June 2020 | 
+| 34 | Dr K Srinivasa Babu | Machine learning for Signal Processing and VLSI | Anurag university | 5th - 8th June 2020 | 
+| 35 | Mr. A. Naveen | Machine learning for Signal Processing and VLSI | Anurag university | 5th - 8th June 2020 | 
+| 37 | Mr. B Durga Prasad | Machine learning for Signal Processing and VLSI | Anurag university | 5th - 8th June 2020 | 
+| 38 | Mr. R. Ramesh | Machine learning for Signal Processing and VLSI | Anurag university | 5th - 8th June 2020 | 
+| 39 | Mr.N.Rajender | Ruby and Perl Programming | St. Peter's Engineering College | 3th - 8th June 2020 | 
+| 40 | Mr.V.Raju | Ruby and Perl Programming | St. Peter's Engineering College | 3th - 8th June 2020 | 
+| 41 | Mrs.A.Prashanthi | Ruby and Perl Programming | St. Peter's Engineering College | 3th - 8th June 2020 | 
+| 42 | Mr.N.Rajender | Moodle Learning Management System | KJ. Somaiya Institute of Engineering and Information Technology | 26th - 30th May 2020 | 
+| 43 | Mr.G.Venugopal | An Innovative Research Trends in Data Science Using R Programming | Santhiram Engineering College | 26th - 31st May 2020 | 
+| 44 | Mr.V.Raju | Introduction to Artificial Intelligence and Machine Learning | Geethanjali College of Engineering and Technology | 25th - 30th May 2020 | 
+| 45 | Dr K Srinivasa Babu | Block Chain | National Institute of Technology, Warangal | 25th - 29th May 2020 | 
+| 46 | Mr.N.Rajender | Artificial Intelligence | BVRIT | 22th - 36th May 2020 | 
+| 47 | Mr.V.Raju | Artificial Intelligence | Vignan's Institute of Engineering for Women | 22th - 36th May 2020 | 
+| 48 | Mrs.A.Prashanthi | Data Science | Nallamuthu Gounder Mahalingam College | 18th - 25th May 2020 | 
+| 49 | Mr.N.Rajender | Cyber Security | ATAL | 18th - 22nd May 2020 | 
+| 50 | Mr.V.Raju | Robotic process Automation-Data Extraction Techniques and amazon Web Services IOT | QIS college of Engineering & Technology | 18th - 22nd May 2020 | 
+| 51 | Mrs.S.Bhavana | Online Teaching Etiquette and Best Practices | Santhiram Engineering College | 10th - 15th May 2020 | 
+| 52 | Mr.N.Rajender | Internet of Things(IoT) | ATAL | 11th - 15th May 2020 | 
+| 53 | Mrs.A.Prashanthi | R programming | St.Joseph's College | 4th - 10th May 2020 | 
+| 54 | Mrs. Nandikante Shravani | Internet of Things | ATAL | 30th March - 4 May 2020 | 
+| 55 | Mrs.S.Bhavana | Internet of Things | ATAL | 30th March - 4 May 2020 | 
+| 56 | Mrs. Nandikante Shravani | Block chain | Electronics &ICT academy IIT Roorkee | 21st - 28th March 2020 | 
+| 57 | Mrs. S.Bhavana | Block chain | Electronics &ICT academy IIT Roorkee | 21st - 28th March 2020 | 
+NPTEL CERTIFICATIONS
+| S.No | Name of the Faculty | Name of the NPTEL course | Date(s) | 
+| 1 | Mr. M. Nagaraju | Operating System Fundamentals | Jul-Oct 2019 | 
+| 2 | Mr. R. Ramesh | Data Structures | Jul-Oct 2019 | 
+| 3 | Mrs. CH. Ramya | Cloud Computing | Aug-Oct 2019 | 
+JOURNAL PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr. K. Rameshwaraiah Dr. K. Srinivasa Babu | Secure and Flexible Access Control For IoT Data to Reduce the Bandwidth Cost of Attribute Retrieval | JARDCS (Scopus) | 1943-023X | Volume-11 issue-s4 2019 | 
+| 2 | Dr. K. Srinivasa Babu Dr. K. Rameshwaraiah | Cloud Data Sharing by Implementing semantically Secure and Efficient Key-Aggregate Cryptosystem | JARDCS (Scopus) | 1943-023X | Volume-11 issue-s4 2019 | 
+| 3 | Dr. K. Rameshwaraiah Dr. K. Srinivasa Babu | Outsource Key Updates for Cloud Storage Auditing with Key-Exposure Resilience | IJRTE (Scopus) | 2277-3878 | Volume-7 issue-5s3 2019 | 
+| 4 | Dr. K. Srinivasa Babu | Linking Social Media to E-Commerce: ColdStart Synthetic Items Inspiration through Micro Blogging Data | IJRTE (Scopus) | 2277-3878 | Volume-7 issue-5s2 2019 | 
+| 5 | Dr. K. Rameshwaraiah | Sec IBPRE: Identity Based Proxy Re-Encryption Data in Cloud | JARDCS (Scopus) | 1943-023X | Volume 10 issue -12 2018 | 
+| 6 | Dr. K. Rameshwaraiah | Cloud Computing:A Review Paper | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 7 | Dr. T. Chalama Reddy T.Sampath Reddy | Security Based Distributed Data Storage By Using Cloud Computing | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 8 | S. Radhika | Minimal Route Search by Using Spatial Query Keyword | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 9 | A. Naveen | Importance of Blockchain technology for the Smart Devices | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 10 | B. Durga prasad B. Gayathri | Review, Trend and Perspectives on Mobile Cloud Computing | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 11 | CH. Ramya | A Fully Automated Container Security Mechanism : Docker-sec | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 12 | A. Naveen | Internet of Things and Security Issues | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 13 | G. Venugopal K.V. Saiphani | Blockchain Technology in Video Gaming Industry | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 14 | Dr. B. Sashidher K. Rohith | Challenges in Fog Computing for Providing Security | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 15 | T. Mahesh kumar | QoS-Aware Mechanisms for Cloud-Based Mobile Media | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 16 | M. Nagaraju V.Raju | A Study on Fog Computing in Iot | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 17 | G. Newton K. Srilatha | Data Mining Techniques in IoTt | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 18 | CH. Mounika | A Television Show Recommendation System Supported Big Data | JETIR | 2349-5162 | Volume-6 issue-4 2019 | 
+| 19 | Dr. K. Srinivasa Babu | Identify Significance Situated on Social Intercommunication in Social Network | IJTIMES | 2455-2585 | Volume-4 issue-11 2018 | 
+| 20 | Dr. K. Srinivasa Babu | Keep Track of Your Top K on the Stream | IJTIMES | 2455-2585 | Volume-4 issue-11 2018 | 
+| 21 | Dr. K. Rameshwaraiah N. Rajender | Path Encryption-Arrangement Attribute-Based Fusion Conjugate with Certifiable Entrustment in Blacken Computing | JETIR | 2349-5162 | Volume-5 issue-7 2018 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | B. Durga Prasad Dr. T. Chalama Reddy | Prevent Cyber Attacks By Using Artificial Intelligence Techniques | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 2 | Dr. K. Srinivasa Babu | The Analysis of Application in Education System Using Data Warehousing and Data Mining | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 3 | B. Gayathri B. Durga Prasad | Data Sharing Security In Mobile Computing Environment | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 4 | S. Radhika T. Sampath Reddy | A Brief Survey on Various Approaches to Improve Quality of Data | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 5 | Dr. K. Srinivasa babu B. Gayathri | Analysis of Risk Impact in Public Health Care Industry Using Cloud | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 6 | CH. Ramya A. Naveen | Block Chain: A Technology for Securing data in IoT Systems | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 7 | A. Prashanthi | A Modelling Framework for Principal Component Analysis with Multi Dimensional Data | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 8 | A. Prashanthi | A Novel Approach for Cross Tenant Access Control Model for Cloud Computing | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 9 | R. Ramesh T. Madhu | A Review On Hadoop and Big Data | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 10 | V. Raju | Internet of Things (IoT): A Perception , Applications, And Future Directions | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 11 | G. Venu Gopal K.V. Sai Phani | A Paper On Security for Our Digital Life By Using Cyber | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 12 | G. Newton Dr T. Chalama Reddy | Dual Application Model for Agile Software Engineering | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 13 | G. Venu Gopal CH. Mounika | A Literature Review on Applicaions of Artificial Intelligence and Survival of Artificial Intelligence In Democracy | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 14 | M. Nagaraju | A Study on Simulation Tools in Cloud Computing | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 15 | K. Rohith K. Srilatha | Providing Cyber Security In Digital Transformation Era | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+| 16 | K.V. Saiphani | A Theoretical Approach on E-mail Spam Attacks | CETCSE-2k19 | 978-93-5346-463-9 | Feb-2019 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Place/Organization | Date | 
+| 1 | Dr. K. Srinivasa Babu | Machine Learning in Image & Computer Vision Application | NIT Warangal | 24th - 29th June 2019 | 
+| 2 | Dr. T. Chalama Reddy | Machine Learning in Image & Computer Vision Application | NIT Warangal | 24th - 29th June 2019 | 
+| 3 | Dr. B. Sashidher | Machine Learning in Image & Computer Vision Application | NIT Warangal | 24th - 29th June 2019 | 
+| 4 | A. Naveen | Machine Learning in Image & Computer Vision Application | NIT Warangal | 24th - 29th June 2019 | 
+| 5 | V. Raju | Machine Learning in Image & Computer Vision Application | NIT Warangal | 24th - 29th June 2019 | 
+| 6 | T. Madhu | Machine Learning in Image & Computer Vision Application | NIT Warangal | 24th - 29th June 2019 | 
+| 7 | CH. Ramya | Machine Learning in Image & Computer Vision Application | NIT Warangal | 24th - 29th June 2019 | 
+| 8 | T. Mahesh kumar | Machine Learning in Image & Computer Vision Application | NIT Warangal | 24th - 29th June 2019 | 
+| 9 | G. Venu Gopal | Machine Learning in Image & Computer Vision Application | NIT Warangal | 24th - 29th June 2019 | 
+| 10 | G. Newton | Machine Learning in Image & Computer Vision Application | NIT Warangal | 24th - 29th June 2019 | 
+| 11 | Dr.K.Rameshwaraiah | Internet Of Things and Block Chain Technology | NIT Warangal | 20th - 29th May 2019 | 
+| 12 | N. Rajender | Internet Of Things and Block Chain Technology | NIT Warangal | 20th - 29th May 2019 | 13 | R. Ramesh | Internet Of Things and Block Chain Technology | NIT Warangal | 20th - 29th May 2019 | 
+| 14 | M. Nagaraju | Internet Of Things and Block Chain Technology | NIT Warangal | 20th - 29th May 2019 | 15 | K. Rohit | Internet Of Things and Block Chain Technology | NIT Warangal | 20th - 29th May 2019 | 
+| 16 | A. Prashanthi | Internet Of Things and Block Chain Technology | NIT Warangal | 20th - 29th May 2019 | 17 | CH. Mounika | Internet Of Things and Block Chain Technology | NIT Warangal | 20th - 29th May 2019 | 
+| 18 | S. Radhika Reddy | Internet Of Things and Block Chain Technology | NIT Warangal | 20th - 29th May 2019 | 
+| 19 | K. Srilatha | Internet Of Things and Block Chain Technology | NIT Warangal | 20th - 29th May 2019 | 
+JOURNAL PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr.K.SrinivasA Babu Dr.K.Rameshwaraiah | Achieving Stable Prediction Accuracy in High Dimensional Data by Implementing Q-Statistic | Journal of Advanced Research in Dynamical and Control Systems (Scopus) | 1943-023X | Jan-18 | 
+| 2 | Dr.K.Srinivasa Babu Dr.K.Rameshwaraiah | A Literature Study of Various Classification Techniques for Rough ascription of Missing Values | International Journal Of Creative Research Thoughts | 2320-2882 | Jan-18 | 
+| 3 | G. Venugopal K.V Saiphani | Key Issues And Challenges With Web Crawlers | International Journal Of Engineering Research And Applications | 2248-9622 | Dec-17 | 
+| 4 | Dr. K. Rameshwaraiah | Detecting Stress Based on Social Interactions in Social Networks | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 5 | Dr. K. Srinivasa Babu | DARE: A Deduplication-Aware Resemblance Detection and Elimination Scheme for Data Reduction with Low Overheads | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 6 | T. Sampath Reddy | Connecting Social Media to E-Commerce: Cold-Start Product Recommendation using Micro blogging Information | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 7 | Dr. T. Chalama Reddy | Analyzing Sentiments in One Go-A Supervised Joint Topic Modeling Approach | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 8 | Dr. K. Srinivas Babu | A Distributed Publisher-Driven Secure Data Sharing Scheme for Information-Centric IoT | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 9 | Dr. B. Shashidhar | Malware Detection in Cloud Computing Infrastructures | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 10 | Dr. K. Rameshwaraiah | Integration of Health Information Based on Cloud Computing System | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 11 | Dr. K. Srinivas Babu | Continuous Top-k Monitoring on Document Streams | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 12 | J. Sridhar | Enabling Cloud Storage Auditing With Verifiable Outsourcing of Key Updates | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 13 | CH. Venkata Lakshmi | An Enhanced Approach for Privacy Preserving Data Mining (PPDM) | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 14 | N. Rajender | Combining Two Factor Authentication and Public Key Encryption to Ensure the Authentication in Cloud Computing | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 15 | N. Rajender | SIMULATION OF ATM ALARM DATA ANALYSIS SYSTEM | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 16 | K. Srilata | Tracking Defects In Software Testing | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 17 | S. RADHIKA B. ARAVIND REDDY | APPLYING DATA MINING TECHNIQUES ON ACADAMIC INSTITUTIONAL SYSTEM USING WEKA | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 18 | Sangers Bhavana Dr. K. Rameshwaraiah | Anatomy of Assorted Software System Process Models | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 19 | A. Naveen Dr. K Srinivasa Babu | CLOUD FRAMEWORK FOR ENHANCING RETENTION ADVERTISING IN ENTERPRISE 4.0 | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 20 | T. Mahesh kumar Dr. K. Srinivasa Babu | Cloud Based Video Transcoding for Resource Allocation | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 21 | B. Durga Prasad J. Sridhar B. Gayathri | ATTRIBUTES AND CHALLANGES IN FOG COMPUTING FRAMEWORK | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 22 | B. Gayatri CH. Ramya B. Durgrprasad | CRYPTOGRAPHY IN CLOUD: A METHOD TO ASSURE SECURITY IN CLOUD COMPUTING PLATFORM | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 23 | K.V. Saiphani G. Venugopal | PROVIDING SECURITY WITH BIOMETRIC SYSTEM TO THE HEALTH DATA USING CLOUD STORAGE | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 24 | CH. Ramya A. Naveen T. Mahesh kumar | VIRTUAL FOG FRAMEWORK FOR INTELLIGENT THINGS | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 25 | G. Newton V. Raju | Survey On Protection And Privacy Challenges In Smart Objects | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 26 | Thirunagari Sruthi V. Nikitha | Execution Analysis of RAIDs in Storage Area Network | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 27 | V. Raju G. Newton | Indexing Effect on High-Dimensional Databases Using Query Workloads | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 28 | Nikitha Veeramalla Thirungari Sruti | A Web Application Program Interface And Application Development For Dispersal Of Air Quality Information | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 29 | Dr. K. Rameshwaraiah Dr. K. Srinivas Babu | SecRBAC: Secure data in the Clouds | International Journel Of Recent Trends in Engineering& Research(IJRTER) | ISSN-2455-1457 | Dec-2K17 | 
+| 30 | Dr. K. Rameswaraiah Rajender Nagunuri | Prediction of Heart Attacks Using Public Repository Data | International Journel Of Recent Trends in Engineering& Research(IJRTER) | 2320-2882 | Dec-2K17 | 
+| 31 | Dr. K. Rameshwaraiah | Energy-Efficient Query Processing in Web Search Engines | International Journel Of Recent Trends in Engineering& Research(IJRTER) | 2278-067x | Dec-2K17 | 
+| 32 | K.V. Saiphani G. Venugopal | Ransomware And Its Impact In India - A Literatuer Study | International Journel Of Recent Trends in Engineering& Research(IJRTER) | 2248-9622 | Dec-2K17 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Year | 
+| 1 | Dr. K. Srinivas Babu Dr. K. Rameshwaraiah | connecting social media to E-commerce:cold start product recommendationusing micro blogging information | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 2 | B. Bhavani M. Nagaraju | administration oriented infrastructure to support the organization of evolvable production system | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 3 | J. Sridhar G. Gayatri B. Durga Prasad | object oriented analysis anddesign on database represention through uml | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 4 | M. Nagaraju B. Bhavani K. Rohith | Investigation of Road Traffic Fatal Accidents Using Data Mining Techniques | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 5 | A. Prashanthi N. Nalini V. Raju | A Report on Medical Tourism in the Cloud Environment | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 6 | Dr. K. Rameshwaraiah N. Rajendhar | simulation of atm alaram data analysis system | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 7 | Dr. K. Rameshwaraiah N. Rajendhar | Design of a framework to measure data privacy | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 8 | G. Newton G. Venugopal | Survey on protection and privacy challenges in smart objects | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 9 | CH. Venkata Lakshmi | INTERPRETATION OF CYBER ATTACKS USING MACHINE LEARNING TECHNIQUES | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 10 | S. Radhika | An Ideal approach for better classification of large offline databases | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 11 | Sangers Bhavana T. Sampath Reddy | A Manoeuvre on variation of software testing schemes | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 12 | B. Durga Prasad | Enhancing Data Mining Techniques for Privacy Preserving | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 13 | Nikitha Veeramalla | A Blue Print On Inventory Systems And Desktop Applications | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 14 | Nara Nalini | A Report on internet pof things | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 15 | K.S. Aditya Dr. K. Srinivas Babu Dr. K. Rameshwaraiah | Analyzing Sentiments in One Go-A Supervised Joint Topic Modeling Approach | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 16 | K. Srilatha | Importance in cyber security ofdata mining | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 17 | K. Rohith | Guaranteeing data storage security in cloud computing | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 18 | K. Rohith | A Secure cloud environment with data storage and backup | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 19 | Dr. K. Rameshwaraiah Dr. K. Srinivas Babu | Enabling Cloud Storage Auditing With Verifiable Outsourcing of Key Updates | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 20 | Nara Nalini | unique key generation technique using ecdh to reduce overhead in wireless network | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 21 | A. Naveen | cloud framework for enhancing retention advertising in enterprise | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 22 | CH. Ramya B. Gayatria A. Naveen | cloud fog computing virtual network cross site | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+| 23 | T. Shruthi K. Srilatha V. Nikitha | Execution analysis of raid in storage area network | 1st National Conference On CETCSE | ISBN: 978-93-5291-230-8 | 2017 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Organization/Place | Date(s) | 
+| 1 | Mr.S.RAJESH | "SHORT TERM COURSE ON ENGINEERING RESEARCH METHODLOGIES" | OU,HYDERABAD | 11-12-2017 TO 14-12-2017 | 
+| 2 | Mr. N. Rajender | "SHORT TERM COURSE ON ENGINEERING RESEARCH METHODLOGIES" | OU, HYDERABAD | 11-12-2017 TO 14-12-2017 | 
+| 3 | Mrs.A.Prashanthi | "SHORT TERM COURSE ON ENGINEERING RESEARCH METHODLOGIES" | OU, HYDERABAD | 11-12-2017 TO 14-12-2017 | 
+| 4 | Mrs.T.Sruthi | PYTHON & RDBMS | VBIT,HYDERABAD | 29-01-2018 TO 02-02-2018 | 
+| 5 | Mrs.B.Gayathri | PYTHON & RDBMS | VBIT,HYDERABAD | 29-01-2018 TO 02-02-2018 | 
+| 6 | Mr.G.Venu Gopal | PYTHON & RDBMS | VBIT,HYDERABAD | 29-01-2018 TO 02-02-2018 | 
+| 7 | Mr.G.Newton | PYTHON & RDBMS | VBIT,HYDERABAD | 29-01-2018 TO 02-02-2018 | 
+| 8 | Mrs.T.Sruthi | NETWORK PROGRAMMING | "CVR COLLEGE OF ENGINEERING,HYD" | 14-05-2018 TO 16-05-2018 | 
+| 9 | Mrs.B.Gayathri | NETWORK PROGRAMMING | "CVR COLLEGE OF ENGINEERING,HYD" | 14-05-2018 TO 16-05-2018 | 
+| 10 | Dr.K.Rameshwaraiah | SOFTWARE TESTING METHODOLOGIES | NIT Warangal | 16-05-2018 TO 21-05-2018 | 
+| 11 | Dr.K .Srinivas Babu | SOFTWARE TESTING METHODOLOGIES | NIT Warangal | 16-05-2018 TO 21-05-2018 | 
+| 12 | Mr.S.Rajesh | SOFTWARE TESTING METHODOLOGIES | NIT Warangal | 16-05-2018 TO 21-05-2018 | 
+| 13 | Mr.N.Rajender | SOFTWARE TESTING METHODOLOGIES | NIT Warangal | 16-05-2018 TO 21-05-2018 | 
+| 14 | Mr.CH.Venkata Lakshmi | SOFTWARE TESTING METHODOLOGIES | NIT Warangal | 16-05-2018 TO 21-05-2018 | 
+| 15 | Mr.CH.Ramya | SOFTWARE TESTING METHODOLOGIES | NIT Warangal | 16-05-2018 TO 21-05-2018 | 
+| 16 | Mr.K.V.Sai Phani | SOFTWARE TESTING METHODOLOGIES | NIT Warangal | 16-05-2018 TO 21-05-2018 | 
+| 17 | Mr.M.Nagaraju | SOFTWARE TESTING METHODOLOGIES | NIT Warangal | 16-05-2018 TO 21-05-2018 | 
+| 18 | Mr.K.Rohith | SOFTWARE TESTING METHODOLOGIES | NIT Warangal | 16-05-2018 TO 21-05-2018 | 
+| 19 | Mr.G.Newton | SOFTWARE TESTING METHODOLOGIES | NIT Warangal | 16-05-2018 TO 21-05-2018 | 
+| 20 | Mr.G.Venugopal | SOFTWARE TESTING METHODOLOGIES | NIT Warangal | 16-05-2018 TO 21-05-2018 | 
+| 21 | Mr.A.Naveen | "RESEARCH PROPOSALS-FUNDING AGENCIES, OPPORTUNITIES AND METHODOLOGIES" | CMRCET | 16-05-2018 TO 21-05-2018 | 
+| 22 | Mr.V.Raju | "RESEARCH PROPOSALS-FUNDING AGENCIES, OPPORTUNITIES AND METHODOLOGIES" | CMRCET | 16-05-2018 TO 21-05-2018 | 
+| 23 | Mr.J.SRIDHAR | "RESEARCH PROPOSALS-FUNDING AGENCIES, OPPORTUNITIES AND METHODOLOGIES" | CMRCET | 16-05-2018 TO 21-05-2018 | 
+JOURNAL PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Mr K. Srinivas Babu Dr K. Rameshwaraiah | COMPARISON OF INTRUSION DETECTION TECHNIQUES IN CLOUD COMPUTING | IJRTER | 2455-1457 | Jan-17 | 
+| 2 | Dr K. Rameshwaraiah Mr K. Srinivas Babu | an empirical approach oncentralized logging | IJRTER | 2455-1457 | Oct-16 | 
+| 3 | T. Mahesh Kumar A. Naveen | Mobile Cloud Computing With Safe Security | International Journal Of Modern Engineering Research | 2249-6645 | Special Issue Oct-16 | 
+| 4 | Ch.Venkata Lakshmi | A Novel Approach To Scheduling In Distributed Multi-User Environment | International Journal Of Research In Information Technology | 2001-5569 | Oct-16 | 
+| 5 | Ch.Venkata Lakshmi | Detecting And Reporting Bugs By Using Data Reduction Techniques | International Journal Of Research In Information Technology | 2001-5569 | Oct-16 | 
+| 6 | S.Radhika | A Framework For Analytical Services Using Data Mining Technuiques | International Journal Of Engineering Research And Development (Ijerd) | 2278-067x | Sep-17 | 
+| 7 | Dr. K.Rameshwaraiah N.Rajende | A Semi-Anonymous Decentralized Data Privilege Control Scheme In Cloud Computing | International Journal Of Advanced Research And Innovation | 2319 – 9253 | Sep-16 | 
+| 8 | Mr K. Srinivas Babu | Information Demanding Structure For Clustered Nodes | IJRRECS | 5676-5681 | Aug – 16 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Year | 
+| 1 | Mr. N.Rajender Mr. V. Raju | The Multi owners model for privacy preserving using Multin Keyword | National Conference on Innovative Technologies in Big Data, Cloud , Mobile and Security | 978-93-82829-58-4 | 2016 | 
+| 2 | Dr. Sasidhar B | Automatic classification of lung nodules into benign or malignant using SVM classifier | International Conference on Frontiers of Intelligent Computing Theory and Applications FICTA, Springer | 978-981-10-3153-3 | 2016 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Organization/Place | Date(s) | 
+| 1 | Dr.K.Rameshwaraiah- | Moderen teaching trends in scientific and technical education | TKR Educational society.Hyderabad | 30-06-2016 to 6-07- 2016 | 
+| 2 | Mrs.A.Prashanthi | Faculty Enablement Program on "Best practices in facilitation skills" | INFOSYS(TASK),NNRG | 27-09-2016 to 29-09-2016 | 
+| 3 | Mrs.T.SRUTHI | Faculty Enablement Program on "Best practices in facilitation skills" | INFOSYS(TASK),NNRG | 27-09-2016 to 29-09-2016 | 
+| 4 | Mrs.S.Bhavana | Faculty Enablement Program on "Best practices in facilitation skills" | INFOSYS(TASK),NNRG | 27-09-2016 to 29-09-2016 | 
+| 5 | Mrs.B.GAYATHRI- | Faculty Enablement Program on "Best practices in facilitation skills" | INFOSYS(TASK),NNRG | 27-09-2016 to 29-09-2016 | 
+| 6 | Mr.K.SRINIVASA BABU- | Faculty Enablement Program on "Best practices in facilitation skills" | INFOSYS(TASK),NNRG | 27-09-2016 to 29-09-2016 | 
+| 7 | Ms.CH.Venkata Lakshmi- | Faculty Enablement Program on "Best practices in facilitation skills" | INFOSYS(TASK),NNRG | 27-09-2016 to 29-09-2016 | 
+| 8 | Mr.T.CHALAMA REDDY- | Faculty Enablement Program on "Best practices in facilitation skills" | INFOSYS(TASK),NNRG | 27-09-2016 to 29-09-2016 | 
+| 9 | Mrs.A.Prashanthi | Short term course on Android apps development,IEEE-WIE AG | IEEE-WIE ,NNRG | 02-09-2016 to 3-09-2016 | 
+| 10 | Mrs.T.SRUTHI | Short term course on Android apps development,IEEE-WIE AG | IEEE-WIE ,NNRG | 02-09-2016 to 3-09-2016 | 
+| 11 | Mrs.S.Bhavana | Short term course on Android apps development,IEEE-WIE AG | IEEE-WIE ,NNRG | 02-09-2016 to 3-09-2016 | 
+| 12 | Mr. V. Raju | Database design and Programming with SQL | GRIET,HYD-oracle academy | 20-11-2016 to 25-11-2016 | 
+| 13 | Mr.S.RAJESH | Database design and Programming with SQL | GRIET,HYD-oracle academy | 20-11-2016 to 25-11-2016 | 
+| 14 | Mr.K.V.SAI PHANI- | Implement application using R-programming | CMREC,HYD | 20-11-2016 to 25-11-2016 | 
+| 15 | Mr.G.Venu Gopal- | Implement application using R-programming | CMREC,HYD | 20-11-2016 to 25-11-2016 | 
+| 16 | Mr. T. Mahesh Kumar | Sensor Networks and Internet of Things | VNR-VJIET,HYD | 27-11-2016 to 02-12-2016 | 
+| 17 | Mr.A.Naveen | Sensor Networks and Internet of Things | VNR-VJIET,HYD | 27-11-2016 to 02-12-2016 | 
+| 18 | Mr. N. Rajender | Statstics With R | NIT Warangal | 26-11-2016 to 1-12-2016 | 
+| 19 | Mr.S.RAJESH | FDP on Software Project Management | NIT Warangal | 02-06-2017 to 07-06-2017 | 
+| 20 | Mr. N. Rajender | FDP on Software Project Management | NIT Warangal | 02-06-2017 to 07-06-2017 | 
+| 21 | Mr. M.NAGARAJU | FDP on Software Project Management | NIT Warangal | 02-06-2017 to 07-06-2017 | 
+| 22 | Mr. G. Newton | FDP on Software Project Management | NIT Warangal | 02-06-2017 to 07-06-2017 | 
+| 23 | Mrs.V.Nikitha | FDP on Software Project Management | NIT Warangal | 02-06-2017 to 07-06-2017 | 
+| 24 | Ms.CH.RAMYA | FDP on Software Project Management | NIT Warangal | 02-06-2017 to 07-06-2017 | 
+| 25 | Mr. K.Rohith | FDP on Software Project Management | NIT Warangal | 02-06-2017 to 07-06-2017 | 
+| 26 | Mr.B.Durgaprasad | FDP on Software Project Management | NIT Warangal | 02-06-2017 to 07-06-2017 | 
+| 27 | Mr.A.Naveen | Data Science and and Big Data Analytics -EMC | EMC ACADEMIC ASSOCIATE,HYD | 05-06-2017 to 10-06-2017 | 
+| 28 | Mr. T. Mahesh Kumar | Data Science and and Big Data Analytics -EMC | EMC ACADEMIC ASSOCIATE,HYD | 05-06-2017 to 10-06-2017 | 
+| 29 | Mr.J.SRIDHAR | Data Science and and Big Data Analytics -EMC | EMC ACADEMIC ASSOCIATE,HYD | 05-06-2017 to 10-06-2017 | 
+JOURNAL PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | Dr K. Rameshwaraiah Mr K. Srinivas Babu | A Review On Cost Assessment With Reusable Components For Software Development Using Genetic Programming | IJRTER | 2455-1457 | May – 2016 | 
+| 2 | Mr K. Srinivas Babu Dr K. Rameshwaraiah | Hadoop framework for big data | IJRTER | 2455-1457 | 15-Dec | 
+| 3 | K. Srinivasa Babu | CONTENT BASED IMAGE INDEXING AND RETRIEVAL | IJCRT | 2320-2882 | 1-Mar | 
+| 4 | K. Srinivasa Babu | AN ENHANCED FEATURE EXTRACTION DIMENSIONAL REDUCTION ECHNIQUE FOR CONTENT BASED IMAGE | IJCRT | 2320-2882 | 1-Jun | 
+| 5 | K. Srinivasa Babu | Principal Component Multi Linear Analysis For Content Based Image Retrieval | IJRSAE | 2319-6106 | jan-march2015 | 
+| 6 | N.Rajender | Secure Deduplication With Efficient Convergent Key Management | International Journal Of Technical & Scientific Research | 2319-9245 | Aug-15 | 
+| 7 | Mr.Rajesh Saturi | A Frame Work For Topical Collections Make With Focused And Accelerated Focused Crawlers”, | International Journal Of Computer Applications-IJCA | 0975 – 8887 | May-15 | 
+| 8 | Mr.Rajesh Saturi | Ranking Popular Itemset” | International Journal Of Computer Applications-Ijcst | 0976-8491 | Jun-15 | 
+| 9 | Mr.Rajesh Saturi | Implementation Of Digital Steganography Using Image Files-A Computational Approach | International Journal Of Latest Trends In Engineering And Technology -IJLTET | 2278-621X | May-15 | 
+| 10 | Mr.Rajesh Saturi | Machine Learning Approach Through Webpages Filtering For User Walls On OSN’S | International Journal Of Advanced Research And Innovation | 2319 – 9253 | Jul-15 | 
+| 11 | Mr.Rajesh Saturi | Privacy Preserving Mining Association Rules In Large Databases” | International Journal Of Research In Computer Science & Engineering | 2321-5585 | Aug-15 | 
+| 12 | Mr.Rajesh Saturi | Secure Data Deduplication With Efficient Key Management In Cloud Database | International Journal Of Advanced Research And Innovation | 2319 – 9253 | Dec-15 | 
+| 13 | K.Srilatha | Attaining Of Privacy Preserving For Large-Scale Data On Cloud System | INTERNATIONAL JOURNAL OF ADVANCED RESEARCH IN ENGINEERING AND SCIENCE | 2347- 9337 | Jul-15 | 
+| 14 | Mr. V. Raju | Ranking Popular Item Set | International Journal Of Computer Scince And Technology | 0976-8491 | Jun-15 | 
+| 15 | Mr. V. Raju | The Role Of Hubness In Clustering High-Dimensional Data | International Journal Of Engineering Science & Advanced Technology | 2250-3676 | march-april2015 | 
+| 16 | Mr. V. Raju | Implementation Of Digital Steganography Using Image Files-A Computational Approach | International Journal Of Latest Trends In Engineering And Technology | 2278-621x | May-15 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Year | 
+| 1 | Dr.k.Rameshwarsaih | A Frame Work For Qos Aware Cloud Services” International Conference On Challenges And Emerging Trends In Management & Technology –Ijcem | International Journal Of Core Engineering & Management (IJCEM) Special issue, | 2348 9510 | 2015 | 
+| 2 | Dr.k.Rameshwarsaih | Efficient Security Proofs For Trust Worthy Services In Mobile SOCIAL NETWORKS | International journal on challenges and emerging trends in management technology (Iccemt-2014) | 2348 9510 | 2015 | 
+| 3 | S.Rajesh | A Frame Work For Qos Aware Cloud Services” International Conference On Challenges And Emerging Trends In Management & Technology –Ijcem | International Journal Of Core Engineering & Management (IJCEM) Special issue, | 2348 9510 | 2015 | 
+| 4 | S.Rajesh | Efficient Security Proofs For Trust Worthy Services In Mobile | International Journal Of Core Engineering & Management (IJCEM) Special issue | 2348 9510 | 2015 | 
+| 5 | Dr. Sasidhar B | A New Image Processing Technique for the Detection and Staging of Lung Cancer in CT scan using Tumor Node Metastasis(TNM) Staging System | 3rd International Conference on Image Information Processing (ICIIP ), IEEE | 978-1-5090-0147-7 | 2015 | 
+| 6 | Dr. Sasidhar B | Automatic Extraction of Lung Regions using Curve Analysis for the Detection of Lung Cancer in CT scan | International Conference on Emerging Research in Computing, Information, Communication and 978-81-322-2550-8Applications (ERCICA-15) | 978-81-322-2550-8 | 2015 | 
+| 7 | Dr. Sasidhar B | Automatic Segmentation of Lung Pleura Based on Curvature Analysis | XIII International Conference on Bioinformatics, Computational Biology and Biomedical Engineering | 1307-6892 | 2015 | 
+| 8 | Dr. Sasidhar B | Automatic Segmentation of Lung Regions Based on Active Contour and Morphological Operators | National Conference on Advances in Computing Technology | 1307-6895 | 2015 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Organization/Place | Date(s) | 
+| 1 | Mr.M.NAGARAJU | Linux Programming | "VISHWA BHARATHI COLLEGE OF ENGINEERING" | 24-08-15 TO 29-08-2015 | 
+| 2 | Mr.D.RAJU | Linux Programming | "VISHWA BHARATHI COLLEGE OF ENGINEERING" | 24-08-15 TO 29-08-2015 | 
+| 3 | Mr.NEWTON | Linux Programming | "VISHWA BHARATHI COLLEGE OF ENGINEERING" | 24-08-15 TO 29-08-2015 | 
+| 4 | Mr.A.Naveen | Linux Programming | "VISHWA BHARATHI COLLEGE OF ENGINEERING" | 24-08-15 TO 29-08-2015 | 
+| 5 | Mr.S.RAJESH | Theory of Computation | "STANLEY COLLEGE OF ENGINEERING & TECHNOLOGY FOR WOMEN,HYD" | 21-09-2015 TO 23-09-2015 | 
+| 6 | Mr.V.RAJU | Theory of Computation | "STANLEY COLLEGE OF ENGINEERING & TECHNOLOGY FOR WOMEN,HYD" | 21-09-2015 TO 23-09-2015 | 
+| 7 | Mrs.A.Prashanthi | WEB TECHNOLOGIES | "BANDARI SRINIVAS INSTITUTE OF TECHNOLOGY,HYD" | 02-12-2015 TO 4-12-2015 | 
+| 8 | Mr.K.Rohit | WEB TECHNOLOGIES | "BANDARI SRINIVAS INSTITUTE OF TECHNOLOGY,HYD" | 02-12-2015 TO 4-12-2015 | 
+| 9 | Mrs.T.Sruthi | WEB TECHNOLOGIES | "BANDARI SRINIVAS INSTITUTE OF TECHNOLOGY,HYD" | 02-12-2015 TO 4-12-2015 | 
+| 10 | Mr.G.Venu gopal | WEB TECHNOLOGIES | "BANDARI SRINIVAS INSTITUTE OF TECHNOLOGY,HYD" | 02-12-2015 TO 4-12-2015 | 
+| 11 | Mrs.S.BHAVANA | "DATABASE MANAGEMENT FUNDAMENTALS(Microsoft SQL)" | CMREC,HYDERABAD | 25-02-2016 TO 1-03- 2016 | 
+| 12 | Mr.DURGA PRASAD | "DATABASE MANAGEMENT FUNDAMENTALS(Microsoft SQL)" | CMREC,HYDERABAD | 25-02-2016 TO 1-03- 2016 | 
+| 13 | Mr.SRIDHAR | "DATABASE MANAGEMENT FUNDAMENTALS(Microsoft SQL)" | CMREC,HYDERABAD | 25-02-2016 TO 1-03- 2016 | 
+| 14 | Mr. N. Rajender | FDP on OOAD | NIT Warangal | 20-05-2016 to 31-05-2016 | 
+| 15 | Mr.T.CHALAMA REDDY | "FACULTY DEVELOPMENT PROGRAMME DATA MINING TOOLS" | "MAHATMA GANDHI INSTITUTE OF TECHNOLOGY,HYD" | 20-06-2016 TO 25-06-2016 | 
+| 16 | Ms.CH.VENKATA LAKSHIMI | "FACULTY DEVELOPMENT PROGRAMME DATA MINING TOOLS" | "MAHATMA GANDHI INSTITUTE OF TECHNOLOGY,HYD" | 20-06-2016 TO 25-06-2016 | 
+| 17 | Mrs.B.GAYATHRI | "FACULTY DEVELOPMENT PROGRAMME DATA MINING TOOLS" | "MAHATMA GANDHI INSTITUTE OF TECHNOLOGY,HYD" | 20-06-2016 TO 25-06-2016 | 
+| 18 | Mr.K.V.SAI PHANI | "FACULTY DEVELOPMENT PROGRAMME DATA MINING TOOLS" | "MAHATMA GANDHI INSTITUTE OF TECHNOLOGY,HYD" | 20-06-2016 TO 25-06-2016 | 
+JOURNAL PUBLICATIONS
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | A. Naveen | Personalized Mobile Search Engine Using Clickthrough Data | IJRCSE | 2321-5585 | jan-feb-2014 | 
+| 2 | A. Naveen | An Investigation Of Security Theme For Cloud Computing | IJLTEST | 2055-5296 | Feb-14 | 
+| 3 | A. Naveen | Assurance Of User Substantiate Outline In Cloud Computing | IJLTEST | 2055-5296 | Jan-14 | 
+| 4 | Sangers Bhavana | Review Of Facial Expression Recognition System And Used Data Sets | International Journal Of Advanced Research And Innovation Vol 7, Issue-Ii | 2319-9253 | Sep-14 | 
+| 5 | M.Nagaraju | Improving The Searching Efficiency In Private Searching On Streaming Data | International Journal Research Of Information Technology(IJRIT) | 2001-5569 | Apr-14 | 
+| 6 | N.Rajender V.Raju | The Role Of Hubness In Clustering Of High Dimensional Data | International Journal Of Engineering Science & Advanced Technology | 2250 –3676 | march-april-2014 | 
+| 7 | N.Rajender V.Raju | Implementation Of Digital Steganography Using Image Files A Computational Approach” | International Journal Of Latest Trends In Engineering And Technology | 2278-621X | May-15 | 
+| 8 | N.Rajender | Ranking Popular Item Set | International Journal Of Computer Science And Technology | 0976-8491 | april-june2015 | 
+| 9 | Mr.Rajesh Saturi | Profit And Preferable Item Sets- A Study | International Journal Of Engineering Research And Development (IJERD) | 2278-067X | Mar-14 | 
+| 10 | Mr.Rajesh Saturi | Data Mining Methods For Data Re-Arrangement- A Case Study” | International Journal Of Computer Science And Technology-(Ijcst) | 0976-8491 | Apr-14 | 
+| 11 | T. Mahesh Kumar | A Case Study On Self Adaptive Multimedia Streaming Services Of Cloud Based Mobile Streaming: Performance Evaluation | International Journal Of Engineering Research & Technology | 2278-0181 | Jul-14 | 
+| 12 | T. Mahesh Kumar | A Case Study On Cloud Based Hybrid Adaptive Mobile Streaming: Performance Evaluation | International Journal Of Research In Advent Technology | 2321-9637 | Aug-14 | 
+| 13 | T. Mahesh Kumar | Cloud Based Comparison Between Progressive Download And DASH: Mobile Streaming Performance Evaluation | International Journal Of Research | 2348-6848 | Aug-14 | 
+| 14 | T. Mahesh Kumar | Performance Monitoring For Better Management Of Cloud Server Using Virtualization In Cloud | International Journal Of Advanced Research In Computer Engineering & Technology | 2278 – 1323 | Aug-14 | 
+| 15 | T. Mahesh Kumar | Authentication Solution For Security Attacks In Vanets | International Journal Of Advanced Research In Computer And Communication Engineering | 2278-1021 | Aug-14 | 
+| 16 | Dr. Sasidhar B | A Novel Method for Classification of Lung Nodules as Benign and Malignant using Artificial Neural Network | International Journal of Engineering and Computer Science | 2319- 7242 | Aug-14 | 
+| 17 | Mrs.A.Prashanthi | Contingency-Inattentive Migratorial Services Inmobile Ad-Hoc Networks | International Journal Of Advanced Research In Computer And Communication Engineering | 2278-1021 | Feb-14 | 
+| 18 | Mrs.A.Prashanthi | Data Mining Methods For Data Re-Arrangement: A Case Study | Ijcst | 0976-8491 | april-june2014 | 
+| 19 | T. Chalama Reddy | Reputation-Based Dynamic Trust Evaluation Model for Multi-Agent Systems Based on Service Satisfaction,” | International Journal of Emerging Technology and Advanced Engineering (IJETAE)ISSN 2250-2459 | ISSN 2250-2459 | Jun-14 | 
+| 20 | T. Chalama Reddy | A Policy and Trust-based Secure Communication Protocol in Information Systems,” | International Journal of Computer Applications(IJCA) | ISSN 0975 – 8887 | Jul-14 | 
+| 21 | M.Rajesh saturi | Implementation Of Digital Steganography Using Image Files A Computational Approach” | International Journal Of Latest Trends In Engineering And Technology | 2278-621X | May-15 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | Mr. M.Nagaraju | Improving the Searching Efficiency in Private Searching on Streaming Data | National conference On Emerging Trends In Science And Technology | 978- 93- 8303 -820-6 | 2014 | 
+| 2 | Dr. Sasidhar B | Automatic Segmentation of Lung Regions Based on Active Contour and Morphological Operators | XIII International conference on bioinformatics, computational biology and biomedical engineering1307-6892 | 1307-6892 | 2015 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Organization/Place | Date(s) | 
+| 1 | Mr.T.CHALAMA REDDY. | REAL TIME LINUX | CSI-SPOORTHY ENGG COLLEGE | 20-8-2014 To 21-8-2014 | 
+| 2 | Mr.A.NAVEEN. | REAL TIME LINUX | CSI-SPOORTHY ENGG COLLEGE | 20-8-2014 To 21-8-2014 | 
+| 3 | Mr.D.RAJU. | REAL TIME LINUX | CSI-SPOORTHY ENGG COLLEGE | 20-8-2014 To 21-8-2014 | 
+| 4 | Mrs.A.PRASHANTHI. | REAL TIME LINUX | CSI-SPOORTHY ENGG COLLEGE | 20-8-2014 To 21-8-2014 | 
+| 5 | Mrs.B.GAYATHRI. | DATE WAREHOUSING AND DATA MINING | IETE,HYD | 7-01-2015 TO 8-01-2015 | 
+| 6 | Mr.K.V.SAI PHANI. | DATE WAREHOUSING AND DATA MINING | IETE,HYD | 7-01-2015 TO 8-01-2015 | 
+| 7 | Mr.T.CHALAMA REDDY. | INFORMATION SECURITY EDUCATION AWARENESS | CSI-HYD | 22-04-2015 TO 25-04-2015 | 
+| 8 | Ms.VENKATA LAKSHMI. | INFORMATION SECURITY EDUCATION AWARENESS | CSI-HYD | 22-04-2015 TO 25-04-2015 | 
+| 9 | Mr.A.NAVEEN. | INFORMATION SECURITY EDUCATION AWARENESS | CSI-HYD | 22-04-2015 TO 25-04-2015 | 
+| 10 | Mrs.A.PRASHANTHI. | INFORMATION SECURITY EDUCATION AWARENESS | CSI-HYD | 22-04-2015 TO 25-04-2015 | 
+| 11 | Ms.S.BHAVANA. | "TECHNOLOGICAL FOUNDATIONS FOR RESEARCH IN COMPUTER INFORMATION SCIENCES" | CBIT,HYD | 7-05-2015 TO 8-05-2015 | 
+| 12 | Mr.B.DURGA PRASAD. | "TECHNOLOGICAL FOUNDATIONS FOR RESEARCH IN COMPUTER INFORMATION SCIENCES" | CBIT,HYD | 7-05-2015 TO 8-05-2015 | 
+| 13 | Ms.Ch.VENKATA LAKSHMI | "TECHNOLOGICAL FOUNDATIONS FOR RESEARCH IN COMPUTER INFORMATION SCIENCES" | CBIT,HYD | 7-05-2015 TO 8-05-2015 | 
+| 14 | Mr.T.MAHESH KUMAR | "TECHNOLOGICAL FOUNDATIONS FOR RESEARCH IN COMPUTER INFORMATION SCIENCES" | CBIT,HYD | 7-05-2015 TO 8-05-2015 | 
+| 15 | Mr. N. Rajender | INTRODUCTION TO DESIGN OF ALGORITHMS | "IIT Kharagpur & Sponsored by MHRD" | 25-05-2015 to 30-05-2015 | 
+| 16 | Mr.S.RAJESH | INTRODUCTION TO DESIGN OF ALGORITHMS | "IIT Kharagpur & Sponsored by MHRD" | 25-05-2015 to 30-05-2015 | 
+| 17 | Mr.J.SRIDHAR | INTRODUCTION TO DESIGN OF ALGORITHMS | "IIT Kharagpur & Sponsored by MHRD" | 25-05-2015 to 30-05-2015 | 
+| 18 | Mr. M.NAGARAJU | INTRODUCTION TO DESIGN OF ALGORITHMS | "IIT Kharagpur & Sponsored by MHRD" | 25-05-2015 to 30-05-2015 | 
+| 19 | Mr. V. Raju | INTRODUCTION TO DESIGN OF ALGORITHMS | "IIT Kharagpur & Sponsored by MHRD" | 25-05-2015 to 30-05-2015 | 
+JOURNAL
+| S.No | Name of the Faculty | Title | Name of the Journal | ISSN | Date | 
+| 1 | T. Chalama Reddy | Web-based-secure online non-choice –based examination system (wones) using cryptography | Journal of Discrete Mathematical Sciences and Cryptography | ISSN 0972-0529 | octomber-2011 | 
+| 2 | T. Chalama Reddy | Design of new protocol for secure communication of Messages” | International Journal of Scientific & Engineering Research(IJSER) | ISSN 2229-5518 | Jul-13 | 
+| 3 | T. Chalama Reddy | New Design of Crypto-Based Pseudo random number generator (CBPRNG) using BLOW FISH cipher” | International Journal on Computer Science and Engineering (IJCSE) | ISSN : 0975-3397 | Jun-13 | 
+| 4 | Mr. V. Raju | An Open Source Tools And Comparative Study On Cloud Computing | International Journal Of Engineering Research And Development, | 2278-067x | Apr-13 | 
+| 5 | K. Srinivasa Babu | Empirical approach on Software Testing Methods and Techniques | IJERT | 2278-0181 | octomber-2013 | 
+| 6 | K. Srinivasa Babu | Content Based Image Mining Through Correlative Histogram Feature Selection | IJRSAE | 2319-6106 | juiy-september2013 | 
+| 7 | N. Nalini | A New Approach To Protect The Location Privacy In Sensor Networks | International Journal Of Research In Computer Scinece Engineering | 2321 – 5585 | octomber-november-2013 | 
+| 8 | Sasidhar B | Automated Segmentation of Lung Regions and Detection of Lung Cancer in CT Scan | International Journal of Engineering and Advanced Technology(IJEAT) | 2249-8958 | Aug-13 | 
+| 9 | Sasidhar B | Automated Segmentation of Lung Regions using Morphological Operators in CT scan | International Journal of Scientific & Engineering Research(IJSER) | 229-5518 | Sep-13 | 
+| 10 | Mrs.A.Prashanthi | Weighted Support Based Mining Association Rules: Acomputational Approach Without Pre-Assigned Weights | IJCST | 0976-8491 | Mar-13 | 
+CONFERENCE
+| S.No | Name of the Faculty | Title | Name of the Conference | ISBN | Date | 
+| 1 | S.Rajesh | “Effect of Indexing on High-Dimensional Databases Using Query Workloads” ICT and Critical Infrastructure: Proceedings of the 48th Annual Convention of CSI - Volume II, Advances in Intelligent Systems and Computing 249, | ICT and Critical Infrastructure: Proceedings of the 48th Annual Convention of Computer Society of India -Volume II | 978-3-319-03094-4 978-3-319-03095-1 (eBook) 2194-5365 (electronic) | 2014 | 
+| 2 | Dr. Sasidhar B | Automated Detection of Cancer Nodules in Lung CT Image | International Conference on Advanced trends in VLSI and Signal Processing | 2014 | |
+| 3 | Dr. K.Rameshwaraiah | A Repository of Objects as Reusable Software Component for Process Optimization | Third International Conference on Computational Intelligence and Information Technology | 978-81-910691-6-3 | 2013 | 
+| 4 | S.Rajesh | "Recognizing the languages in Webpages-A framework for NLP" 2013 IEEE International Conference on Computational Intelligence and Computing Research | 2013 IEEE International Conference on Computational Intelligence and Computing Research -ICCIC 2013) | 978-1-4799-1596-5 | 2013 | 
+| 5 | K. Srinivasa Babu | A Repository of Objects as Reusable Software Component for Process Optimization | Third International Conference on Computational Intelligence and Information Technology | 978-81-910694-6-3 | 2013 | 
+FACULTY DEVELOPMENT PROGRAMS
+| S.No | Name of the Faculty | Topic | Organization/Place | Date(s) |
