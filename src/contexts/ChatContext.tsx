@@ -1,4 +1,11 @@
-import React, { createContext, useContext, useState, useCallback, ReactNode } from "react";
+import React, {
+  createContext,
+  useContext,
+  useState,
+  useCallback,
+  ReactNode,
+} from "react";
+
 import { ChatMessage } from "@/types/chat";
 import { ChatService } from "@/services/chat.service";
 
@@ -13,43 +20,95 @@ interface ChatContextValue {
 
 const ChatContext = createContext<ChatContextValue | undefined>(undefined);
 
-export function ChatProvider({ children }: { children: ReactNode }) {
+export function ChatProvider({
+  children,
+}: {
+  children: ReactNode;
+}) {
   const [isOpen, setIsOpen] = useState(false);
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [isTyping, setIsTyping] = useState(false);
 
-  const toggleChat = useCallback(() => setIsOpen((prev) => !prev), []);
-  const closeChat = useCallback(() => setIsOpen(false), []);
+  const toggleChat = useCallback(() => {
+    setIsOpen((prev) => !prev);
+  }, []);
 
-  const createUserMessage = (content: string): ChatMessage => ({
-    id: crypto.randomUUID(),
-    role: "user",
-    content,
-    createdAt: new Date(),
-  });
+  const closeChat = useCallback(() => {
+    setIsOpen(false);
+  }, []);
 
-  const sendMessage = useCallback(async (content: string) => {
-    const message = content.trim();
+  const sendMessage = useCallback(
+    async (content: string) => {
+      const message = content.trim();
 
-    if (!message) {
-      return;
-    }
+      if (!message || isTyping) {
+        return;
+      }
 
-    const userMessage = createUserMessage(message);
-    const updatedMessages = [...messages, userMessage];
+      setIsTyping(true);
 
-    setMessages(updatedMessages);
-    setIsTyping(true);
+      const userMessage: ChatMessage = {
+        id: crypto.randomUUID(),
+        role: "user",
+        content: message,
+        createdAt: new Date(),
+      };
 
-    try {
-      const assistantMessage = await ChatService.sendMessage(updatedMessages);
-      setMessages((previous) => [...previous, assistantMessage]);
-    } catch (error) {
-      console.error("Failed to send message:", error);
-    } finally {
-      setIsTyping(false);
-    }
-  }, [messages]);
+      const assistantId = crypto.randomUUID();
+
+      const assistantMessage: ChatMessage = {
+        id: assistantId,
+        role: "assistant",
+        content: "",
+        createdAt: new Date(),
+      };
+
+      const updatedMessages = [
+        ...messages,
+        userMessage,
+      ];
+
+      // Add both user and assistant messages together
+      setMessages([
+        ...updatedMessages,
+        assistantMessage,
+      ]);
+
+      try {
+        await ChatService.streamMessage(
+          updatedMessages,
+          (chunk: string) => {
+            setMessages((prev) =>
+              prev.map((msg) =>
+                msg.id === assistantId
+                  ? {
+                      ...msg,
+                      content: msg.content + chunk,
+                    }
+                  : msg,
+              ),
+            );
+          },
+        );
+      } catch (error) {
+        console.error("Failed to send message:", error);
+
+        setMessages((prev) =>
+          prev.map((msg) =>
+            msg.id === assistantId
+              ? {
+                  ...msg,
+                  content: "Sorry, something went wrong.",
+                }
+              : msg,
+          ),
+        );
+      } finally {
+        setIsTyping(false);
+      }
+    },
+    [messages, isTyping],
+  );
 
   return (
     <ChatContext.Provider
@@ -69,8 +128,12 @@ export function ChatProvider({ children }: { children: ReactNode }) {
 
 export function useChatContext() {
   const context = useContext(ChatContext);
-  if (context === undefined) {
-    throw new Error("useChatContext must be used within a ChatProvider");
+
+  if (!context) {
+    throw new Error(
+      "useChatContext must be used within a ChatProvider",
+    );
   }
+
   return context;
 }

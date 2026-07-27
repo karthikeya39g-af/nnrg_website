@@ -11,6 +11,7 @@ class ChatRequest(BaseModel):
         ...,
         min_length=1,
     )
+    session_id: str = "default"
 
 
 class ChatResponse(BaseModel):

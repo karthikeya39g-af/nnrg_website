@@ -23,4 +23,24 @@ class Retriever:
             top_k=top_k,
         )
 
-        return results
+        # Remove duplicate documents
+        seen = set()
+        unique_results = []
+
+        for doc in results:
+            metadata = doc.get("metadata", {})
+
+            # Prefer title for deduplication
+            key = metadata.get("title", "").strip().lower()
+
+            # Fallback to URL if title is missing
+            if not key:
+                key = metadata.get("url", "").strip().lower()
+
+            if key in seen:
+                continue
+
+            seen.add(key)
+            unique_results.append(doc)
+
+        return unique_results

@@ -4,18 +4,21 @@ from app.core.config import settings
 from app.rag.chunker import TextChunk
 
 
+# Load the model only once when the application starts
+_embedding_model = SentenceTransformer(settings.EMBEDDING_MODEL)
+
+
 class EmbeddingService:
     def __init__(self) -> None:
-        self.model = SentenceTransformer(
-            settings.EMBEDDING_MODEL
-        )
+        self.model = _embedding_model
+        print("⚡ Embedding model initialized")
 
     def embed(self, text: str) -> list[float]:
         embedding = self.model.encode(
             text,
             normalize_embeddings=True,
+            convert_to_numpy=True,
         )
-
         return embedding.tolist()
 
     def embed_chunks(
@@ -25,14 +28,22 @@ class EmbeddingService:
 
         documents: list[dict] = []
 
-        for chunk in chunks:
+        embeddings = self.model.encode(
+            [chunk.content for chunk in chunks],
+            normalize_embeddings=True,
+            convert_to_numpy=True,
+        )
+
+        for chunk, embedding in zip(chunks, embeddings):
             raw_metadata = {
                 "document_id": chunk.document_id,
                 "url": chunk.url,
                 "title": chunk.title,
-                **chunk.metadata
+                **chunk.metadata,
             }
+
             clean_metadata = {}
+
             for k, v in raw_metadata.items():
                 if v is None:
                     continue
@@ -45,10 +56,8 @@ class EmbeddingService:
                 {
                     "id": str(chunk.id),
                     "text": chunk.content,
-                    "embedding": self.embed(
-                        chunk.content
-                    ),
-                    "metadata": clean_metadata
+                    "embedding": embedding.tolist(),
+                    "metadata": clean_metadata,
                 }
             )
 
