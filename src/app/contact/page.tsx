@@ -238,7 +238,7 @@ export default function Contact() {
             </form>
           </motion.div>
 
-        </div>v>
+        </div>
       </section>
 
       {/* Apply Modal */}
