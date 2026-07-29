@@ -1,10 +1,10 @@
 services:
   - type: web
-    name: nnrg-express-backend
-    env: node
+    name: nnrg-fastapi-backend
+    env: python
     rootDir: backend
-    buildCommand: npm install
-    startCommand: node server.js
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.1 --port $PORT
     disk:
       name: sqlite-data
       mountPath: /data

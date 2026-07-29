@@ -21,7 +21,7 @@ export default function Contact() {
     e.preventDefault();
     setStatus('Submitting...');
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/contact`, {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/contact`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData)
@@ -42,7 +42,7 @@ export default function Contact() {
     e.preventDefault();
     setApplyStatus('Submitting...');
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/apply`, {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/apply`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(applyData)
@@ -64,7 +64,7 @@ export default function Contact() {
     e.preventDefault();
     setTourStatus('Submitting...');
     try {
-      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000'}/api/tour`, {
+      const res = await fetch(`${process.env.NEXT_PUBLIC_API_URL}/api/tour`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(tourData)
