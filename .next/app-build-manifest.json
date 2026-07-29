@@ -16,15 +16,30 @@
       "static/chunks/main-app.js",
       "static/chunks/app/curriculum/page.js"
     ],
-    "/about/page": [
+    "/iqac/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/about/page.js"
+      "static/chunks/app/iqac/page.js"
     ],
-    "/facilities/page": [
+    "/gallery/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/facilities/page.js"
+      "static/chunks/app/gallery/page.js"
+    ],
+    "/programs/[slug]/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/programs/[slug]/page.js"
+    ],
+    "/nirf/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/nirf/page.js"
+    ],
+    "/placements/records/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/chunks/app/placements/records/page.js"
     ]
   }
 }

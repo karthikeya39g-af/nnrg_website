@@ -168,13 +168,13 @@ export default function WhyChoose() {
             ].map((item, idx) => (
               <div
                 key={idx}
-                className="w-[500px] shrink-0 bg-[#f0f4ff] p-12 rounded-3xl hover:animate-float transition-transform hover:shadow-xl"
+                className="w-[85vw] sm:w-[400px] md:w-[500px] shrink-0 bg-[#f0f4ff] p-8 md:p-12 rounded-3xl hover:animate-float transition-transform hover:shadow-xl"
               >
-                <div className="flex items-start gap-5 mb-6">
-                  <item.icon className="text-[#1a2b4c] shrink-0 mt-1" size={40} />
-                  <h3 className="text-3xl font-semibold text-[#1a2b4c]">{item.title}</h3>
+                <div className="flex items-start gap-4 md:gap-5 mb-4 md:mb-6">
+                  <item.icon className="text-[#1a2b4c] shrink-0 mt-1" size={32} />
+                  <h3 className="text-xl sm:text-2xl md:text-3xl font-semibold text-[#1a2b4c]">{item.title}</h3>
                 </div>
-                <p className="text-gray-500 text-xl leading-relaxed ml-16">
+                <p className="text-gray-500 text-base sm:text-lg md:text-xl leading-relaxed sm:ml-12 md:ml-16">
                   {item.desc}
                 </p>
               </div>

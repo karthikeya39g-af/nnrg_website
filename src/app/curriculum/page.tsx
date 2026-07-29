@@ -243,24 +243,24 @@ export default function CurriculumRoadmap() {
               <Rocket size={16} /> Empowering Future AI Leaders
             </div>
             
-            <h1 className="text-5xl md:text-7xl font-extrabold font-poppins tracking-tight text-white mb-6">
+            <h1 className="text-4xl md:text-5xl lg:text-7xl font-extrabold font-poppins tracking-tight text-white mb-4 md:mb-6">
               Curriculum Roadmap
             </h1>
             
-            <p className="text-2xl md:text-3xl text-indigo-50 max-w-3xl mx-auto mb-10 leading-relaxed font-light">
+            <p className="text-lg sm:text-xl md:text-2xl lg:text-3xl text-indigo-50 max-w-3xl mx-auto mb-8 md:mb-10 leading-relaxed font-light">
               Your journey from programming fundamentals to becoming an <span className="font-bold text-white">AI and Data Science professional</span>.
             </p>
 
-            <div className="flex items-center justify-center gap-4 bg-white/10 backdrop-blur-md p-2 rounded-full border border-white/20 w-max mx-auto shadow-xl">
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2 sm:gap-4 bg-white/10 backdrop-blur-md p-2 rounded-2xl sm:rounded-full border border-white/20 w-full sm:w-max mx-auto shadow-xl">
               <button 
                 onClick={() => setRegulation("R25")}
-                className={`px-8 py-3 rounded-full font-semibold transition-all ${regulation === "R25" ? "bg-white text-indigo-900 shadow-md" : "text-indigo-100 hover:text-white hover:bg-white/10"}`}
+                className={`w-full sm:w-auto px-6 sm:px-8 py-3 rounded-xl sm:rounded-full font-semibold transition-all ${regulation === "R25" ? "bg-white text-indigo-900 shadow-md" : "text-indigo-100 hover:text-white hover:bg-white/10"}`}
               >
                 R25 Regulations
               </button>
               <button 
                 onClick={() => setRegulation("R22")}
-                className={`px-8 py-3 rounded-full font-semibold transition-all ${regulation === "R22" ? "bg-white text-indigo-900 shadow-md" : "text-indigo-100 hover:text-white hover:bg-white/10"}`}
+                className={`w-full sm:w-auto px-6 sm:px-8 py-3 rounded-xl sm:rounded-full font-semibold transition-all ${regulation === "R22" ? "bg-white text-indigo-900 shadow-md" : "text-indigo-100 hover:text-white hover:bg-white/10"}`}
               >
                 R22 Regulations
               </button>
@@ -781,12 +781,12 @@ export default function CurriculumRoadmap() {
       {/* 8. PROFESSIONAL ELECTIVES */}
       <section className="w-full py-24 bg-gray-50 relative border-t border-gray-100">
         <div className="w-full px-6 md:px-12 lg:px-24 mx-auto">
-          <div className="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+          <div className="flex flex-col md:flex-row justify-between items-start md:items-end mb-8 md:mb-12 gap-6">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold font-poppins text-gray-900 mb-4">Professional Electives</h2>
-              <p className="text-lg md:text-xl text-gray-700 max-w-xl">Customize your degree by choosing specialized tracks that align with your career goals.</p>
+              <h2 className="text-3xl md:text-4xl font-bold font-poppins text-gray-900 mb-2 md:mb-4">Professional Electives</h2>
+              <p className="text-base sm:text-lg md:text-xl text-gray-700 max-w-xl">Customize your degree by choosing specialized tracks that align with your career goals.</p>
             </div>
-            <div className="flex gap-2">
+            <div className="flex gap-2 self-end md:self-auto">
               <button className="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center hover:bg-white transition-colors bg-gray-100">&larr;</button>
               <button className="w-10 h-10 rounded-full border border-gray-300 flex items-center justify-center hover:bg-white transition-colors bg-gray-100">&rarr;</button>
             </div>
@@ -912,8 +912,100 @@ export default function CurriculumRoadmap() {
         </div>
       </section>
 
-      <style>{`
+      {/* ── APPENDED: SEMESTER-WISE SUBJECT BREAKDOWN ─────────────────── */}
+      <section className="w-full py-24 bg-gray-50 border-t border-gray-100">
+        <div className="w-full px-6 md:px-12 lg:px-24 mx-auto">
+          <div className="text-center mb-16">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-indigo-100 text-indigo-700 font-semibold text-sm mb-5">
+              📋 {regulation} Regulation
+            </div>
+            <h2 className="text-3xl md:text-4xl font-bold font-poppins text-gray-900 mb-4">Semester-wise Subject Details</h2>
+            <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+              Click on any semester to view the complete list of subjects, skills covered, and mini projects for that term.
+            </p>
+          </div>
 
+          <div className="max-w-4xl mx-auto space-y-4">
+            {R25_SEMESTERS.flatMap((year) =>
+              year.semesters.map((sem) => {
+                const key = `${year.year}-${sem.title}`;
+                return (
+                  <div key={key} className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                    <button
+                      onClick={() => setExpandedSem(expandedSem === key ? null : key)}
+                      className="w-full flex items-center justify-between px-7 py-5 text-left hover:bg-gray-50 transition-colors"
+                    >
+                      <div className="flex items-center gap-4">
+                        <div className="w-10 h-10 rounded-xl bg-indigo-100 flex items-center justify-center text-indigo-600 font-bold text-sm flex-shrink-0">
+                          {sem.title.split(" ")[1]}
+                        </div>
+                        <div>
+                          <span className="font-bold text-gray-900">{sem.title}</span>
+                          <span className="ml-3 text-gray-400 text-sm">({year.year})</span>
+                          <p className="text-gray-500 text-xs mt-0.5">{sem.subjects.length} subjects</p>
+                        </div>
+                      </div>
+                      <ChevronDown
+                        size={18}
+                        className={`text-gray-400 flex-shrink-0 transition-transform duration-300 ${expandedSem === key ? "rotate-180" : ""}`}
+                      />
+                    </button>
+
+                    <AnimatePresence>
+                      {expandedSem === key && (
+                        <motion.div
+                          initial={{ height: 0, opacity: 0 }}
+                          animate={{ height: "auto", opacity: 1 }}
+                          exit={{ height: 0, opacity: 0 }}
+                          transition={{ duration: 0.3, ease: "easeInOut" }}
+                          className="overflow-hidden border-t border-gray-100"
+                        >
+                          <div className="px-7 py-6 grid md:grid-cols-2 gap-8">
+                            {/* Subjects */}
+                            <div>
+                              <h4 className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-4">Subjects</h4>
+                              <ul className="space-y-2.5">
+                                {sem.subjects.map((subj, i) => (
+                                  <li key={i} className="flex items-center gap-3 text-gray-700 text-sm">
+                                    <div className="w-5 h-5 rounded-full bg-indigo-100 text-indigo-600 font-bold text-xs flex items-center justify-center flex-shrink-0">
+                                      {i + 1}
+                                    </div>
+                                    {subj}
+                                  </li>
+                                ))}
+                              </ul>
+                            </div>
+
+                            {/* Skills & Projects */}
+                            <div className="space-y-6">
+                              <div>
+                                <h4 className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-3">Skills You'll Gain</h4>
+                                <div className="flex flex-wrap gap-2">
+                                  {sem.skills.map((skill, i) => (
+                                    <span key={i} className="px-3 py-1.5 bg-indigo-50 text-indigo-700 rounded-full text-xs font-semibold border border-indigo-100">
+                                      {skill}
+                                    </span>
+                                  ))}
+                                </div>
+                              </div>
+                              <div>
+                                <h4 className="text-xs font-bold text-gray-400 uppercase tracking-wider mb-2">Mini Projects</h4>
+                                <p className="text-gray-600 text-sm bg-gray-50 rounded-xl px-4 py-3 border border-gray-100">{sem.projects}</p>
+                              </div>
+                            </div>
+                          </div>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </div>
+                );
+              })
+            )}
+          </div>
+        </div>
+      </section>
+
+      <style>{`
         .hide-scrollbar::-webkit-scrollbar {
           display: none;
         }

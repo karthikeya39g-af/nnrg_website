@@ -1,13 +1,12 @@
 import "./globals.css";
 import type { Metadata } from "next";
-import Link from "next/link";
-
+import Navbar from "@/components/Navbar";
 import ChatWidget from "@/components/chatbot";
 
 export const metadata: Metadata = {
-  title: "NNRG Data Science Hub",
+  title: "NNRG Campus Navigator",
   description:
-    "Nalla Narasimha Reddy Group of Institutions (NNRG) - Data Science Hub",
+    "Nalla Narasimha Reddy Group of Institutions (NNRG) — Your complete campus guide for Engineering, Pharmacy & Management.",
 };
 
 export default function RootLayout({
@@ -25,65 +24,16 @@ export default function RootLayout({
           crossOrigin="anonymous"
         />
         <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@700;800&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"
           rel="stylesheet"
         />
       </head>
 
       <body className="relative min-h-screen overflow-x-hidden antialiased">
         {/* Navigation */}
-        <nav className="glass-card fixed top-0 z-50 w-full border-b border-gray-200">
-          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <div className="flex h-24 items-center justify-between">
-              <Link
-                href="/"
-                className="flex h-full flex-shrink-0 cursor-pointer items-center py-2"
-              >
-                <img
-                  src="/logo.jpeg"
-                  alt="NNRG Logo"
-                  className="mr-4 h-20 w-auto rounded-md object-contain"
-                />
+        <Navbar />
 
-                <span className="ml-2 hidden text-xl font-bold tracking-tight text-brand-blue sm:block">
-                  Data Science
-                </span>
-              </Link>
-
-              <div className="hidden space-x-8 md:flex">
-                <Link
-                  href="/about"
-                  className="font-medium text-gray-700 hover:text-brand-purple"
-                >
-                  About
-                </Link>
-
-                <Link
-                  href="/curriculum"
-                  className="font-medium text-gray-700 hover:text-brand-purple"
-                >
-                  Curriculum
-                </Link>
-
-                <Link
-                  href="/facilities"
-                  className="font-medium text-gray-700 hover:text-brand-purple"
-                >
-                  Facilities
-                </Link>
-
-                <Link
-                  href="/#contact"
-                  className="font-medium text-gray-700 hover:text-brand-purple"
-                >
-                  Contact
-                </Link>
-              </div>
-            </div>
-          </div>
-        </nav>
-
-        <main className="pt-24">{children}</main>
+        <main className="pt-[89px]">{children}</main>
 
         {/* Global AI Chat Widget */}
         <ChatWidget />

@@ -67,7 +67,7 @@ export default function About() {
   return (
     <div className="flex flex-col items-center bg-[#fafafc] min-h-screen pb-24 font-sans">
       {/* CREATIVE HEADER SECTION */}
-      <section className="w-full pt-32 pb-20 px-8 relative overflow-hidden flex flex-col items-center justify-center min-h-[50vh]">
+      <section className="w-full pt-32 pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden flex flex-col items-center justify-center min-h-[50vh]">
         {/* Abstract Colorful Background Elements */}
         <div className="absolute top-[-10%] right-[-5%] w-[600px] h-[600px] bg-gradient-to-br from-brand-red/20 to-brand-purple/20 rounded-full blur-[100px] animate-pulse-slow" />
         <div className="absolute bottom-[-10%] left-[-5%] w-[500px] h-[500px] bg-gradient-to-tr from-brand-blue/20 to-brand-purple/20 rounded-full blur-[80px] animate-pulse-slow delay-1000" />
@@ -78,13 +78,13 @@ export default function About() {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-gray-200 shadow-sm mb-6 text-brand-purple font-semibold tracking-wide uppercase text-sm">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white border border-gray-200 shadow-sm mb-6 text-brand-purple font-semibold tracking-wide uppercase text-xs sm:text-sm">
               <Rocket size={18} /> Discover Our Journey
             </div>
-            <h1 className="text-5xl md:text-7xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-brand-black via-brand-purple to-brand-blue mb-8 leading-tight">
-              About The Department of <br /> Data Science
+            <h1 className="text-4xl md:text-5xl lg:text-7xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-brand-black via-brand-purple to-brand-blue mb-6 md:mb-8 leading-tight">
+              About The Department of <br className="hidden md:block" /> Data Science
             </h1>
-            <p className="text-xl md:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed font-light">
+            <p className="text-lg md:text-xl lg:text-2xl text-gray-600 max-w-3xl mx-auto leading-relaxed font-light">
               Grooming the next generation of professionals to excel in the rapidly evolving world of data.
             </p>
           </motion.div>
@@ -92,7 +92,7 @@ export default function About() {
       </section>
 
       {/* DYNAMIC CONTENT GRID */}
-      <section className="max-w-7xl mx-auto px-8 w-full relative z-10 -mt-10">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10 -mt-10">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {sections.map((section, idx) => (
             <motion.div 

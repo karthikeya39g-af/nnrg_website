@@ -1,6 +1,8 @@
 {
-  "/about/page": "app/about/page.js",
-  "/facilities/page": "app/facilities/page.js",
+  "/iqac/page": "app/iqac/page.js",
+  "/gallery/page": "app/gallery/page.js",
   "/curriculum/page": "app/curriculum/page.js",
-  "/page": "app/page.js"
+  "/placements/records/page": "app/placements/records/page.js",
+  "/nirf/page": "app/nirf/page.js",
+  "/programs/[slug]/page": "app/programs/[slug]/page.js"
 }
